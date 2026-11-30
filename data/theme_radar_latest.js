@@ -1,116 +1,116 @@
 window.THEME_RADAR_DATA = {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27T15:10:27+08:00",
-  "source": "归档 / 当日题材强度",
-  "source_kind": "archive",
-  "period_label": "11-27收盘",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T09:26:43+08:00",
+  "source": "今日盘中 / 当日题材强度",
+  "source_kind": "intraday",
+  "period_label": "11-30午盘",
   "daily_top": [
     {
-      "date": "2026-11-27",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 15.44,
-      "constituents": 28,
-      "members": "高带宽内存 +15.44%",
+      "date": "2026-11-30",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为欧拉",
+      "change_pct": 3.63,
+      "constituents": 184,
+      "members": "华为欧拉 +3.63% / 华为昇腾 +2.87% / 华为鲲鹏 +1.82%",
       "rank": 1
     },
     {
-      "date": "2026-11-27",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为欧拉",
-      "change_pct": 15.43,
-      "constituents": 184,
-      "members": "华为欧拉 +15.43% / 华为昇腾 +12.70% / 华为鲲鹏 +11.67%",
+      "date": "2026-11-30",
+      "theme": "软件信创",
+      "representative": "财税数字化",
+      "change_pct": 3.63,
+      "constituents": 420,
+      "members": "财税数字化 +3.63% / 信创 +1.55% / 鸿蒙概念 +1.42% / 国产软件 +1.17%",
       "rank": 2
     },
     {
-      "date": "2026-11-27",
-      "theme": "大基金持股",
-      "representative": "大基金持股",
-      "change_pct": 14.44,
-      "constituents": 30,
-      "members": "大基金持股 +14.44%",
+      "date": "2026-11-30",
+      "theme": "高带宽内存",
+      "representative": "高带宽内存",
+      "change_pct": 3.46,
+      "constituents": 28,
+      "members": "高带宽内存 +3.46%",
       "rank": 3
     },
     {
-      "date": "2026-11-27",
-      "theme": "先进封装",
-      "representative": "先进封装",
-      "change_pct": 14.03,
-      "constituents": 115,
-      "members": "先进封装 +14.03%",
+      "date": "2026-11-30",
+      "theme": "华为海思",
+      "representative": "华为海思",
+      "change_pct": 2.42,
+      "constituents": 46,
+      "members": "华为海思 +2.42%",
       "rank": 4
     },
     {
-      "date": "2026-11-27",
-      "theme": "软件信创",
-      "representative": "财税数字化",
-      "change_pct": 12.58,
-      "constituents": 324,
-      "members": "财税数字化 +12.58% / 鸿蒙概念 +10.42% / 国产软件 +10.42%",
+      "date": "2026-11-30",
+      "theme": "光刻机",
+      "representative": "光刻机",
+      "change_pct": 2.17,
+      "constituents": 45,
+      "members": "光刻机 +2.17%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "机器人",
-      "current_streak": 0,
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 5.09,
-      "avg_rank": 1.0,
+      "avg_change_pct": 9.53,
+      "avg_rank": 1.5,
       "latest_rank": 1,
-      "dates": "11-24、11-23"
+      "dates": "11-30、11-27"
     },
     {
       "theme": "高带宽内存",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 15.44,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "11-27"
-    },
-    {
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 15.43,
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 9.45,
       "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "11-27"
-    },
-    {
-      "theme": "大基金持股",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 14.44,
-      "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "11-27"
+      "dates": "11-30、11-27"
     },
     {
-      "theme": "先进封装",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 14.03,
+      "theme": "光刻机",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 8.46,
       "avg_rank": 4.0,
+      "latest_rank": 5,
+      "dates": "11-30、11-27"
+    },
+    {
+      "theme": "小金属概念/金属回收/金属铜",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 2.33,
+      "avg_rank": 2.5,
       "latest_rank": 4,
-      "dates": "11-27"
+      "dates": "11-26、11-24"
     },
     {
       "theme": "软件信创",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 12.58,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "11-27"
+      "avg_change_pct": 3.63,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "11-30"
+    },
+    {
+      "theme": "华为海思",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.42,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "11-30"
     },
     {
       "theme": "水产概念",
@@ -133,31 +133,21 @@ window.THEME_RADAR_DATA = {
       "dates": "11-25"
     },
     {
-      "theme": "噪声防治",
+      "theme": "屏下摄像/3D摄像头",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.2,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "11-23"
-    },
-    {
-      "theme": "商业航天",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.15,
+      "avg_change_pct": 2.6,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-24"
     },
     {
-      "theme": "小金属概念/金属回收/动力电池回收",
+      "theme": "F5G概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.52,
+      "avg_change_pct": 2.28,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-26"
@@ -173,31 +163,21 @@ window.THEME_RADAR_DATA = {
       "dates": "11-25"
     },
     {
-      "theme": "AI算力",
+      "theme": "智能音箱",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.11,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "11-23"
-    },
-    {
-      "theme": "虚拟现实/虚拟数字人/混合现实",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.93,
+      "avg_change_pct": 2.5,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-24"
     },
     {
-      "theme": "化工原料/煤化工概念/磷化工",
+      "theme": "6G概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.44,
+      "avg_change_pct": 1.85,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-26"
@@ -213,34 +193,24 @@ window.THEME_RADAR_DATA = {
       "dates": "11-25"
     },
     {
-      "theme": "3D玻璃",
+      "theme": "大基金持股",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.03,
+      "avg_change_pct": 14.44,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "11-23"
+      "dates": "11-27"
     },
     {
-      "theme": "屏下摄像",
+      "theme": "机器人",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.87,
+      "avg_change_pct": 2.3,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-24"
-    },
-    {
-      "theme": "稀缺资源",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.33,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "11-26"
     },
     {
       "theme": "医药电商",
@@ -253,31 +223,31 @@ window.THEME_RADAR_DATA = {
       "dates": "11-25"
     },
     {
-      "theme": "CRO",
+      "theme": "中芯概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.67,
+      "avg_change_pct": 14.32,
       "avg_rank": 5.0,
       "latest_rank": 5,
-      "dates": "11-23"
+      "dates": "11-27"
     },
     {
-      "theme": "汽车电子/消费电子概念/智能穿戴",
+      "theme": "商业航天",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.75,
+      "avg_change_pct": 2.15,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-24"
     },
     {
-      "theme": "黄金概念",
+      "theme": "油气资源/天然气/油气设服",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.29,
+      "avg_change_pct": 1.56,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-26"
