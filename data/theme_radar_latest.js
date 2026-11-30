@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T13:49:59+08:00",
+  "generated_at": "2026-11-30T13:51:55+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 8.96,
+      "change_pct": 9.18,
       "constituents": 28,
-      "members": "高带宽内存 +8.96%",
+      "members": "高带宽内存 +9.18%",
       "rank": 1
     },
     {
       "date": "2026-11-30",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 8.22,
+      "change_pct": 7.78,
       "constituents": 481,
-      "members": "机器人执行器 +8.22% / 减速器 +6.67% / 人形机器人 +6.06% / 机器视觉 +5.38%",
+      "members": "机器人执行器 +7.78% / 减速器 +6.27% / 人形机器人 +5.86% / 机器视觉 +5.34%",
       "rank": 2
-    },
-    {
-      "date": "2026-11-30",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为欧拉",
-      "change_pct": 7.92,
-      "constituents": 184,
-      "members": "华为欧拉 +7.92% / 华为昇腾 +6.92% / 华为鲲鹏 +5.41%",
-      "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 7.66,
+      "change_pct": 7.77,
       "constituents": 45,
-      "members": "光刻机 +7.66%",
+      "members": "光刻机 +7.77%",
+      "rank": 3
+    },
+    {
+      "date": "2026-11-30",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为欧拉",
+      "change_pct": 7.33,
+      "constituents": 184,
+      "members": "华为欧拉 +7.33% / 华为昇腾 +6.80% / 华为鲲鹏 +5.04%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
-      "theme": "物联网/车联网(车路云)/互联网金融",
-      "representative": "工业母机",
-      "change_pct": 6.85,
-      "constituents": 962,
-      "members": "工业母机 +6.85% / 新型工业化 +4.77% / 工业互联网 +4.09% / 物联网 +4.06% / 车联网(车路云) +3.84% / 互联网服务 +3.73%",
+      "theme": "大基金持股",
+      "representative": "大基金持股",
+      "change_pct": 6.9,
+      "constituents": 30,
+      "members": "大基金持股 +6.90%",
       "rank": 5
     }
   ],
@@ -57,19 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 12.2,
+      "avg_change_pct": 12.34,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "11-30、11-27"
-    },
-    {
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 11.68,
-      "avg_rank": 2.5,
-      "latest_rank": 3,
       "dates": "11-30、11-27"
     },
     {
@@ -77,9 +67,29 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 11.21,
+      "avg_change_pct": 11.29,
+      "avg_rank": 2.5,
+      "latest_rank": 3,
+      "dates": "11-30、11-27"
+    },
+    {
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 11.0,
       "avg_rank": 3.5,
       "latest_rank": 4,
+      "dates": "11-30、11-27"
+    },
+    {
+      "theme": "大基金持股",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 10.68,
+      "avg_rank": 4.5,
+      "latest_rank": 5,
       "dates": "11-30、11-27"
     },
     {
@@ -87,8 +97,8 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 5.26,
-      "avg_rank": 3.0,
+      "avg_change_pct": 5.16,
+      "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "11-30、11-24"
     },
@@ -97,20 +107,10 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.33,
-      "avg_rank": 2.5,
-      "latest_rank": 4,
+      "avg_change_pct": 2.36,
+      "avg_rank": 2.0,
+      "latest_rank": 3,
       "dates": "11-26、11-24"
-    },
-    {
-      "theme": "物联网/车联网(车路云)/互联网金融",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 6.85,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "11-30"
     },
     {
       "theme": "水产概念",
@@ -163,26 +163,6 @@ window.THEME_RADAR_DATA = {
       "dates": "11-25"
     },
     {
-      "theme": "智能音箱",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.5,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "11-24"
-    },
-    {
-      "theme": "6G概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.85,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "11-26"
-    },
-    {
       "theme": "青蒿素",
       "current_streak": 0,
       "max_streak": 1,
@@ -193,21 +173,31 @@ window.THEME_RADAR_DATA = {
       "dates": "11-25"
     },
     {
-      "theme": "大基金持股",
+      "theme": "智能音箱",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 14.44,
+      "avg_change_pct": 2.5,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "11-27"
+      "dates": "11-24"
+    },
+    {
+      "theme": "6G概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.76,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "11-26"
     },
     {
       "theme": "医药电商",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.56,
+      "avg_change_pct": 0.61,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-25"
@@ -217,27 +207,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 14.32,
+      "avg_change_pct": 14.24,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-27"
     },
     {
-      "theme": "商业航天",
+      "theme": "无线耳机/无线充电",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.15,
+      "avg_change_pct": 2.16,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-24"
     },
     {
-      "theme": "油气资源/天然气/油气设服",
+      "theme": "化工原料/煤化工概念/磷化工",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.56,
+      "avg_change_pct": 1.6,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-26"
