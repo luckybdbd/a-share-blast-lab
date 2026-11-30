@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T10:08:35+08:00",
+  "generated_at": "2026-11-30T10:10:33+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 5.94,
+      "change_pct": 5.96,
       "constituents": 28,
-      "members": "高带宽内存 +5.94%",
+      "members": "高带宽内存 +5.96%",
       "rank": 1
     },
     {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 5.5,
+      "change_pct": 5.18,
       "constituents": 184,
-      "members": "华为欧拉 +5.50% / 华为昇腾 +5.39% / 华为鲲鹏 +3.84%",
+      "members": "华为欧拉 +5.18% / 华为昇腾 +5.16% / 华为鲲鹏 +3.61%",
       "rank": 2
     },
     {
       "date": "2026-11-30",
       "theme": "软件信创",
       "representative": "财税数字化",
-      "change_pct": 5.22,
+      "change_pct": 4.96,
       "constituents": 420,
-      "members": "财税数字化 +5.22% / 信创 +3.26% / 鸿蒙概念 +2.79% / 国产软件 +2.57%",
+      "members": "财税数字化 +4.96% / 信创 +3.11% / 鸿蒙概念 +2.64% / 国产软件 +2.41%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 4.94,
+      "change_pct": 4.96,
       "constituents": 45,
-      "members": "光刻机 +4.94%",
+      "members": "光刻机 +4.96%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
-      "theme": "电子身份证",
-      "representative": "电子身份证",
-      "change_pct": 4.15,
-      "constituents": 38,
-      "members": "电子身份证 +4.15%",
+      "theme": "物联网/车联网(车路云)/互联网金融",
+      "representative": "工业母机",
+      "change_pct": 4.12,
+      "constituents": 962,
+      "members": "工业母机 +4.12% / 新型工业化 +2.15% / 工业互联网 +2.07% / 物联网 +1.98% / 车联网(车路云) +1.84% / 互联网服务 +1.70%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.69,
+      "avg_change_pct": 10.7,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "11-30、11-27"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.46,
+      "avg_change_pct": 10.3,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-30、11-27"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 9.85,
+      "avg_change_pct": 9.86,
       "avg_rank": 3.5,
       "latest_rank": 4,
       "dates": "11-30、11-27"
@@ -97,17 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.22,
+      "avg_change_pct": 4.96,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30"
     },
     {
-      "theme": "电子身份证",
+      "theme": "物联网/车联网(车路云)/互联网金融",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.15,
+      "avg_change_pct": 4.12,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-30"
