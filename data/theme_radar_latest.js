@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T13:32:56+08:00",
+  "generated_at": "2026-11-30T13:33:46+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 8.03,
+      "change_pct": 7.88,
       "constituents": 28,
-      "members": "高带宽内存 +8.03%",
+      "members": "高带宽内存 +7.88%",
       "rank": 1
     },
     {
       "date": "2026-11-30",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 6.98,
+      "change_pct": 6.85,
       "constituents": 481,
-      "members": "机器人执行器 +6.98% / 减速器 +5.58% / 人形机器人 +5.03% / 机器视觉 +4.53%",
+      "members": "机器人执行器 +6.85% / 减速器 +5.46% / 人形机器人 +4.91% / 机器视觉 +4.43%",
       "rank": 2
     },
     {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 6.42,
+      "change_pct": 6.48,
       "constituents": 184,
-      "members": "华为欧拉 +6.42% / 华为昇腾 +6.03% / 华为鲲鹏 +4.26%",
+      "members": "华为欧拉 +6.48% / 华为昇腾 +5.98% / 华为鲲鹏 +4.26%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 6.37,
+      "change_pct": 6.25,
       "constituents": 45,
-      "members": "光刻机 +6.37%",
+      "members": "光刻机 +6.25%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 5.64,
+      "change_pct": 5.45,
       "constituents": 30,
-      "members": "大基金持股 +5.64%",
+      "members": "大基金持股 +5.45%",
       "rank": 5
     }
   ],
@@ -57,19 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 11.76,
+      "avg_change_pct": 11.69,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "11-30、11-27"
-    },
-    {
-      "theme": "光刻机",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 10.59,
-      "avg_rank": 3.0,
-      "latest_rank": 4,
       "dates": "11-30、11-27"
     },
     {
@@ -77,9 +67,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.54,
+      "avg_change_pct": 10.57,
       "avg_rank": 3.0,
       "latest_rank": 3,
+      "dates": "11-30、11-27"
+    },
+    {
+      "theme": "光刻机",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 10.53,
+      "avg_rank": 3.0,
+      "latest_rank": 4,
       "dates": "11-30、11-27"
     },
     {
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.04,
+      "avg_change_pct": 9.95,
       "avg_rank": 4.5,
       "latest_rank": 5,
       "dates": "11-30、11-27"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.76,
+      "avg_change_pct": 4.7,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "11-30、11-24"
