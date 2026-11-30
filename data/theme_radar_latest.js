@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T13:46:03+08:00",
+  "generated_at": "2026-11-30T13:47:12+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 8.91,
+      "change_pct": 8.86,
       "constituents": 28,
-      "members": "高带宽内存 +8.91%",
+      "members": "高带宽内存 +8.86%",
       "rank": 1
     },
     {
       "date": "2026-11-30",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 7.47,
+      "change_pct": 7.51,
       "constituents": 481,
-      "members": "机器人执行器 +7.47% / 减速器 +6.02% / 人形机器人 +5.58% / 机器视觉 +5.05%",
+      "members": "机器人执行器 +7.51% / 减速器 +6.06% / 人形机器人 +5.60% / 机器视觉 +5.08%",
       "rank": 2
     },
     {
       "date": "2026-11-30",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 7.43,
+      "change_pct": 7.45,
       "constituents": 45,
-      "members": "光刻机 +7.43%",
+      "members": "光刻机 +7.45%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 7.13,
+      "change_pct": 7.12,
       "constituents": 184,
-      "members": "华为欧拉 +7.13% / 华为昇腾 +6.64% / 华为鲲鹏 +4.89%",
+      "members": "华为欧拉 +7.12% / 华为昇腾 +6.64% / 华为鲲鹏 +4.91%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 6.58,
+      "change_pct": 6.54,
       "constituents": 30,
-      "members": "大基金持股 +6.58%",
+      "members": "大基金持股 +6.54%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 12.2,
+      "avg_change_pct": 12.18,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "11-30、11-27"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.52,
+      "avg_change_pct": 10.49,
       "avg_rank": 4.5,
       "latest_rank": 5,
       "dates": "11-30、11-27"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 5.0,
+      "avg_change_pct": 5.03,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "11-30、11-24"
