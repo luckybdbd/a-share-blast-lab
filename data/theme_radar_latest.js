@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T10:55:33+08:00",
+  "generated_at": "2026-11-30T10:57:34+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,66 +9,66 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 7.14,
+      "change_pct": 7.3,
       "constituents": 481,
-      "members": "机器人执行器 +7.14% / 减速器 +5.83% / 人形机器人 +4.80% / 机器视觉 +4.20%",
+      "members": "机器人执行器 +7.30% / 减速器 +5.96% / 人形机器人 +4.95% / 机器视觉 +4.36%",
       "rank": 1
-    },
-    {
-      "date": "2026-11-30",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 6.05,
-      "constituents": 28,
-      "members": "高带宽内存 +6.05%",
-      "rank": 2
     },
     {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 5.96,
+      "change_pct": 6.32,
       "constituents": 184,
-      "members": "华为欧拉 +5.96% / 华为昇腾 +5.86% / 华为鲲鹏 +4.34%",
+      "members": "华为欧拉 +6.32% / 华为昇腾 +5.95% / 华为鲲鹏 +4.43%",
+      "rank": 2
+    },
+    {
+      "date": "2026-11-30",
+      "theme": "高带宽内存",
+      "representative": "高带宽内存",
+      "change_pct": 6.07,
+      "constituents": 28,
+      "members": "高带宽内存 +6.07%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "物联网/车联网(车路云)/互联网金融",
       "representative": "工业母机",
-      "change_pct": 5.83,
+      "change_pct": 5.89,
       "constituents": 962,
-      "members": "工业母机 +5.83% / 新型工业化 +3.74% / 工业互联网 +3.20% / 车联网(车路云) +2.88% / 物联网 +2.83% / 互联网服务 +2.71%",
+      "members": "工业母机 +5.89% / 新型工业化 +3.85% / 工业互联网 +3.24% / 车联网(车路云) +2.97% / 物联网 +2.92% / 互联网服务 +2.82%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
-      "theme": "软件信创",
-      "representative": "财税数字化",
-      "change_pct": 5.41,
-      "constituents": 420,
-      "members": "财税数字化 +5.41% / 信创 +3.72% / 鸿蒙概念 +3.40% / 国产软件 +3.17%",
+      "theme": "物理AI",
+      "representative": "物理AI",
+      "change_pct": 5.55,
+      "constituents": 87,
+      "members": "物理AI +5.55%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "高带宽内存",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 10.74,
-      "avg_rank": 1.5,
-      "latest_rank": 2,
-      "dates": "11-30、11-27"
-    },
-    {
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.7,
-      "avg_rank": 2.5,
+      "avg_change_pct": 10.88,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "11-30、11-27"
+    },
+    {
+      "theme": "高带宽内存",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 10.75,
+      "avg_rank": 2.0,
       "latest_rank": 3,
       "dates": "11-30、11-27"
     },
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.72,
+      "avg_change_pct": 4.8,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "11-30、11-24"
@@ -97,17 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.83,
+      "avg_change_pct": 5.89,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-30"
     },
     {
-      "theme": "软件信创",
+      "theme": "物理AI",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.41,
+      "avg_change_pct": 5.55,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-30"
