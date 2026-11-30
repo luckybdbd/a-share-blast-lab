@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T10:24:47+08:00",
+  "generated_at": "2026-11-30T10:25:36+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 5.16,
+      "change_pct": 5.15,
       "constituents": 184,
-      "members": "华为欧拉 +5.16% / 华为昇腾 +4.78% / 华为鲲鹏 +3.54%",
+      "members": "华为欧拉 +5.15% / 华为昇腾 +4.76% / 华为鲲鹏 +3.52%",
       "rank": 1
     },
     {
@@ -27,27 +27,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "软件信创",
       "representative": "财税数字化",
-      "change_pct": 4.71,
+      "change_pct": 4.7,
       "constituents": 420,
-      "members": "财税数字化 +4.71% / 信创 +2.88% / 鸿蒙概念 +2.56% / 国产软件 +2.27%",
+      "members": "财税数字化 +4.70% / 信创 +2.88% / 鸿蒙概念 +2.53% / 国产软件 +2.26%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "物联网/车联网(车路云)/互联网金融",
       "representative": "工业母机",
-      "change_pct": 4.48,
+      "change_pct": 4.44,
       "constituents": 962,
-      "members": "工业母机 +4.48% / 新型工业化 +2.24% / 工业互联网 +2.08% / 物联网 +1.84% / 车联网(车路云) +1.77% / 互联网服务 +1.62%",
+      "members": "工业母机 +4.44% / 新型工业化 +2.23% / 工业互联网 +2.06% / 物联网 +1.82% / 车联网(车路云) +1.76% / 互联网服务 +1.63%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 4.38,
+      "change_pct": 4.39,
       "constituents": 481,
-      "members": "机器人执行器 +4.38% / 减速器 +3.47% / 人形机器人 +2.63% / 机器视觉 +2.55%",
+      "members": "机器人执行器 +4.39% / 减速器 +3.43% / 人形机器人 +2.62% / 机器视觉 +2.52%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.71,
+      "avg_change_pct": 4.7,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.48,
+      "avg_change_pct": 4.44,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-30"
