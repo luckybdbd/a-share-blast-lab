@@ -1,75 +1,85 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T09:33:57+08:00",
+  "generated_at": "2026-11-30T09:35:35+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
   "daily_top": [
     {
       "date": "2026-11-30",
-      "theme": "软件信创",
-      "representative": "财税数字化",
-      "change_pct": 5.04,
-      "constituents": 420,
-      "members": "财税数字化 +5.04% / 信创 +2.94% / 鸿蒙概念 +2.74% / 国产软件 +2.42%",
+      "theme": "高带宽内存",
+      "representative": "高带宽内存",
+      "change_pct": 5.45,
+      "constituents": 28,
+      "members": "高带宽内存 +5.45%",
       "rank": 1
     },
     {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 4.95,
+      "change_pct": 5.15,
       "constituents": 184,
-      "members": "华为欧拉 +4.95% / 华为昇腾 +4.52% / 华为鲲鹏 +3.46%",
+      "members": "华为欧拉 +5.15% / 华为昇腾 +4.78% / 华为鲲鹏 +3.57%",
       "rank": 2
     },
     {
       "date": "2026-11-30",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 4.6,
-      "constituents": 28,
-      "members": "高带宽内存 +4.60%",
+      "theme": "软件信创",
+      "representative": "财税数字化",
+      "change_pct": 5.08,
+      "constituents": 420,
+      "members": "财税数字化 +5.08% / 信创 +3.12% / 鸿蒙概念 +2.82% / 国产软件 +2.56%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
-      "theme": "电子身份证",
-      "representative": "电子身份证",
-      "change_pct": 3.56,
-      "constituents": 38,
-      "members": "电子身份证 +3.56%",
+      "theme": "光刻机",
+      "representative": "光刻机",
+      "change_pct": 4.06,
+      "constituents": 45,
+      "members": "光刻机 +4.06%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
       "theme": "华为海思",
       "representative": "华为海思",
-      "change_pct": 3.45,
+      "change_pct": 3.9,
       "constituents": 46,
-      "members": "华为海思 +3.45%",
+      "members": "华为海思 +3.90%",
       "rank": 5
     }
   ],
   "five_day": [
     {
+      "theme": "高带宽内存",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 10.45,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "11-30、11-27"
+    },
+    {
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.19,
+      "avg_change_pct": 10.29,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-30、11-27"
     },
     {
-      "theme": "高带宽内存",
+      "theme": "光刻机",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.02,
-      "avg_rank": 2.0,
-      "latest_rank": 3,
+      "avg_change_pct": 9.41,
+      "avg_rank": 3.5,
+      "latest_rank": 4,
       "dates": "11-30、11-27"
     },
     {
@@ -87,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.04,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "11-30"
-    },
-    {
-      "theme": "电子身份证",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.56,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 5.08,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "11-30"
     },
     {
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.45,
+      "avg_change_pct": 3.9,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-30"
@@ -161,16 +161,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-25"
-    },
-    {
-      "theme": "光刻机",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 14.76,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "11-27"
     },
     {
       "theme": "智能音箱",
