@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T10:34:38+08:00",
+  "generated_at": "2026-11-30T10:36:39+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 4.91,
+      "change_pct": 4.72,
       "constituents": 184,
-      "members": "华为欧拉 +4.91% / 华为昇腾 +4.67% / 华为鲲鹏 +3.29%",
+      "members": "华为欧拉 +4.72% / 华为昇腾 +4.49% / 华为鲲鹏 +3.05%",
       "rank": 1
-    },
-    {
-      "date": "2026-11-30",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 4.68,
-      "constituents": 28,
-      "members": "高带宽内存 +4.68%",
-      "rank": 2
     },
     {
       "date": "2026-11-30",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 4.53,
+      "change_pct": 4.71,
       "constituents": 481,
-      "members": "机器人执行器 +4.53% / 减速器 +3.67% / 人形机器人 +2.74% / 机器视觉 +2.58%",
+      "members": "机器人执行器 +4.71% / 减速器 +3.84% / 人形机器人 +2.77% / 机器视觉 +2.48%",
+      "rank": 2
+    },
+    {
+      "date": "2026-11-30",
+      "theme": "高带宽内存",
+      "representative": "高带宽内存",
+      "change_pct": 4.35,
+      "constituents": 28,
+      "members": "高带宽内存 +4.35%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "物联网/车联网(车路云)/互联网金融",
       "representative": "工业母机",
-      "change_pct": 4.45,
+      "change_pct": 4.35,
       "constituents": 962,
-      "members": "工业母机 +4.45% / 新型工业化 +2.38% / 工业互联网 +2.10% / 物联网 +1.79% / 车联网(车路云) +1.79% / 互联网服务 +1.52%",
+      "members": "工业母机 +4.35% / 新型工业化 +2.27% / 工业互联网 +1.94% / 车联网(车路云) +1.64% / 物联网 +1.61% / 互联网服务 +1.29%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
       "theme": "软件信创",
       "representative": "财税数字化",
-      "change_pct": 4.4,
+      "change_pct": 4.14,
       "constituents": 420,
-      "members": "财税数字化 +4.40% / 信创 +2.68% / 鸿蒙概念 +2.39% / 国产软件 +2.16%",
+      "members": "财税数字化 +4.14% / 信创 +2.46% / 鸿蒙概念 +2.15% / 国产软件 +1.93%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.17,
+      "avg_change_pct": 10.07,
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "11-30、11-27"
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.06,
-      "avg_rank": 1.5,
-      "latest_rank": 2,
+      "avg_change_pct": 9.89,
+      "avg_rank": 2.0,
+      "latest_rank": 3,
       "dates": "11-30、11-27"
     },
     {
@@ -77,9 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.42,
-      "avg_rank": 3.5,
-      "latest_rank": 3,
+      "avg_change_pct": 3.5,
+      "avg_rank": 3.0,
+      "latest_rank": 2,
       "dates": "11-30、11-24"
     },
     {
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.45,
+      "avg_change_pct": 4.35,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-30"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.4,
+      "avg_change_pct": 4.14,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-30"
