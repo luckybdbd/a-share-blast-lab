@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T10:20:34+08:00",
+  "generated_at": "2026-11-30T10:21:35+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 5.4,
+      "change_pct": 5.3,
       "constituents": 28,
-      "members": "高带宽内存 +5.40%",
+      "members": "高带宽内存 +5.30%",
       "rank": 1
     },
     {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 5.22,
+      "change_pct": 5.09,
       "constituents": 184,
-      "members": "华为欧拉 +5.22% / 华为昇腾 +4.94% / 华为鲲鹏 +3.51%",
+      "members": "华为欧拉 +5.09% / 华为昇腾 +4.82% / 华为鲲鹏 +3.41%",
       "rank": 2
     },
     {
       "date": "2026-11-30",
       "theme": "软件信创",
       "representative": "财税数字化",
-      "change_pct": 4.76,
+      "change_pct": 4.72,
       "constituents": 420,
-      "members": "财税数字化 +4.76% / 信创 +2.92% / 鸿蒙概念 +2.63% / 国产软件 +2.32%",
+      "members": "财税数字化 +4.72% / 信创 +2.83% / 鸿蒙概念 +2.53% / 国产软件 +2.22%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "物联网/车联网(车路云)/互联网金融",
       "representative": "工业母机",
-      "change_pct": 4.71,
+      "change_pct": 4.39,
       "constituents": 962,
-      "members": "工业母机 +4.71% / 新型工业化 +2.40% / 工业互联网 +2.17% / 物联网 +1.95% / 车联网(车路云) +1.84% / 互联网服务 +1.66%",
+      "members": "工业母机 +4.39% / 新型工业化 +2.17% / 工业互联网 +2.02% / 物联网 +1.81% / 车联网(车路云) +1.72% / 互联网服务 +1.54%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
-      "theme": "机器人",
-      "representative": "机器人执行器",
-      "change_pct": 4.49,
-      "constituents": 481,
-      "members": "机器人执行器 +4.49% / 减速器 +3.53% / 人形机器人 +2.77% / 机器视觉 +2.69%",
+      "theme": "光刻机",
+      "representative": "光刻机",
+      "change_pct": 4.31,
+      "constituents": 45,
+      "members": "光刻机 +4.31%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.42,
+      "avg_change_pct": 10.37,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "11-30、11-27"
@@ -67,20 +67,20 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.32,
+      "avg_change_pct": 10.26,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-30、11-27"
     },
     {
-      "theme": "机器人",
-      "current_streak": 1,
-      "max_streak": 1,
+      "theme": "光刻机",
+      "current_streak": 2,
+      "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 3.4,
-      "avg_rank": 4.5,
+      "avg_change_pct": 9.54,
+      "avg_rank": 4.0,
       "latest_rank": 5,
-      "dates": "11-30、11-24"
+      "dates": "11-30、11-27"
     },
     {
       "theme": "小金属概念/金属回收/金属铜",
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.76,
+      "avg_change_pct": 4.72,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.71,
+      "avg_change_pct": 4.39,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-30"
@@ -163,16 +163,6 @@ window.THEME_RADAR_DATA = {
       "dates": "11-25"
     },
     {
-      "theme": "光刻机",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 14.76,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "11-27"
-    },
-    {
       "theme": "智能音箱",
       "current_streak": 0,
       "max_streak": 1,
@@ -211,6 +201,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-27"
+    },
+    {
+      "theme": "机器人",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.3,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "11-24"
     },
     {
       "theme": "医药电商",
