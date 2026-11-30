@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-11-30",
-  "generatedAt": "2026-11-30 11:16",
-  "reportGeneratedAt": "2026-11-30 11:16",
+  "generatedAt": "2026-11-30 11:17",
+  "reportGeneratedAt": "2026-11-30 11:17",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-11-30.xlsx",
@@ -14,7 +14,7 @@ window.MARKET_TREND_DATA = {
     "positiveGroups": 18,
     "negativeGroups": 3,
     "positiveTransitions": 198,
-    "negativeTransitions": 50
+    "negativeTransitions": 53
   },
   "phaseLegend": [
     {
@@ -1854,31 +1854,31 @@ window.MARKET_TREND_DATA = {
       "date": "2026-11-30",
       "total": 60,
       "bull": 8,
-      "turnBull": 38,
+      "turnBull": 35,
       "turnBear": 1,
-      "bear": 13,
+      "bear": 16,
       "newBull": 0,
       "confirm": 3,
       "direct": 0,
       "positive": 3,
-      "negative": 10,
+      "negative": 13,
       "bullPct": 13.33,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 6→8；空转多 50→38；多转空 1→1；空 3→13",
+      "change": "多 6→8；空转多 50→35；多转空 1→1；空 3→16",
       "id": "fintech",
       "code": "FINTECH",
-      "score": -6.7,
+      "score": -11.7,
       "fulfilled": 3,
-      "netBias": -5,
+      "netBias": -8,
       "phase": "结构承压",
       "badge": "等待止跌",
       "tone": "cyan",
-      "setup": "38",
+      "setup": "35",
       "setupCaption": "空转多候选",
       "confirmValue": "3",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 8/60，空头 13；空转多候选 38，今日转多确认 3，反向转空 1。多 6→8；空转多 50→38；多转空 1→1；空 3→13，修复进入确认，观察扩散。",
+      "thesis": "多头 8/60，空头 16；空转多候选 35，今日转多确认 3，反向转空 1。多 6→8；空转多 50→35；多转空 1→1；空 3→16，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-20",
@@ -1932,9 +1932,9 @@ window.MARKET_TREND_DATA = {
           "date": "2026-11-30",
           "total": 60,
           "bull": 8,
-          "turnBull": 38,
+          "turnBull": 35,
           "turnBear": 1,
-          "bear": 13,
+          "bear": 16,
           "bullPct": 13.33
         }
       ]
