@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T14:26:39+08:00",
+  "generated_at": "2026-11-30T14:27:51+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 10.86,
+      "change_pct": 10.88,
       "constituents": 28,
-      "members": "高带宽内存 +10.86%",
+      "members": "高带宽内存 +10.88%",
       "rank": 1
     },
     {
@@ -27,27 +27,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 8.84,
+      "change_pct": 8.81,
       "constituents": 481,
-      "members": "机器人执行器 +8.84% / 减速器 +7.30% / 人形机器人 +7.13% / 机器视觉 +6.35%",
+      "members": "机器人执行器 +8.81% / 减速器 +7.31% / 人形机器人 +7.12% / 机器视觉 +6.34%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 8.47,
+      "change_pct": 8.46,
       "constituents": 30,
-      "members": "大基金持股 +8.47%",
+      "members": "大基金持股 +8.46%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
-      "theme": "先进封装",
-      "representative": "先进封装",
-      "change_pct": 8.24,
-      "constituents": 115,
-      "members": "先进封装 +8.24%",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为欧拉",
+      "change_pct": 8.3,
+      "constituents": 184,
+      "members": "华为欧拉 +8.30% / 华为昇腾 +7.73% / 华为鲲鹏 +5.92%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 13.18,
+      "avg_change_pct": 13.19,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "11-30、11-27"
@@ -70,6 +70,16 @@ window.THEME_RADAR_DATA = {
       "avg_change_pct": 12.0,
       "avg_rank": 2.0,
       "latest_rank": 2,
+      "dates": "11-30、11-27"
+    },
+    {
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 11.48,
+      "avg_rank": 4.0,
+      "latest_rank": 5,
       "dates": "11-30、11-27"
     },
     {
@@ -87,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 5.69,
+      "avg_change_pct": 5.68,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30、11-24"
@@ -101,16 +111,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 3,
       "dates": "11-26、11-24"
-    },
-    {
-      "theme": "先进封装",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 8.24,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "11-30"
     },
     {
       "theme": "水产概念",
@@ -161,16 +161,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-25"
-    },
-    {
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 14.66,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "11-27"
     },
     {
       "theme": "青蒿素",
