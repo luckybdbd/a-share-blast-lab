@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T14:08:20+08:00",
+  "generated_at": "2026-11-30T14:09:04+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,45 +9,45 @@
       "date": "2026-11-30",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 10.46,
+      "change_pct": 10.37,
       "constituents": 28,
-      "members": "高带宽内存 +10.46%",
+      "members": "高带宽内存 +10.37%",
       "rank": 1
     },
     {
       "date": "2026-11-30",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 8.83,
+      "change_pct": 8.79,
       "constituents": 45,
-      "members": "光刻机 +8.83%",
+      "members": "光刻机 +8.79%",
       "rank": 2
     },
     {
       "date": "2026-11-30",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 8.32,
+      "change_pct": 8.3,
       "constituents": 481,
-      "members": "机器人执行器 +8.32% / 减速器 +6.75% / 人形机器人 +6.62% / 机器视觉 +6.04%",
+      "members": "机器人执行器 +8.30% / 减速器 +6.73% / 人形机器人 +6.60% / 机器视觉 +6.03%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 8.17,
+      "change_pct": 8.11,
       "constituents": 30,
-      "members": "大基金持股 +8.17%",
+      "members": "大基金持股 +8.11%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 7.93,
+      "change_pct": 7.99,
       "constituents": 184,
-      "members": "华为欧拉 +7.93% / 华为昇腾 +7.49% / 华为鲲鹏 +5.68%",
+      "members": "华为欧拉 +7.99% / 华为昇腾 +7.48% / 华为鲲鹏 +5.69%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 12.98,
+      "avg_change_pct": 12.93,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "11-30、11-27"
@@ -67,19 +67,9 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 11.82,
+      "avg_change_pct": 11.79,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "11-30、11-27"
-    },
-    {
-      "theme": "大基金持股",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 11.31,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "11-30、11-27"
     },
     {
@@ -87,9 +77,19 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 11.29,
+      "avg_change_pct": 11.32,
       "avg_rank": 4.0,
       "latest_rank": 5,
+      "dates": "11-30、11-27"
+    },
+    {
+      "theme": "大基金持股",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 11.28,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "11-30、11-27"
     },
     {
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 5.43,
+      "avg_change_pct": 5.42,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30、11-24"
