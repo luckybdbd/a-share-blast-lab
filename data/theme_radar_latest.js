@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T10:01:36+08:00",
+  "generated_at": "2026-11-30T10:02:36+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -18,36 +18,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 5.84,
+      "change_pct": 6.03,
       "constituents": 184,
-      "members": "华为欧拉 +5.84% / 华为昇腾 +5.77% / 华为鲲鹏 +4.16%",
+      "members": "华为欧拉 +6.03% / 华为昇腾 +5.90% / 华为鲲鹏 +4.26%",
       "rank": 2
     },
     {
       "date": "2026-11-30",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 5.73,
+      "change_pct": 5.84,
       "constituents": 45,
-      "members": "光刻机 +5.73%",
+      "members": "光刻机 +5.84%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "软件信创",
       "representative": "财税数字化",
-      "change_pct": 5.52,
+      "change_pct": 5.62,
       "constituents": 420,
-      "members": "财税数字化 +5.52% / 信创 +3.64% / 鸿蒙概念 +3.16% / 国产软件 +2.97%",
+      "members": "财税数字化 +5.62% / 信创 +3.73% / 鸿蒙概念 +3.25% / 国产软件 +3.03%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 4.76,
+      "change_pct": 4.93,
       "constituents": 30,
-      "members": "大基金持股 +4.76%",
+      "members": "大基金持股 +4.93%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.63,
+      "avg_change_pct": 10.73,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-30、11-27"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.25,
+      "avg_change_pct": 10.3,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30、11-27"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 9.6,
+      "avg_change_pct": 9.68,
       "avg_rank": 4.5,
       "latest_rank": 5,
       "dates": "11-30、11-27"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.52,
+      "avg_change_pct": 5.62,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-30"
