@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T10:13:35+08:00",
+  "generated_at": "2026-11-30T10:14:36+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 5.84,
+      "change_pct": 5.78,
       "constituents": 28,
-      "members": "高带宽内存 +5.84%",
+      "members": "高带宽内存 +5.78%",
       "rank": 1
     },
     {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为昇腾",
-      "change_pct": 5.03,
+      "change_pct": 5.08,
       "constituents": 184,
-      "members": "华为昇腾 +5.03% / 华为欧拉 +4.97% / 华为鲲鹏 +3.56%",
+      "members": "华为昇腾 +5.08% / 华为欧拉 +5.07% / 华为鲲鹏 +3.62%",
       "rank": 2
     },
     {
       "date": "2026-11-30",
       "theme": "软件信创",
       "representative": "财税数字化",
-      "change_pct": 4.88,
+      "change_pct": 4.85,
       "constituents": 420,
-      "members": "财税数字化 +4.88% / 信创 +2.97% / 鸿蒙概念 +2.56% / 国产软件 +2.34%",
+      "members": "财税数字化 +4.85% / 信创 +3.01% / 鸿蒙概念 +2.62% / 国产软件 +2.39%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 4.73,
+      "change_pct": 4.69,
       "constituents": 45,
-      "members": "光刻机 +4.73%",
+      "members": "光刻机 +4.69%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
       "theme": "物联网/车联网(车路云)/互联网金融",
       "representative": "工业母机",
-      "change_pct": 4.38,
+      "change_pct": 4.56,
       "constituents": 962,
-      "members": "工业母机 +4.38% / 新型工业化 +2.24% / 工业互联网 +2.06% / 物联网 +1.92% / 车联网(车路云) +1.82% / 互联网服务 +1.63%",
+      "members": "工业母机 +4.56% / 新型工业化 +2.30% / 工业互联网 +2.15% / 物联网 +1.96% / 车联网(车路云) +1.87% / 互联网服务 +1.67%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.64,
+      "avg_change_pct": 10.61,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "11-30、11-27"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.23,
+      "avg_change_pct": 10.25,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-30、11-27"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 9.75,
+      "avg_change_pct": 9.72,
       "avg_rank": 3.5,
       "latest_rank": 4,
       "dates": "11-30、11-27"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.88,
+      "avg_change_pct": 4.85,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.38,
+      "avg_change_pct": 4.56,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-30"
