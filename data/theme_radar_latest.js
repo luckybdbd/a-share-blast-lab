@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T11:00:34+08:00",
+  "generated_at": "2026-11-30T11:01:36+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 6.95,
+      "change_pct": 7.05,
       "constituents": 481,
-      "members": "机器人执行器 +6.95% / 减速器 +5.74% / 人形机器人 +4.79% / 机器视觉 +4.29%",
+      "members": "机器人执行器 +7.05% / 减速器 +5.77% / 人形机器人 +4.86% / 机器视觉 +4.35%",
       "rank": 1
     },
     {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 6.39,
+      "change_pct": 6.43,
       "constituents": 184,
-      "members": "华为欧拉 +6.39% / 华为昇腾 +6.02% / 华为鲲鹏 +4.56%",
+      "members": "华为欧拉 +6.43% / 华为昇腾 +6.04% / 华为鲲鹏 +4.59%",
       "rank": 2
     },
     {
       "date": "2026-11-30",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 6.02,
+      "change_pct": 6.21,
       "constituents": 28,
-      "members": "高带宽内存 +6.02%",
+      "members": "高带宽内存 +6.21%",
       "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "物联网/车联网(车路云)/互联网金融",
       "representative": "工业母机",
-      "change_pct": 5.79,
+      "change_pct": 5.83,
       "constituents": 962,
-      "members": "工业母机 +5.79% / 新型工业化 +3.76% / 工业互联网 +3.23% / 车联网(车路云) +3.01% / 物联网 +2.96% / 互联网服务 +2.91%",
+      "members": "工业母机 +5.83% / 新型工业化 +3.78% / 工业互联网 +3.25% / 车联网(车路云) +3.03% / 物联网 +2.99% / 互联网服务 +2.92%",
       "rank": 4
     },
     {
       "date": "2026-11-30",
       "theme": "软件信创",
       "representative": "财税数字化",
-      "change_pct": 5.66,
+      "change_pct": 5.72,
       "constituents": 420,
-      "members": "财税数字化 +5.66% / 信创 +3.92% / 鸿蒙概念 +3.67% / 国产软件 +3.41%",
+      "members": "财税数字化 +5.72% / 信创 +3.96% / 鸿蒙概念 +3.68% / 国产软件 +3.43%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.91,
+      "avg_change_pct": 10.93,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-30、11-27"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.73,
+      "avg_change_pct": 10.82,
       "avg_rank": 2.0,
       "latest_rank": 3,
       "dates": "11-30、11-27"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.62,
+      "avg_change_pct": 4.67,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "11-30、11-24"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.79,
+      "avg_change_pct": 5.83,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-30"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.66,
+      "avg_change_pct": 5.72,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-30"
