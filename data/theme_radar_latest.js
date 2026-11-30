@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T14:46:47+08:00",
+  "generated_at": "2026-11-30T14:48:51+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "11-30午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-11-30",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 10.6,
+      "change_pct": 10.19,
       "constituents": 28,
-      "members": "高带宽内存 +10.60%",
+      "members": "高带宽内存 +10.19%",
       "rank": 1
-    },
-    {
-      "date": "2026-11-30",
-      "theme": "光刻机",
-      "representative": "光刻机",
-      "change_pct": 9.07,
-      "constituents": 45,
-      "members": "光刻机 +9.07%",
-      "rank": 2
     },
     {
       "date": "2026-11-30",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 8.85,
+      "change_pct": 9.2,
       "constituents": 481,
-      "members": "机器人执行器 +8.85% / 减速器 +7.30% / 人形机器人 +7.06% / 机器视觉 +6.25%",
-      "rank": 3
+      "members": "机器人执行器 +9.20% / 减速器 +7.64% / 人形机器人 +7.15% / 机器视觉 +6.20%",
+      "rank": 2
     },
     {
       "date": "2026-11-30",
-      "theme": "大基金持股",
-      "representative": "大基金持股",
-      "change_pct": 8.35,
-      "constituents": 30,
-      "members": "大基金持股 +8.35%",
-      "rank": 4
+      "theme": "光刻机",
+      "representative": "光刻机",
+      "change_pct": 8.69,
+      "constituents": 45,
+      "members": "光刻机 +8.69%",
+      "rank": 3
     },
     {
       "date": "2026-11-30",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 8.3,
+      "change_pct": 8.66,
       "constituents": 184,
-      "members": "华为欧拉 +8.30% / 华为昇腾 +7.76% / 华为鲲鹏 +5.96%",
+      "members": "华为欧拉 +8.66% / 华为昇腾 +7.76% / 华为鲲鹏 +6.21%",
+      "rank": 4
+    },
+    {
+      "date": "2026-11-30",
+      "theme": "大基金持股",
+      "representative": "大基金持股",
+      "change_pct": 8.12,
+      "constituents": 30,
+      "members": "大基金持股 +8.12%",
       "rank": 5
     }
   ],
@@ -57,19 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 13.04,
+      "avg_change_pct": 12.81,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "11-30、11-27"
-    },
-    {
-      "theme": "光刻机",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 11.94,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
       "dates": "11-30、11-27"
     },
     {
@@ -77,9 +67,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 11.48,
-      "avg_rank": 4.0,
-      "latest_rank": 5,
+      "avg_change_pct": 12.04,
+      "avg_rank": 3.0,
+      "latest_rank": 4,
+      "dates": "11-30、11-27"
+    },
+    {
+      "theme": "光刻机",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 11.72,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "11-30、11-27"
     },
     {
@@ -87,9 +87,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 11.4,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 11.28,
+      "avg_rank": 4.5,
+      "latest_rank": 5,
       "dates": "11-30、11-27"
     },
     {
@@ -97,9 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 5.7,
+      "avg_change_pct": 5.75,
       "avg_rank": 3.0,
-      "latest_rank": 3,
+      "latest_rank": 2,
       "dates": "11-30、11-24"
     },
     {
@@ -107,9 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.36,
-      "avg_rank": 2.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.33,
+      "avg_rank": 2.5,
+      "latest_rank": 4,
       "dates": "11-26、11-24"
     },
     {
@@ -163,6 +163,26 @@ window.THEME_RADAR_DATA = {
       "dates": "11-25"
     },
     {
+      "theme": "智能音箱",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.5,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "11-24"
+    },
+    {
+      "theme": "6G概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.85,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "11-26"
+    },
+    {
       "theme": "青蒿素",
       "current_streak": 0,
       "max_streak": 1,
@@ -173,31 +193,11 @@ window.THEME_RADAR_DATA = {
       "dates": "11-25"
     },
     {
-      "theme": "智能音箱",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.5,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "11-24"
-    },
-    {
-      "theme": "6G概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.76,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "11-26"
-    },
-    {
       "theme": "医药电商",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.61,
+      "avg_change_pct": 0.56,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-25"
@@ -207,27 +207,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 14.24,
+      "avg_change_pct": 14.32,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-27"
     },
     {
-      "theme": "无线耳机/无线充电",
+      "theme": "商业航天",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.16,
+      "avg_change_pct": 2.15,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-24"
     },
     {
-      "theme": "化工原料/煤化工概念/磷化工",
+      "theme": "油气资源/天然气/油气设服",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.6,
+      "avg_change_pct": 1.56,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-26"
