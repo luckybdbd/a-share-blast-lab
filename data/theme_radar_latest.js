@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:50:24+08:00",
+  "generated_at": "2026-12-01T14:51:06+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "稀土永磁",
       "representative": "稀土永磁",
-      "change_pct": 5.05,
+      "change_pct": 5.08,
       "constituents": 47,
-      "members": "稀土永磁 +5.05%",
+      "members": "稀土永磁 +5.08%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 2.17,
+      "change_pct": 2.2,
       "constituents": 42,
-      "members": "MLCC +2.17%",
+      "members": "MLCC +2.20%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "小金属概念/金属回收/金属铜",
       "representative": "金属钴",
-      "change_pct": 1.87,
+      "change_pct": 1.9,
       "constituents": 227,
-      "members": "金属钴 +1.87% / 小金属概念 +0.95% / 金属镍 +0.31% / 金属铜 +0.14% / 金属回收 +0.00% / 动力电池回收 -0.12%",
+      "members": "金属钴 +1.90% / 小金属概念 +0.95% / 金属镍 +0.36% / 金属铜 +0.17% / 金属回收 -0.00% / 动力电池回收 -0.09%",
       "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "租售同权",
       "representative": "租售同权",
-      "change_pct": 1.18,
+      "change_pct": 1.1,
       "constituents": 23,
-      "members": "租售同权 +1.18%",
+      "members": "租售同权 +1.10%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
-      "theme": "REITs概念",
-      "representative": "REITs概念",
-      "change_pct": 1.02,
-      "constituents": 23,
-      "members": "REITs概念 +1.02%",
+      "theme": "钛白粉概念",
+      "representative": "钛白粉概念",
+      "change_pct": 0.92,
+      "constituents": 12,
+      "members": "钛白粉概念 +0.92%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.83,
+      "avg_change_pct": 1.84,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01、11-26"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.05,
+      "avg_change_pct": 5.08,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.17,
+      "avg_change_pct": 2.2,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -127,17 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.18,
+      "avg_change_pct": 1.1,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
     },
     {
-      "theme": "REITs概念",
+      "theme": "钛白粉概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.02,
+      "avg_change_pct": 0.92,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
