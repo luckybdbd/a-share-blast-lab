@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-01",
-  "generatedAt": "2026-12-01 14:42",
-  "reportGeneratedAt": "2026-12-01 14:42",
+  "generatedAt": "2026-12-01 14:43",
+  "reportGeneratedAt": "2026-12-01 14:43",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-01.xlsx",
@@ -13,7 +13,7 @@ window.MARKET_TREND_DATA = {
     "uniqueStocks": 947,
     "positiveGroups": 20,
     "negativeGroups": 2,
-    "positiveTransitions": 179,
+    "positiveTransitions": 177,
     "negativeTransitions": 25
   },
   "phaseLegend": [
@@ -503,32 +503,32 @@ window.MARKET_TREND_DATA = {
       "name": "算力",
       "date": "2026-12-01",
       "total": 64,
-      "bull": 46,
-      "turnBull": 18,
+      "bull": 45,
+      "turnBull": 19,
       "turnBear": 0,
       "bear": 0,
       "newBull": 0,
-      "confirm": 21,
+      "confirm": 20,
       "direct": 0,
-      "positive": 21,
+      "positive": 20,
       "negative": 0,
-      "bullPct": 71.88,
+      "bullPct": 70.31,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 25→46；空转多 39→18；多转空 0→0；空 0→0",
+      "change": "多 25→45；空转多 39→19；多转空 0→0；空 0→0",
       "id": "compute",
       "code": "COMPUTE",
-      "score": 65.6,
-      "fulfilled": 21,
-      "netBias": 46,
+      "score": 62.5,
+      "fulfilled": 20,
+      "netBias": 45,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "18",
+      "setup": "19",
       "setupCaption": "空转多候选",
-      "confirmValue": "21",
+      "confirmValue": "20",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 46/64，空头 0；空转多候选 18，今日转多确认 21，反向转空 0。多 25→46；空转多 39→18；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
+      "thesis": "多头 45/64，空头 0；空转多候选 19，今日转多确认 20，反向转空 0。多 25→45；空转多 39→19；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-23",
@@ -581,11 +581,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-01",
           "total": 64,
-          "bull": 46,
-          "turnBull": 18,
+          "bull": 45,
+          "turnBull": 19,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 71.88
+          "bullPct": 70.31
         }
       ]
     },
@@ -1040,96 +1040,6 @@ window.MARKET_TREND_DATA = {
       ]
     },
     {
-      "name": "黄金白银",
-      "date": "2026-12-01",
-      "total": 22,
-      "bull": 9,
-      "turnBull": 11,
-      "turnBear": 1,
-      "bear": 1,
-      "newBull": 0,
-      "confirm": 3,
-      "direct": 0,
-      "positive": 3,
-      "negative": 1,
-      "bullPct": 40.91,
-      "state": "转多确认",
-      "action": "修复进入确认，观察扩散",
-      "change": "多 9→9；空转多 12→11；多转空 0→1；空 1→1",
-      "id": "黄金白银",
-      "code": "黄金白银",
-      "score": 22.7,
-      "fulfilled": 3,
-      "netBias": 8,
-      "phase": "转多兑现",
-      "badge": "扩散确认",
-      "tone": "lime",
-      "setup": "11",
-      "setupCaption": "空转多候选",
-      "confirmValue": "3",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 9/22，空头 1；空转多候选 11，今日转多确认 3，反向转空 1。多 9→9；空转多 12→11；多转空 0→1；空 1→1，修复进入确认，观察扩散。",
-      "history": [
-        {
-          "date": "2026-11-23",
-          "bull": 1,
-          "turnBull": 3,
-          "turnBear": 0,
-          "bear": 18,
-          "bullPct": 4.55
-        },
-        {
-          "date": "2026-11-24",
-          "bull": 1,
-          "turnBull": 1,
-          "turnBear": 0,
-          "bear": 20,
-          "bullPct": 4.55
-        },
-        {
-          "date": "2026-11-25",
-          "bull": 2,
-          "turnBull": 1,
-          "turnBear": 0,
-          "bear": 19,
-          "bullPct": 9.09
-        },
-        {
-          "date": "2026-11-26",
-          "bull": 2,
-          "turnBull": 5,
-          "turnBear": 0,
-          "bear": 15,
-          "bullPct": 9.09
-        },
-        {
-          "date": "2026-11-27",
-          "bull": 5,
-          "turnBull": 17,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 22.73
-        },
-        {
-          "date": "2026-11-30",
-          "bull": 9,
-          "turnBull": 12,
-          "turnBear": 0,
-          "bear": 1,
-          "bullPct": 40.91
-        },
-        {
-          "date": "2026-12-01",
-          "total": 22,
-          "bull": 9,
-          "turnBull": 11,
-          "turnBear": 1,
-          "bear": 1,
-          "bullPct": 40.91
-        }
-      ]
-    },
-    {
       "name": "固态锂电",
       "date": "2026-12-01",
       "total": 55,
@@ -1486,6 +1396,96 @@ window.MARKET_TREND_DATA = {
           "turnBear": 4,
           "bear": 1,
           "bullPct": 81.03
+        }
+      ]
+    },
+    {
+      "name": "黄金白银",
+      "date": "2026-12-01",
+      "total": 22,
+      "bull": 8,
+      "turnBull": 12,
+      "turnBear": 1,
+      "bear": 1,
+      "newBull": 0,
+      "confirm": 2,
+      "direct": 0,
+      "positive": 2,
+      "negative": 1,
+      "bullPct": 36.36,
+      "state": "转多确认",
+      "action": "修复进入确认，观察扩散",
+      "change": "多 9→8；空转多 12→12；多转空 0→1；空 1→1",
+      "id": "黄金白银",
+      "code": "黄金白银",
+      "score": 13.6,
+      "fulfilled": 2,
+      "netBias": 7,
+      "phase": "温和修复",
+      "badge": "边际改善",
+      "tone": "amber",
+      "setup": "12",
+      "setupCaption": "空转多候选",
+      "confirmValue": "2",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 8/22，空头 1；空转多候选 12，今日转多确认 2，反向转空 1。多 9→8；空转多 12→12；多转空 0→1；空 1→1，修复进入确认，观察扩散。",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "bull": 1,
+          "turnBull": 3,
+          "turnBear": 0,
+          "bear": 18,
+          "bullPct": 4.55
+        },
+        {
+          "date": "2026-11-24",
+          "bull": 1,
+          "turnBull": 1,
+          "turnBear": 0,
+          "bear": 20,
+          "bullPct": 4.55
+        },
+        {
+          "date": "2026-11-25",
+          "bull": 2,
+          "turnBull": 1,
+          "turnBear": 0,
+          "bear": 19,
+          "bullPct": 9.09
+        },
+        {
+          "date": "2026-11-26",
+          "bull": 2,
+          "turnBull": 5,
+          "turnBear": 0,
+          "bear": 15,
+          "bullPct": 9.09
+        },
+        {
+          "date": "2026-11-27",
+          "bull": 5,
+          "turnBull": 17,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 22.73
+        },
+        {
+          "date": "2026-11-30",
+          "bull": 9,
+          "turnBull": 12,
+          "turnBear": 0,
+          "bear": 1,
+          "bullPct": 40.91
+        },
+        {
+          "date": "2026-12-01",
+          "total": 22,
+          "bull": 8,
+          "turnBull": 12,
+          "turnBear": 1,
+          "bear": 1,
+          "bullPct": 36.36
         }
       ]
     },
