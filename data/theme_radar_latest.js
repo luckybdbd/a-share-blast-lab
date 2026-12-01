@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:34:54+08:00",
+  "generated_at": "2026-12-01T09:36:05+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,59 +9,49 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 2.85,
+      "change_pct": 2.16,
       "constituents": 349,
-      "members": "数据安全 +2.85% / 数字水印 +2.55% / 网络安全 +1.88% / 时空大数据 +1.43% / 数据确权 +0.73% / 数据要素 +0.40%",
+      "members": "数据安全 +2.16% / 数字水印 +1.87% / 时空大数据 +1.31% / 网络安全 +1.26% / 数据确权 +0.18% / 数据要素 -0.03%",
       "rank": 1
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "免疫治疗",
+      "representative": "免疫治疗",
+      "change_pct": 1.9,
+      "constituents": 50,
+      "members": "免疫治疗 +1.90%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "MLCC",
+      "representative": "MLCC",
+      "change_pct": 1.82,
+      "constituents": 42,
+      "members": "MLCC +1.82%",
+      "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 2.6,
+      "change_pct": 1.72,
       "constituents": 10,
-      "members": "MLOps概念 +2.60%",
-      "rank": 2
+      "members": "MLOps概念 +1.72%",
+      "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 2.24,
+      "change_pct": 1.57,
       "constituents": 38,
-      "members": "电子身份证 +2.24%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "VPN",
-      "representative": "VPN",
-      "change_pct": 2.18,
-      "constituents": 19,
-      "members": "VPN +2.18%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为欧拉",
-      "change_pct": 1.97,
-      "constituents": 184,
-      "members": "华为欧拉 +1.97% / 华为鲲鹏 +1.65% / 华为昇腾 +1.51%",
+      "members": "电子身份证 +1.57%",
       "rank": 5
     }
   ],
   "five_day": [
-    {
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "current_streak": 3,
-      "max_streak": 3,
-      "appearances": 3,
-      "avg_change_pct": 8.2,
-      "avg_rank": 4.3,
-      "latest_rank": 5,
-      "dates": "12-01、11-30、11-27"
-    },
     {
       "theme": "高带宽内存",
       "current_streak": 0,
@@ -83,6 +73,16 @@ window.THEME_RADAR_DATA = {
       "dates": "11-30、11-27"
     },
     {
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "current_streak": 0,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 11.32,
+      "avg_rank": 4.0,
+      "latest_rank": 5,
+      "dates": "11-30、11-27"
+    },
+    {
       "theme": "大基金持股",
       "current_streak": 0,
       "max_streak": 2,
@@ -97,9 +97,29 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.85,
+      "avg_change_pct": 2.16,
       "avg_rank": 1.0,
       "latest_rank": 1,
+      "dates": "12-01"
+    },
+    {
+      "theme": "免疫治疗",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.9,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-01"
+    },
+    {
+      "theme": "MLCC",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.82,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-01"
     },
     {
@@ -107,9 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.6,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 1.72,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-01"
     },
     {
@@ -117,19 +137,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.24,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-01"
-    },
-    {
-      "theme": "VPN",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.18,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 1.57,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-01"
     },
     {
