@@ -1,67 +1,57 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:41:35+08:00",
+  "generated_at": "2026-12-01T09:43:26+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
   "daily_top": [
     {
       "date": "2026-12-01",
-      "theme": "免疫治疗",
-      "representative": "免疫治疗",
-      "change_pct": 2.04,
-      "constituents": 50,
-      "members": "免疫治疗 +2.04%",
-      "rank": 1
-    },
-    {
-      "date": "2026-12-01",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 1.99,
+      "change_pct": 2.29,
       "constituents": 349,
-      "members": "数据安全 +1.99% / 数字水印 +1.62% / 网络安全 +1.38% / 时空大数据 +1.15% / 数据确权 +0.12% / 数据要素 -0.10%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "MLCC",
-      "representative": "MLCC",
-      "change_pct": 1.83,
-      "constituents": 42,
-      "members": "MLCC +1.83%",
-      "rank": 3
+      "members": "数据安全 +2.29% / 数字水印 +1.94% / 网络安全 +1.65% / 时空大数据 +1.48% / 数据确权 +0.38% / 数据要素 +0.20%",
+      "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 1.79,
+      "change_pct": 2.04,
       "constituents": 19,
-      "members": "VPN +1.79%",
+      "members": "VPN +2.04%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "免疫治疗",
+      "representative": "免疫治疗",
+      "change_pct": 2.0,
+      "constituents": 50,
+      "members": "免疫治疗 +2.00%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "MLCC",
+      "representative": "MLCC",
+      "change_pct": 1.93,
+      "constituents": 42,
+      "members": "MLCC +1.93%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
-      "theme": "肝素概念",
-      "representative": "肝素概念",
-      "change_pct": 1.63,
-      "constituents": 13,
-      "members": "肝素概念 +1.63%",
+      "theme": "电子身份证",
+      "representative": "电子身份证",
+      "change_pct": 1.69,
+      "constituents": 38,
+      "members": "电子身份证 +1.69%",
       "rank": 5
     }
   ],
   "five_day": [
-    {
-      "theme": "肝素概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 1.26,
-      "avg_rank": 3.5,
-      "latest_rank": 5,
-      "dates": "12-01、11-25"
-    },
     {
       "theme": "高带宽内存",
       "current_streak": 0,
@@ -103,33 +93,13 @@ window.THEME_RADAR_DATA = {
       "dates": "11-30、11-27"
     },
     {
-      "theme": "免疫治疗",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.04,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-01"
-    },
-    {
       "theme": "数据要素/安全",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.99,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-01"
-    },
-    {
-      "theme": "MLCC",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.83,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.29,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-01"
     },
     {
@@ -137,9 +107,39 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.79,
+      "avg_change_pct": 2.04,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-01"
+    },
+    {
+      "theme": "免疫治疗",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.0,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-01"
+    },
+    {
+      "theme": "MLCC",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.93,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-01"
+    },
+    {
+      "theme": "电子身份证",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.69,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-01"
     },
     {
@@ -171,6 +171,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-26"
+    },
+    {
+      "theme": "肝素概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.9,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "11-25"
     },
     {
       "theme": "机器人",
