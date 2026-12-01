@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T10:02:07+08:00",
+  "generated_at": "2026-12-01T10:03:40+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 2.73,
+      "change_pct": 3.57,
       "constituents": 42,
-      "members": "MLCC +2.73%",
+      "members": "MLCC +3.57%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 1.98,
+      "change_pct": 2.42,
       "constituents": 30,
-      "members": "被动元件概念 +1.98%",
+      "members": "被动元件概念 +2.42%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 1.31,
+      "change_pct": 1.41,
       "constituents": 349,
-      "members": "数据安全 +1.31% / 数字水印 +1.19% / 网络安全 +0.73% / 时空大数据 +0.01% / 数据确权 -0.51% / 数据要素 -0.71%",
+      "members": "数据安全 +1.41% / 数字水印 +1.26% / 网络安全 +0.79% / 时空大数据 +0.24% / 数据确权 -0.33% / 数据要素 -0.52%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "免疫治疗",
+      "representative": "免疫治疗",
+      "change_pct": 1.09,
+      "constituents": 50,
+      "members": "免疫治疗 +1.09%",
+      "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 1.02,
+      "change_pct": 0.99,
       "constituents": 18,
-      "members": "IPv6 +1.02%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "MLOps概念",
-      "representative": "MLOps概念",
-      "change_pct": 1.0,
-      "constituents": 10,
-      "members": "MLOps概念 +1.00%",
+      "members": "IPv6 +0.99%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.73,
+      "avg_change_pct": 3.57,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.98,
+      "avg_change_pct": 2.42,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,9 +117,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.31,
+      "avg_change_pct": 1.41,
       "avg_rank": 3.0,
       "latest_rank": 3,
+      "dates": "12-01"
+    },
+    {
+      "theme": "免疫治疗",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.09,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-01"
     },
     {
@@ -127,17 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.02,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-01"
-    },
-    {
-      "theme": "MLOps概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.0,
+      "avg_change_pct": 0.99,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
