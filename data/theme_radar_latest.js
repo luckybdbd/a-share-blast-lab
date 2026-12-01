@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:27:55+08:00",
+  "generated_at": "2026-12-01T14:28:57+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "稀土永磁",
       "representative": "稀土永磁",
-      "change_pct": 5.6,
+      "change_pct": 5.55,
       "constituents": 47,
-      "members": "稀土永磁 +5.60%",
+      "members": "稀土永磁 +5.55%",
       "rank": 1
     },
     {
@@ -27,9 +27,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "小金属概念/金属回收/金属铜",
       "representative": "金属钴",
-      "change_pct": 1.74,
+      "change_pct": 2.21,
       "constituents": 227,
-      "members": "金属钴 +1.74% / 小金属概念 +0.95% / 金属镍 +0.50% / 金属铜 +0.15% / 金属回收 +0.04% / 动力电池回收 -0.09%",
+      "members": "金属钴 +2.21% / 小金属概念 +1.07% / 金属镍 +0.80% / 金属铜 +0.28% / 金属回收 +0.12% / 动力电池回收 +0.07%",
       "rank": 3
     },
     {
@@ -45,9 +45,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "租售同权",
       "representative": "租售同权",
-      "change_pct": 1.16,
+      "change_pct": 1.21,
       "constituents": 23,
-      "members": "租售同权 +1.16%",
+      "members": "租售同权 +1.21%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.76,
+      "avg_change_pct": 2.0,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01、11-26"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.6,
+      "avg_change_pct": 5.55,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.16,
+      "avg_change_pct": 1.21,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
