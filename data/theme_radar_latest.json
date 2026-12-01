@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:25:56+08:00",
+  "generated_at": "2026-12-01T14:27:55+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,49 +9,59 @@
       "date": "2026-12-01",
       "theme": "稀土永磁",
       "representative": "稀土永磁",
-      "change_pct": 5.22,
+      "change_pct": 5.6,
       "constituents": 47,
-      "members": "稀土永磁 +5.22%",
+      "members": "稀土永磁 +5.60%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 2.49,
+      "change_pct": 2.73,
       "constituents": 42,
-      "members": "MLCC +2.49%",
+      "members": "MLCC +2.73%",
       "rank": 2
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "小金属概念/金属回收/金属铜",
+      "representative": "金属钴",
+      "change_pct": 1.74,
+      "constituents": 227,
+      "members": "金属钴 +1.74% / 小金属概念 +0.95% / 金属镍 +0.50% / 金属铜 +0.15% / 金属回收 +0.04% / 动力电池回收 -0.09%",
+      "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 1.23,
+      "change_pct": 1.29,
       "constituents": 30,
-      "members": "被动元件概念 +1.23%",
-      "rank": 3
+      "members": "被动元件概念 +1.29%",
+      "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "租售同权",
       "representative": "租售同权",
-      "change_pct": 1.13,
+      "change_pct": 1.16,
       "constituents": 23,
-      "members": "租售同权 +1.13%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "REITs概念",
-      "representative": "REITs概念",
-      "change_pct": 1.03,
-      "constituents": 23,
-      "members": "REITs概念 +1.03%",
+      "members": "租售同权 +1.16%",
       "rank": 5
     }
   ],
   "five_day": [
+    {
+      "theme": "小金属概念/金属回收/金属铜",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 1.76,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-01、11-26"
+    },
     {
       "theme": "高带宽内存",
       "current_streak": 0,
@@ -97,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.22,
+      "avg_change_pct": 5.6,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.49,
+      "avg_change_pct": 2.73,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,9 +127,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.23,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.29,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-01"
     },
     {
@@ -127,17 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.13,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-01"
-    },
-    {
-      "theme": "REITs概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.03,
+      "avg_change_pct": 1.16,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
@@ -191,16 +191,6 @@
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30"
-    },
-    {
-      "theme": "小金属概念/金属回收/金属铜",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.78,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "11-26"
     },
     {
       "theme": "青蒿素",
