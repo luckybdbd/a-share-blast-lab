@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:46:45+08:00",
+  "generated_at": "2026-12-01T09:48:25+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 1.98,
+      "change_pct": 1.7,
       "constituents": 349,
-      "members": "数据安全 +1.98% / 数字水印 +1.68% / 时空大数据 +1.34% / 网络安全 +1.34% / 数据确权 +0.13% / 数据要素 -0.03%",
+      "members": "数据安全 +1.70% / 数字水印 +1.48% / 网络安全 +1.09% / 时空大数据 +0.94% / 数据确权 -0.14% / 数据要素 -0.24%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
-      "theme": "电子身份证",
-      "representative": "电子身份证",
-      "change_pct": 1.55,
-      "constituents": 38,
-      "members": "电子身份证 +1.55%",
+      "theme": "免疫治疗",
+      "representative": "免疫治疗",
+      "change_pct": 1.37,
+      "constituents": 50,
+      "members": "免疫治疗 +1.37%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 1.53,
+      "change_pct": 1.26,
       "constituents": 19,
-      "members": "VPN +1.53%",
+      "members": "VPN +1.26%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "免疫治疗",
-      "representative": "免疫治疗",
-      "change_pct": 1.5,
-      "constituents": 50,
-      "members": "免疫治疗 +1.50%",
-      "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 1.46,
+      "change_pct": 1.22,
       "constituents": 42,
-      "members": "MLCC +1.46%",
+      "members": "MLCC +1.22%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "IPv6",
+      "representative": "IPv6",
+      "change_pct": 1.21,
+      "constituents": 18,
+      "members": "IPv6 +1.21%",
       "rank": 5
     }
   ],
@@ -97,17 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.98,
+      "avg_change_pct": 1.7,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
     },
     {
-      "theme": "电子身份证",
+      "theme": "免疫治疗",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.55,
+      "avg_change_pct": 1.37,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.53,
+      "avg_change_pct": 1.26,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-01"
-    },
-    {
-      "theme": "免疫治疗",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.5,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-01"
     },
     {
@@ -137,7 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.46,
+      "avg_change_pct": 1.22,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-01"
+    },
+    {
+      "theme": "IPv6",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.21,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
