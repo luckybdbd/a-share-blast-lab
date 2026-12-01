@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:57:54+08:00",
+  "generated_at": "2026-12-01T09:58:34+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,59 +9,49 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 1.55,
+      "change_pct": 1.99,
       "constituents": 42,
-      "members": "MLCC +1.55%",
+      "members": "MLCC +1.99%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 1.27,
+      "change_pct": 1.56,
       "constituents": 30,
-      "members": "被动元件概念 +1.27%",
+      "members": "被动元件概念 +1.56%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "免疫治疗",
-      "representative": "免疫治疗",
-      "change_pct": 0.88,
-      "constituents": 50,
-      "members": "免疫治疗 +0.88%",
-      "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 0.66,
+      "change_pct": 1.03,
       "constituents": 349,
-      "members": "数据安全 +0.66% / 数字水印 +0.53% / 网络安全 +0.11% / 时空大数据 -0.43% / 数据确权 -1.09% / 数据要素 -1.23%",
+      "members": "数据安全 +1.03% / 数字水印 +0.94% / 网络安全 +0.47% / 时空大数据 -0.22% / 数据确权 -0.75% / 数据要素 -0.88%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "免疫治疗",
+      "representative": "免疫治疗",
+      "change_pct": 0.9,
+      "constituents": 50,
+      "members": "免疫治疗 +0.90%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
-      "theme": "肝素概念",
-      "representative": "肝素概念",
-      "change_pct": 0.54,
-      "constituents": 13,
-      "members": "肝素概念 +0.54%",
+      "theme": "VPN",
+      "representative": "VPN",
+      "change_pct": 0.75,
+      "constituents": 19,
+      "members": "VPN +0.75%",
       "rank": 5
     }
   ],
   "five_day": [
-    {
-      "theme": "肝素概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 0.72,
-      "avg_rank": 3.5,
-      "latest_rank": 5,
-      "dates": "12-01、11-25"
-    },
     {
       "theme": "高带宽内存",
       "current_streak": 0,
@@ -107,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.55,
+      "avg_change_pct": 1.99,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -117,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.27,
+      "avg_change_pct": 1.56,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-01"
-    },
-    {
-      "theme": "免疫治疗",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.88,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-01"
     },
     {
@@ -137,9 +117,29 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.66,
+      "avg_change_pct": 1.03,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-01"
+    },
+    {
+      "theme": "免疫治疗",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.9,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-01"
+    },
+    {
+      "theme": "VPN",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.75,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-01"
     },
     {
@@ -171,6 +171,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-26"
+    },
+    {
+      "theme": "肝素概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.9,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "11-25"
     },
     {
       "theme": "机器人",
