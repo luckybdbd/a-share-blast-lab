@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:37:13+08:00",
+  "generated_at": "2026-12-01T09:38:40+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
   "daily_top": [
     {
       "date": "2026-12-01",
-      "theme": "数据要素/安全",
-      "representative": "数据安全",
-      "change_pct": 2.16,
-      "constituents": 349,
-      "members": "数据安全 +2.16% / 数字水印 +1.77% / 网络安全 +1.30% / 时空大数据 +1.23% / 数据确权 +0.18% / 数据要素 +0.01%",
+      "theme": "免疫治疗",
+      "representative": "免疫治疗",
+      "change_pct": 2.15,
+      "constituents": 50,
+      "members": "免疫治疗 +2.15%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
-      "theme": "免疫治疗",
-      "representative": "免疫治疗",
-      "change_pct": 2.1,
-      "constituents": 50,
-      "members": "免疫治疗 +2.10%",
+      "theme": "数据要素/安全",
+      "representative": "数据安全",
+      "change_pct": 2.13,
+      "constituents": 349,
+      "members": "数据安全 +2.13% / 数字水印 +1.82% / 网络安全 +1.35% / 时空大数据 +1.09% / 数据确权 +0.24% / 数据要素 -0.01%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "单抗概念",
       "representative": "单抗概念",
-      "change_pct": 1.76,
+      "change_pct": 1.8,
       "constituents": 51,
-      "members": "单抗概念 +1.76%",
+      "members": "单抗概念 +1.80%",
       "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 1.69,
+      "change_pct": 1.59,
       "constituents": 42,
-      "members": "MLCC +1.69%",
+      "members": "MLCC +1.59%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 1.59,
+      "change_pct": 1.56,
       "constituents": 38,
-      "members": "电子身份证 +1.59%",
+      "members": "电子身份证 +1.56%",
       "rank": 5
     }
   ],
@@ -93,21 +93,21 @@ window.THEME_RADAR_DATA = {
       "dates": "11-30、11-27"
     },
     {
-      "theme": "数据要素/安全",
+      "theme": "免疫治疗",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.16,
+      "avg_change_pct": 2.15,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
     },
     {
-      "theme": "免疫治疗",
+      "theme": "数据要素/安全",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.1,
+      "avg_change_pct": 2.13,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.76,
+      "avg_change_pct": 1.8,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.69,
+      "avg_change_pct": 1.59,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.59,
+      "avg_change_pct": 1.56,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
