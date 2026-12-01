@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T11:00:59+08:00",
+  "generated_at": "2026-12-01T11:02:06+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 4.44,
+      "change_pct": 4.48,
       "constituents": 42,
-      "members": "MLCC +4.44%",
+      "members": "MLCC +4.48%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 3.25,
+      "change_pct": 3.28,
       "constituents": 30,
-      "members": "被动元件概念 +3.25%",
+      "members": "被动元件概念 +3.28%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "农药兽药",
       "representative": "农药兽药",
-      "change_pct": 1.61,
+      "change_pct": 1.53,
       "constituents": 49,
-      "members": "农药兽药 +1.61%",
+      "members": "农药兽药 +1.53%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "钛白粉概念",
-      "representative": "钛白粉概念",
-      "change_pct": 1.43,
-      "constituents": 12,
-      "members": "钛白粉概念 +1.43%",
-      "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "超级电容",
       "representative": "超级电容",
-      "change_pct": 1.39,
+      "change_pct": 1.45,
       "constituents": 43,
-      "members": "超级电容 +1.39%",
+      "members": "超级电容 +1.45%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "钛白粉概念",
+      "representative": "钛白粉概念",
+      "change_pct": 1.44,
+      "constituents": 12,
+      "members": "钛白粉概念 +1.44%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.44,
+      "avg_change_pct": 4.48,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.25,
+      "avg_change_pct": 3.28,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,19 +117,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.61,
+      "avg_change_pct": 1.53,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-01"
-    },
-    {
-      "theme": "钛白粉概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.43,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-01"
     },
     {
@@ -137,7 +127,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.39,
+      "avg_change_pct": 1.45,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-01"
+    },
+    {
+      "theme": "钛白粉概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.44,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
