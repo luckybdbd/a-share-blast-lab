@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T10:04:40+08:00",
+  "generated_at": "2026-12-01T10:05:39+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 4.44,
+      "change_pct": 4.37,
       "constituents": 42,
-      "members": "MLCC +4.44%",
+      "members": "MLCC +4.37%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 3.16,
+      "change_pct": 3.02,
       "constituents": 30,
-      "members": "被动元件概念 +3.16%",
+      "members": "被动元件概念 +3.02%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 1.63,
+      "change_pct": 1.82,
       "constituents": 349,
-      "members": "数据安全 +1.63% / 数字水印 +1.50% / 网络安全 +1.00% / 时空大数据 +0.49% / 数据确权 -0.08% / 数据要素 -0.28%",
+      "members": "数据安全 +1.82% / 数字水印 +1.71% / 网络安全 +1.19% / 时空大数据 +0.59% / 数据确权 +0.08% / 数据要素 -0.18%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "超级电容",
-      "representative": "超级电容",
-      "change_pct": 1.33,
-      "constituents": 43,
-      "members": "超级电容 +1.33%",
-      "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 1.3,
+      "change_pct": 1.53,
       "constituents": 10,
-      "members": "MLOps概念 +1.30%",
+      "members": "MLOps概念 +1.53%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "IPv6",
+      "representative": "IPv6",
+      "change_pct": 1.41,
+      "constituents": 18,
+      "members": "IPv6 +1.41%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.44,
+      "avg_change_pct": 4.37,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.16,
+      "avg_change_pct": 3.02,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.63,
+      "avg_change_pct": 1.82,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-01"
-    },
-    {
-      "theme": "超级电容",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.33,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-01"
     },
     {
@@ -137,7 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.3,
+      "avg_change_pct": 1.53,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-01"
+    },
+    {
+      "theme": "IPv6",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.41,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
