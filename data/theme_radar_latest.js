@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:17:57+08:00",
+  "generated_at": "2026-12-01T14:19:16+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "稀土永磁",
       "representative": "稀土永磁",
-      "change_pct": 5.24,
+      "change_pct": 5.51,
       "constituents": 47,
-      "members": "稀土永磁 +5.24%",
+      "members": "稀土永磁 +5.51%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 3.37,
+      "change_pct": 3.33,
       "constituents": 42,
-      "members": "MLCC +3.37%",
+      "members": "MLCC +3.33%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 2.05,
+      "change_pct": 2.06,
       "constituents": 30,
-      "members": "被动元件概念 +2.05%",
+      "members": "被动元件概念 +2.06%",
       "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "租售同权",
       "representative": "租售同权",
-      "change_pct": 1.54,
+      "change_pct": 1.51,
       "constituents": 23,
-      "members": "租售同权 +1.54%",
+      "members": "租售同权 +1.51%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "钛白粉概念",
       "representative": "钛白粉概念",
-      "change_pct": 1.33,
+      "change_pct": 1.35,
       "constituents": 12,
-      "members": "钛白粉概念 +1.33%",
+      "members": "钛白粉概念 +1.35%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.24,
+      "avg_change_pct": 5.51,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.37,
+      "avg_change_pct": 3.33,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.05,
+      "avg_change_pct": 2.06,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.54,
+      "avg_change_pct": 1.51,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.33,
+      "avg_change_pct": 1.35,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
