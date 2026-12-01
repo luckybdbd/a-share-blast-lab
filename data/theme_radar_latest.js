@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:48:05+08:00",
+  "generated_at": "2026-12-01T14:49:29+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -27,27 +27,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "小金属概念/金属回收/金属铜",
       "representative": "金属钴",
-      "change_pct": 1.85,
+      "change_pct": 1.86,
       "constituents": 227,
-      "members": "金属钴 +1.85% / 小金属概念 +0.90% / 金属镍 +0.28% / 金属铜 +0.08% / 金属回收 -0.06% / 动力电池回收 -0.15%",
+      "members": "金属钴 +1.86% / 小金属概念 +0.86% / 金属镍 +0.28% / 金属铜 +0.10% / 金属回收 -0.05% / 动力电池回收 -0.17%",
       "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "租售同权",
       "representative": "租售同权",
-      "change_pct": 1.16,
+      "change_pct": 1.12,
       "constituents": 23,
-      "members": "租售同权 +1.16%",
+      "members": "租售同权 +1.12%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "REITs概念",
       "representative": "REITs概念",
-      "change_pct": 1.01,
+      "change_pct": 1.0,
       "constituents": 23,
-      "members": "REITs概念 +1.01%",
+      "members": "REITs概念 +1.00%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.81,
+      "avg_change_pct": 1.82,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01、11-26"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.16,
+      "avg_change_pct": 1.12,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.01,
+      "avg_change_pct": 1.0,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
