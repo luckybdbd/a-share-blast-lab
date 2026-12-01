@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T13:29:42+08:00",
+  "generated_at": "2026-12-01T13:31:44+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 1.82,
+      "change_pct": 2.25,
       "constituents": 42,
-      "members": "MLCC +1.82%",
+      "members": "MLCC +2.25%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "租售同权",
       "representative": "租售同权",
-      "change_pct": 1.35,
+      "change_pct": 1.43,
       "constituents": 23,
-      "members": "租售同权 +1.35%",
+      "members": "租售同权 +1.43%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "REITs概念",
-      "representative": "REITs概念",
-      "change_pct": 1.07,
-      "constituents": 23,
-      "members": "REITs概念 +1.07%",
-      "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 0.97,
+      "change_pct": 1.38,
       "constituents": 30,
-      "members": "被动元件概念 +0.97%",
+      "members": "被动元件概念 +1.38%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "REITs概念",
+      "representative": "REITs概念",
+      "change_pct": 1.2,
+      "constituents": 23,
+      "members": "REITs概念 +1.20%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 0.85,
+      "change_pct": 0.71,
       "constituents": 56,
-      "members": "酿酒概念 +0.85% / 白酒 +0.09%",
+      "members": "酿酒概念 +0.71% / 白酒 +0.08%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.82,
+      "avg_change_pct": 2.25,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.35,
+      "avg_change_pct": 1.43,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-01"
-    },
-    {
-      "theme": "REITs概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.07,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-01"
     },
     {
@@ -127,7 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.97,
+      "avg_change_pct": 1.38,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-01"
+    },
+    {
+      "theme": "REITs概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.2,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.85,
+      "avg_change_pct": 0.71,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
