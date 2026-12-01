@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T11:18:55+08:00",
+  "generated_at": "2026-12-01T11:21:03+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 3.93,
+      "change_pct": 3.86,
       "constituents": 42,
-      "members": "MLCC +3.93%",
+      "members": "MLCC +3.86%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 2.8,
+      "change_pct": 2.7,
       "constituents": 30,
-      "members": "被动元件概念 +2.80%",
+      "members": "被动元件概念 +2.70%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "租售同权",
       "representative": "租售同权",
-      "change_pct": 2.62,
+      "change_pct": 2.22,
       "constituents": 23,
-      "members": "租售同权 +2.62%",
+      "members": "租售同权 +2.22%",
       "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "REITs概念",
       "representative": "REITs概念",
-      "change_pct": 1.79,
+      "change_pct": 1.52,
       "constituents": 23,
-      "members": "REITs概念 +1.79%",
+      "members": "REITs概念 +1.52%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "智慧城市/智慧政务/智慧灯杆",
       "representative": "智慧灯杆",
-      "change_pct": 1.09,
+      "change_pct": 1.07,
       "constituents": 279,
-      "members": "智慧灯杆 +1.09% / 智慧政务 -0.25% / 智慧城市 -0.56%",
+      "members": "智慧灯杆 +1.07% / 智慧政务 -0.28% / 智慧城市 -0.60%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.93,
+      "avg_change_pct": 3.86,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.8,
+      "avg_change_pct": 2.7,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.62,
+      "avg_change_pct": 2.22,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.79,
+      "avg_change_pct": 1.52,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.09,
+      "avg_change_pct": 1.07,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
