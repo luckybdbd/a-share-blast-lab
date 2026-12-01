@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T10:38:18+08:00",
+  "generated_at": "2026-12-01T10:40:18+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 4.37,
+      "change_pct": 4.31,
       "constituents": 42,
-      "members": "MLCC +4.37%",
+      "members": "MLCC +4.31%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 3.42,
+      "change_pct": 3.27,
       "constituents": 30,
-      "members": "被动元件概念 +3.42%",
+      "members": "被动元件概念 +3.27%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "数据要素/安全",
       "representative": "数字水印",
-      "change_pct": 1.68,
+      "change_pct": 1.41,
       "constituents": 349,
-      "members": "数字水印 +1.68% / 数据安全 +1.43% / 网络安全 +0.83% / 时空大数据 +0.10% / 数据确权 -0.26% / 数据要素 -0.41%",
+      "members": "数字水印 +1.41% / 数据安全 +1.16% / 网络安全 +0.61% / 时空大数据 +0.03% / 数据确权 -0.46% / 数据要素 -0.61%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "超级电容",
-      "representative": "超级电容",
-      "change_pct": 1.42,
-      "constituents": 43,
-      "members": "超级电容 +1.42%",
-      "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "人造肉",
       "representative": "人造肉",
-      "change_pct": 1.38,
+      "change_pct": 1.27,
       "constituents": 17,
-      "members": "人造肉 +1.38%",
+      "members": "人造肉 +1.27%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "超级电容",
+      "representative": "超级电容",
+      "change_pct": 1.27,
+      "constituents": 43,
+      "members": "超级电容 +1.27%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.37,
+      "avg_change_pct": 4.31,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.42,
+      "avg_change_pct": 3.27,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,19 +117,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.68,
+      "avg_change_pct": 1.41,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-01"
-    },
-    {
-      "theme": "超级电容",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.42,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-01"
     },
     {
@@ -137,7 +127,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.38,
+      "avg_change_pct": 1.27,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-01"
+    },
+    {
+      "theme": "超级电容",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.27,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
