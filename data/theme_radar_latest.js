@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T10:57:43+08:00",
+  "generated_at": "2026-12-01T10:59:36+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 4.77,
+      "change_pct": 4.55,
       "constituents": 42,
-      "members": "MLCC +4.77%",
+      "members": "MLCC +4.55%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 3.54,
+      "change_pct": 3.36,
       "constituents": 30,
-      "members": "被动元件概念 +3.54%",
+      "members": "被动元件概念 +3.36%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "农药兽药",
       "representative": "农药兽药",
-      "change_pct": 1.71,
+      "change_pct": 1.6,
       "constituents": 49,
-      "members": "农药兽药 +1.71%",
+      "members": "农药兽药 +1.60%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "钛白粉概念",
+      "representative": "钛白粉概念",
+      "change_pct": 1.47,
+      "constituents": 12,
+      "members": "钛白粉概念 +1.47%",
+      "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "超级电容",
       "representative": "超级电容",
-      "change_pct": 1.6,
+      "change_pct": 1.44,
       "constituents": 43,
-      "members": "超级电容 +1.60%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "人造肉",
-      "representative": "人造肉",
-      "change_pct": 1.49,
-      "constituents": 17,
-      "members": "人造肉 +1.49%",
+      "members": "超级电容 +1.44%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.77,
+      "avg_change_pct": 4.55,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.54,
+      "avg_change_pct": 3.36,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,9 +117,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.71,
+      "avg_change_pct": 1.6,
       "avg_rank": 3.0,
       "latest_rank": 3,
+      "dates": "12-01"
+    },
+    {
+      "theme": "钛白粉概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.47,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-01"
     },
     {
@@ -127,17 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.6,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-01"
-    },
-    {
-      "theme": "人造肉",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.49,
+      "avg_change_pct": 1.44,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
