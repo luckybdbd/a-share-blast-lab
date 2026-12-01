@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:52:33+08:00",
+  "generated_at": "2026-12-01T09:54:32+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "免疫治疗",
       "representative": "免疫治疗",
-      "change_pct": 0.97,
+      "change_pct": 1.0,
       "constituents": 50,
-      "members": "免疫治疗 +0.97%",
+      "members": "免疫治疗 +1.00%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
-      "theme": "禽流感",
-      "representative": "禽流感",
-      "change_pct": 0.6,
-      "constituents": 17,
-      "members": "禽流感 +0.60%",
+      "theme": "数据要素/安全",
+      "representative": "数据安全",
+      "change_pct": 0.87,
+      "constituents": 349,
+      "members": "数据安全 +0.87% / 数字水印 +0.70% / 网络安全 +0.32% / 时空大数据 -0.19% / 数据确权 -0.78% / 数据要素 -0.93%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "肝素概念",
       "representative": "肝素概念",
-      "change_pct": 0.6,
+      "change_pct": 0.64,
       "constituents": 13,
-      "members": "肝素概念 +0.60%",
+      "members": "肝素概念 +0.64%",
       "rank": 3
     },
     {
       "date": "2026-12-01",
-      "theme": "MLCC",
-      "representative": "MLCC",
-      "change_pct": 0.52,
-      "constituents": 42,
-      "members": "MLCC +0.52%",
+      "theme": "VPN",
+      "representative": "VPN",
+      "change_pct": 0.63,
+      "constituents": 19,
+      "members": "VPN +0.63%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
-      "theme": "被动元件概念",
-      "representative": "被动元件概念",
-      "change_pct": 0.47,
-      "constituents": 30,
-      "members": "被动元件概念 +0.47%",
+      "theme": "禽流感",
+      "representative": "禽流感",
+      "change_pct": 0.57,
+      "constituents": 17,
+      "members": "禽流感 +0.57%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 0.75,
+      "avg_change_pct": 0.77,
       "avg_rank": 2.5,
       "latest_rank": 3,
       "dates": "12-01、11-25"
@@ -107,9 +107,29 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.97,
+      "avg_change_pct": 1.0,
       "avg_rank": 1.0,
       "latest_rank": 1,
+      "dates": "12-01"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.87,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-01"
+    },
+    {
+      "theme": "VPN",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.63,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-01"
     },
     {
@@ -117,27 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.6,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-01"
-    },
-    {
-      "theme": "MLCC",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.52,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-01"
-    },
-    {
-      "theme": "被动元件概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.47,
+      "avg_change_pct": 0.57,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
