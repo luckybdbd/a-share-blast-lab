@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:36:56+08:00",
+  "generated_at": "2026-12-01T14:38:23+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-01",
       "theme": "稀土永磁",
       "representative": "稀土永磁",
-      "change_pct": 5.14,
+      "change_pct": 5.25,
       "constituents": 47,
-      "members": "稀土永磁 +5.14%",
+      "members": "稀土永磁 +5.25%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 2.49,
+      "change_pct": 2.56,
       "constituents": 42,
-      "members": "MLCC +2.49%",
+      "members": "MLCC +2.56%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "小金属概念/金属回收/金属铜",
       "representative": "金属钴",
-      "change_pct": 2.23,
+      "change_pct": 2.42,
       "constituents": 227,
-      "members": "金属钴 +2.23% / 小金属概念 +1.11% / 金属镍 +0.40% / 金属铜 +0.20% / 金属回收 +0.06% / 动力电池回收 -0.12%",
+      "members": "金属钴 +2.42% / 小金属概念 +1.26% / 金属镍 +0.48% / 金属铜 +0.33% / 金属回收 +0.15% / 动力电池回收 -0.03%",
       "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "租售同权",
       "representative": "租售同权",
-      "change_pct": 1.12,
+      "change_pct": 1.15,
       "constituents": 23,
-      "members": "租售同权 +1.12%",
+      "members": "租售同权 +1.15%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 1.03,
+      "change_pct": 1.1,
       "constituents": 30,
-      "members": "被动元件概念 +1.03%",
+      "members": "被动元件概念 +1.10%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.0,
+      "avg_change_pct": 2.1,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01、11-26"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.14,
+      "avg_change_pct": 5.25,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.49,
+      "avg_change_pct": 2.56,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.12,
+      "avg_change_pct": 1.15,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.03,
+      "avg_change_pct": 1.1,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
