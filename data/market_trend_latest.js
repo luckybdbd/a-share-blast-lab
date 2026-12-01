@@ -1,20 +1,20 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-01",
-  "generatedAt": "2026-12-01 14:13",
-  "reportGeneratedAt": "2026-12-01 14:13",
+  "generatedAt": "2026-12-01 14:14",
+  "reportGeneratedAt": "2026-12-01 14:14",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-01.xlsx",
   "sourcePath": "C:\\Users\\jiach\\Desktop\\今日盘中\\多空趋势\\多空阶段_2026-12-01.xlsx",
   "sourceBrief": "",
-  "summary": "  AI硬件 · 近 7 个交易日（11-23 ~ 12-01）：多明显变多（+251 只）、空也在收（-235 只），可以慢慢介入｜多 25→276 只、空 236→1 只、空转多 57→53、多转空 12→0｜半导体 最明显：多 23→103 只、空 101→1 只",
+  "summary": "  AI硬件 · 近 7 个交易日（11-23 ~ 12-01）：多明显变多（+253 只）、空也在收（-235 只），可以慢慢介入｜多 25→278 只、空 236→1 只、空转多 57→51、多转空 12→0｜半导体 最明显：多 23→104 只、空 101→1 只",
   "overview": {
     "groups": 22,
     "uniqueStocks": 947,
     "positiveGroups": 21,
     "negativeGroups": 1,
-    "positiveTransitions": 198,
-    "negativeTransitions": 16
+    "positiveTransitions": 200,
+    "negativeTransitions": 14
   },
   "phaseLegend": [
     {
@@ -323,32 +323,32 @@ window.MARKET_TREND_DATA = {
       "name": "半导体上游",
       "date": "2026-12-01",
       "total": 49,
-      "bull": 32,
-      "turnBull": 17,
+      "bull": 33,
+      "turnBull": 16,
       "turnBear": 0,
       "bear": 0,
       "newBull": 0,
-      "confirm": 19,
+      "confirm": 20,
       "direct": 0,
-      "positive": 19,
+      "positive": 20,
       "negative": 0,
-      "bullPct": 65.31,
+      "bullPct": 67.35,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 13→32；空转多 36→17；多转空 0→0；空 0→0",
+      "change": "多 13→33；空转多 36→16；多转空 0→0；空 0→0",
       "id": "semiconductor-upstream",
       "code": "SEMI MATERIALS",
-      "score": 77.6,
-      "fulfilled": 19,
-      "netBias": 32,
+      "score": 80.0,
+      "fulfilled": 20,
+      "netBias": 33,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "17",
+      "setup": "16",
       "setupCaption": "空转多候选",
-      "confirmValue": "19",
+      "confirmValue": "20",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 32/49，空头 0；空转多候选 17，今日转多确认 19，反向转空 0。多 13→32；空转多 36→17；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
+      "thesis": "多头 33/49，空头 0；空转多候选 16，今日转多确认 20，反向转空 0。多 13→33；空转多 36→16；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-23",
@@ -401,11 +401,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-01",
           "total": 49,
-          "bull": 32,
-          "turnBull": 17,
+          "bull": 33,
+          "turnBull": 16,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 65.31
+          "bullPct": 67.35
         }
       ]
     },
@@ -770,6 +770,96 @@ window.MARKET_TREND_DATA = {
       ]
     },
     {
+      "name": "AIDC",
+      "date": "2026-12-01",
+      "total": 31,
+      "bull": 23,
+      "turnBull": 8,
+      "turnBear": 0,
+      "bear": 0,
+      "newBull": 0,
+      "confirm": 7,
+      "direct": 0,
+      "positive": 7,
+      "negative": 0,
+      "bullPct": 74.19,
+      "state": "转多确认",
+      "action": "修复进入确认，观察扩散",
+      "change": "多 16→23；空转多 15→8；多转空 0→0；空 0→0",
+      "id": "aidc",
+      "code": "AIDC",
+      "score": 45.2,
+      "fulfilled": 7,
+      "netBias": 23,
+      "phase": "转多兑现",
+      "badge": "扩散确认",
+      "tone": "lime",
+      "setup": "8",
+      "setupCaption": "空转多候选",
+      "confirmValue": "7",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 23/31，空头 0；空转多候选 8，今日转多确认 7，反向转空 0。多 16→23；空转多 15→8；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "bull": 0,
+          "turnBull": 2,
+          "turnBear": 0,
+          "bear": 29,
+          "bullPct": 0.0
+        },
+        {
+          "date": "2026-11-24",
+          "bull": 0,
+          "turnBull": 8,
+          "turnBear": 0,
+          "bear": 23,
+          "bullPct": 0.0
+        },
+        {
+          "date": "2026-11-25",
+          "bull": 0,
+          "turnBull": 2,
+          "turnBear": 0,
+          "bear": 29,
+          "bullPct": 0.0
+        },
+        {
+          "date": "2026-11-26",
+          "bull": 0,
+          "turnBull": 3,
+          "turnBear": 0,
+          "bear": 28,
+          "bullPct": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "bull": 2,
+          "turnBull": 28,
+          "turnBear": 0,
+          "bear": 1,
+          "bullPct": 6.45
+        },
+        {
+          "date": "2026-11-30",
+          "bull": 16,
+          "turnBull": 15,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 51.61
+        },
+        {
+          "date": "2026-12-01",
+          "total": 31,
+          "bull": 23,
+          "turnBull": 8,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 74.19
+        }
+      ]
+    },
+    {
       "name": "储能",
       "date": "2026-12-01",
       "total": 9,
@@ -950,96 +1040,6 @@ window.MARKET_TREND_DATA = {
       ]
     },
     {
-      "name": "AIDC",
-      "date": "2026-12-01",
-      "total": 31,
-      "bull": 22,
-      "turnBull": 9,
-      "turnBear": 0,
-      "bear": 0,
-      "newBull": 0,
-      "confirm": 6,
-      "direct": 0,
-      "positive": 6,
-      "negative": 0,
-      "bullPct": 70.97,
-      "state": "转多确认",
-      "action": "修复进入确认，观察扩散",
-      "change": "多 16→22；空转多 15→9；多转空 0→0；空 0→0",
-      "id": "aidc",
-      "code": "AIDC",
-      "score": 38.7,
-      "fulfilled": 6,
-      "netBias": 22,
-      "phase": "转多兑现",
-      "badge": "扩散确认",
-      "tone": "lime",
-      "setup": "9",
-      "setupCaption": "空转多候选",
-      "confirmValue": "6",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 22/31，空头 0；空转多候选 9，今日转多确认 6，反向转空 0。多 16→22；空转多 15→9；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
-      "history": [
-        {
-          "date": "2026-11-23",
-          "bull": 0,
-          "turnBull": 2,
-          "turnBear": 0,
-          "bear": 29,
-          "bullPct": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "bull": 0,
-          "turnBull": 8,
-          "turnBear": 0,
-          "bear": 23,
-          "bullPct": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "bull": 0,
-          "turnBull": 2,
-          "turnBear": 0,
-          "bear": 29,
-          "bullPct": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "bull": 0,
-          "turnBull": 3,
-          "turnBear": 0,
-          "bear": 28,
-          "bullPct": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "bull": 2,
-          "turnBull": 28,
-          "turnBear": 0,
-          "bear": 1,
-          "bullPct": 6.45
-        },
-        {
-          "date": "2026-11-30",
-          "bull": 16,
-          "turnBull": 15,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 51.61
-        },
-        {
-          "date": "2026-12-01",
-          "total": 31,
-          "bull": 22,
-          "turnBull": 9,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 70.97
-        }
-      ]
-    },
-    {
       "name": "PCB",
       "date": "2026-12-01",
       "total": 68,
@@ -1133,32 +1133,32 @@ window.MARKET_TREND_DATA = {
       "name": "机器人",
       "date": "2026-12-01",
       "total": 58,
-      "bull": 49,
-      "turnBull": 7,
+      "bull": 50,
+      "turnBull": 6,
       "turnBear": 2,
       "bear": 0,
       "newBull": 0,
-      "confirm": 8,
+      "confirm": 9,
       "direct": 0,
-      "positive": 8,
+      "positive": 9,
       "negative": 1,
-      "bullPct": 84.48,
+      "bullPct": 86.21,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 42→49；空转多 16→7；多转空 0→2；空 0→0",
+      "change": "多 42→50；空转多 16→6；多转空 0→2；空 0→0",
       "id": "robot",
       "code": "ROBOTICS",
-      "score": 25.9,
-      "fulfilled": 8,
-      "netBias": 49,
+      "score": 29.3,
+      "fulfilled": 9,
+      "netBias": 50,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "7",
+      "setup": "6",
       "setupCaption": "空转多候选",
-      "confirmValue": "8",
+      "confirmValue": "9",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 49/58，空头 0；空转多候选 7，今日转多确认 8，反向转空 2。多 42→49；空转多 16→7；多转空 0→2；空 0→0，修复进入确认，观察扩散。",
+      "thesis": "多头 50/58，空头 0；空转多候选 6，今日转多确认 9，反向转空 2。多 42→50；空转多 16→6；多转空 0→2；空 0→0，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-23",
@@ -1211,11 +1211,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-01",
           "total": 58,
-          "bull": 49,
-          "turnBull": 7,
+          "bull": 50,
+          "turnBull": 6,
           "turnBear": 2,
           "bear": 0,
-          "bullPct": 84.48
+          "bullPct": 86.21
         }
       ]
     },
@@ -1580,92 +1580,92 @@ window.MARKET_TREND_DATA = {
       ]
     },
     {
-      "name": "军工",
+      "name": "药",
       "date": "2026-12-01",
-      "total": 29,
-      "bull": 9,
-      "turnBull": 19,
-      "turnBear": 1,
-      "bear": 0,
-      "newBull": 0,
-      "confirm": 2,
+      "total": 99,
+      "bull": 25,
+      "turnBull": 60,
+      "turnBear": 3,
+      "bear": 11,
+      "newBull": 7,
+      "confirm": 4,
       "direct": 0,
-      "positive": 2,
-      "negative": 0,
-      "bullPct": 31.03,
+      "positive": 11,
+      "negative": 1,
+      "bullPct": 25.25,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 7→9；空转多 22→19；多转空 0→1；空 0→0",
-      "id": "defense",
-      "code": "DEFENSE",
-      "score": 13.8,
-      "fulfilled": 2,
-      "netBias": 9,
+      "change": "多 24→25；空转多 58→60；多转空 0→3；空 17→11",
+      "id": "pharma",
+      "code": "PHARMA",
+      "score": 14.1,
+      "fulfilled": 4,
+      "netBias": 14,
       "phase": "温和修复",
       "badge": "边际改善",
       "tone": "amber",
-      "setup": "19",
+      "setup": "60",
       "setupCaption": "空转多候选",
-      "confirmValue": "2",
+      "confirmValue": "4",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 9/29，空头 0；空转多候选 19，今日转多确认 2，反向转空 1。多 7→9；空转多 22→19；多转空 0→1；空 0→0，修复进入确认，观察扩散。",
+      "thesis": "多头 25/99，空头 11；空转多候选 60，今日转多确认 4，反向转空 3。多 24→25；空转多 58→60；多转空 0→3；空 17→11，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-23",
-          "bull": 0,
-          "turnBull": 2,
-          "turnBear": 0,
-          "bear": 27,
-          "bullPct": 0.0
+          "bull": 2,
+          "turnBull": 7,
+          "turnBear": 5,
+          "bear": 85,
+          "bullPct": 2.02
         },
         {
           "date": "2026-11-24",
-          "bull": 2,
-          "turnBull": 3,
-          "turnBear": 0,
-          "bear": 24,
-          "bullPct": 6.9
+          "bull": 0,
+          "turnBull": 8,
+          "turnBear": 6,
+          "bear": 85,
+          "bullPct": 0.0
         },
         {
           "date": "2026-11-25",
-          "bull": 2,
-          "turnBull": 1,
-          "turnBear": 0,
-          "bear": 26,
-          "bullPct": 6.9
+          "bull": 1,
+          "turnBull": 11,
+          "turnBear": 5,
+          "bear": 82,
+          "bullPct": 1.01
         },
         {
           "date": "2026-11-26",
-          "bull": 2,
-          "turnBull": 1,
-          "turnBear": 1,
-          "bear": 25,
-          "bullPct": 6.9
+          "bull": 3,
+          "turnBull": 14,
+          "turnBear": 3,
+          "bear": 79,
+          "bullPct": 3.03
         },
         {
           "date": "2026-11-27",
-          "bull": 3,
-          "turnBull": 25,
-          "turnBear": 0,
-          "bear": 1,
-          "bullPct": 10.34
+          "bull": 9,
+          "turnBull": 75,
+          "turnBear": 2,
+          "bear": 13,
+          "bullPct": 9.09
         },
         {
           "date": "2026-11-30",
-          "bull": 7,
-          "turnBull": 22,
+          "bull": 24,
+          "turnBull": 58,
           "turnBear": 0,
-          "bear": 0,
-          "bullPct": 24.14
+          "bear": 17,
+          "bullPct": 24.24
         },
         {
           "date": "2026-12-01",
-          "total": 29,
-          "bull": 9,
-          "turnBull": 19,
-          "turnBear": 1,
-          "bear": 0,
-          "bullPct": 31.03
+          "total": 99,
+          "bull": 25,
+          "turnBull": 60,
+          "turnBear": 3,
+          "bear": 11,
+          "bullPct": 25.25
         }
       ]
     },
@@ -1760,96 +1760,6 @@ window.MARKET_TREND_DATA = {
       ]
     },
     {
-      "name": "药",
-      "date": "2026-12-01",
-      "total": 99,
-      "bull": 25,
-      "turnBull": 58,
-      "turnBear": 3,
-      "bear": 13,
-      "newBull": 7,
-      "confirm": 4,
-      "direct": 0,
-      "positive": 11,
-      "negative": 3,
-      "bullPct": 25.25,
-      "state": "转多确认",
-      "action": "修复进入确认，观察扩散",
-      "change": "多 24→25；空转多 58→58；多转空 0→3；空 17→13",
-      "id": "pharma",
-      "code": "PHARMA",
-      "score": 12.1,
-      "fulfilled": 4,
-      "netBias": 12,
-      "phase": "温和修复",
-      "badge": "边际改善",
-      "tone": "amber",
-      "setup": "58",
-      "setupCaption": "空转多候选",
-      "confirmValue": "4",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 25/99，空头 13；空转多候选 58，今日转多确认 4，反向转空 3。多 24→25；空转多 58→58；多转空 0→3；空 17→13，修复进入确认，观察扩散。",
-      "history": [
-        {
-          "date": "2026-11-23",
-          "bull": 2,
-          "turnBull": 7,
-          "turnBear": 5,
-          "bear": 85,
-          "bullPct": 2.02
-        },
-        {
-          "date": "2026-11-24",
-          "bull": 0,
-          "turnBull": 8,
-          "turnBear": 6,
-          "bear": 85,
-          "bullPct": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "bull": 1,
-          "turnBull": 11,
-          "turnBear": 5,
-          "bear": 82,
-          "bullPct": 1.01
-        },
-        {
-          "date": "2026-11-26",
-          "bull": 3,
-          "turnBull": 14,
-          "turnBear": 3,
-          "bear": 79,
-          "bullPct": 3.03
-        },
-        {
-          "date": "2026-11-27",
-          "bull": 9,
-          "turnBull": 75,
-          "turnBear": 2,
-          "bear": 13,
-          "bullPct": 9.09
-        },
-        {
-          "date": "2026-11-30",
-          "bull": 24,
-          "turnBull": 58,
-          "turnBear": 0,
-          "bear": 17,
-          "bullPct": 24.24
-        },
-        {
-          "date": "2026-12-01",
-          "total": 99,
-          "bull": 25,
-          "turnBull": 58,
-          "turnBear": 3,
-          "bear": 13,
-          "bullPct": 25.25
-        }
-      ]
-    },
-    {
       "name": "互金证券",
       "date": "2026-12-01",
       "total": 60,
@@ -1936,6 +1846,96 @@ window.MARKET_TREND_DATA = {
           "turnBear": 1,
           "bear": 4,
           "bullPct": 18.33
+        }
+      ]
+    },
+    {
+      "name": "军工",
+      "date": "2026-12-01",
+      "total": 29,
+      "bull": 7,
+      "turnBull": 21,
+      "turnBear": 1,
+      "bear": 0,
+      "newBull": 0,
+      "confirm": 1,
+      "direct": 0,
+      "positive": 1,
+      "negative": 0,
+      "bullPct": 24.14,
+      "state": "转多确认",
+      "action": "修复进入确认，观察扩散",
+      "change": "多 7→7；空转多 22→21；多转空 0→1；空 0→0",
+      "id": "defense",
+      "code": "DEFENSE",
+      "score": 6.9,
+      "fulfilled": 1,
+      "netBias": 7,
+      "phase": "温和修复",
+      "badge": "边际改善",
+      "tone": "amber",
+      "setup": "21",
+      "setupCaption": "空转多候选",
+      "confirmValue": "1",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 7/29，空头 0；空转多候选 21，今日转多确认 1，反向转空 1。多 7→7；空转多 22→21；多转空 0→1；空 0→0，修复进入确认，观察扩散。",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "bull": 0,
+          "turnBull": 2,
+          "turnBear": 0,
+          "bear": 27,
+          "bullPct": 0.0
+        },
+        {
+          "date": "2026-11-24",
+          "bull": 2,
+          "turnBull": 3,
+          "turnBear": 0,
+          "bear": 24,
+          "bullPct": 6.9
+        },
+        {
+          "date": "2026-11-25",
+          "bull": 2,
+          "turnBull": 1,
+          "turnBear": 0,
+          "bear": 26,
+          "bullPct": 6.9
+        },
+        {
+          "date": "2026-11-26",
+          "bull": 2,
+          "turnBull": 1,
+          "turnBear": 1,
+          "bear": 25,
+          "bullPct": 6.9
+        },
+        {
+          "date": "2026-11-27",
+          "bull": 3,
+          "turnBull": 25,
+          "turnBear": 0,
+          "bear": 1,
+          "bullPct": 10.34
+        },
+        {
+          "date": "2026-11-30",
+          "bull": 7,
+          "turnBull": 22,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 24.14
+        },
+        {
+          "date": "2026-12-01",
+          "total": 29,
+          "bull": 7,
+          "turnBull": 21,
+          "turnBear": 1,
+          "bear": 0,
+          "bullPct": 24.14
         }
       ]
     },
@@ -2058,11 +2058,11 @@ window.MARKET_TREND_DATA = {
         "name": "机器人",
         "group_id": "robot",
         "color": "#187348",
-        "delta": -42,
+        "delta": -43,
         "values": [
           49,
           16,
-          7
+          6
         ]
       }
     ]
