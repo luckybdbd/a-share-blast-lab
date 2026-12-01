@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T11:02:06+08:00",
+  "generated_at": "2026-12-01T11:04:20+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 4.48,
+      "change_pct": 4.49,
       "constituents": 42,
-      "members": "MLCC +4.48%",
+      "members": "MLCC +4.49%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 3.28,
+      "change_pct": 3.32,
       "constituents": 30,
-      "members": "被动元件概念 +3.28%",
+      "members": "被动元件概念 +3.32%",
       "rank": 2
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "租售同权",
+      "representative": "租售同权",
+      "change_pct": 1.65,
+      "constituents": 23,
+      "members": "租售同权 +1.65%",
+      "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "农药兽药",
       "representative": "农药兽药",
-      "change_pct": 1.53,
+      "change_pct": 1.55,
       "constituents": 49,
-      "members": "农药兽药 +1.53%",
-      "rank": 3
+      "members": "农药兽药 +1.55%",
+      "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "超级电容",
       "representative": "超级电容",
-      "change_pct": 1.45,
+      "change_pct": 1.41,
       "constituents": 43,
-      "members": "超级电容 +1.45%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "钛白粉概念",
-      "representative": "钛白粉概念",
-      "change_pct": 1.44,
-      "constituents": 12,
-      "members": "钛白粉概念 +1.44%",
+      "members": "超级电容 +1.41%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.48,
+      "avg_change_pct": 4.49,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,9 +107,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.28,
+      "avg_change_pct": 3.32,
       "avg_rank": 2.0,
       "latest_rank": 2,
+      "dates": "12-01"
+    },
+    {
+      "theme": "租售同权",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.65,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-01"
     },
     {
@@ -117,9 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.53,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.55,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-01"
     },
     {
@@ -127,17 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.45,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-01"
-    },
-    {
-      "theme": "钛白粉概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.44,
+      "avg_change_pct": 1.41,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
