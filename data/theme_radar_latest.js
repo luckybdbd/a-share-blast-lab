@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T13:31:44+08:00",
+  "generated_at": "2026-12-01T13:32:46+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 2.25,
+      "change_pct": 2.45,
       "constituents": 42,
-      "members": "MLCC +2.25%",
+      "members": "MLCC +2.45%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "租售同权",
-      "representative": "租售同权",
-      "change_pct": 1.43,
-      "constituents": 23,
-      "members": "租售同权 +1.43%",
-      "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 1.38,
+      "change_pct": 1.57,
       "constituents": 30,
-      "members": "被动元件概念 +1.38%",
+      "members": "被动元件概念 +1.57%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "租售同权",
+      "representative": "租售同权",
+      "change_pct": 1.47,
+      "constituents": 23,
+      "members": "租售同权 +1.47%",
       "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "REITs概念",
       "representative": "REITs概念",
-      "change_pct": 1.2,
+      "change_pct": 1.14,
       "constituents": 23,
-      "members": "REITs概念 +1.20%",
+      "members": "REITs概念 +1.14%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
-      "theme": "白酒/酿酒概念",
-      "representative": "酿酒概念",
-      "change_pct": 0.71,
-      "constituents": 56,
-      "members": "酿酒概念 +0.71% / 白酒 +0.08%",
+      "theme": "农药兽药",
+      "representative": "农药兽药",
+      "change_pct": 0.78,
+      "constituents": 49,
+      "members": "农药兽药 +0.78%",
       "rank": 5
     }
   ],
@@ -97,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.25,
+      "avg_change_pct": 2.45,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-01"
-    },
-    {
-      "theme": "租售同权",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.43,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
       "dates": "12-01"
     },
     {
@@ -117,7 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.38,
+      "avg_change_pct": 1.57,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-01"
+    },
+    {
+      "theme": "租售同权",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.47,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01"
@@ -127,17 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.2,
+      "avg_change_pct": 1.14,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
     },
     {
-      "theme": "白酒/酿酒概念",
+      "theme": "农药兽药",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.71,
+      "avg_change_pct": 0.78,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
