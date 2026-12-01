@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T13:18:51+08:00",
+  "generated_at": "2026-12-01T13:19:30+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 2.18,
+      "change_pct": 1.94,
       "constituents": 42,
-      "members": "MLCC +2.18%",
+      "members": "MLCC +1.94%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "租售同权",
       "representative": "租售同权",
-      "change_pct": 1.34,
+      "change_pct": 1.26,
       "constituents": 23,
-      "members": "租售同权 +1.34%",
+      "members": "租售同权 +1.26%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "被动元件概念",
-      "representative": "被动元件概念",
-      "change_pct": 1.24,
-      "constituents": 30,
-      "members": "被动元件概念 +1.24%",
-      "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "REITs概念",
       "representative": "REITs概念",
-      "change_pct": 1.07,
+      "change_pct": 1.1,
       "constituents": 23,
-      "members": "REITs概念 +1.07%",
+      "members": "REITs概念 +1.10%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "被动元件概念",
+      "representative": "被动元件概念",
+      "change_pct": 1.04,
+      "constituents": 30,
+      "members": "被动元件概念 +1.04%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 0.82,
+      "change_pct": 0.89,
       "constituents": 56,
-      "members": "酿酒概念 +0.82% / 白酒 +0.06%",
+      "members": "酿酒概念 +0.89% / 白酒 +0.11%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.18,
+      "avg_change_pct": 1.94,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.34,
+      "avg_change_pct": 1.26,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-01"
-    },
-    {
-      "theme": "被动元件概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.24,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-01"
     },
     {
@@ -127,7 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.07,
+      "avg_change_pct": 1.1,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-01"
+    },
+    {
+      "theme": "被动元件概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.04,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.82,
+      "avg_change_pct": 0.89,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
