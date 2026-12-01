@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T10:27:29+08:00",
+  "generated_at": "2026-12-01T10:28:30+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 3.98,
+      "change_pct": 4.0,
       "constituents": 42,
-      "members": "MLCC +3.98%",
+      "members": "MLCC +4.00%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 3.01,
+      "change_pct": 3.02,
       "constituents": 30,
-      "members": "被动元件概念 +3.01%",
+      "members": "被动元件概念 +3.02%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "数据要素/安全",
       "representative": "数字水印",
-      "change_pct": 1.89,
+      "change_pct": 1.63,
       "constituents": 349,
-      "members": "数字水印 +1.89% / 数据安全 +1.57% / 网络安全 +0.89% / 时空大数据 +0.08% / 数据确权 -0.25% / 数据要素 -0.43%",
+      "members": "数字水印 +1.63% / 数据安全 +1.40% / 网络安全 +0.77% / 时空大数据 +0.07% / 数据确权 -0.28% / 数据要素 -0.46%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "乳业",
-      "representative": "乳业",
-      "change_pct": 1.6,
-      "constituents": 34,
-      "members": "乳业 +1.60%",
-      "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "人造肉",
       "representative": "人造肉",
-      "change_pct": 1.58,
+      "change_pct": 1.45,
       "constituents": 17,
-      "members": "人造肉 +1.58%",
+      "members": "人造肉 +1.45%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "乳业",
+      "representative": "乳业",
+      "change_pct": 1.28,
+      "constituents": 34,
+      "members": "乳业 +1.28%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.98,
+      "avg_change_pct": 4.0,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.01,
+      "avg_change_pct": 3.02,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,19 +117,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.89,
+      "avg_change_pct": 1.63,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-01"
-    },
-    {
-      "theme": "乳业",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.6,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-01"
     },
     {
@@ -137,7 +127,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.58,
+      "avg_change_pct": 1.45,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-01"
+    },
+    {
+      "theme": "乳业",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.28,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
