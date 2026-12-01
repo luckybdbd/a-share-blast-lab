@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T11:23:28+08:00",
+  "generated_at": "2026-12-01T11:24:11+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -18,27 +18,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 2.64,
+      "change_pct": 2.6,
       "constituents": 30,
-      "members": "被动元件概念 +2.64%",
+      "members": "被动元件概念 +2.60%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "租售同权",
       "representative": "租售同权",
-      "change_pct": 2.02,
+      "change_pct": 2.04,
       "constituents": 23,
-      "members": "租售同权 +2.02%",
+      "members": "租售同权 +2.04%",
       "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "REITs概念",
       "representative": "REITs概念",
-      "change_pct": 1.45,
+      "change_pct": 1.46,
       "constituents": 23,
-      "members": "REITs概念 +1.45%",
+      "members": "REITs概念 +1.46%",
       "rank": 4
     },
     {
@@ -47,7 +47,7 @@ window.THEME_RADAR_DATA = {
       "representative": "智慧灯杆",
       "change_pct": 1.07,
       "constituents": 279,
-      "members": "智慧灯杆 +1.07% / 智慧政务 -0.24% / 智慧城市 -0.61%",
+      "members": "智慧灯杆 +1.07% / 智慧政务 -0.25% / 智慧城市 -0.60%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.64,
+      "avg_change_pct": 2.6,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.02,
+      "avg_change_pct": 2.04,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.45,
+      "avg_change_pct": 1.46,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
