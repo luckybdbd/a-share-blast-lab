@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:25:00+08:00",
+  "generated_at": "2026-12-01T14:25:56+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,57 +9,57 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "稀土永磁",
       "representative": "稀土永磁",
-      "change_pct": 6.51,
+      "change_pct": 5.22,
       "constituents": 47,
-      "members": "稀土永磁 +6.51%",
+      "members": "稀土永磁 +5.22%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 2.54,
+      "change_pct": 2.49,
       "constituents": 42,
-      "members": "MLCC +2.54%",
+      "members": "MLCC +2.49%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "租售同权",
-      "representative": "租售同权",
-      "change_pct": 1.24,
-      "constituents": 23,
-      "members": "租售同权 +1.24%",
-      "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 1.17,
+      "change_pct": 1.23,
       "constituents": 30,
-      "members": "被动元件概念 +1.17%",
+      "members": "被动元件概念 +1.23%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "租售同权",
+      "representative": "租售同权",
+      "change_pct": 1.13,
+      "constituents": 23,
+      "members": "租售同权 +1.13%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "REITs概念",
       "representative": "REITs概念",
-      "change_pct": 1.08,
+      "change_pct": 1.03,
       "constituents": 23,
-      "members": "REITs概念 +1.08%",
+      "members": "REITs概念 +1.03%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "theme": "高带宽内存",
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 11.91,
-      "avg_rank": 2.0,
-      "latest_rank": 3,
+      "avg_change_pct": 12.98,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "11-30、11-27"
     },
     {
@@ -67,9 +67,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 11.77,
+      "avg_change_pct": 12.11,
       "avg_rank": 2.0,
       "latest_rank": 2,
+      "dates": "11-30、11-27"
+    },
+    {
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "current_streak": 0,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 11.32,
+      "avg_rank": 4.0,
+      "latest_rank": 5,
       "dates": "11-30、11-27"
     },
     {
@@ -78,7 +88,7 @@ window.THEME_RADAR_DATA = {
       "max_streak": 2,
       "appearances": 2,
       "avg_change_pct": 11.29,
-      "avg_rank": 3.5,
+      "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-30、11-27"
     },
@@ -87,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.51,
+      "avg_change_pct": 5.22,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -97,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.54,
+      "avg_change_pct": 2.49,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-01"
-    },
-    {
-      "theme": "租售同权",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.24,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-01"
     },
     {
@@ -117,7 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.17,
+      "avg_change_pct": 1.23,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-01"
+    },
+    {
+      "theme": "租售同权",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.13,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
@@ -127,20 +137,10 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.08,
+      "avg_change_pct": 1.03,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
-    },
-    {
-      "theme": "机器人",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 9.23,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "11-30"
     },
     {
       "theme": "水产概念",
@@ -183,11 +183,21 @@ window.THEME_RADAR_DATA = {
       "dates": "11-25"
     },
     {
-      "theme": "6G概念",
+      "theme": "机器人",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.85,
+      "avg_change_pct": 8.77,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "11-30"
+    },
+    {
+      "theme": "小金属概念/金属回收/金属铜",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.78,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-26"
@@ -203,21 +213,11 @@ window.THEME_RADAR_DATA = {
       "dates": "11-25"
     },
     {
-      "theme": "中芯概念",
+      "theme": "6G概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 14.32,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "11-27"
-    },
-    {
-      "theme": "小金属概念/金属回收/金属铜",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.73,
+      "avg_change_pct": 1.76,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-26"
@@ -227,37 +227,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.56,
+      "avg_change_pct": 0.61,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "11-25"
     },
     {
-      "theme": "MCU芯片/AI芯片",
+      "theme": "中芯概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 13.21,
+      "avg_change_pct": 14.24,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-27"
     },
     {
-      "theme": "物联网/车联网(车路云)/互联网金融",
+      "theme": "化工原料/煤化工概念/磷化工",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 8.0,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "11-30"
-    },
-    {
-      "theme": "油气资源/天然气/油气设服",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.56,
+      "avg_change_pct": 1.6,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-26"
