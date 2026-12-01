@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T10:51:50+08:00",
+  "generated_at": "2026-12-01T10:53:28+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,28 +9,19 @@
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 4.83,
+      "change_pct": 4.89,
       "constituents": 42,
-      "members": "MLCC +4.83%",
+      "members": "MLCC +4.89%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 3.55,
+      "change_pct": 3.61,
       "constituents": 30,
-      "members": "被动元件概念 +3.55%",
+      "members": "被动元件概念 +3.61%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "数据要素/安全",
-      "representative": "数字水印",
-      "change_pct": 1.63,
-      "constituents": 349,
-      "members": "数字水印 +1.63% / 数据安全 +1.36% / 网络安全 +0.80% / 时空大数据 +0.33% / 数据确权 -0.23% / 数据要素 -0.34%",
-      "rank": 3
     },
     {
       "date": "2026-12-01",
@@ -39,15 +30,24 @@
       "change_pct": 1.59,
       "constituents": 43,
       "members": "超级电容 +1.59%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "数据要素/安全",
+      "representative": "数字水印",
+      "change_pct": 1.56,
+      "constituents": 349,
+      "members": "数字水印 +1.56% / 数据安全 +1.27% / 网络安全 +0.76% / 时空大数据 +0.30% / 数据确权 -0.30% / 数据要素 -0.38%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "人造肉",
       "representative": "人造肉",
-      "change_pct": 1.29,
+      "change_pct": 1.35,
       "constituents": 17,
-      "members": "人造肉 +1.29%",
+      "members": "人造肉 +1.35%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.83,
+      "avg_change_pct": 4.89,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,19 +107,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.55,
+      "avg_change_pct": 3.61,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-01"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.63,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-01"
     },
     {
@@ -128,6 +118,16 @@
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 1.59,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-01"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.56,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.29,
+      "avg_change_pct": 1.35,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
