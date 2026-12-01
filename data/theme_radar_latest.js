@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T10:53:28+08:00",
+  "generated_at": "2026-12-01T10:55:37+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 4.89,
+      "change_pct": 4.79,
       "constituents": 42,
-      "members": "MLCC +4.89%",
+      "members": "MLCC +4.79%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 3.61,
+      "change_pct": 3.55,
       "constituents": 30,
-      "members": "被动元件概念 +3.61%",
+      "members": "被动元件概念 +3.55%",
       "rank": 2
     },
     {
@@ -34,20 +34,20 @@ window.THEME_RADAR_DATA = {
     },
     {
       "date": "2026-12-01",
-      "theme": "数据要素/安全",
-      "representative": "数字水印",
-      "change_pct": 1.56,
-      "constituents": 349,
-      "members": "数字水印 +1.56% / 数据安全 +1.27% / 网络安全 +0.76% / 时空大数据 +0.30% / 数据确权 -0.30% / 数据要素 -0.38%",
+      "theme": "农药兽药",
+      "representative": "农药兽药",
+      "change_pct": 1.51,
+      "constituents": 49,
+      "members": "农药兽药 +1.51%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "人造肉",
       "representative": "人造肉",
-      "change_pct": 1.35,
+      "change_pct": 1.44,
       "constituents": 17,
-      "members": "人造肉 +1.35%",
+      "members": "人造肉 +1.44%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.89,
+      "avg_change_pct": 4.79,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.61,
+      "avg_change_pct": 3.55,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -123,11 +123,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01"
     },
     {
-      "theme": "数据要素/安全",
+      "theme": "农药兽药",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.56,
+      "avg_change_pct": 1.51,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.35,
+      "avg_change_pct": 1.44,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
