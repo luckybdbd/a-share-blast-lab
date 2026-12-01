@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:45:24+08:00",
+  "generated_at": "2026-12-01T09:46:45+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-01",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 2.25,
+      "change_pct": 1.98,
       "constituents": 349,
-      "members": "数据安全 +2.25% / 数字水印 +1.94% / 网络安全 +1.63% / 时空大数据 +1.53% / 数据确权 +0.36% / 数据要素 +0.15%",
+      "members": "数据安全 +1.98% / 数字水印 +1.68% / 时空大数据 +1.34% / 网络安全 +1.34% / 数据确权 +0.13% / 数据要素 -0.03%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "VPN",
-      "representative": "VPN",
-      "change_pct": 1.97,
-      "constituents": 19,
-      "members": "VPN +1.97%",
-      "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 1.78,
+      "change_pct": 1.55,
       "constituents": 38,
-      "members": "电子身份证 +1.78%",
-      "rank": 3
+      "members": "电子身份证 +1.55%",
+      "rank": 2
     },
     {
       "date": "2026-12-01",
-      "theme": "MLCC",
-      "representative": "MLCC",
-      "change_pct": 1.69,
-      "constituents": 42,
-      "members": "MLCC +1.69%",
-      "rank": 4
+      "theme": "VPN",
+      "representative": "VPN",
+      "change_pct": 1.53,
+      "constituents": 19,
+      "members": "VPN +1.53%",
+      "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "免疫治疗",
       "representative": "免疫治疗",
-      "change_pct": 1.67,
+      "change_pct": 1.5,
       "constituents": 50,
-      "members": "免疫治疗 +1.67%",
+      "members": "免疫治疗 +1.50%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "MLCC",
+      "representative": "MLCC",
+      "change_pct": 1.46,
+      "constituents": 42,
+      "members": "MLCC +1.46%",
       "rank": 5
     }
   ],
@@ -97,19 +97,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.25,
+      "avg_change_pct": 1.98,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-01"
-    },
-    {
-      "theme": "VPN",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.97,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
       "dates": "12-01"
     },
     {
@@ -117,19 +107,19 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.78,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.55,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-01"
     },
     {
-      "theme": "MLCC",
+      "theme": "VPN",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.69,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 1.53,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-01"
     },
     {
@@ -137,7 +127,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.67,
+      "avg_change_pct": 1.5,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-01"
+    },
+    {
+      "theme": "MLCC",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.46,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
