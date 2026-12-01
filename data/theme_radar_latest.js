@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:40:26+08:00",
+  "generated_at": "2026-12-01T09:41:35+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-01",
       "theme": "免疫治疗",
       "representative": "免疫治疗",
-      "change_pct": 2.36,
+      "change_pct": 2.04,
       "constituents": 50,
-      "members": "免疫治疗 +2.36%",
+      "members": "免疫治疗 +2.04%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 2.07,
+      "change_pct": 1.99,
       "constituents": 349,
-      "members": "数据安全 +2.07% / 数字水印 +1.72% / 网络安全 +1.41% / 时空大数据 +1.16% / 数据确权 +0.23% / 数据要素 +0.02%",
+      "members": "数据安全 +1.99% / 数字水印 +1.62% / 网络安全 +1.38% / 时空大数据 +1.15% / 数据确权 +0.12% / 数据要素 -0.10%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
-      "theme": "单抗概念",
-      "representative": "单抗概念",
-      "change_pct": 1.96,
-      "constituents": 51,
-      "members": "单抗概念 +1.96%",
+      "theme": "MLCC",
+      "representative": "MLCC",
+      "change_pct": 1.83,
+      "constituents": 42,
+      "members": "MLCC +1.83%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "VPN",
+      "representative": "VPN",
+      "change_pct": 1.79,
+      "constituents": 19,
+      "members": "VPN +1.79%",
+      "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "肝素概念",
       "representative": "肝素概念",
-      "change_pct": 1.94,
+      "change_pct": 1.63,
       "constituents": 13,
-      "members": "肝素概念 +1.94%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "阿兹海默",
-      "representative": "阿兹海默",
-      "change_pct": 1.89,
-      "constituents": 22,
-      "members": "阿兹海默 +1.89%",
+      "members": "肝素概念 +1.63%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.42,
-      "avg_rank": 3.0,
-      "latest_rank": 4,
+      "avg_change_pct": 1.26,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
       "dates": "12-01、11-25"
     },
     {
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.36,
+      "avg_change_pct": 2.04,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -117,29 +117,29 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.07,
+      "avg_change_pct": 1.99,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
     },
     {
-      "theme": "单抗概念",
+      "theme": "MLCC",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.96,
+      "avg_change_pct": 1.83,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01"
     },
     {
-      "theme": "阿兹海默",
+      "theme": "VPN",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.89,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 1.79,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-01"
     },
     {
