@@ -1,57 +1,67 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:48:25+08:00",
+  "generated_at": "2026-12-01T09:50:32+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
   "daily_top": [
     {
       "date": "2026-12-01",
-      "theme": "数据要素/安全",
-      "representative": "数据安全",
-      "change_pct": 1.7,
-      "constituents": 349,
-      "members": "数据安全 +1.70% / 数字水印 +1.48% / 网络安全 +1.09% / 时空大数据 +0.94% / 数据确权 -0.14% / 数据要素 -0.24%",
+      "theme": "免疫治疗",
+      "representative": "免疫治疗",
+      "change_pct": 1.02,
+      "constituents": 50,
+      "members": "免疫治疗 +1.02%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
-      "theme": "免疫治疗",
-      "representative": "免疫治疗",
-      "change_pct": 1.37,
-      "constituents": 50,
-      "members": "免疫治疗 +1.37%",
+      "theme": "数据要素/安全",
+      "representative": "数据安全",
+      "change_pct": 0.85,
+      "constituents": 349,
+      "members": "数据安全 +0.85% / 数字水印 +0.68% / 网络安全 +0.37% / 时空大数据 +0.36% / 数据确权 -0.84% / 数据要素 -0.85%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "VPN",
-      "representative": "VPN",
-      "change_pct": 1.26,
-      "constituents": 19,
-      "members": "VPN +1.26%",
-      "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 1.22,
+      "change_pct": 0.71,
       "constituents": 42,
-      "members": "MLCC +1.22%",
+      "members": "MLCC +0.71%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "肝素概念",
+      "representative": "肝素概念",
+      "change_pct": 0.7,
+      "constituents": 13,
+      "members": "肝素概念 +0.70%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
-      "theme": "IPv6",
-      "representative": "IPv6",
-      "change_pct": 1.21,
-      "constituents": 18,
-      "members": "IPv6 +1.21%",
+      "theme": "禽流感",
+      "representative": "禽流感",
+      "change_pct": 0.63,
+      "constituents": 17,
+      "members": "禽流感 +0.63%",
       "rank": 5
     }
   ],
   "five_day": [
+    {
+      "theme": "肝素概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 0.8,
+      "avg_rank": 3.0,
+      "latest_rank": 4,
+      "dates": "12-01、11-25"
+    },
     {
       "theme": "高带宽内存",
       "current_streak": 0,
@@ -93,33 +103,23 @@ window.THEME_RADAR_DATA = {
       "dates": "11-30、11-27"
     },
     {
-      "theme": "数据要素/安全",
+      "theme": "免疫治疗",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.7,
+      "avg_change_pct": 1.02,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
     },
     {
-      "theme": "免疫治疗",
+      "theme": "数据要素/安全",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.37,
+      "avg_change_pct": 0.85,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-01"
-    },
-    {
-      "theme": "VPN",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.26,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-01"
     },
     {
@@ -127,17 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.22,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 0.71,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-01"
     },
     {
-      "theme": "IPv6",
+      "theme": "禽流感",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.21,
+      "avg_change_pct": 0.63,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
@@ -171,16 +171,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-26"
-    },
-    {
-      "theme": "肝素概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.9,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "11-25"
     },
     {
       "theme": "机器人",
