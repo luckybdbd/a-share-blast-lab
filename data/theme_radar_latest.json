@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T13:04:24+08:00",
+  "generated_at": "2026-12-01T13:06:16+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-01午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-01",
       "theme": "MLCC",
       "representative": "MLCC",
-      "change_pct": 2.42,
+      "change_pct": 2.09,
       "constituents": 42,
-      "members": "MLCC +2.42%",
+      "members": "MLCC +2.09%",
       "rank": 1
     },
     {
       "date": "2026-12-01",
       "theme": "租售同权",
       "representative": "租售同权",
-      "change_pct": 1.99,
+      "change_pct": 1.81,
       "constituents": 23,
-      "members": "租售同权 +1.99%",
+      "members": "租售同权 +1.81%",
       "rank": 2
     },
     {
       "date": "2026-12-01",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 1.54,
+      "change_pct": 1.29,
       "constituents": 30,
-      "members": "被动元件概念 +1.54%",
+      "members": "被动元件概念 +1.29%",
       "rank": 3
     },
     {
       "date": "2026-12-01",
       "theme": "REITs概念",
       "representative": "REITs概念",
-      "change_pct": 1.39,
+      "change_pct": 1.24,
       "constituents": 23,
-      "members": "REITs概念 +1.39%",
+      "members": "REITs概念 +1.24%",
       "rank": 4
     },
     {
       "date": "2026-12-01",
       "theme": "农药兽药",
       "representative": "农药兽药",
-      "change_pct": 0.68,
+      "change_pct": 0.55,
       "constituents": 49,
-      "members": "农药兽药 +0.68%",
+      "members": "农药兽药 +0.55%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.42,
+      "avg_change_pct": 2.09,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.99,
+      "avg_change_pct": 1.81,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.54,
+      "avg_change_pct": 1.29,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.39,
+      "avg_change_pct": 1.24,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.68,
+      "avg_change_pct": 0.55,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
