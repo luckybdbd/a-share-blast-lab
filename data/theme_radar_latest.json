@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T13:35:05+08:00",
+  "generated_at": "2026-12-02T13:36:31+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-02午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-02",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为昇腾",
-      "change_pct": 7.45,
+      "change_pct": 7.49,
       "constituents": 185,
-      "members": "华为昇腾 +7.45% / 华为欧拉 +6.46% / 华为鲲鹏 +5.78%",
+      "members": "华为昇腾 +7.49% / 华为欧拉 +6.53% / 华为鲲鹏 +5.80%",
       "rank": 1
     },
     {
       "date": "2026-12-02",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 7.12,
+      "change_pct": 7.16,
       "constituents": 19,
-      "members": "VPN +7.12%",
+      "members": "VPN +7.16%",
       "rank": 2
     },
     {
       "date": "2026-12-02",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 6.76,
+      "change_pct": 6.77,
       "constituents": 18,
-      "members": "IPv6 +6.76%",
+      "members": "IPv6 +6.77%",
       "rank": 3
     },
     {
       "date": "2026-12-02",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 6.07,
+      "change_pct": 6.05,
       "constituents": 10,
-      "members": "MLOps概念 +6.07%",
+      "members": "MLOps概念 +6.05%",
       "rank": 4
     },
     {
       "date": "2026-12-02",
       "theme": "数据要素/安全",
       "representative": "数字水印",
-      "change_pct": 5.99,
+      "change_pct": 6.0,
       "constituents": 231,
-      "members": "数字水印 +5.99% / 数据安全 +5.84% / 网络安全 +5.60% / 时空大数据 +5.46% / 数据确权 +3.78%",
+      "members": "数字水印 +6.00% / 数据安全 +5.86% / 网络安全 +5.62% / 时空大数据 +5.50% / 数据确权 +3.80%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 10.03,
+      "avg_change_pct": 10.04,
       "avg_rank": 2.7,
       "latest_rank": 1,
       "dates": "12-02、11-30、11-27"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 7.12,
+      "avg_change_pct": 7.16,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-02"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.76,
+      "avg_change_pct": 6.77,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-02"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.07,
+      "avg_change_pct": 6.05,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
@@ -147,7 +147,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.99,
+      "avg_change_pct": 6.0,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
