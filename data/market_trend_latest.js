@@ -1,20 +1,20 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-02",
-  "generatedAt": "2026-12-02 13:06",
-  "reportGeneratedAt": "2026-12-02 13:06",
+  "generatedAt": "2026-12-02 13:07",
+  "reportGeneratedAt": "2026-12-02 13:07",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-02.xlsx",
   "sourcePath": "C:\\Users\\jiach\\Desktop\\今日盘中\\多空趋势\\多空阶段_2026-12-02.xlsx",
   "sourceBrief": "",
-  "summary": "  AI硬件 · 近 7 个交易日（11-24 ~ 12-02）：多明显变多（+289 只）、空也在收（-220 只），可以慢慢介入｜多 22→311 只、空 220→0 只、空转多 82→19、多转空 6→0｜半导体 最明显：多 19→127 只、空 104→0 只",
+  "summary": "  AI硬件 · 近 7 个交易日（11-24 ~ 12-02）：多明显变多（+290 只）、空也在收（-220 只），可以慢慢介入｜多 22→312 只、空 220→0 只、空转多 82→18、多转空 6→0｜半导体 最明显：多 19→128 只、空 104→0 只",
   "overview": {
     "groups": 22,
     "uniqueStocks": 946,
     "positiveGroups": 20,
     "negativeGroups": 0,
-    "positiveTransitions": 170,
-    "negativeTransitions": 7
+    "positiveTransitions": 171,
+    "negativeTransitions": 8
   },
   "phaseLegend": [
     {
@@ -233,32 +233,32 @@ window.MARKET_TREND_DATA = {
       "name": "半导体设备",
       "date": "2026-12-02",
       "total": 47,
-      "bull": 45,
-      "turnBull": 2,
+      "bull": 46,
+      "turnBull": 1,
       "turnBear": 0,
       "bear": 0,
       "newBull": 0,
-      "confirm": 13,
+      "confirm": 14,
       "direct": 0,
-      "positive": 13,
+      "positive": 14,
       "negative": 0,
-      "bullPct": 95.74,
+      "bullPct": 97.87,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 32→45；空转多 15→2；多转空 0→0；空 0→0",
+      "change": "多 32→46；空转多 15→1；多转空 0→0；空 0→0",
       "id": "equipment",
       "code": "SEMI CAP",
-      "score": 55.3,
-      "fulfilled": 13,
-      "netBias": 45,
+      "score": 59.6,
+      "fulfilled": 14,
+      "netBias": 46,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "2",
+      "setup": "1",
       "setupCaption": "空转多候选",
-      "confirmValue": "13",
+      "confirmValue": "14",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 45/47，空头 0；空转多候选 2，今日转多确认 13，反向转空 0。多 32→45；空转多 15→2；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
+      "thesis": "多头 46/47，空头 0；空转多候选 1，今日转多确认 14，反向转空 0。多 32→46；空转多 15→1；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-24",
@@ -311,11 +311,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-02",
           "total": 47,
-          "bull": 45,
-          "turnBull": 2,
+          "bull": 46,
+          "turnBull": 1,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 95.74
+          "bullPct": 97.87
         }
       ]
     },
@@ -1224,31 +1224,31 @@ window.MARKET_TREND_DATA = {
       "date": "2026-12-02",
       "total": 99,
       "bull": 36,
-      "turnBull": 50,
+      "turnBull": 49,
       "turnBear": 6,
-      "bear": 7,
+      "bear": 8,
       "newBull": 5,
       "confirm": 11,
       "direct": 1,
       "positive": 17,
-      "negative": 4,
+      "negative": 5,
       "bullPct": 36.36,
       "state": "空→多跳级",
       "action": "跳级修复，优先确认持续性",
-      "change": "多 24→36；空转多 61→50；多转空 4→6；空 10→7",
+      "change": "多 24→36；空转多 61→49；多转空 4→6；空 10→8",
       "id": "pharma",
       "code": "PHARMA",
-      "score": 26.3,
+      "score": 25.3,
       "fulfilled": 11,
-      "netBias": 29,
+      "netBias": 28,
       "phase": "空→多跳级",
       "badge": "修复加速",
       "tone": "lime",
-      "setup": "50",
+      "setup": "49",
       "setupCaption": "空转多候选",
       "confirmValue": "11",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 36/99，空头 7；空转多候选 50，今日转多确认 11，反向转空 6。多 24→36；空转多 61→50；多转空 4→6；空 10→7，跳级修复，优先确认持续性。",
+      "thesis": "多头 36/99，空头 8；空转多候选 49，今日转多确认 11，反向转空 6。多 24→36；空转多 61→49；多转空 4→6；空 10→8，跳级修复，优先确认持续性。",
       "history": [
         {
           "date": "2026-11-24",
@@ -1302,9 +1302,9 @@ window.MARKET_TREND_DATA = {
           "date": "2026-12-02",
           "total": 99,
           "bull": 36,
-          "turnBull": 50,
+          "turnBull": 49,
           "turnBear": 6,
-          "bear": 7,
+          "bear": 8,
           "bullPct": 36.36
         }
       ]
@@ -2053,16 +2053,16 @@ window.MARKET_TREND_DATA = {
         ]
       },
       {
-        "id": "pressure:aerospace",
+        "id": "pressure:equipment",
         "kind": "pressure",
-        "name": "商业航天",
-        "group_id": "aerospace",
+        "name": "半导体设备",
+        "group_id": "equipment",
         "color": "#187348",
-        "delta": -29,
+        "delta": -30,
         "values": [
-          36,
-          27,
-          7
+          31,
+          15,
+          1
         ]
       }
     ]
