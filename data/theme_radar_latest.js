@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T14:24:46+08:00",
+  "generated_at": "2026-12-02T14:25:54+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-02午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-02",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为昇腾",
-      "change_pct": 7.32,
+      "change_pct": 7.34,
       "constituents": 185,
-      "members": "华为昇腾 +7.32% / 华为欧拉 +6.14% / 华为鲲鹏 +5.68%",
+      "members": "华为昇腾 +7.34% / 华为欧拉 +6.25% / 华为鲲鹏 +5.69%",
       "rank": 1
     },
     {
       "date": "2026-12-02",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 7.02,
+      "change_pct": 7.03,
       "constituents": 19,
-      "members": "VPN +7.02%",
+      "members": "VPN +7.03%",
       "rank": 2
     },
     {
@@ -34,20 +34,20 @@ window.THEME_RADAR_DATA = {
     },
     {
       "date": "2026-12-02",
-      "theme": "MLOps概念",
-      "representative": "MLOps概念",
-      "change_pct": 6.25,
-      "constituents": 10,
-      "members": "MLOps概念 +6.25%",
+      "theme": "数据要素/安全",
+      "representative": "数字水印",
+      "change_pct": 6.21,
+      "constituents": 231,
+      "members": "数字水印 +6.21% / 时空大数据 +5.86% / 数据安全 +5.79% / 网络安全 +5.59% / 数据确权 +3.91%",
       "rank": 4
     },
     {
       "date": "2026-12-02",
-      "theme": "数据要素/安全",
-      "representative": "数字水印",
-      "change_pct": 6.22,
-      "constituents": 231,
-      "members": "数字水印 +6.22% / 数据安全 +5.78% / 时空大数据 +5.74% / 网络安全 +5.59% / 数据确权 +3.87%",
+      "theme": "MLOps概念",
+      "representative": "MLOps概念",
+      "change_pct": 6.2,
+      "constituents": 10,
+      "members": "MLOps概念 +6.20%",
       "rank": 5
     }
   ],
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 7.02,
+      "avg_change_pct": 7.03,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-02"
@@ -133,21 +133,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-02"
     },
     {
-      "theme": "MLOps概念",
+      "theme": "数据要素/安全",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.25,
+      "avg_change_pct": 6.21,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
     },
     {
-      "theme": "数据要素/安全",
+      "theme": "MLOps概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.22,
+      "avg_change_pct": 6.2,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
