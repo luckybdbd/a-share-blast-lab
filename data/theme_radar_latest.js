@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T10:04:03+08:00",
+  "generated_at": "2026-12-02T10:05:18+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-02午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-02",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 6.79,
+      "change_pct": 7.09,
       "constituents": 19,
-      "members": "VPN +6.79%",
+      "members": "VPN +7.09%",
       "rank": 1
     },
     {
       "date": "2026-12-02",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 6.38,
+      "change_pct": 6.58,
       "constituents": 18,
-      "members": "IPv6 +6.38%",
+      "members": "IPv6 +6.58%",
       "rank": 2
     },
     {
       "date": "2026-12-02",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 5.22,
+      "change_pct": 5.51,
       "constituents": 231,
-      "members": "数据安全 +5.22% / 数字水印 +4.82% / 网络安全 +4.60% / 时空大数据 +4.31% / 数据确权 +3.16%",
+      "members": "数据安全 +5.51% / 数字水印 +5.05% / 网络安全 +4.85% / 时空大数据 +4.48% / 数据确权 +3.38%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-02",
-      "theme": "商业航天",
-      "representative": "卫星互联网",
-      "change_pct": 5.03,
-      "constituents": 431,
-      "members": "卫星互联网 +5.03% / 空间站概念 +4.32% / 卫星导航 +4.08% / 商业航天 +3.55% / 航天航空 +3.08%",
-      "rank": 4
     },
     {
       "date": "2026-12-02",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 4.86,
+      "change_pct": 5.27,
       "constituents": 10,
-      "members": "MLOps概念 +4.86%",
+      "members": "MLOps概念 +5.27%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-02",
+      "theme": "商业航天",
+      "representative": "卫星互联网",
+      "change_pct": 4.93,
+      "constituents": 431,
+      "members": "卫星互联网 +4.93% / 空间站概念 +4.16% / 卫星导航 +3.99% / 商业航天 +3.46% / 航天航空 +2.86%",
       "rank": 5
     }
   ],
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.79,
+      "avg_change_pct": 7.09,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-02"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.38,
+      "avg_change_pct": 6.58,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-02"
@@ -137,19 +137,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.22,
+      "avg_change_pct": 5.51,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-02"
-    },
-    {
-      "theme": "商业航天",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.03,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-02"
     },
     {
@@ -157,7 +147,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.86,
+      "avg_change_pct": 5.27,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-02"
+    },
+    {
+      "theme": "商业航天",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.93,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
