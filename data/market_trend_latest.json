@@ -1,7 +1,7 @@
 {
   "dataDate": "2026-12-02",
-  "generatedAt": "2026-12-02 10:15",
-  "reportGeneratedAt": "2026-12-02 10:15",
+  "generatedAt": "2026-12-02 10:16",
+  "reportGeneratedAt": "2026-12-02 10:16",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-02.xlsx",
@@ -13,8 +13,8 @@
     "uniqueStocks": 945,
     "positiveGroups": 20,
     "negativeGroups": 0,
-    "positiveTransitions": 154,
-    "negativeTransitions": 5
+    "positiveTransitions": 155,
+    "negativeTransitions": 6
   },
   "phaseLegend": [
     {
@@ -233,32 +233,32 @@
       "name": "固态锂电",
       "date": "2026-12-02",
       "total": 55,
-      "bull": 15,
-      "turnBull": 40,
+      "bull": 16,
+      "turnBull": 39,
       "turnBear": 0,
       "bear": 0,
       "newBull": 4,
-      "confirm": 12,
+      "confirm": 13,
       "direct": 1,
-      "positive": 17,
+      "positive": 18,
       "negative": 0,
-      "bullPct": 27.27,
+      "bullPct": 29.09,
       "state": "空→多跳级",
       "action": "跳级修复，优先确认持续性",
-      "change": "多 2→15；空转多 48→40；多转空 0→0；空 5→0",
+      "change": "多 2→16；空转多 48→39；多转空 0→0；空 5→0",
       "id": "solid-state-battery",
       "code": "SOLID-STATE BATTERY",
-      "score": 56.4,
-      "fulfilled": 12,
-      "netBias": 15,
+      "score": 60.0,
+      "fulfilled": 13,
+      "netBias": 16,
       "phase": "空→多跳级",
       "badge": "修复加速",
       "tone": "lime",
-      "setup": "40",
+      "setup": "39",
       "setupCaption": "空转多候选",
-      "confirmValue": "12",
+      "confirmValue": "13",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 15/55，空头 0；空转多候选 40，今日转多确认 12，反向转空 0。多 2→15；空转多 48→40；多转空 0→0；空 5→0，跳级修复，优先确认持续性。",
+      "thesis": "多头 16/55，空头 0；空转多候选 39，今日转多确认 13，反向转空 0。多 2→16；空转多 48→39；多转空 0→0；空 5→0，跳级修复，优先确认持续性。",
       "history": [
         {
           "date": "2026-11-24",
@@ -311,11 +311,11 @@
         {
           "date": "2026-12-02",
           "total": 55,
-          "bull": 15,
-          "turnBull": 40,
+          "bull": 16,
+          "turnBull": 39,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 27.27
+          "bullPct": 29.09
         }
       ]
     },
@@ -863,8 +863,8 @@
       "name": "黄金白银",
       "date": "2026-12-02",
       "total": 22,
-      "bull": 13,
-      "turnBull": 8,
+      "bull": 12,
+      "turnBull": 9,
       "turnBear": 1,
       "bear": 0,
       "newBull": 1,
@@ -872,23 +872,23 @@
       "direct": 0,
       "positive": 4,
       "negative": 0,
-      "bullPct": 59.09,
+      "bullPct": 54.55,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 10→13；空转多 10→8；多转空 1→1；空 1→0",
+      "change": "多 10→12；空转多 10→9；多转空 1→1；空 1→0",
       "id": "黄金白银",
       "code": "黄金白银",
       "score": 31.8,
       "fulfilled": 3,
-      "netBias": 13,
+      "netBias": 12,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "8",
+      "setup": "9",
       "setupCaption": "空转多候选",
       "confirmValue": "3",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 13/22，空头 0；空转多候选 8，今日转多确认 3，反向转空 1。多 10→13；空转多 10→8；多转空 1→1；空 1→0，修复进入确认，观察扩散。",
+      "thesis": "多头 12/22，空头 0；空转多候选 9，今日转多确认 3，反向转空 1。多 10→12；空转多 10→9；多转空 1→1；空 1→0，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-24",
@@ -941,11 +941,11 @@
         {
           "date": "2026-12-02",
           "total": 22,
-          "bull": 13,
-          "turnBull": 8,
+          "bull": 12,
+          "turnBull": 9,
           "turnBear": 1,
           "bear": 0,
-          "bullPct": 59.09
+          "bullPct": 54.55
         }
       ]
     },
@@ -953,32 +953,32 @@
       "name": "AI应用",
       "date": "2026-12-02",
       "total": 60,
-      "bull": 33,
-      "turnBull": 26,
+      "bull": 32,
+      "turnBull": 27,
       "turnBear": 1,
       "bear": 0,
       "newBull": 2,
-      "confirm": 9,
+      "confirm": 8,
       "direct": 0,
-      "positive": 11,
+      "positive": 10,
       "negative": 1,
-      "bullPct": 55.0,
+      "bullPct": 53.33,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 20→33；空转多 33→26；多转空 7→1；空 2→0",
+      "change": "多 20→32；空转多 33→27；多转空 7→1；空 2→0",
       "id": "ai-app",
       "code": "AI APPS",
-      "score": 31.7,
-      "fulfilled": 9,
-      "netBias": 33,
+      "score": 28.3,
+      "fulfilled": 8,
+      "netBias": 32,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "26",
+      "setup": "27",
       "setupCaption": "空转多候选",
-      "confirmValue": "9",
+      "confirmValue": "8",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 33/60，空头 0；空转多候选 26，今日转多确认 9，反向转空 1。多 20→33；空转多 33→26；多转空 7→1；空 2→0，修复进入确认，观察扩散。",
+      "thesis": "多头 32/60，空头 0；空转多候选 27，今日转多确认 8，反向转空 1。多 20→32；空转多 33→27；多转空 7→1；空 2→0，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-24",
@@ -1031,11 +1031,11 @@
         {
           "date": "2026-12-02",
           "total": 60,
-          "bull": 33,
-          "turnBull": 26,
+          "bull": 32,
+          "turnBull": 27,
           "turnBear": 1,
           "bear": 0,
-          "bullPct": 55.0
+          "bullPct": 53.33
         }
       ]
     },
@@ -1130,6 +1130,186 @@
       ]
     },
     {
+      "name": "金属矿业",
+      "date": "2026-12-02",
+      "total": 39,
+      "bull": 14,
+      "turnBull": 25,
+      "turnBear": 0,
+      "bear": 0,
+      "newBull": 1,
+      "confirm": 4,
+      "direct": 0,
+      "positive": 5,
+      "negative": 0,
+      "bullPct": 35.9,
+      "state": "转多确认",
+      "action": "修复进入确认，观察扩散",
+      "change": "多 10→14；空转多 28→25；多转空 0→0；空 1→0",
+      "id": "metal-mining",
+      "code": "METAL MINING",
+      "score": 23.1,
+      "fulfilled": 4,
+      "netBias": 14,
+      "phase": "转多兑现",
+      "badge": "扩散确认",
+      "tone": "lime",
+      "setup": "25",
+      "setupCaption": "空转多候选",
+      "confirmValue": "4",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 14/39，空头 0；空转多候选 25，今日转多确认 4，反向转空 0。多 10→14；空转多 28→25；多转空 0→0；空 1→0，修复进入确认，观察扩散。",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "bull": 0,
+          "turnBull": 2,
+          "turnBear": 0,
+          "bear": 37,
+          "bullPct": 0.0
+        },
+        {
+          "date": "2026-11-25",
+          "bull": 0,
+          "turnBull": 1,
+          "turnBear": 0,
+          "bear": 38,
+          "bullPct": 0.0
+        },
+        {
+          "date": "2026-11-26",
+          "bull": 0,
+          "turnBull": 2,
+          "turnBear": 0,
+          "bear": 37,
+          "bullPct": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "bull": 2,
+          "turnBull": 30,
+          "turnBear": 0,
+          "bear": 7,
+          "bullPct": 5.13
+        },
+        {
+          "date": "2026-11-30",
+          "bull": 5,
+          "turnBull": 26,
+          "turnBear": 0,
+          "bear": 8,
+          "bullPct": 12.82
+        },
+        {
+          "date": "2026-12-01",
+          "bull": 10,
+          "turnBull": 28,
+          "turnBear": 0,
+          "bear": 1,
+          "bullPct": 25.64
+        },
+        {
+          "date": "2026-12-02",
+          "total": 39,
+          "bull": 14,
+          "turnBull": 25,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 35.9
+        }
+      ]
+    },
+    {
+      "name": "药",
+      "date": "2026-12-02",
+      "total": 99,
+      "bull": 36,
+      "turnBull": 48,
+      "turnBear": 6,
+      "bear": 9,
+      "newBull": 4,
+      "confirm": 10,
+      "direct": 1,
+      "positive": 15,
+      "negative": 5,
+      "bullPct": 36.36,
+      "state": "空→多跳级",
+      "action": "跳级修复，优先确认持续性",
+      "change": "多 24→36；空转多 61→48；多转空 4→6；空 10→9",
+      "id": "pharma",
+      "code": "PHARMA",
+      "score": 22.2,
+      "fulfilled": 10,
+      "netBias": 27,
+      "phase": "空→多跳级",
+      "badge": "修复加速",
+      "tone": "lime",
+      "setup": "48",
+      "setupCaption": "空转多候选",
+      "confirmValue": "10",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 36/99，空头 9；空转多候选 48，今日转多确认 10，反向转空 6。多 24→36；空转多 61→48；多转空 4→6；空 10→9，跳级修复，优先确认持续性。",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "bull": 0,
+          "turnBull": 8,
+          "turnBear": 6,
+          "bear": 85,
+          "bullPct": 0.0
+        },
+        {
+          "date": "2026-11-25",
+          "bull": 1,
+          "turnBull": 11,
+          "turnBear": 5,
+          "bear": 82,
+          "bullPct": 1.01
+        },
+        {
+          "date": "2026-11-26",
+          "bull": 3,
+          "turnBull": 14,
+          "turnBear": 3,
+          "bear": 79,
+          "bullPct": 3.03
+        },
+        {
+          "date": "2026-11-27",
+          "bull": 9,
+          "turnBull": 75,
+          "turnBear": 2,
+          "bear": 13,
+          "bullPct": 9.09
+        },
+        {
+          "date": "2026-11-30",
+          "bull": 24,
+          "turnBull": 58,
+          "turnBear": 0,
+          "bear": 17,
+          "bullPct": 24.24
+        },
+        {
+          "date": "2026-12-01",
+          "bull": 24,
+          "turnBull": 59,
+          "turnBear": 4,
+          "bear": 12,
+          "bullPct": 24.24
+        },
+        {
+          "date": "2026-12-02",
+          "total": 99,
+          "bull": 36,
+          "turnBull": 48,
+          "turnBear": 6,
+          "bear": 9,
+          "bullPct": 36.36
+        }
+      ]
+    },
+    {
       "name": "互金证券",
       "date": "2026-12-02",
       "total": 60,
@@ -1216,96 +1396,6 @@
           "turnBear": 0,
           "bear": 1,
           "bullPct": 26.67
-        }
-      ]
-    },
-    {
-      "name": "药",
-      "date": "2026-12-02",
-      "total": 99,
-      "bull": 35,
-      "turnBull": 49,
-      "turnBear": 7,
-      "bear": 8,
-      "newBull": 4,
-      "confirm": 9,
-      "direct": 1,
-      "positive": 14,
-      "negative": 4,
-      "bullPct": 35.35,
-      "state": "空→多跳级",
-      "action": "跳级修复，优先确认持续性",
-      "change": "多 24→35；空转多 61→49；多转空 4→7；空 10→8",
-      "id": "pharma",
-      "code": "PHARMA",
-      "score": 21.2,
-      "fulfilled": 9,
-      "netBias": 27,
-      "phase": "空→多跳级",
-      "badge": "修复加速",
-      "tone": "lime",
-      "setup": "49",
-      "setupCaption": "空转多候选",
-      "confirmValue": "9",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 35/99，空头 8；空转多候选 49，今日转多确认 9，反向转空 7。多 24→35；空转多 61→49；多转空 4→7；空 10→8，跳级修复，优先确认持续性。",
-      "history": [
-        {
-          "date": "2026-11-24",
-          "bull": 0,
-          "turnBull": 8,
-          "turnBear": 6,
-          "bear": 85,
-          "bullPct": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "bull": 1,
-          "turnBull": 11,
-          "turnBear": 5,
-          "bear": 82,
-          "bullPct": 1.01
-        },
-        {
-          "date": "2026-11-26",
-          "bull": 3,
-          "turnBull": 14,
-          "turnBear": 3,
-          "bear": 79,
-          "bullPct": 3.03
-        },
-        {
-          "date": "2026-11-27",
-          "bull": 9,
-          "turnBull": 75,
-          "turnBear": 2,
-          "bear": 13,
-          "bullPct": 9.09
-        },
-        {
-          "date": "2026-11-30",
-          "bull": 24,
-          "turnBull": 58,
-          "turnBear": 0,
-          "bear": 17,
-          "bullPct": 24.24
-        },
-        {
-          "date": "2026-12-01",
-          "bull": 24,
-          "turnBull": 59,
-          "turnBear": 4,
-          "bear": 12,
-          "bullPct": 24.24
-        },
-        {
-          "date": "2026-12-02",
-          "total": 99,
-          "bull": 35,
-          "turnBull": 49,
-          "turnBear": 7,
-          "bear": 8,
-          "bullPct": 35.35
         }
       ]
     },
@@ -1490,186 +1580,6 @@
       ]
     },
     {
-      "name": "电力",
-      "date": "2026-12-02",
-      "total": 33,
-      "bull": 10,
-      "turnBull": 21,
-      "turnBear": 0,
-      "bear": 2,
-      "newBull": 0,
-      "confirm": 3,
-      "direct": 0,
-      "positive": 3,
-      "negative": 0,
-      "bullPct": 30.3,
-      "state": "转多确认",
-      "action": "修复进入确认，观察扩散",
-      "change": "多 8→10；空转多 23→21；多转空 0→0；空 2→2",
-      "id": "power",
-      "code": "POWER",
-      "score": 18.2,
-      "fulfilled": 3,
-      "netBias": 8,
-      "phase": "转多兑现",
-      "badge": "扩散确认",
-      "tone": "lime",
-      "setup": "21",
-      "setupCaption": "空转多候选",
-      "confirmValue": "3",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 10/33，空头 2；空转多候选 21，今日转多确认 3，反向转空 0。多 8→10；空转多 23→21；多转空 0→0；空 2→2，修复进入确认，观察扩散。",
-      "history": [
-        {
-          "date": "2026-11-24",
-          "bull": 1,
-          "turnBull": 3,
-          "turnBear": 2,
-          "bear": 27,
-          "bullPct": 3.03
-        },
-        {
-          "date": "2026-11-25",
-          "bull": 1,
-          "turnBull": 0,
-          "turnBear": 2,
-          "bear": 30,
-          "bullPct": 3.03
-        },
-        {
-          "date": "2026-11-26",
-          "bull": 1,
-          "turnBull": 1,
-          "turnBear": 2,
-          "bear": 29,
-          "bullPct": 3.03
-        },
-        {
-          "date": "2026-11-27",
-          "bull": 0,
-          "turnBull": 26,
-          "turnBear": 1,
-          "bear": 6,
-          "bullPct": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "bull": 4,
-          "turnBull": 27,
-          "turnBear": 1,
-          "bear": 1,
-          "bullPct": 12.12
-        },
-        {
-          "date": "2026-12-01",
-          "bull": 8,
-          "turnBull": 23,
-          "turnBear": 0,
-          "bear": 2,
-          "bullPct": 24.24
-        },
-        {
-          "date": "2026-12-02",
-          "total": 33,
-          "bull": 10,
-          "turnBull": 21,
-          "turnBear": 0,
-          "bear": 2,
-          "bullPct": 30.3
-        }
-      ]
-    },
-    {
-      "name": "金属矿业",
-      "date": "2026-12-02",
-      "total": 39,
-      "bull": 13,
-      "turnBull": 26,
-      "turnBear": 0,
-      "bear": 0,
-      "newBull": 1,
-      "confirm": 3,
-      "direct": 0,
-      "positive": 4,
-      "negative": 0,
-      "bullPct": 33.33,
-      "state": "转多确认",
-      "action": "修复进入确认，观察扩散",
-      "change": "多 10→13；空转多 28→26；多转空 0→0；空 1→0",
-      "id": "metal-mining",
-      "code": "METAL MINING",
-      "score": 17.9,
-      "fulfilled": 3,
-      "netBias": 13,
-      "phase": "转多兑现",
-      "badge": "扩散确认",
-      "tone": "lime",
-      "setup": "26",
-      "setupCaption": "空转多候选",
-      "confirmValue": "3",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 13/39，空头 0；空转多候选 26，今日转多确认 3，反向转空 0。多 10→13；空转多 28→26；多转空 0→0；空 1→0，修复进入确认，观察扩散。",
-      "history": [
-        {
-          "date": "2026-11-24",
-          "bull": 0,
-          "turnBull": 2,
-          "turnBear": 0,
-          "bear": 37,
-          "bullPct": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "bull": 0,
-          "turnBull": 1,
-          "turnBear": 0,
-          "bear": 38,
-          "bullPct": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "bull": 0,
-          "turnBull": 2,
-          "turnBear": 0,
-          "bear": 37,
-          "bullPct": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "bull": 2,
-          "turnBull": 30,
-          "turnBear": 0,
-          "bear": 7,
-          "bullPct": 5.13
-        },
-        {
-          "date": "2026-11-30",
-          "bull": 5,
-          "turnBull": 26,
-          "turnBear": 0,
-          "bear": 8,
-          "bullPct": 12.82
-        },
-        {
-          "date": "2026-12-01",
-          "bull": 10,
-          "turnBull": 28,
-          "turnBear": 0,
-          "bear": 1,
-          "bullPct": 25.64
-        },
-        {
-          "date": "2026-12-02",
-          "total": 39,
-          "bull": 13,
-          "turnBull": 26,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 33.33
-        }
-      ]
-    },
-    {
       "name": "PCB",
       "date": "2026-12-02",
       "total": 68,
@@ -1846,6 +1756,96 @@
           "turnBear": 1,
           "bear": 0,
           "bullPct": 89.66
+        }
+      ]
+    },
+    {
+      "name": "电力",
+      "date": "2026-12-02",
+      "total": 33,
+      "bull": 9,
+      "turnBull": 22,
+      "turnBear": 0,
+      "bear": 2,
+      "newBull": 0,
+      "confirm": 2,
+      "direct": 0,
+      "positive": 2,
+      "negative": 0,
+      "bullPct": 27.27,
+      "state": "转多确认",
+      "action": "修复进入确认，观察扩散",
+      "change": "多 8→9；空转多 23→22；多转空 0→0；空 2→2",
+      "id": "power",
+      "code": "POWER",
+      "score": 12.1,
+      "fulfilled": 2,
+      "netBias": 7,
+      "phase": "温和修复",
+      "badge": "边际改善",
+      "tone": "amber",
+      "setup": "22",
+      "setupCaption": "空转多候选",
+      "confirmValue": "2",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 9/33，空头 2；空转多候选 22，今日转多确认 2，反向转空 0。多 8→9；空转多 23→22；多转空 0→0；空 2→2，修复进入确认，观察扩散。",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "bull": 1,
+          "turnBull": 3,
+          "turnBear": 2,
+          "bear": 27,
+          "bullPct": 3.03
+        },
+        {
+          "date": "2026-11-25",
+          "bull": 1,
+          "turnBull": 0,
+          "turnBear": 2,
+          "bear": 30,
+          "bullPct": 3.03
+        },
+        {
+          "date": "2026-11-26",
+          "bull": 1,
+          "turnBull": 1,
+          "turnBear": 2,
+          "bear": 29,
+          "bullPct": 3.03
+        },
+        {
+          "date": "2026-11-27",
+          "bull": 0,
+          "turnBull": 26,
+          "turnBear": 1,
+          "bear": 6,
+          "bullPct": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "bull": 4,
+          "turnBull": 27,
+          "turnBear": 1,
+          "bear": 1,
+          "bullPct": 12.12
+        },
+        {
+          "date": "2026-12-01",
+          "bull": 8,
+          "turnBull": 23,
+          "turnBear": 0,
+          "bear": 2,
+          "bullPct": 24.24
+        },
+        {
+          "date": "2026-12-02",
+          "total": 33,
+          "bull": 9,
+          "turnBull": 22,
+          "turnBear": 0,
+          "bear": 2,
+          "bullPct": 27.27
         }
       ]
     },
