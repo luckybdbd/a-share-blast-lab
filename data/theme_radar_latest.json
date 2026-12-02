@@ -1,53 +1,53 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T09:32:57+08:00",
+  "generated_at": "2026-12-02T09:33:30+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-02午盘",
   "daily_top": [
     {
       "date": "2026-12-02",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为昇腾",
-      "change_pct": 2.91,
-      "constituents": 185,
-      "members": "华为昇腾 +2.91% / 华为欧拉 +2.31% / 华为鲲鹏 +2.14%",
+      "theme": "VPN",
+      "representative": "VPN",
+      "change_pct": 4.49,
+      "constituents": 19,
+      "members": "VPN +4.49%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-02",
-      "theme": "同步磁阻电机",
-      "representative": "同步磁阻电机",
-      "change_pct": 2.65,
-      "constituents": 7,
-      "members": "同步磁阻电机 +2.65%",
-      "rank": 2
     },
     {
       "date": "2026-12-02",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 2.5,
+      "change_pct": 4.37,
       "constituents": 10,
-      "members": "MLOps概念 +2.50%",
-      "rank": 3
+      "members": "MLOps概念 +4.37%",
+      "rank": 2
     },
     {
       "date": "2026-12-02",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 2.45,
+      "change_pct": 4.27,
       "constituents": 18,
-      "members": "IPv6 +2.45%",
+      "members": "IPv6 +4.27%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-02",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为昇腾",
+      "change_pct": 3.87,
+      "constituents": 185,
+      "members": "华为昇腾 +3.87% / 华为鲲鹏 +3.30% / 华为欧拉 +3.06%",
       "rank": 4
     },
     {
       "date": "2026-12-02",
-      "theme": "VPN",
-      "representative": "VPN",
-      "change_pct": 2.36,
-      "constituents": 19,
-      "members": "VPN +2.36%",
+      "theme": "国资云概念",
+      "representative": "国资云概念",
+      "change_pct": 3.52,
+      "constituents": 20,
+      "members": "国资云概念 +3.52%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 8.52,
-      "avg_rank": 2.7,
-      "latest_rank": 1,
+      "avg_change_pct": 8.84,
+      "avg_rank": 3.7,
+      "latest_rank": 4,
       "dates": "12-02、11-30、11-27"
     },
     {
@@ -113,13 +113,13 @@
       "dates": "11-30、11-27"
     },
     {
-      "theme": "同步磁阻电机",
+      "theme": "VPN",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.65,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 4.49,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-02"
     },
     {
@@ -127,9 +127,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.5,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 4.37,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-02"
     },
     {
@@ -137,17 +137,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.45,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 4.27,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-02"
     },
     {
-      "theme": "VPN",
+      "theme": "国资云概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.36,
+      "avg_change_pct": 3.52,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
