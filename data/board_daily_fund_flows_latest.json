@@ -1,38 +1,38 @@
 {
   "source": "东方财富板块资金流 daykline",
   "definition": "f52 主力净流入，原始单位元",
-  "captured_at": "2026-12-02T15:08:46+08:00",
+  "captured_at": "2026-12-02T22:33:39+08:00",
   "date": "2026-12-02",
   "boards": {
     "BK0917": {
       "board_code": "BK0917",
       "board_name": "半导体概念",
-      "source_host": "https://push2his.eastmoney.com",
+      "source_host": "https://push2test.eastmoney.com",
       "current": {
         "date": "2026-12-02",
-        "main_net_yi": 52.9167,
-        "small_net_yi": -18.2784,
-        "medium_net_yi": -33.728,
-        "large_net_yi": 16.8833,
-        "super_large_net_yi": 36.0333
+        "main_net_yi": 51.6302,
+        "small_net_yi": -17.5868,
+        "medium_net_yi": -33.3155,
+        "large_net_yi": 18.3503,
+        "super_large_net_yi": 33.2799
       },
       "previous": {
         "date": "2026-12-01",
-        "main_net_yi": -140.1015,
-        "small_net_yi": 123.9485,
-        "medium_net_yi": 12.6228,
-        "large_net_yi": -56.199,
-        "super_large_net_yi": -83.9025
+        "main_net_yi": -90.8459,
+        "small_net_yi": 93.1168,
+        "medium_net_yi": -3.753,
+        "large_net_yi": -49.5123,
+        "super_large_net_yi": -41.3336
       },
-      "main_net_change_yi": 193.0182,
+      "main_net_change_yi": 142.4761,
       "recent": [
         {
           "date": "2026-11-25",
-          "main_net_yi": -193.9201,
-          "small_net_yi": 146.8204,
-          "medium_net_yi": 44.4381,
-          "large_net_yi": -89.8904,
-          "super_large_net_yi": -104.0297
+          "main_net_yi": -168.0113,
+          "small_net_yi": 124.471,
+          "medium_net_yi": 41.5741,
+          "large_net_yi": -75.2135,
+          "super_large_net_yi": -92.7978
         },
         {
           "date": "2026-11-26",
@@ -44,11 +44,11 @@
         },
         {
           "date": "2026-11-27",
-          "main_net_yi": 370.4312,
-          "small_net_yi": -129.9602,
-          "medium_net_yi": -232.9791,
-          "large_net_yi": 54.81,
-          "super_large_net_yi": 315.6212
+          "main_net_yi": 340.2991,
+          "small_net_yi": -118.8719,
+          "medium_net_yi": -217.1578,
+          "large_net_yi": 46.7773,
+          "super_large_net_yi": 293.5218
         },
         {
           "date": "2026-11-30",
@@ -60,43 +60,43 @@
         },
         {
           "date": "2026-12-01",
-          "main_net_yi": -140.1015,
-          "small_net_yi": 123.9485,
-          "medium_net_yi": 12.6228,
-          "large_net_yi": -56.199,
-          "super_large_net_yi": -83.9025
+          "main_net_yi": -90.8459,
+          "small_net_yi": 93.1168,
+          "medium_net_yi": -3.753,
+          "large_net_yi": -49.5123,
+          "super_large_net_yi": -41.3336
         },
         {
           "date": "2026-12-02",
-          "main_net_yi": 52.9167,
-          "small_net_yi": -18.2784,
-          "medium_net_yi": -33.728,
-          "large_net_yi": 16.8833,
-          "super_large_net_yi": 36.0333
+          "main_net_yi": 51.6302,
+          "small_net_yi": -17.5868,
+          "medium_net_yi": -33.3155,
+          "large_net_yi": 18.3503,
+          "super_large_net_yi": 33.2799
         }
       ]
     },
     "BK0891": {
       "board_code": "BK0891",
-      "board_name": "芯片概念",
-      "source_host": "https://push2his.eastmoney.com",
+      "board_name": "国产芯片",
+      "source_host": "https://push2test.eastmoney.com",
       "current": {
         "date": "2026-12-02",
-        "main_net_yi": 66.867,
-        "small_net_yi": -29.0281,
-        "medium_net_yi": -37.2404,
-        "large_net_yi": 2.2634,
-        "super_large_net_yi": 64.6036
+        "main_net_yi": 68.1393,
+        "small_net_yi": -31.0273,
+        "medium_net_yi": -36.6482,
+        "large_net_yi": 0.6095,
+        "super_large_net_yi": 67.5299
       },
       "previous": {
         "date": "2026-12-01",
-        "main_net_yi": -176.8246,
-        "small_net_yi": 159.5726,
-        "medium_net_yi": 15.7707,
-        "large_net_yi": -69.3001,
-        "super_large_net_yi": -107.5245
+        "main_net_yi": -149.8088,
+        "small_net_yi": 146.6078,
+        "medium_net_yi": 2.7034,
+        "large_net_yi": -67.8184,
+        "super_large_net_yi": -81.9904
       },
-      "main_net_change_yi": 243.6916,
+      "main_net_change_yi": 217.9481,
       "recent": [
         {
           "date": "2026-11-25",
@@ -116,35 +116,35 @@
         },
         {
           "date": "2026-11-27",
-          "main_net_yi": 375.1669,
-          "small_net_yi": -159.9691,
-          "medium_net_yi": -212.6276,
-          "large_net_yi": 56.6843,
-          "super_large_net_yi": 318.4826
+          "main_net_yi": 334.95,
+          "small_net_yi": -142.966,
+          "medium_net_yi": -190.2041,
+          "large_net_yi": 50.2131,
+          "super_large_net_yi": 284.7369
         },
         {
           "date": "2026-11-30",
-          "main_net_yi": 175.6126,
-          "small_net_yi": -87.1583,
-          "medium_net_yi": -87.8726,
-          "large_net_yi": 43.9356,
-          "super_large_net_yi": 131.6769
+          "main_net_yi": 164.1037,
+          "small_net_yi": -75.5531,
+          "medium_net_yi": -88.1932,
+          "large_net_yi": 37.3684,
+          "super_large_net_yi": 126.7353
         },
         {
           "date": "2026-12-01",
-          "main_net_yi": -176.8246,
-          "small_net_yi": 159.5726,
-          "medium_net_yi": 15.7707,
-          "large_net_yi": -69.3001,
-          "super_large_net_yi": -107.5245
+          "main_net_yi": -149.8088,
+          "small_net_yi": 146.6078,
+          "medium_net_yi": 2.7034,
+          "large_net_yi": -67.8184,
+          "super_large_net_yi": -81.9904
         },
         {
           "date": "2026-12-02",
-          "main_net_yi": 66.867,
-          "small_net_yi": -29.0281,
-          "medium_net_yi": -37.2404,
-          "large_net_yi": 2.2634,
-          "super_large_net_yi": 64.6036
+          "main_net_yi": 68.1393,
+          "small_net_yi": -31.0273,
+          "medium_net_yi": -36.6482,
+          "large_net_yi": 0.6095,
+          "super_large_net_yi": 67.5299
         }
       ]
     },
