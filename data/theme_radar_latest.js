@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T13:11:01+08:00",
+  "generated_at": "2026-12-02T13:11:51+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-02午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-02",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为昇腾",
-      "change_pct": 7.08,
+      "change_pct": 6.94,
       "constituents": 185,
-      "members": "华为昇腾 +7.08% / 华为欧拉 +6.18% / 华为鲲鹏 +5.56%",
+      "members": "华为昇腾 +6.94% / 华为欧拉 +5.99% / 华为鲲鹏 +5.45%",
       "rank": 1
     },
     {
       "date": "2026-12-02",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 6.76,
+      "change_pct": 6.68,
       "constituents": 19,
-      "members": "VPN +6.76%",
+      "members": "VPN +6.68%",
       "rank": 2
     },
     {
       "date": "2026-12-02",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 6.39,
+      "change_pct": 6.33,
       "constituents": 18,
-      "members": "IPv6 +6.39%",
+      "members": "IPv6 +6.33%",
       "rank": 3
     },
     {
       "date": "2026-12-02",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 5.99,
+      "change_pct": 5.75,
       "constituents": 10,
-      "members": "MLOps概念 +5.99%",
+      "members": "MLOps概念 +5.75%",
       "rank": 4
     },
     {
       "date": "2026-12-02",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 5.62,
+      "change_pct": 5.55,
       "constituents": 231,
-      "members": "数据安全 +5.62% / 数字水印 +5.55% / 时空大数据 +5.30% / 网络安全 +5.25% / 数据确权 +3.52%",
+      "members": "数据安全 +5.55% / 数字水印 +5.51% / 时空大数据 +5.19% / 网络安全 +5.18% / 数据确权 +3.44%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 9.91,
+      "avg_change_pct": 9.86,
       "avg_rank": 2.7,
       "latest_rank": 1,
       "dates": "12-02、11-30、11-27"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.76,
+      "avg_change_pct": 6.68,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-02"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.39,
+      "avg_change_pct": 6.33,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-02"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.99,
+      "avg_change_pct": 5.75,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
@@ -147,7 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.62,
+      "avg_change_pct": 5.55,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
