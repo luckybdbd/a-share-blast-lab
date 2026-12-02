@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T14:28:01+08:00",
+  "generated_at": "2026-12-02T14:28:52+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-02午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-02",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为昇腾",
-      "change_pct": 7.45,
+      "change_pct": 7.44,
       "constituents": 185,
-      "members": "华为昇腾 +7.45% / 华为欧拉 +6.40% / 华为鲲鹏 +5.73%",
+      "members": "华为昇腾 +7.44% / 华为欧拉 +6.31% / 华为鲲鹏 +5.71%",
       "rank": 1
     },
     {
@@ -36,18 +36,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-02",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 6.26,
+      "change_pct": 6.21,
       "constituents": 10,
-      "members": "MLOps概念 +6.26%",
+      "members": "MLOps概念 +6.21%",
       "rank": 4
     },
     {
       "date": "2026-12-02",
       "theme": "数据要素/安全",
       "representative": "数字水印",
-      "change_pct": 6.23,
+      "change_pct": 6.2,
       "constituents": 231,
-      "members": "数字水印 +6.23% / 时空大数据 +5.85% / 数据安全 +5.85% / 网络安全 +5.62% / 数据确权 +3.91%",
+      "members": "数字水印 +6.20% / 时空大数据 +5.81% / 数据安全 +5.80% / 网络安全 +5.59% / 数据确权 +3.89%",
       "rank": 5
     }
   ],
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.26,
+      "avg_change_pct": 6.21,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
@@ -147,7 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.23,
+      "avg_change_pct": 6.2,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
