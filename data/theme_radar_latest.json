@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T11:10:27+08:00",
+  "generated_at": "2026-12-02T11:11:42+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-02午盘",
@@ -9,18 +9,18 @@
       "date": "2026-12-02",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 5.83,
+      "change_pct": 5.75,
       "constituents": 19,
-      "members": "VPN +5.83%",
+      "members": "VPN +5.75%",
       "rank": 1
     },
     {
       "date": "2026-12-02",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 5.43,
+      "change_pct": 5.35,
       "constituents": 18,
-      "members": "IPv6 +5.43%",
+      "members": "IPv6 +5.35%",
       "rank": 2
     },
     {
@@ -29,7 +29,7 @@
       "representative": "华为昇腾",
       "change_pct": 4.69,
       "constituents": 185,
-      "members": "华为昇腾 +4.69% / 华为鲲鹏 +3.81% / 华为欧拉 +3.16%",
+      "members": "华为昇腾 +4.69% / 华为鲲鹏 +3.79% / 华为欧拉 +3.08%",
       "rank": 3
     },
     {
@@ -38,7 +38,7 @@
       "representative": "数据安全",
       "change_pct": 4.5,
       "constituents": 231,
-      "members": "数据安全 +4.50% / 数字水印 +4.27% / 网络安全 +3.93% / 时空大数据 +3.52% / 数据确权 +2.28%",
+      "members": "数据安全 +4.50% / 数字水印 +4.26% / 网络安全 +3.88% / 时空大数据 +3.49% / 数据确权 +2.25%",
       "rank": 4
     },
     {
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.83,
+      "avg_change_pct": 5.75,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-02"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.43,
+      "avg_change_pct": 5.35,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-02"
