@@ -1,66 +1,86 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T15:13:34+08:00",
-  "source": "归档 / 当日题材强度",
-  "source_kind": "archive",
-  "period_label": "12-01收盘",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T09:25:50+08:00",
+  "source": "今日盘中 / 当日题材强度",
+  "source_kind": "intraday",
+  "period_label": "12-02午盘",
   "daily_top": [
     {
-      "date": "2026-12-01",
-      "theme": "稀土永磁",
-      "representative": "稀土永磁",
-      "change_pct": 5.31,
-      "constituents": 47,
-      "members": "稀土永磁 +5.31%",
+      "date": "2026-12-02",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为昇腾",
+      "change_pct": 1.79,
+      "constituents": 184,
+      "members": "华为昇腾 +1.79% / 华为欧拉 +1.08% / 华为鲲鹏 +1.08%",
       "rank": 1
     },
     {
-      "date": "2026-12-01",
-      "theme": "MLCC",
-      "representative": "MLCC",
-      "change_pct": 2.22,
-      "constituents": 42,
-      "members": "MLCC +2.22%",
+      "date": "2026-12-02",
+      "theme": "光刻机",
+      "representative": "光刻机",
+      "change_pct": 1.63,
+      "constituents": 44,
+      "members": "光刻机 +1.63%",
       "rank": 2
     },
     {
-      "date": "2026-12-01",
-      "theme": "小金属概念/金属回收/金属铜",
-      "representative": "金属钴",
-      "change_pct": 1.97,
-      "constituents": 227,
-      "members": "金属钴 +1.97% / 小金属概念 +1.09% / 金属镍 +0.43% / 金属铜 +0.32% / 金属回收 +0.09% / 动力电池回收 -0.10%",
+      "date": "2026-12-02",
+      "theme": "F5G概念",
+      "representative": "F5G概念",
+      "change_pct": 1.52,
+      "constituents": 26,
+      "members": "F5G概念 +1.52%",
       "rank": 3
     },
     {
-      "date": "2026-12-01",
-      "theme": "租售同权",
-      "representative": "租售同权",
-      "change_pct": 1.35,
-      "constituents": 23,
-      "members": "租售同权 +1.35%",
+      "date": "2026-12-02",
+      "theme": "MLOps概念",
+      "representative": "MLOps概念",
+      "change_pct": 1.51,
+      "constituents": 10,
+      "members": "MLOps概念 +1.51%",
       "rank": 4
     },
     {
-      "date": "2026-12-01",
-      "theme": "钛白粉概念",
-      "representative": "钛白粉概念",
-      "change_pct": 1.04,
-      "constituents": 12,
-      "members": "钛白粉概念 +1.04%",
+      "date": "2026-12-02",
+      "theme": "AI算力",
+      "representative": "CPO概念",
+      "change_pct": 1.51,
+      "constituents": 703,
+      "members": "CPO概念 +1.51% / 液冷服务器 +1.09% / 算力概念 +0.94% / 数据中心 +0.90% / AI语料 +0.21%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "小金属概念/金属回收/金属铜",
+      "theme": "光刻机",
+      "current_streak": 1,
+      "max_streak": 2,
+      "appearances": 3,
+      "avg_change_pct": 8.61,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-02、11-30、11-27"
+    },
+    {
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "current_streak": 1,
+      "max_streak": 2,
+      "appearances": 3,
+      "avg_change_pct": 8.14,
+      "avg_rank": 3.0,
+      "latest_rank": 1,
+      "dates": "12-02、11-30、11-27"
+    },
+    {
+      "theme": "F5G概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.88,
-      "avg_rank": 3.0,
+      "avg_change_pct": 1.9,
+      "avg_rank": 2.5,
       "latest_rank": 3,
-      "dates": "12-01、11-26"
+      "dates": "12-02、11-26"
     },
     {
       "theme": "高带宽内存",
@@ -73,24 +93,14 @@
       "dates": "11-30、11-27"
     },
     {
-      "theme": "光刻机",
+      "theme": "小金属概念/金属回收/金属铜",
       "current_streak": 0,
-      "max_streak": 2,
+      "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 12.11,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "11-30、11-27"
-    },
-    {
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "current_streak": 0,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 11.32,
-      "avg_rank": 4.0,
-      "latest_rank": 5,
-      "dates": "11-30、11-27"
+      "avg_change_pct": 1.88,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-01、11-26"
     },
     {
       "theme": "大基金持股",
@@ -103,43 +113,33 @@
       "dates": "11-30、11-27"
     },
     {
-      "theme": "稀土永磁",
+      "theme": "MLOps概念",
       "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.51,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-02"
+    },
+    {
+      "theme": "AI算力",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.51,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-02"
+    },
+    {
+      "theme": "稀土永磁",
+      "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 5.31,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-01"
-    },
-    {
-      "theme": "MLCC",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.22,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-01"
-    },
-    {
-      "theme": "租售同权",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.35,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-01"
-    },
-    {
-      "theme": "钛白粉概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.04,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-01"
     },
     {
@@ -153,34 +153,14 @@
       "dates": "11-26"
     },
     {
-      "theme": "退税商店",
+      "theme": "MLCC",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.14,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "11-25"
-    },
-    {
-      "theme": "F5G概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.28,
+      "avg_change_pct": 2.22,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "11-26"
-    },
-    {
-      "theme": "肝素概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.9,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "11-25"
+      "dates": "12-01"
     },
     {
       "theme": "机器人",
@@ -193,16 +173,6 @@
       "dates": "11-30"
     },
     {
-      "theme": "青蒿素",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.88,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "11-25"
-    },
-    {
       "theme": "6G概念",
       "current_streak": 0,
       "max_streak": 1,
@@ -213,14 +183,14 @@
       "dates": "11-26"
     },
     {
-      "theme": "医药电商",
+      "theme": "租售同权",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.61,
+      "avg_change_pct": 1.35,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "11-25"
+      "dates": "12-01"
     },
     {
       "theme": "中芯概念",
@@ -243,14 +213,14 @@
       "dates": "11-26"
     },
     {
-      "theme": "独家药品/特色药",
+      "theme": "钛白粉概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.48,
+      "avg_change_pct": 1.04,
       "avg_rank": 5.0,
       "latest_rank": 5,
-      "dates": "11-25"
+      "dates": "12-01"
     }
   ]
 }
