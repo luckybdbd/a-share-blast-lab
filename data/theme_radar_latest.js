@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T10:05:18+08:00",
+  "generated_at": "2026-12-02T10:07:03+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-02午盘",
@@ -9,49 +9,59 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-02",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 7.09,
+      "change_pct": 7.01,
       "constituents": 19,
-      "members": "VPN +7.09%",
+      "members": "VPN +7.01%",
       "rank": 1
     },
     {
       "date": "2026-12-02",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 6.58,
+      "change_pct": 6.43,
       "constituents": 18,
-      "members": "IPv6 +6.58%",
+      "members": "IPv6 +6.43%",
       "rank": 2
     },
     {
       "date": "2026-12-02",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 5.51,
+      "change_pct": 5.42,
       "constituents": 231,
-      "members": "数据安全 +5.51% / 数字水印 +5.05% / 网络安全 +4.85% / 时空大数据 +4.48% / 数据确权 +3.38%",
+      "members": "数据安全 +5.42% / 数字水印 +5.07% / 网络安全 +4.77% / 时空大数据 +4.52% / 数据确权 +3.14%",
       "rank": 3
     },
     {
       "date": "2026-12-02",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 5.27,
+      "change_pct": 5.16,
       "constituents": 10,
-      "members": "MLOps概念 +5.27%",
+      "members": "MLOps概念 +5.16%",
       "rank": 4
     },
     {
       "date": "2026-12-02",
-      "theme": "商业航天",
-      "representative": "卫星互联网",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为昇腾",
       "change_pct": 4.93,
-      "constituents": 431,
-      "members": "卫星互联网 +4.93% / 空间站概念 +4.16% / 卫星导航 +3.99% / 商业航天 +3.46% / 航天航空 +2.86%",
+      "constituents": 185,
+      "members": "华为昇腾 +4.93% / 华为鲲鹏 +4.29% / 华为欧拉 +3.43%",
       "rank": 5
     }
   ],
   "five_day": [
+    {
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "current_streak": 1,
+      "max_streak": 2,
+      "appearances": 3,
+      "avg_change_pct": 9.19,
+      "avg_rank": 4.0,
+      "latest_rank": 5,
+      "dates": "12-02、11-30、11-27"
+    },
     {
       "theme": "高带宽内存",
       "current_streak": 0,
@@ -83,16 +93,6 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01、11-26"
     },
     {
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "current_streak": 0,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 11.32,
-      "avg_rank": 3.5,
-      "latest_rank": 4,
-      "dates": "11-30、11-27"
-    },
-    {
       "theme": "大基金持股",
       "current_streak": 0,
       "max_streak": 2,
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 7.09,
+      "avg_change_pct": 7.01,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-02"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.58,
+      "avg_change_pct": 6.43,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-02"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.51,
+      "avg_change_pct": 5.42,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-02"
@@ -147,19 +147,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.27,
+      "avg_change_pct": 5.16,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-02"
-    },
-    {
-      "theme": "商业航天",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.93,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-02"
     },
     {
