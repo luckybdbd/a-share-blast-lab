@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T09:59:03+08:00",
+  "generated_at": "2026-12-02T10:01:23+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-02午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-02",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 6.54,
+      "change_pct": 6.6,
       "constituents": 19,
-      "members": "VPN +6.54%",
+      "members": "VPN +6.60%",
       "rank": 1
     },
     {
       "date": "2026-12-02",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 6.4,
+      "change_pct": 6.2,
       "constituents": 18,
-      "members": "IPv6 +6.40%",
+      "members": "IPv6 +6.20%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-02",
-      "theme": "数据要素/安全",
-      "representative": "数据安全",
-      "change_pct": 5.23,
-      "constituents": 231,
-      "members": "数据安全 +5.23% / 数字水印 +4.74% / 网络安全 +4.58% / 时空大数据 +3.97% / 数据确权 +3.12%",
-      "rank": 3
     },
     {
       "date": "2026-12-02",
       "theme": "商业航天",
       "representative": "卫星互联网",
-      "change_pct": 5.13,
+      "change_pct": 5.24,
       "constituents": 431,
-      "members": "卫星互联网 +5.13% / 空间站概念 +4.61% / 卫星导航 +4.18% / 商业航天 +3.61% / 航天航空 +3.23%",
+      "members": "卫星互联网 +5.24% / 空间站概念 +4.55% / 卫星导航 +4.27% / 商业航天 +3.67% / 航天航空 +3.32%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-02",
+      "theme": "数据要素/安全",
+      "representative": "数据安全",
+      "change_pct": 5.09,
+      "constituents": 231,
+      "members": "数据安全 +5.09% / 数字水印 +4.58% / 网络安全 +4.45% / 时空大数据 +3.99% / 数据确权 +2.92%",
       "rank": 4
     },
     {
       "date": "2026-12-02",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 4.97,
+      "change_pct": 4.58,
       "constituents": 10,
-      "members": "MLOps概念 +4.97%",
+      "members": "MLOps概念 +4.58%",
       "rank": 5
     }
   ],
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.54,
+      "avg_change_pct": 6.6,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-02"
@@ -127,19 +127,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.4,
+      "avg_change_pct": 6.2,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-02"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.23,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-02"
     },
     {
@@ -147,7 +137,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.13,
+      "avg_change_pct": 5.24,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-02"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.09,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
@@ -157,7 +157,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.97,
+      "avg_change_pct": 4.58,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
