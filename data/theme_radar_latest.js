@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T14:51:50+08:00",
+  "generated_at": "2026-12-02T14:52:52+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-02午盘",
@@ -9,27 +9,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-02",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为昇腾",
-      "change_pct": 6.95,
+      "change_pct": 6.94,
       "constituents": 185,
-      "members": "华为昇腾 +6.95% / 华为欧拉 +5.81% / 华为鲲鹏 +5.32%",
+      "members": "华为昇腾 +6.94% / 华为欧拉 +5.77% / 华为鲲鹏 +5.30%",
       "rank": 1
     },
     {
       "date": "2026-12-02",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 6.82,
+      "change_pct": 6.81,
       "constituents": 19,
-      "members": "VPN +6.82%",
+      "members": "VPN +6.81%",
       "rank": 2
     },
     {
       "date": "2026-12-02",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 6.7,
+      "change_pct": 6.69,
       "constituents": 18,
-      "members": "IPv6 +6.70%",
+      "members": "IPv6 +6.69%",
       "rank": 3
     },
     {
@@ -38,16 +38,16 @@ window.THEME_RADAR_DATA = {
       "representative": "数字水印",
       "change_pct": 5.87,
       "constituents": 231,
-      "members": "数字水印 +5.87% / 数据安全 +5.45% / 网络安全 +5.26% / 时空大数据 +5.25% / 数据确权 +3.62%",
+      "members": "数字水印 +5.87% / 数据安全 +5.44% / 网络安全 +5.25% / 时空大数据 +5.20% / 数据确权 +3.59%",
       "rank": 4
     },
     {
       "date": "2026-12-02",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 5.84,
+      "change_pct": 5.86,
       "constituents": 10,
-      "members": "MLOps概念 +5.84%",
+      "members": "MLOps概念 +5.86%",
       "rank": 5
     }
   ],
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.82,
+      "avg_change_pct": 6.81,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-02"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.7,
+      "avg_change_pct": 6.69,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-02"
@@ -147,7 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.84,
+      "avg_change_pct": 5.86,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
