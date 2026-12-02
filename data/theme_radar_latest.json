@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T09:49:30+08:00",
+  "generated_at": "2026-12-02T09:51:02+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-02午盘",
@@ -9,49 +9,59 @@
       "date": "2026-12-02",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 6.23,
+      "change_pct": 6.57,
       "constituents": 19,
-      "members": "VPN +6.23%",
+      "members": "VPN +6.57%",
       "rank": 1
     },
     {
       "date": "2026-12-02",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 6.21,
+      "change_pct": 6.53,
       "constituents": 18,
-      "members": "IPv6 +6.21%",
+      "members": "IPv6 +6.53%",
       "rank": 2
     },
     {
       "date": "2026-12-02",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 4.99,
+      "change_pct": 5.5,
       "constituents": 10,
-      "members": "MLOps概念 +4.99%",
+      "members": "MLOps概念 +5.50%",
       "rank": 3
     },
     {
       "date": "2026-12-02",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 4.96,
+      "change_pct": 5.29,
       "constituents": 231,
-      "members": "数据安全 +4.96% / 网络安全 +4.44% / 数字水印 +4.29% / 时空大数据 +3.81% / 数据确权 +3.30%",
+      "members": "数据安全 +5.29% / 网络安全 +4.84% / 数字水印 +4.71% / 时空大数据 +4.28% / 数据确权 +3.52%",
       "rank": 4
     },
     {
       "date": "2026-12-02",
-      "theme": "电子身份证",
-      "representative": "电子身份证",
-      "change_pct": 4.28,
-      "constituents": 38,
-      "members": "电子身份证 +4.28%",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为昇腾",
+      "change_pct": 4.79,
+      "constituents": 185,
+      "members": "华为昇腾 +4.79% / 华为鲲鹏 +4.47% / 华为欧拉 +3.68%",
       "rank": 5
     }
   ],
   "five_day": [
+    {
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "current_streak": 1,
+      "max_streak": 2,
+      "appearances": 3,
+      "avg_change_pct": 9.14,
+      "avg_rank": 4.0,
+      "latest_rank": 5,
+      "dates": "12-02、11-30、11-27"
+    },
     {
       "theme": "高带宽内存",
       "current_streak": 0,
@@ -83,16 +93,6 @@
       "dates": "12-01、11-26"
     },
     {
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "current_streak": 0,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 11.32,
-      "avg_rank": 3.5,
-      "latest_rank": 4,
-      "dates": "11-30、11-27"
-    },
-    {
       "theme": "大基金持股",
       "current_streak": 0,
       "max_streak": 2,
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.23,
+      "avg_change_pct": 6.57,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-02"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.21,
+      "avg_change_pct": 6.53,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-02"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.99,
+      "avg_change_pct": 5.5,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-02"
@@ -147,19 +147,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.96,
+      "avg_change_pct": 5.29,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-02"
-    },
-    {
-      "theme": "电子身份证",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.28,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-02"
     },
     {
