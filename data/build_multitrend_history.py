@@ -43,6 +43,7 @@ POWER_GROUPS = ("电力", "电网设备")
 KEY_GROUPS = (
     "AI硬件",
     "AI应用",
+    "网络安全",
     "机器人",
     "商业航天",
     "互金证券",
@@ -261,6 +262,7 @@ def build_payload(
         *SOLID_STORAGE_GROUPS,
         *POWER_GROUPS,
         "AI应用",
+        "网络安全",
         "机器人",
         "商业航天",
         "互金证券",
