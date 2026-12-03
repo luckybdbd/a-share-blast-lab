@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T10:34:20+08:00",
+  "generated_at": "2026-12-03T10:35:21+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 5.79,
+      "change_pct": 5.81,
       "constituents": 22,
-      "members": "民爆概念 +5.79%",
+      "members": "民爆概念 +5.81%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.67,
+      "change_pct": 5.77,
       "constituents": 39,
-      "members": "氦气概念 +5.67% / 工业气体 +5.40%",
+      "members": "氦气概念 +5.77% / 工业气体 +5.41%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "化工原料/煤化工概念/磷化工",
       "representative": "氟化工概念",
-      "change_pct": 4.77,
+      "change_pct": 4.67,
       "constituents": 221,
-      "members": "氟化工概念 +4.77% / 化工原料 +2.96% / 磷化工 +2.44% / 煤化工概念 +1.68%",
+      "members": "氟化工概念 +4.67% / 化工原料 +3.00% / 磷化工 +2.44% / 煤化工概念 +1.61%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 4.73,
+      "change_pct": 4.64,
       "constituents": 15,
-      "members": "PVDF概念 +4.73%",
+      "members": "PVDF概念 +4.64%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
-      "theme": "第四代半导体",
-      "representative": "第四代半导体",
-      "change_pct": 4.18,
-      "constituents": 4,
-      "members": "第四代半导体 +4.18%",
+      "theme": "环氧丙烷",
+      "representative": "环氧丙烷",
+      "change_pct": 3.7,
+      "constituents": 23,
+      "members": "环氧丙烷 +3.70%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.79,
+      "avg_change_pct": 5.81,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.67,
+      "avg_change_pct": 5.77,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.77,
+      "avg_change_pct": 4.67,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -137,17 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.73,
+      "avg_change_pct": 4.64,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
     },
     {
-      "theme": "第四代半导体",
+      "theme": "环氧丙烷",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.18,
+      "avg_change_pct": 3.7,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
