@@ -1,7 +1,7 @@
 {
   "dataDate": "2026-12-03",
-  "generatedAt": "2026-12-03 14:11",
-  "reportGeneratedAt": "2026-12-03 14:11",
+  "generatedAt": "2026-12-03 14:13",
+  "reportGeneratedAt": "2026-12-03 14:13",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-03.xlsx",
@@ -14,7 +14,7 @@
     "positiveGroups": 18,
     "negativeGroups": 0,
     "positiveTransitions": 137,
-    "negativeTransitions": 10
+    "negativeTransitions": 9
   },
   "phaseLegend": [
     {
@@ -413,24 +413,24 @@
       "name": "黄金白银",
       "date": "2026-12-03",
       "total": 22,
-      "bull": 19,
+      "bull": 20,
       "turnBull": 1,
-      "turnBear": 2,
+      "turnBear": 1,
       "bear": 0,
       "newBull": 0,
       "confirm": 6,
       "direct": 0,
       "positive": 6,
-      "negative": 1,
-      "bullPct": 86.36,
+      "negative": 0,
+      "bullPct": 90.91,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 14→19；空转多 7→1；多转空 1→2；空 0→0",
+      "change": "多 14→20；空转多 7→1；多转空 1→1；空 0→0",
       "id": "黄金白银",
       "code": "黄金白银",
-      "score": 50.0,
+      "score": 54.5,
       "fulfilled": 6,
-      "netBias": 19,
+      "netBias": 20,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
@@ -438,7 +438,7 @@
       "setupCaption": "空转多候选",
       "confirmValue": "6",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 19/22，空头 0；空转多候选 1，今日转多确认 6，反向转空 2。多 14→19；空转多 7→1；多转空 1→2；空 0→0，修复进入确认，观察扩散。",
+      "thesis": "多头 20/22，空头 0；空转多候选 1，今日转多确认 6，反向转空 1。多 14→20；空转多 7→1；多转空 1→1；空 0→0，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-25",
@@ -491,11 +491,11 @@
         {
           "date": "2026-12-03",
           "total": 22,
-          "bull": 19,
+          "bull": 20,
           "turnBull": 1,
-          "turnBear": 2,
+          "turnBear": 1,
           "bear": 0,
-          "bullPct": 86.36
+          "bullPct": 90.91
         }
       ]
     },

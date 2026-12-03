@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T14:12:01+08:00",
+  "generated_at": "2026-12-03T14:13:01+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 5.88,
+      "change_pct": 5.83,
       "constituents": 22,
-      "members": "民爆概念 +5.88%",
+      "members": "民爆概念 +5.83%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.36,
+      "change_pct": 5.33,
       "constituents": 39,
-      "members": "氦气概念 +5.36% / 工业气体 +4.61%",
+      "members": "氦气概念 +5.33% / 工业气体 +4.55%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 5.3,
+      "change_pct": 5.27,
       "constituents": 38,
-      "members": "电子身份证 +5.30%",
+      "members": "电子身份证 +5.27%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 4.23,
+      "change_pct": 4.18,
       "constituents": 15,
-      "members": "PVDF概念 +4.23%",
+      "members": "PVDF概念 +4.18%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
-      "theme": "数字货币",
-      "representative": "数字货币",
-      "change_pct": 3.93,
-      "constituents": 82,
-      "members": "数字货币 +3.93%",
+      "theme": "VPN",
+      "representative": "VPN",
+      "change_pct": 3.94,
+      "constituents": 19,
+      "members": "VPN +3.94%",
       "rank": 5
     }
   ],
@@ -61,6 +61,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.7,
       "latest_rank": 1,
       "dates": "12-02、11-30、11-27"
+    },
+    {
+      "theme": "VPN",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 5.37,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
+      "dates": "12-03、12-02"
     },
     {
       "theme": "高带宽内存",
@@ -107,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.88,
+      "avg_change_pct": 5.83,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.36,
+      "avg_change_pct": 5.33,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -127,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.3,
+      "avg_change_pct": 5.27,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -137,19 +147,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.23,
+      "avg_change_pct": 4.18,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-03"
-    },
-    {
-      "theme": "数字货币",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.93,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-03"
     },
     {
@@ -161,16 +161,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
-    },
-    {
-      "theme": "VPN",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 6.8,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-02"
     },
     {
       "theme": "MLCC",
