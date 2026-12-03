@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T10:51:33+08:00",
+  "generated_at": "2026-12-03T10:52:30+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,36 +9,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 6.23,
+      "change_pct": 6.33,
       "constituents": 22,
-      "members": "民爆概念 +6.23%",
+      "members": "民爆概念 +6.33%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 6.07,
+      "change_pct": 6.11,
       "constituents": 39,
-      "members": "氦气概念 +6.07% / 工业气体 +5.73%",
+      "members": "氦气概念 +6.11% / 工业气体 +5.76%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "化工原料/煤化工概念/磷化工",
       "representative": "氟化工概念",
-      "change_pct": 4.98,
+      "change_pct": 4.99,
       "constituents": 221,
-      "members": "氟化工概念 +4.98% / 化工原料 +3.34% / 磷化工 +2.86% / 煤化工概念 +1.68%",
+      "members": "氟化工概念 +4.99% / 化工原料 +3.43% / 磷化工 +2.93% / 煤化工概念 +1.82%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 4.84,
+      "change_pct": 4.96,
       "constituents": 15,
-      "members": "PVDF概念 +4.84%",
+      "members": "PVDF概念 +4.96%",
       "rank": 4
     },
     {
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.23,
+      "avg_change_pct": 6.33,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.07,
+      "avg_change_pct": 6.11,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.98,
+      "avg_change_pct": 4.99,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.84,
+      "avg_change_pct": 4.96,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
