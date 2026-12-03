@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T11:22:43+08:00",
+  "generated_at": "2026-12-03T11:23:32+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 6.19,
+      "change_pct": 6.32,
       "constituents": 22,
-      "members": "民爆概念 +6.19%",
+      "members": "民爆概念 +6.32%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.61,
+      "change_pct": 5.66,
       "constituents": 39,
-      "members": "氦气概念 +5.61% / 工业气体 +5.14%",
+      "members": "氦气概念 +5.66% / 工业气体 +5.25%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 4.54,
+      "change_pct": 4.64,
       "constituents": 15,
-      "members": "PVDF概念 +4.54%",
+      "members": "PVDF概念 +4.64%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "化工原料/煤化工概念/磷化工",
       "representative": "氟化工概念",
-      "change_pct": 4.48,
+      "change_pct": 4.61,
       "constituents": 221,
-      "members": "氟化工概念 +4.48% / 化工原料 +3.11% / 磷化工 +2.62% / 煤化工概念 +1.65%",
+      "members": "氟化工概念 +4.61% / 化工原料 +3.19% / 磷化工 +2.72% / 煤化工概念 +1.71%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "环氧丙烷",
       "representative": "环氧丙烷",
-      "change_pct": 3.7,
+      "change_pct": 3.79,
       "constituents": 23,
-      "members": "环氧丙烷 +3.70%",
+      "members": "环氧丙烷 +3.79%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.19,
+      "avg_change_pct": 6.32,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.61,
+      "avg_change_pct": 5.66,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.54,
+      "avg_change_pct": 4.64,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.48,
+      "avg_change_pct": 4.61,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
@@ -147,7 +147,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.7,
+      "avg_change_pct": 3.79,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
