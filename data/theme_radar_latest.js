@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T09:32:04+08:00",
+  "generated_at": "2026-12-03T09:32:38+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 4.26,
+      "change_pct": 3.72,
       "constituents": 22,
-      "members": "民爆概念 +4.26%",
+      "members": "民爆概念 +3.72%",
       "rank": 1
     },
     {
@@ -25,29 +25,29 @@ window.THEME_RADAR_DATA = {
     },
     {
       "date": "2026-12-03",
-      "theme": "工业气体/氦气概念",
-      "representative": "氦气概念",
-      "change_pct": 2.05,
-      "constituents": 39,
-      "members": "氦气概念 +2.05% / 工业气体 +1.68%",
+      "theme": "国资云概念",
+      "representative": "国资云概念",
+      "change_pct": 2.06,
+      "constituents": 20,
+      "members": "国资云概念 +2.06%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
-      "theme": "化工原料/煤化工概念/磷化工",
-      "representative": "氟化工概念",
-      "change_pct": 1.27,
-      "constituents": 221,
-      "members": "氟化工概念 +1.27% / 化工原料 +1.03% / 磷化工 +0.90% / 煤化工概念 +0.81%",
+      "theme": "电子身份证",
+      "representative": "电子身份证",
+      "change_pct": 1.57,
+      "constituents": 38,
+      "members": "电子身份证 +1.57%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
-      "theme": "微盘精选",
-      "representative": "微盘精选",
-      "change_pct": 1.12,
-      "constituents": 35,
-      "members": "微盘精选 +1.12%",
+      "theme": "DRG/DIP",
+      "representative": "DRG/DIP",
+      "change_pct": 1.55,
+      "constituents": 16,
+      "members": "DRG/DIP +1.55%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.26,
+      "avg_change_pct": 3.72,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -123,31 +123,31 @@ window.THEME_RADAR_DATA = {
       "dates": "12-03"
     },
     {
-      "theme": "工业气体/氦气概念",
+      "theme": "国资云概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.05,
+      "avg_change_pct": 2.06,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
     },
     {
-      "theme": "化工原料/煤化工概念/磷化工",
+      "theme": "电子身份证",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.27,
+      "avg_change_pct": 1.57,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
     },
     {
-      "theme": "微盘精选",
+      "theme": "DRG/DIP",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.12,
+      "avg_change_pct": 1.55,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
