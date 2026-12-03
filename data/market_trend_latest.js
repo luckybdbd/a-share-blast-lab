@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-03",
-  "generatedAt": "2026-12-03 10:07",
-  "reportGeneratedAt": "2026-12-03 10:07",
+  "generatedAt": "2026-12-03 10:08",
+  "reportGeneratedAt": "2026-12-03 10:08",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-03.xlsx",
@@ -13,7 +13,7 @@ window.MARKET_TREND_DATA = {
     "uniqueStocks": 950,
     "positiveGroups": 18,
     "negativeGroups": 0,
-    "positiveTransitions": 165,
+    "positiveTransitions": 166,
     "negativeTransitions": 8
   },
   "phaseLegend": [
@@ -503,32 +503,32 @@ window.MARKET_TREND_DATA = {
       "name": "药",
       "date": "2026-12-03",
       "total": 100,
-      "bull": 66,
-      "turnBull": 27,
+      "bull": 67,
+      "turnBull": 26,
       "turnBear": 2,
       "bear": 5,
       "newBull": 3,
-      "confirm": 27,
+      "confirm": 28,
       "direct": 0,
-      "positive": 30,
+      "positive": 31,
       "negative": 4,
-      "bullPct": 66.0,
+      "bullPct": 67.0,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 39→66；空转多 53→27；多转空 2→2；空 6→5",
+      "change": "多 39→67；空转多 53→26；多转空 2→2；空 6→5",
       "id": "pharma",
       "code": "PHARMA",
-      "score": 53.0,
-      "fulfilled": 27,
-      "netBias": 61,
+      "score": 55.0,
+      "fulfilled": 28,
+      "netBias": 62,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "27",
+      "setup": "26",
       "setupCaption": "空转多候选",
-      "confirmValue": "27",
+      "confirmValue": "28",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 66/100，空头 5；空转多候选 27，今日转多确认 27，反向转空 2。多 39→66；空转多 53→27；多转空 2→2；空 6→5，修复进入确认，观察扩散。",
+      "thesis": "多头 67/100，空头 5；空转多候选 26，今日转多确认 28，反向转空 2。多 39→67；空转多 53→26；多转空 2→2；空 6→5，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-25",
@@ -581,11 +581,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-03",
           "total": 100,
-          "bull": 66,
-          "turnBull": 27,
+          "bull": 67,
+          "turnBull": 26,
           "turnBear": 2,
           "bear": 5,
-          "bullPct": 66.0
+          "bullPct": 67.0
         }
       ]
     },
@@ -2045,11 +2045,11 @@ window.MARKET_TREND_DATA = {
         "name": "药",
         "group_id": "pharma",
         "color": "#187348",
-        "delta": -32,
+        "delta": -33,
         "values": [
           59,
           52,
-          27
+          26
         ]
       },
       {
