@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T09:44:40+08:00",
+  "generated_at": "2026-12-03T09:45:39+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 4.75,
+      "change_pct": 4.65,
       "constituents": 22,
-      "members": "民爆概念 +4.75%",
+      "members": "民爆概念 +4.65%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 3.16,
+      "change_pct": 3.37,
       "constituents": 19,
-      "members": "VPN +3.16%",
+      "members": "VPN +3.37%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "国资云概念",
-      "representative": "国资云概念",
-      "change_pct": 2.68,
-      "constituents": 20,
-      "members": "国资云概念 +2.68%",
-      "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 2.65,
+      "change_pct": 2.81,
       "constituents": 38,
-      "members": "电子身份证 +2.65%",
+      "members": "电子身份证 +2.81%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "国资云概念",
+      "representative": "国资云概念",
+      "change_pct": 2.77,
+      "constituents": 20,
+      "members": "国资云概念 +2.77%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "数据要素/安全",
       "representative": "网络安全",
-      "change_pct": 2.4,
+      "change_pct": 2.51,
       "constituents": 178,
-      "members": "网络安全 +2.40% / 数字水印 +1.25% / 时空大数据 +0.67%",
+      "members": "网络安全 +2.51% / 数字水印 +1.45% / 时空大数据 +0.77%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.98,
+      "avg_change_pct": 5.08,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03、12-02"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.16,
+      "avg_change_pct": 4.21,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03、12-02"
@@ -127,19 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.75,
+      "avg_change_pct": 4.65,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-03"
-    },
-    {
-      "theme": "国资云概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.68,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-03"
     },
     {
@@ -147,7 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.65,
+      "avg_change_pct": 2.81,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-03"
+    },
+    {
+      "theme": "国资云概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.77,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
