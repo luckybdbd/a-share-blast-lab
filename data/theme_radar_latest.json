@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T10:49:44+08:00",
+  "generated_at": "2026-12-03T10:51:33+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 6.12,
+      "change_pct": 6.23,
       "constituents": 22,
-      "members": "民爆概念 +6.12%",
+      "members": "民爆概念 +6.23%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.95,
+      "change_pct": 6.07,
       "constituents": 39,
-      "members": "氦气概念 +5.95% / 工业气体 +5.53%",
+      "members": "氦气概念 +6.07% / 工业气体 +5.73%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "化工原料/煤化工概念/磷化工",
       "representative": "氟化工概念",
-      "change_pct": 4.72,
+      "change_pct": 4.98,
       "constituents": 221,
-      "members": "氟化工概念 +4.72% / 化工原料 +3.24% / 磷化工 +2.70% / 煤化工概念 +1.63%",
+      "members": "氟化工概念 +4.98% / 化工原料 +3.34% / 磷化工 +2.86% / 煤化工概念 +1.68%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 4.63,
+      "change_pct": 4.84,
       "constituents": 15,
-      "members": "PVDF概念 +4.63%",
+      "members": "PVDF概念 +4.84%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "光刻胶",
       "representative": "光刻胶",
-      "change_pct": 3.96,
+      "change_pct": 4.24,
       "constituents": 68,
-      "members": "光刻胶 +3.96%",
+      "members": "光刻胶 +4.24%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.12,
+      "avg_change_pct": 6.23,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.95,
+      "avg_change_pct": 6.07,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.72,
+      "avg_change_pct": 4.98,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.63,
+      "avg_change_pct": 4.84,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
@@ -147,7 +147,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.96,
+      "avg_change_pct": 4.24,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
