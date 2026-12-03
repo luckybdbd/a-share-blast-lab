@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T14:11:15+08:00",
+  "generated_at": "2026-12-03T14:12:01+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 5.82,
+      "change_pct": 5.88,
       "constituents": 22,
-      "members": "民爆概念 +5.82%",
+      "members": "民爆概念 +5.88%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.38,
+      "change_pct": 5.36,
       "constituents": 39,
-      "members": "氦气概念 +5.38% / 工业气体 +4.58%",
+      "members": "氦气概念 +5.36% / 工业气体 +4.61%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 5.09,
+      "change_pct": 5.3,
       "constituents": 38,
-      "members": "电子身份证 +5.09%",
+      "members": "电子身份证 +5.30%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 4.2,
+      "change_pct": 4.23,
       "constituents": 15,
-      "members": "PVDF概念 +4.20%",
+      "members": "PVDF概念 +4.23%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
-      "theme": "化工原料/煤化工概念/磷化工",
-      "representative": "氟化工概念",
-      "change_pct": 3.85,
-      "constituents": 221,
-      "members": "氟化工概念 +3.85% / 化工原料 +2.70% / 磷化工 +2.03% / 煤化工概念 +1.45%",
+      "theme": "数字货币",
+      "representative": "数字货币",
+      "change_pct": 3.93,
+      "constituents": 82,
+      "members": "数字货币 +3.93%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.82,
+      "avg_change_pct": 5.88,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.38,
+      "avg_change_pct": 5.36,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.09,
+      "avg_change_pct": 5.3,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -137,17 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.2,
+      "avg_change_pct": 4.23,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
     },
     {
-      "theme": "化工原料/煤化工概念/磷化工",
+      "theme": "数字货币",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.85,
+      "avg_change_pct": 3.93,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
