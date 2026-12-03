@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T14:08:16+08:00",
+  "generated_at": "2026-12-03T14:09:28+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -18,36 +18,36 @@
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.38,
+      "change_pct": 5.4,
       "constituents": 39,
-      "members": "氦气概念 +5.38% / 工业气体 +4.56%",
+      "members": "氦气概念 +5.40% / 工业气体 +4.60%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 4.98,
+      "change_pct": 5.11,
       "constituents": 38,
-      "members": "电子身份证 +4.98%",
+      "members": "电子身份证 +5.11%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 4.19,
+      "change_pct": 4.2,
       "constituents": 15,
-      "members": "PVDF概念 +4.19%",
+      "members": "PVDF概念 +4.20%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
-      "theme": "化工原料/煤化工概念/磷化工",
-      "representative": "氟化工概念",
-      "change_pct": 3.81,
-      "constituents": 221,
-      "members": "氟化工概念 +3.81% / 化工原料 +2.65% / 磷化工 +1.99% / 煤化工概念 +1.40%",
+      "theme": "数字货币",
+      "representative": "数字货币",
+      "change_pct": 3.88,
+      "constituents": 82,
+      "members": "数字货币 +3.88%",
       "rank": 5
     }
   ],
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.38,
+      "avg_change_pct": 5.4,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.98,
+      "avg_change_pct": 5.11,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -137,17 +137,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.19,
+      "avg_change_pct": 4.2,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
     },
     {
-      "theme": "化工原料/煤化工概念/磷化工",
+      "theme": "数字货币",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.81,
+      "avg_change_pct": 3.88,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
