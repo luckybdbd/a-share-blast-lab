@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T09:57:52+08:00",
+  "generated_at": "2026-12-03T09:58:39+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 5.89,
+      "change_pct": 5.82,
       "constituents": 22,
-      "members": "民爆概念 +5.89%",
+      "members": "民爆概念 +5.82%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "环氧丙烷",
       "representative": "环氧丙烷",
-      "change_pct": 3.11,
+      "change_pct": 3.45,
       "constituents": 23,
-      "members": "环氧丙烷 +3.11%",
+      "members": "环氧丙烷 +3.45%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "国资云概念",
-      "representative": "国资云概念",
-      "change_pct": 2.88,
-      "constituents": 20,
-      "members": "国资云概念 +2.88%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "VPN",
-      "representative": "VPN",
-      "change_pct": 2.85,
-      "constituents": 19,
-      "members": "VPN +2.85%",
-      "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "供销社概念",
       "representative": "供销社概念",
-      "change_pct": 2.82,
+      "change_pct": 2.94,
       "constituents": 21,
-      "members": "供销社概念 +2.82%",
+      "members": "供销社概念 +2.94%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "国资云概念",
+      "representative": "国资云概念",
+      "change_pct": 2.85,
+      "constituents": 20,
+      "members": "国资云概念 +2.85%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "VPN",
+      "representative": "VPN",
+      "change_pct": 2.82,
+      "constituents": 19,
+      "members": "VPN +2.82%",
       "rank": 5
     }
   ],
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.83,
-      "avg_rank": 3.0,
-      "latest_rank": 4,
+      "avg_change_pct": 4.81,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
       "dates": "12-03、12-02"
     },
     {
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.89,
+      "avg_change_pct": 5.82,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -127,19 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.11,
+      "avg_change_pct": 3.45,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-03"
-    },
-    {
-      "theme": "国资云概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.88,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-03"
     },
     {
@@ -147,9 +137,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.82,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 2.94,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-03"
+    },
+    {
+      "theme": "国资云概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.85,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-03"
     },
     {
