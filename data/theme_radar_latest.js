@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T13:00:45+08:00",
+  "generated_at": "2026-12-03T13:02:46+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 6.47,
+      "change_pct": 6.57,
       "constituents": 22,
-      "members": "民爆概念 +6.47%",
+      "members": "民爆概念 +6.57%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.95,
+      "change_pct": 5.88,
       "constituents": 39,
-      "members": "氦气概念 +5.95% / 工业气体 +5.49%",
+      "members": "氦气概念 +5.88% / 工业气体 +5.42%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "化工原料/煤化工概念/磷化工",
-      "representative": "氟化工概念",
-      "change_pct": 4.9,
-      "constituents": 221,
-      "members": "氟化工概念 +4.90% / 化工原料 +3.29% / 磷化工 +2.75% / 煤化工概念 +1.75%",
-      "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 4.86,
+      "change_pct": 4.78,
       "constituents": 15,
-      "members": "PVDF概念 +4.86%",
+      "members": "PVDF概念 +4.78%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "化工原料/煤化工概念/磷化工",
+      "representative": "氟化工概念",
+      "change_pct": 4.72,
+      "constituents": 221,
+      "members": "氟化工概念 +4.72% / 化工原料 +3.24% / 磷化工 +2.73% / 煤化工概念 +1.72%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
-      "theme": "环氧丙烷",
-      "representative": "环氧丙烷",
-      "change_pct": 3.96,
-      "constituents": 23,
-      "members": "环氧丙烷 +3.96%",
+      "theme": "MLOps概念",
+      "representative": "MLOps概念",
+      "change_pct": 3.92,
+      "constituents": 10,
+      "members": "MLOps概念 +3.92%",
       "rank": 5
     }
   ],
@@ -61,6 +61,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.7,
       "latest_rank": 1,
       "dates": "12-02、11-30、11-27"
+    },
+    {
+      "theme": "MLOps概念",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 4.92,
+      "avg_rank": 4.5,
+      "latest_rank": 5,
+      "dates": "12-03、12-02"
     },
     {
       "theme": "高带宽内存",
@@ -107,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.47,
+      "avg_change_pct": 6.57,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,19 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.95,
+      "avg_change_pct": 5.88,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-03"
-    },
-    {
-      "theme": "化工原料/煤化工概念/磷化工",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.9,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-03"
     },
     {
@@ -137,19 +137,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.86,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 4.78,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-03"
     },
     {
-      "theme": "环氧丙烷",
+      "theme": "化工原料/煤化工概念/磷化工",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.96,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 4.72,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-03"
     },
     {
@@ -201,16 +201,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-01"
-    },
-    {
-      "theme": "MLOps概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.93,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-02"
     },
     {
       "theme": "被动元件概念",
