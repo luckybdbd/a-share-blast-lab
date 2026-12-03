@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T14:13:01+08:00",
+  "generated_at": "2026-12-03T14:15:20+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 5.83,
+      "change_pct": 5.89,
       "constituents": 22,
-      "members": "民爆概念 +5.83%",
+      "members": "民爆概念 +5.89%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "工业气体/氦气概念",
-      "representative": "氦气概念",
-      "change_pct": 5.33,
-      "constituents": 39,
-      "members": "氦气概念 +5.33% / 工业气体 +4.55%",
-      "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 5.27,
+      "change_pct": 5.42,
       "constituents": 38,
-      "members": "电子身份证 +5.27%",
+      "members": "电子身份证 +5.42%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "工业气体/氦气概念",
+      "representative": "氦气概念",
+      "change_pct": 5.31,
+      "constituents": 39,
+      "members": "氦气概念 +5.31% / 工业气体 +4.56%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 4.18,
+      "change_pct": 4.16,
       "constituents": 15,
-      "members": "PVDF概念 +4.18%",
+      "members": "PVDF概念 +4.16%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
-      "theme": "VPN",
-      "representative": "VPN",
-      "change_pct": 3.94,
-      "constituents": 19,
-      "members": "VPN +3.94%",
+      "theme": "量子科技",
+      "representative": "量子科技",
+      "change_pct": 4.16,
+      "constituents": 86,
+      "members": "量子科技 +4.16%",
       "rank": 5
     }
   ],
@@ -61,16 +61,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.7,
       "latest_rank": 1,
       "dates": "12-02、11-30、11-27"
-    },
-    {
-      "theme": "VPN",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 5.37,
-      "avg_rank": 3.5,
-      "latest_rank": 5,
-      "dates": "12-03、12-02"
     },
     {
       "theme": "高带宽内存",
@@ -117,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.83,
+      "avg_change_pct": 5.89,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-03"
-    },
-    {
-      "theme": "工业气体/氦气概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.33,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
       "dates": "12-03"
     },
     {
@@ -137,7 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.27,
+      "avg_change_pct": 5.42,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-03"
+    },
+    {
+      "theme": "工业气体/氦气概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.31,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -147,9 +137,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.18,
+      "avg_change_pct": 4.16,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-03"
+    },
+    {
+      "theme": "量子科技",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.16,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-03"
     },
     {
@@ -161,6 +161,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
+    },
+    {
+      "theme": "VPN",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 6.8,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-02"
     },
     {
       "theme": "MLCC",
