@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T09:41:40+08:00",
+  "generated_at": "2026-12-03T09:42:39+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 4.68,
+      "change_pct": 4.97,
       "constituents": 22,
-      "members": "民爆概念 +4.68%",
+      "members": "民爆概念 +4.97%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 3.4,
+      "change_pct": 3.42,
       "constituents": 19,
-      "members": "VPN +3.40%",
+      "members": "VPN +3.42%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 2.88,
+      "change_pct": 2.87,
       "constituents": 38,
-      "members": "电子身份证 +2.88%",
+      "members": "电子身份证 +2.87%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "国资云概念",
       "representative": "国资云概念",
-      "change_pct": 2.81,
+      "change_pct": 2.85,
       "constituents": 20,
-      "members": "国资云概念 +2.81%",
+      "members": "国资云概念 +2.85%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
-      "theme": "MLOps概念",
-      "representative": "MLOps概念",
-      "change_pct": 2.55,
-      "constituents": 10,
-      "members": "MLOps概念 +2.55%",
+      "theme": "数据要素/安全",
+      "representative": "网络安全",
+      "change_pct": 2.61,
+      "constituents": 178,
+      "members": "网络安全 +2.61% / 数字水印 +1.51% / 时空大数据 +0.93%",
       "rank": 5
     }
   ],
@@ -67,18 +67,18 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 5.1,
+      "avg_change_pct": 5.11,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03、12-02"
     },
     {
-      "theme": "MLOps概念",
+      "theme": "数据要素/安全",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.24,
-      "avg_rank": 4.5,
+      "avg_change_pct": 4.26,
+      "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03、12-02"
     },
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.68,
+      "avg_change_pct": 4.97,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.88,
+      "avg_change_pct": 2.87,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -147,7 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.81,
+      "avg_change_pct": 2.85,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
@@ -193,6 +193,16 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01"
     },
     {
+      "theme": "MLOps概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.93,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-02"
+    },
+    {
       "theme": "被动元件概念",
       "current_streak": 0,
       "max_streak": 1,
@@ -201,16 +211,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.91,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-02"
     },
     {
       "theme": "生物质能发电",
