@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-03",
-  "generatedAt": "2026-12-03 09:20",
-  "reportGeneratedAt": "2026-12-03 09:20",
+  "generatedAt": "2026-12-03 09:21",
+  "reportGeneratedAt": "2026-12-03 09:21",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-03.xlsx",
@@ -13,7 +13,7 @@ window.MARKET_TREND_DATA = {
     "uniqueStocks": 950,
     "positiveGroups": 17,
     "negativeGroups": 0,
-    "positiveTransitions": 121,
+    "positiveTransitions": 120,
     "negativeTransitions": 8
   },
   "phaseLegend": [
@@ -53,32 +53,32 @@ window.MARKET_TREND_DATA = {
       "name": "固态锂电",
       "date": "2026-12-03",
       "total": 55,
-      "bull": 33,
-      "turnBull": 22,
+      "bull": 32,
+      "turnBull": 23,
       "turnBear": 0,
       "bear": 0,
       "newBull": 0,
-      "confirm": 19,
+      "confirm": 18,
       "direct": 0,
-      "positive": 19,
+      "positive": 18,
       "negative": 0,
-      "bullPct": 60.0,
+      "bullPct": 58.18,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 14→33；空转多 41→22；多转空 0→0；空 0→0",
+      "change": "多 14→32；空转多 41→23；多转空 0→0；空 0→0",
       "id": "solid-state-battery",
       "code": "SOLID-STATE BATTERY",
-      "score": 69.1,
-      "fulfilled": 19,
-      "netBias": 33,
+      "score": 65.5,
+      "fulfilled": 18,
+      "netBias": 32,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "22",
+      "setup": "23",
       "setupCaption": "空转多候选",
-      "confirmValue": "19",
+      "confirmValue": "18",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 33/55，空头 0；空转多候选 22，今日转多确认 19，反向转空 0。多 14→33；空转多 41→22；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
+      "thesis": "多头 32/55，空头 0；空转多候选 23，今日转多确认 18，反向转空 0。多 14→32；空转多 41→23；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-25",
@@ -131,11 +131,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-03",
           "total": 55,
-          "bull": 33,
-          "turnBull": 22,
+          "bull": 32,
+          "turnBull": 23,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 60.0
+          "bullPct": 58.18
         }
       ]
     },
@@ -2053,16 +2053,16 @@ window.MARKET_TREND_DATA = {
         ]
       },
       {
-        "id": "pressure:solid-state-battery",
+        "id": "pressure:aerospace",
         "kind": "pressure",
-        "name": "固态锂电",
-        "group_id": "solid-state-battery",
+        "name": "商业航天",
+        "group_id": "aerospace",
         "color": "#187348",
-        "delta": -26,
+        "delta": -25,
         "values": [
-          48,
-          41,
-          22
+          27,
+          7,
+          2
         ]
       }
     ]
