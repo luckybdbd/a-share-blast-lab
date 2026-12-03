@@ -1,53 +1,53 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T14:30:30+08:00",
+  "generated_at": "2026-12-03T14:31:49+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
   "daily_top": [
     {
       "date": "2026-12-03",
-      "theme": "电子身份证",
-      "representative": "电子身份证",
-      "change_pct": 6.04,
-      "constituents": 38,
-      "members": "电子身份证 +6.04%",
+      "theme": "民爆概念",
+      "representative": "民爆概念",
+      "change_pct": 5.85,
+      "constituents": 22,
+      "members": "民爆概念 +5.85%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
-      "theme": "民爆概念",
-      "representative": "民爆概念",
-      "change_pct": 5.91,
-      "constituents": 22,
-      "members": "民爆概念 +5.91%",
+      "theme": "电子身份证",
+      "representative": "电子身份证",
+      "change_pct": 5.8,
+      "constituents": 38,
+      "members": "电子身份证 +5.80%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.45,
+      "change_pct": 5.37,
       "constituents": 39,
-      "members": "氦气概念 +5.45% / 工业气体 +4.60%",
+      "members": "氦气概念 +5.37% / 工业气体 +4.52%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 4.77,
+      "change_pct": 4.58,
       "constituents": 86,
-      "members": "量子科技 +4.77%",
+      "members": "量子科技 +4.58%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 4.55,
+      "change_pct": 4.33,
       "constituents": 19,
-      "members": "VPN +4.55%",
+      "members": "VPN +4.33%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 5.67,
+      "avg_change_pct": 5.56,
       "avg_rank": 3.5,
       "latest_rank": 5,
       "dates": "12-03、12-02"
@@ -113,21 +113,21 @@
       "dates": "11-30、11-27"
     },
     {
-      "theme": "电子身份证",
+      "theme": "民爆概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.04,
+      "avg_change_pct": 5.85,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
     },
     {
-      "theme": "民爆概念",
+      "theme": "电子身份证",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.91,
+      "avg_change_pct": 5.8,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.45,
+      "avg_change_pct": 5.37,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -147,7 +147,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.77,
+      "avg_change_pct": 4.58,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
