@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T09:58:39+08:00",
+  "generated_at": "2026-12-03T10:00:40+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 5.82,
+      "change_pct": 5.75,
       "constituents": 22,
-      "members": "民爆概念 +5.82%",
+      "members": "民爆概念 +5.75%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "环氧丙烷",
       "representative": "环氧丙烷",
-      "change_pct": 3.45,
+      "change_pct": 3.31,
       "constituents": 23,
-      "members": "环氧丙烷 +3.45%",
+      "members": "环氧丙烷 +3.31%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "供销社概念",
       "representative": "供销社概念",
-      "change_pct": 2.94,
+      "change_pct": 2.99,
       "constituents": 21,
-      "members": "供销社概念 +2.94%",
+      "members": "供销社概念 +2.99%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "国资云概念",
       "representative": "国资云概念",
-      "change_pct": 2.85,
+      "change_pct": 2.78,
       "constituents": 20,
-      "members": "国资云概念 +2.85%",
+      "members": "国资云概念 +2.78%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
-      "theme": "VPN",
-      "representative": "VPN",
-      "change_pct": 2.82,
-      "constituents": 19,
-      "members": "VPN +2.82%",
+      "theme": "草甘膦",
+      "representative": "草甘膦",
+      "change_pct": 2.76,
+      "constituents": 13,
+      "members": "草甘膦 +2.76%",
       "rank": 5
     }
   ],
@@ -61,16 +61,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.7,
       "latest_rank": 1,
       "dates": "12-02、11-30、11-27"
-    },
-    {
-      "theme": "VPN",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 4.81,
-      "avg_rank": 3.5,
-      "latest_rank": 5,
-      "dates": "12-03、12-02"
     },
     {
       "theme": "高带宽内存",
@@ -117,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.82,
+      "avg_change_pct": 5.75,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -127,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.45,
+      "avg_change_pct": 3.31,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -137,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.94,
+      "avg_change_pct": 2.99,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -147,9 +137,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.85,
+      "avg_change_pct": 2.78,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-03"
+    },
+    {
+      "theme": "草甘膦",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.76,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-03"
     },
     {
@@ -161,6 +161,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
+    },
+    {
+      "theme": "VPN",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 6.8,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-02"
     },
     {
       "theme": "MLCC",
