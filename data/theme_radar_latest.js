@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T11:00:53+08:00",
+  "generated_at": "2026-12-03T11:01:43+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 6.23,
+      "change_pct": 6.19,
       "constituents": 22,
-      "members": "民爆概念 +6.23%",
+      "members": "民爆概念 +6.19%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
-      "representative": "工业气体",
-      "change_pct": 5.65,
+      "representative": "氦气概念",
+      "change_pct": 5.49,
       "constituents": 39,
-      "members": "工业气体 +5.65% / 氦气概念 +5.56%",
+      "members": "氦气概念 +5.49% / 工业气体 +5.26%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "PVDF概念",
-      "representative": "PVDF概念",
-      "change_pct": 4.54,
-      "constituents": 15,
-      "members": "PVDF概念 +4.54%",
-      "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "化工原料/煤化工概念/磷化工",
       "representative": "氟化工概念",
-      "change_pct": 4.5,
+      "change_pct": 4.56,
       "constituents": 221,
-      "members": "氟化工概念 +4.50% / 化工原料 +3.19% / 磷化工 +2.67% / 煤化工概念 +1.76%",
+      "members": "氟化工概念 +4.56% / 化工原料 +3.13% / 磷化工 +2.62% / 煤化工概念 +1.65%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "PVDF概念",
+      "representative": "PVDF概念",
+      "change_pct": 4.45,
+      "constituents": 15,
+      "members": "PVDF概念 +4.45%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "环氧丙烷",
       "representative": "环氧丙烷",
-      "change_pct": 4.33,
+      "change_pct": 3.76,
       "constituents": 23,
-      "members": "环氧丙烷 +4.33%",
+      "members": "环氧丙烷 +3.76%",
       "rank": 5
     }
   ],
@@ -57,8 +57,8 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 10.22,
-      "avg_rank": 2.0,
+      "avg_change_pct": 9.86,
+      "avg_rank": 2.7,
       "latest_rank": 1,
       "dates": "12-02、11-30、11-27"
     },
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 12.84,
+      "avg_change_pct": 12.98,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "11-30、11-27"
@@ -77,8 +77,8 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 11.77,
-      "avg_rank": 2.5,
+      "avg_change_pct": 12.11,
+      "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-30、11-27"
     },
@@ -88,8 +88,18 @@ window.THEME_RADAR_DATA = {
       "max_streak": 2,
       "appearances": 2,
       "avg_change_pct": 11.29,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_rank": 3.5,
+      "latest_rank": 3,
+      "dates": "11-30、11-27"
+    },
+    {
+      "theme": "先进封装",
+      "current_streak": 0,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 10.88,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "11-30、11-27"
     },
     {
@@ -97,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.23,
+      "avg_change_pct": 6.19,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -107,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.65,
+      "avg_change_pct": 5.49,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-03"
-    },
-    {
-      "theme": "PVDF概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.54,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-03"
     },
     {
@@ -127,7 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.5,
+      "avg_change_pct": 4.56,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-03"
+    },
+    {
+      "theme": "PVDF概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.45,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
@@ -137,7 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.33,
+      "avg_change_pct": 3.76,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
@@ -147,7 +157,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.6,
+      "avg_change_pct": 5.31,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -167,7 +177,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.17,
+      "avg_change_pct": 2.22,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -193,11 +203,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01"
     },
     {
-      "theme": "数据要素/安全",
+      "theme": "MLOps概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.1,
+      "avg_change_pct": 5.93,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
@@ -207,37 +217,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.74,
+      "avg_change_pct": 0.85,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
     },
     {
-      "theme": "先进封装",
+      "theme": "数据要素/安全",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 14.03,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "11-27"
-    },
-    {
-      "theme": "工业母机",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 8.0,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "11-30"
-    },
-    {
-      "theme": "MLOps概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.93,
+      "avg_change_pct": 5.91,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
