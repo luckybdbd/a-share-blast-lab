@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-03",
-  "generatedAt": "2026-12-03 10:15",
-  "reportGeneratedAt": "2026-12-03 10:15",
+  "generatedAt": "2026-12-03 10:16",
+  "reportGeneratedAt": "2026-12-03 10:16",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-03.xlsx",
@@ -13,8 +13,8 @@ window.MARKET_TREND_DATA = {
     "uniqueStocks": 950,
     "positiveGroups": 18,
     "negativeGroups": 0,
-    "positiveTransitions": 163,
-    "negativeTransitions": 8
+    "positiveTransitions": 162,
+    "negativeTransitions": 7
   },
   "phaseLegend": [
     {
@@ -323,24 +323,24 @@ window.MARKET_TREND_DATA = {
       "name": "电网设备",
       "date": "2026-12-03",
       "total": 46,
-      "bull": 29,
+      "bull": 30,
       "turnBull": 15,
-      "turnBear": 1,
+      "turnBear": 0,
       "bear": 1,
       "newBull": 1,
       "confirm": 15,
       "direct": 0,
       "positive": 16,
-      "negative": 1,
-      "bullPct": 63.04,
+      "negative": 0,
+      "bullPct": 65.22,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 15→29；空转多 28→15；多转空 1→1；空 2→1",
+      "change": "多 15→30；空转多 28→15；多转空 1→0；空 2→1",
       "id": "grid-equipment",
       "code": "GRID EQUIPMENT",
-      "score": 65.2,
+      "score": 67.4,
       "fulfilled": 15,
-      "netBias": 28,
+      "netBias": 29,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
@@ -348,7 +348,7 @@ window.MARKET_TREND_DATA = {
       "setupCaption": "空转多候选",
       "confirmValue": "15",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 29/46，空头 1；空转多候选 15，今日转多确认 15，反向转空 1。多 15→29；空转多 28→15；多转空 1→1；空 2→1，修复进入确认，观察扩散。",
+      "thesis": "多头 30/46，空头 1；空转多候选 15，今日转多确认 15，反向转空 0。多 15→30；空转多 28→15；多转空 1→0；空 2→1，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-25",
@@ -401,11 +401,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-03",
           "total": 46,
-          "bull": 29,
+          "bull": 30,
           "turnBull": 15,
-          "turnBear": 1,
+          "turnBear": 0,
           "bear": 1,
-          "bullPct": 63.04
+          "bullPct": 65.22
         }
       ]
     },
@@ -503,32 +503,32 @@ window.MARKET_TREND_DATA = {
       "name": "药",
       "date": "2026-12-03",
       "total": 100,
-      "bull": 66,
-      "turnBull": 27,
+      "bull": 65,
+      "turnBull": 28,
       "turnBear": 2,
       "bear": 5,
       "newBull": 3,
-      "confirm": 27,
+      "confirm": 26,
       "direct": 0,
-      "positive": 30,
+      "positive": 29,
       "negative": 4,
-      "bullPct": 66.0,
+      "bullPct": 65.0,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 39→66；空转多 53→27；多转空 2→2；空 6→5",
+      "change": "多 39→65；空转多 53→28；多转空 2→2；空 6→5",
       "id": "pharma",
       "code": "PHARMA",
-      "score": 53.0,
-      "fulfilled": 27,
-      "netBias": 61,
+      "score": 51.0,
+      "fulfilled": 26,
+      "netBias": 60,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "27",
+      "setup": "28",
       "setupCaption": "空转多候选",
-      "confirmValue": "27",
+      "confirmValue": "26",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 66/100，空头 5；空转多候选 27，今日转多确认 27，反向转空 2。多 39→66；空转多 53→27；多转空 2→2；空 6→5，修复进入确认，观察扩散。",
+      "thesis": "多头 65/100，空头 5；空转多候选 28，今日转多确认 26，反向转空 2。多 39→65；空转多 53→28；多转空 2→2；空 6→5，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-25",
@@ -581,11 +581,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-03",
           "total": 100,
-          "bull": 66,
-          "turnBull": 27,
+          "bull": 65,
+          "turnBull": 28,
           "turnBear": 2,
           "bear": 5,
-          "bullPct": 66.0
+          "bullPct": 65.0
         }
       ]
     },
@@ -2045,11 +2045,11 @@ window.MARKET_TREND_DATA = {
         "name": "药",
         "group_id": "pharma",
         "color": "#187348",
-        "delta": -32,
+        "delta": -31,
         "values": [
           59,
           52,
-          27
+          28
         ]
       },
       {
