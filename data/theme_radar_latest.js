@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T10:46:23+08:00",
+  "generated_at": "2026-12-03T10:47:43+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 6.07,
+      "change_pct": 6.06,
       "constituents": 22,
-      "members": "民爆概念 +6.07%",
+      "members": "民爆概念 +6.06%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.47,
+      "change_pct": 5.54,
       "constituents": 39,
-      "members": "氦气概念 +5.47% / 工业气体 +5.10%",
+      "members": "氦气概念 +5.54% / 工业气体 +5.16%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "PVDF概念",
-      "representative": "PVDF概念",
-      "change_pct": 4.51,
-      "constituents": 15,
-      "members": "PVDF概念 +4.51%",
-      "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "化工原料/煤化工概念/磷化工",
       "representative": "氟化工概念",
-      "change_pct": 4.51,
+      "change_pct": 4.54,
       "constituents": 221,
-      "members": "氟化工概念 +4.51% / 化工原料 +3.07% / 磷化工 +2.45% / 煤化工概念 +1.57%",
+      "members": "氟化工概念 +4.54% / 化工原料 +3.11% / 磷化工 +2.54% / 煤化工概念 +1.57%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "PVDF概念",
+      "representative": "PVDF概念",
+      "change_pct": 4.47,
+      "constituents": 15,
+      "members": "PVDF概念 +4.47%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "环氧丙烷",
       "representative": "环氧丙烷",
-      "change_pct": 3.84,
+      "change_pct": 3.77,
       "constituents": 23,
-      "members": "环氧丙烷 +3.84%",
+      "members": "环氧丙烷 +3.77%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.07,
+      "avg_change_pct": 6.06,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.47,
+      "avg_change_pct": 5.54,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-03"
-    },
-    {
-      "theme": "PVDF概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.51,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-03"
     },
     {
@@ -137,7 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.51,
+      "avg_change_pct": 4.54,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-03"
+    },
+    {
+      "theme": "PVDF概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.47,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
@@ -147,7 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.84,
+      "avg_change_pct": 3.77,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
