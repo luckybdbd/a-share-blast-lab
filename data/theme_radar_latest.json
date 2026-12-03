@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T13:57:57+08:00",
+  "generated_at": "2026-12-03T13:59:59+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 5.7,
+      "change_pct": 5.75,
       "constituents": 22,
-      "members": "民爆概念 +5.70%",
+      "members": "民爆概念 +5.75%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.47,
+      "change_pct": 5.49,
       "constituents": 39,
-      "members": "氦气概念 +5.47% / 工业气体 +4.60%",
+      "members": "氦气概念 +5.49% / 工业气体 +4.61%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "PVDF概念",
-      "representative": "PVDF概念",
-      "change_pct": 3.95,
-      "constituents": 15,
-      "members": "PVDF概念 +3.95%",
-      "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 3.72,
+      "change_pct": 4.11,
       "constituents": 38,
-      "members": "电子身份证 +3.72%",
+      "members": "电子身份证 +4.11%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "PVDF概念",
+      "representative": "PVDF概念",
+      "change_pct": 4.01,
+      "constituents": 15,
+      "members": "PVDF概念 +4.01%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "化工原料/煤化工概念/磷化工",
       "representative": "氟化工概念",
-      "change_pct": 3.63,
+      "change_pct": 3.7,
       "constituents": 221,
-      "members": "氟化工概念 +3.63% / 化工原料 +2.50% / 磷化工 +1.82% / 煤化工概念 +1.36%",
+      "members": "氟化工概念 +3.70% / 化工原料 +2.53% / 磷化工 +1.89% / 煤化工概念 +1.36%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.7,
+      "avg_change_pct": 5.75,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,19 +117,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.47,
+      "avg_change_pct": 5.49,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-03"
-    },
-    {
-      "theme": "PVDF概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.95,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-03"
     },
     {
@@ -137,7 +127,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.72,
+      "avg_change_pct": 4.11,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-03"
+    },
+    {
+      "theme": "PVDF概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.01,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
@@ -147,7 +147,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.63,
+      "avg_change_pct": 3.7,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
