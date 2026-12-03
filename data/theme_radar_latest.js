@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T13:45:38+08:00",
+  "generated_at": "2026-12-03T13:46:52+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -18,36 +18,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.16,
+      "change_pct": 5.22,
       "constituents": 39,
-      "members": "氦气概念 +5.16% / 工业气体 +4.36%",
+      "members": "氦气概念 +5.22% / 工业气体 +4.39%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 4.15,
+      "change_pct": 4.08,
       "constituents": 15,
-      "members": "PVDF概念 +4.15%",
+      "members": "PVDF概念 +4.08%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "化工原料/煤化工概念/磷化工",
-      "representative": "氟化工概念",
-      "change_pct": 3.65,
-      "constituents": 221,
-      "members": "氟化工概念 +3.65% / 化工原料 +2.45% / 磷化工 +1.86% / 煤化工概念 +1.31%",
-      "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 3.43,
+      "change_pct": 3.64,
       "constituents": 38,
-      "members": "电子身份证 +3.43%",
+      "members": "电子身份证 +3.64%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "化工原料/煤化工概念/磷化工",
+      "representative": "氟化工概念",
+      "change_pct": 3.61,
+      "constituents": 221,
+      "members": "氟化工概念 +3.61% / 化工原料 +2.49% / 磷化工 +1.87% / 煤化工概念 +1.35%",
       "rank": 5
     }
   ],
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.16,
+      "avg_change_pct": 5.22,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -127,19 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.15,
+      "avg_change_pct": 4.08,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-03"
-    },
-    {
-      "theme": "化工原料/煤化工概念/磷化工",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.65,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-03"
     },
     {
@@ -147,7 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.43,
+      "avg_change_pct": 3.64,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-03"
+    },
+    {
+      "theme": "化工原料/煤化工概念/磷化工",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.61,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
