@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T13:17:19+08:00",
+  "generated_at": "2026-12-03T13:19:56+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 5.89,
+      "change_pct": 5.9,
       "constituents": 22,
-      "members": "民爆概念 +5.89%",
+      "members": "民爆概念 +5.90%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.31,
+      "change_pct": 5.33,
       "constituents": 39,
-      "members": "氦气概念 +5.31% / 工业气体 +4.80%",
+      "members": "氦气概念 +5.33% / 工业气体 +4.69%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "化工原料/煤化工概念/磷化工",
-      "representative": "氟化工概念",
-      "change_pct": 3.88,
-      "constituents": 221,
-      "members": "氟化工概念 +3.88% / 化工原料 +2.76% / 磷化工 +2.24% / 煤化工概念 +1.42%",
-      "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 3.85,
+      "change_pct": 3.89,
       "constituents": 15,
-      "members": "PVDF概念 +3.85%",
+      "members": "PVDF概念 +3.89%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "化工原料/煤化工概念/磷化工",
+      "representative": "氟化工概念",
+      "change_pct": 3.84,
+      "constituents": 221,
+      "members": "氟化工概念 +3.84% / 化工原料 +2.77% / 磷化工 +2.24% / 煤化工概念 +1.40%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
-      "theme": "环氧丙烷",
-      "representative": "环氧丙烷",
-      "change_pct": 3.33,
-      "constituents": 23,
-      "members": "环氧丙烷 +3.33%",
+      "theme": "电子身份证",
+      "representative": "电子身份证",
+      "change_pct": 3.53,
+      "constituents": 38,
+      "members": "电子身份证 +3.53%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.89,
+      "avg_change_pct": 5.9,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.31,
+      "avg_change_pct": 5.33,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-03"
-    },
-    {
-      "theme": "化工原料/煤化工概念/磷化工",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.88,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-03"
     },
     {
@@ -137,17 +127,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.85,
+      "avg_change_pct": 3.89,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-03"
+    },
+    {
+      "theme": "化工原料/煤化工概念/磷化工",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.84,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
     },
     {
-      "theme": "环氧丙烷",
+      "theme": "电子身份证",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.33,
+      "avg_change_pct": 3.53,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
