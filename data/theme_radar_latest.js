@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T09:40:38+08:00",
+  "generated_at": "2026-12-03T09:41:40+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,36 +9,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 4.3,
+      "change_pct": 4.68,
       "constituents": 22,
-      "members": "民爆概念 +4.30%",
+      "members": "民爆概念 +4.68%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 3.26,
+      "change_pct": 3.4,
       "constituents": 19,
-      "members": "VPN +3.26%",
+      "members": "VPN +3.40%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "国资云概念",
-      "representative": "国资云概念",
-      "change_pct": 2.86,
-      "constituents": 20,
-      "members": "国资云概念 +2.86%",
-      "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 2.81,
+      "change_pct": 2.88,
       "constituents": 38,
-      "members": "电子身份证 +2.81%",
+      "members": "电子身份证 +2.88%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "国资云概念",
+      "representative": "国资云概念",
+      "change_pct": 2.81,
+      "constituents": 20,
+      "members": "国资云概念 +2.81%",
       "rank": 4
     },
     {
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 5.03,
+      "avg_change_pct": 5.1,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03、12-02"
@@ -127,23 +127,23 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.3,
+      "avg_change_pct": 4.68,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
     },
     {
-      "theme": "国资云概念",
+      "theme": "电子身份证",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.86,
+      "avg_change_pct": 2.88,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
     },
     {
-      "theme": "电子身份证",
+      "theme": "国资云概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
