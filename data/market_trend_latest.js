@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-03",
-  "generatedAt": "2026-12-03 11:04",
-  "reportGeneratedAt": "2026-12-03 11:04",
+  "generatedAt": "2026-12-03 11:05",
+  "reportGeneratedAt": "2026-12-03 11:05",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-03.xlsx",
@@ -13,7 +13,7 @@ window.MARKET_TREND_DATA = {
     "uniqueStocks": 950,
     "positiveGroups": 18,
     "negativeGroups": 0,
-    "positiveTransitions": 143,
+    "positiveTransitions": 145,
     "negativeTransitions": 9
   },
   "phaseLegend": [
@@ -773,32 +773,32 @@ window.MARKET_TREND_DATA = {
       "name": "药",
       "date": "2026-12-03",
       "total": 100,
-      "bull": 54,
-      "turnBull": 39,
+      "bull": 55,
+      "turnBull": 38,
       "turnBear": 3,
       "bear": 4,
       "newBull": 3,
-      "confirm": 17,
+      "confirm": 18,
       "direct": 0,
-      "positive": 20,
+      "positive": 21,
       "negative": 3,
-      "bullPct": 54.0,
+      "bullPct": 55.0,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 39→54；空转多 53→39；多转空 2→3；空 6→4",
+      "change": "多 39→55；空转多 53→38；多转空 2→3；空 6→4",
       "id": "pharma",
       "code": "PHARMA",
-      "score": 34.0,
-      "fulfilled": 17,
-      "netBias": 50,
+      "score": 36.0,
+      "fulfilled": 18,
+      "netBias": 51,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "39",
+      "setup": "38",
       "setupCaption": "空转多候选",
-      "confirmValue": "17",
+      "confirmValue": "18",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 54/100，空头 4；空转多候选 39，今日转多确认 17，反向转空 3。多 39→54；空转多 53→39；多转空 2→3；空 6→4，修复进入确认，观察扩散。",
+      "thesis": "多头 55/100，空头 4；空转多候选 38，今日转多确认 18，反向转空 3。多 39→55；空转多 53→38；多转空 2→3；空 6→4，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-25",
@@ -851,11 +851,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-03",
           "total": 100,
-          "bull": 54,
-          "turnBull": 39,
+          "bull": 55,
+          "turnBull": 38,
           "turnBear": 3,
           "bear": 4,
-          "bullPct": 54.0
+          "bullPct": 55.0
         }
       ]
     },
@@ -953,32 +953,32 @@ window.MARKET_TREND_DATA = {
       "name": "商业航天",
       "date": "2026-12-03",
       "total": 44,
-      "bull": 42,
-      "turnBull": 2,
+      "bull": 43,
+      "turnBull": 1,
       "turnBear": 0,
       "bear": 0,
       "newBull": 0,
-      "confirm": 5,
+      "confirm": 6,
       "direct": 0,
-      "positive": 5,
+      "positive": 6,
       "negative": 0,
-      "bullPct": 95.45,
+      "bullPct": 97.73,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 37→42；空转多 7→2；多转空 0→0；空 0→0",
+      "change": "多 37→43；空转多 7→1；多转空 0→0；空 0→0",
       "id": "aerospace",
       "code": "AEROSPACE",
-      "score": 22.7,
-      "fulfilled": 5,
-      "netBias": 42,
+      "score": 27.3,
+      "fulfilled": 6,
+      "netBias": 43,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "2",
+      "setup": "1",
       "setupCaption": "空转多候选",
-      "confirmValue": "5",
+      "confirmValue": "6",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 42/44，空头 0；空转多候选 2，今日转多确认 5，反向转空 0。多 37→42；空转多 7→2；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
+      "thesis": "多头 43/44，空头 0；空转多候选 1，今日转多确认 6，反向转空 0。多 37→43；空转多 7→1；多转空 0→0；空 0→0，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-25",
@@ -1031,11 +1031,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-03",
           "total": 44,
-          "bull": 42,
-          "turnBull": 2,
+          "bull": 43,
+          "turnBull": 1,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 95.45
+          "bullPct": 97.73
         }
       ]
     },
@@ -2058,11 +2058,11 @@ window.MARKET_TREND_DATA = {
         "name": "商业航天",
         "group_id": "aerospace",
         "color": "#187348",
-        "delta": -25,
+        "delta": -26,
         "values": [
           27,
           7,
-          2
+          1
         ]
       }
     ]
