@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T10:03:52+08:00",
+  "generated_at": "2026-12-03T10:04:41+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 5.79,
+      "change_pct": 5.92,
       "constituents": 22,
-      "members": "民爆概念 +5.79%",
+      "members": "民爆概念 +5.92%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "环氧丙烷",
       "representative": "环氧丙烷",
-      "change_pct": 3.39,
+      "change_pct": 3.38,
       "constituents": 23,
-      "members": "环氧丙烷 +3.39%",
+      "members": "环氧丙烷 +3.38%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "供销社概念",
       "representative": "供销社概念",
-      "change_pct": 2.95,
+      "change_pct": 3.13,
       "constituents": 21,
-      "members": "供销社概念 +2.95%",
+      "members": "供销社概念 +3.13%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 2.92,
+      "change_pct": 3.06,
       "constituents": 15,
-      "members": "PVDF概念 +2.92%",
+      "members": "PVDF概念 +3.06%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
-      "theme": "国资云概念",
-      "representative": "国资云概念",
-      "change_pct": 2.83,
-      "constituents": 20,
-      "members": "国资云概念 +2.83%",
+      "theme": "微盘精选",
+      "representative": "微盘精选",
+      "change_pct": 2.89,
+      "constituents": 35,
+      "members": "微盘精选 +2.89%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.79,
+      "avg_change_pct": 5.92,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.39,
+      "avg_change_pct": 3.38,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.95,
+      "avg_change_pct": 3.13,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -137,17 +137,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.92,
+      "avg_change_pct": 3.06,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
     },
     {
-      "theme": "国资云概念",
+      "theme": "微盘精选",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.83,
+      "avg_change_pct": 2.89,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
