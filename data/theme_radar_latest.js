@@ -1,19 +1,10 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T10:20:45+08:00",
+  "generated_at": "2026-12-03T10:22:20+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
   "daily_top": [
-    {
-      "date": "2026-12-03",
-      "theme": "工业气体/氦气概念",
-      "representative": "氦气概念",
-      "change_pct": 6.16,
-      "constituents": 39,
-      "members": "氦气概念 +6.16% / 工业气体 +5.28%",
-      "rank": 1
-    },
     {
       "date": "2026-12-03",
       "theme": "民爆概念",
@@ -21,16 +12,16 @@ window.THEME_RADAR_DATA = {
       "change_pct": 5.99,
       "constituents": 22,
       "members": "民爆概念 +5.99%",
-      "rank": 2
+      "rank": 1
     },
     {
       "date": "2026-12-03",
-      "theme": "PVDF概念",
-      "representative": "PVDF概念",
-      "change_pct": 4.21,
-      "constituents": 15,
-      "members": "PVDF概念 +4.21%",
-      "rank": 3
+      "theme": "工业气体/氦气概念",
+      "representative": "氦气概念",
+      "change_pct": 5.96,
+      "constituents": 39,
+      "members": "氦气概念 +5.96% / 工业气体 +5.14%",
+      "rank": 2
     },
     {
       "date": "2026-12-03",
@@ -38,16 +29,25 @@ window.THEME_RADAR_DATA = {
       "representative": "氟化工概念",
       "change_pct": 4.2,
       "constituents": 221,
-      "members": "氟化工概念 +4.20% / 化工原料 +3.03% / 磷化工 +2.44% / 煤化工概念 +1.91%",
+      "members": "氟化工概念 +4.20% / 化工原料 +2.88% / 磷化工 +2.32% / 煤化工概念 +1.78%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "PVDF概念",
+      "representative": "PVDF概念",
+      "change_pct": 4.1,
+      "constituents": 15,
+      "members": "PVDF概念 +4.10%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "环氧丙烷",
       "representative": "环氧丙烷",
-      "change_pct": 3.59,
+      "change_pct": 3.51,
       "constituents": 23,
-      "members": "环氧丙烷 +3.59%",
+      "members": "环氧丙烷 +3.51%",
       "rank": 5
     }
   ],
@@ -103,33 +103,23 @@ window.THEME_RADAR_DATA = {
       "dates": "11-30、11-27"
     },
     {
-      "theme": "工业气体/氦气概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 6.16,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-03"
-    },
-    {
       "theme": "民爆概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 5.99,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-03"
     },
     {
-      "theme": "PVDF概念",
+      "theme": "工业气体/氦气概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.21,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 5.96,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-03"
     },
     {
@@ -138,6 +128,16 @@ window.THEME_RADAR_DATA = {
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 4.2,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-03"
+    },
+    {
+      "theme": "PVDF概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.1,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
@@ -147,7 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.59,
+      "avg_change_pct": 3.51,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
