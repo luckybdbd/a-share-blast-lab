@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T14:59:51+08:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:28:30+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
-  "period_label": "12-02午盘",
+  "period_label": "12-03午盘",
   "daily_top": [
     {
-      "date": "2026-12-02",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为昇腾",
-      "change_pct": 6.97,
-      "constituents": 185,
-      "members": "华为昇腾 +6.97% / 华为欧拉 +5.85% / 华为鲲鹏 +5.35%",
+      "date": "2026-12-03",
+      "theme": "民爆概念",
+      "representative": "民爆概念",
+      "change_pct": 3.43,
+      "constituents": 22,
+      "members": "民爆概念 +3.43%",
       "rank": 1
     },
     {
-      "date": "2026-12-02",
-      "theme": "VPN",
-      "representative": "VPN",
-      "change_pct": 6.84,
-      "constituents": 19,
-      "members": "VPN +6.84%",
+      "date": "2026-12-03",
+      "theme": "工业气体/氦气概念",
+      "representative": "氦气概念",
+      "change_pct": 2.1,
+      "constituents": 39,
+      "members": "氦气概念 +2.10% / 工业气体 +1.82%",
       "rank": 2
     },
     {
-      "date": "2026-12-02",
-      "theme": "IPv6",
-      "representative": "IPv6",
-      "change_pct": 6.72,
-      "constituents": 18,
-      "members": "IPv6 +6.72%",
+      "date": "2026-12-03",
+      "theme": "环氧丙烷",
+      "representative": "环氧丙烷",
+      "change_pct": 1.7,
+      "constituents": 23,
+      "members": "环氧丙烷 +1.70%",
       "rank": 3
     },
     {
-      "date": "2026-12-02",
-      "theme": "数据要素/安全",
-      "representative": "数字水印",
-      "change_pct": 5.94,
-      "constituents": 231,
-      "members": "数字水印 +5.94% / 数据安全 +5.51% / 网络安全 +5.28% / 时空大数据 +5.23% / 数据确权 +3.68%",
+      "date": "2026-12-03",
+      "theme": "PVDF概念",
+      "representative": "PVDF概念",
+      "change_pct": 1.52,
+      "constituents": 15,
+      "members": "PVDF概念 +1.52%",
       "rank": 4
     },
     {
-      "date": "2026-12-02",
-      "theme": "MLOps概念",
-      "representative": "MLOps概念",
-      "change_pct": 5.89,
-      "constituents": 10,
-      "members": "MLOps概念 +5.89%",
+      "date": "2026-12-03",
+      "theme": "化工原料/煤化工概念/磷化工",
+      "representative": "氟化工概念",
+      "change_pct": 1.39,
+      "constituents": 221,
+      "members": "氟化工概念 +1.39% / 化工原料 +0.89% / 磷化工 +0.74% / 煤化工概念 +0.73%",
       "rank": 5
     }
   ],
   "five_day": [
     {
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "current_streak": 1,
+      "current_streak": 0,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 9.87,
+      "avg_change_pct": 9.86,
       "avg_rank": 2.7,
       "latest_rank": 1,
       "dates": "12-02、11-30、11-27"
@@ -83,16 +83,6 @@
       "dates": "11-30、11-27"
     },
     {
-      "theme": "小金属概念/金属回收/金属铜",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 1.88,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-01、11-26"
-    },
-    {
       "theme": "大基金持股",
       "current_streak": 0,
       "max_streak": 2,
@@ -107,50 +97,60 @@
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 10.85,
+      "avg_change_pct": 10.88,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "11-30、11-27"
     },
     {
-      "theme": "VPN",
+      "theme": "民爆概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.84,
+      "avg_change_pct": 3.43,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-03"
+    },
+    {
+      "theme": "工业气体/氦气概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.1,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-02"
+      "dates": "12-03"
     },
     {
-      "theme": "IPv6",
+      "theme": "环氧丙烷",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.72,
+      "avg_change_pct": 1.7,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-02"
+      "dates": "12-03"
     },
     {
-      "theme": "数据要素/安全",
+      "theme": "PVDF概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.94,
+      "avg_change_pct": 1.52,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-02"
+      "dates": "12-03"
     },
     {
-      "theme": "MLOps概念",
+      "theme": "化工原料/煤化工概念/磷化工",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.89,
+      "avg_change_pct": 1.39,
       "avg_rank": 5.0,
       "latest_rank": 5,
-      "dates": "12-02"
+      "dates": "12-03"
     },
     {
       "theme": "稀土永磁",
@@ -163,24 +163,14 @@
       "dates": "12-01"
     },
     {
-      "theme": "水产概念",
+      "theme": "VPN",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.38,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "11-26"
-    },
-    {
-      "theme": "F5G概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.28,
+      "avg_change_pct": 6.8,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "11-26"
+      "dates": "12-02"
     },
     {
       "theme": "MLCC",
@@ -193,34 +183,14 @@
       "dates": "12-01"
     },
     {
-      "theme": "6G概念",
+      "theme": "IPv6",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.76,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "11-26"
-    },
-    {
-      "theme": "租售同权",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.35,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-01"
-    },
-    {
-      "theme": "煤化工概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.6,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "11-26"
+      "avg_change_pct": 6.74,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-02"
     },
     {
       "theme": "钛白粉概念",
@@ -228,6 +198,46 @@
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 1.04,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-01"
+    },
+    {
+      "theme": "MLOps概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.93,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-02"
+    },
+    {
+      "theme": "被动元件概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.85,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-01"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.91,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-02"
+    },
+    {
+      "theme": "生物质能发电",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.48,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
