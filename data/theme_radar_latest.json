@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T13:23:29+08:00",
+  "generated_at": "2026-12-03T13:24:53+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,27 +9,27 @@
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 5.78,
+      "change_pct": 5.77,
       "constituents": 22,
-      "members": "民爆概念 +5.78%",
+      "members": "民爆概念 +5.77%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.21,
+      "change_pct": 5.36,
       "constituents": 39,
-      "members": "氦气概念 +5.21% / 工业气体 +4.50%",
+      "members": "氦气概念 +5.36% / 工业气体 +4.52%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 3.66,
+      "change_pct": 3.65,
       "constituents": 15,
-      "members": "PVDF概念 +3.66%",
+      "members": "PVDF概念 +3.65%",
       "rank": 3
     },
     {
@@ -38,7 +38,7 @@
       "representative": "氟化工概念",
       "change_pct": 3.61,
       "constituents": 221,
-      "members": "氟化工概念 +3.61% / 化工原料 +2.57% / 磷化工 +2.05% / 煤化工概念 +1.29%",
+      "members": "氟化工概念 +3.61% / 化工原料 +2.56% / 磷化工 +2.03% / 煤化工概念 +1.30%",
       "rank": 4
     },
     {
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.78,
+      "avg_change_pct": 5.77,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.21,
+      "avg_change_pct": 5.36,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.66,
+      "avg_change_pct": 3.65,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
