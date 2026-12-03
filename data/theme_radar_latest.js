@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T09:49:39+08:00",
+  "generated_at": "2026-12-03T09:51:38+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-03午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 4.99,
+      "change_pct": 5.27,
       "constituents": 22,
-      "members": "民爆概念 +4.99%",
+      "members": "民爆概念 +5.27%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "VPN",
-      "representative": "VPN",
-      "change_pct": 3.2,
-      "constituents": 19,
-      "members": "VPN +3.20%",
-      "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "国资云概念",
       "representative": "国资云概念",
-      "change_pct": 2.97,
+      "change_pct": 2.83,
       "constituents": 20,
-      "members": "国资云概念 +2.97%",
+      "members": "国资云概念 +2.83%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "VPN",
+      "representative": "VPN",
+      "change_pct": 2.57,
+      "constituents": 19,
+      "members": "VPN +2.57%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "环氧丙烷",
+      "representative": "环氧丙烷",
+      "change_pct": 2.4,
+      "constituents": 23,
+      "members": "环氧丙烷 +2.40%",
+      "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 2.77,
+      "change_pct": 2.32,
       "constituents": 38,
-      "members": "电子身份证 +2.77%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "数据要素/安全",
-      "representative": "网络安全",
-      "change_pct": 2.43,
-      "constituents": 178,
-      "members": "网络安全 +2.43% / 数字水印 +1.37% / 时空大数据 +0.94%",
+      "members": "电子身份证 +2.32%",
       "rank": 5
     }
   ],
@@ -67,19 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 5.0,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-03、12-02"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 4.17,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 4.68,
+      "avg_rank": 2.5,
+      "latest_rank": 3,
       "dates": "12-03、12-02"
     },
     {
@@ -127,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.99,
+      "avg_change_pct": 5.27,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -137,9 +127,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.97,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.83,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-03"
+    },
+    {
+      "theme": "环氧丙烷",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.4,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-03"
     },
     {
@@ -147,9 +147,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.77,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.32,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-03"
     },
     {
@@ -211,6 +211,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.91,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-02"
     },
     {
       "theme": "生物质能发电",
