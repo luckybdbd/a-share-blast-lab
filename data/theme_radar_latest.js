@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T14:34:25+08:00",
+  "generated_at": "2026-12-04T14:35:40+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,36 +9,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": 0.08,
+      "change_pct": 0.07,
       "constituents": 119,
-      "members": "跨境支付 +0.08% / 移动支付 -1.40%",
+      "members": "跨境支付 +0.07% / 移动支付 -1.39%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": -0.35,
+      "change_pct": -0.33,
       "constituents": 38,
-      "members": "电子身份证 -0.35%",
+      "members": "电子身份证 -0.33%",
       "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": -0.41,
+      "change_pct": -0.38,
       "constituents": 187,
-      "members": "华为欧拉 -0.41% / 华为昇腾 -1.35% / 华为鲲鹏 -2.00%",
+      "members": "华为欧拉 -0.38% / 华为昇腾 -1.36% / 华为鲲鹏 -2.01%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": -0.41,
+      "change_pct": -0.44,
       "constituents": 41,
-      "members": "白酒 -0.41%",
+      "members": "白酒 -0.44%",
       "rank": 4
     },
     {
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 3,
-      "avg_change_pct": 4.81,
+      "avg_change_pct": 4.82,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04、12-02、11-30"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.08,
+      "avg_change_pct": 0.07,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-04"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.41,
+      "avg_change_pct": -0.44,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
