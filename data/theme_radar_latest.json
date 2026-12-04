@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T13:55:38+08:00",
+  "generated_at": "2026-12-04T13:56:24+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": 0.15,
+      "change_pct": 0.16,
       "constituents": 119,
-      "members": "跨境支付 +0.15% / 移动支付 -1.60%",
+      "members": "跨境支付 +0.16% / 移动支付 -1.64%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": -0.23,
+      "change_pct": -0.27,
       "constituents": 41,
-      "members": "白酒 -0.23%",
+      "members": "白酒 -0.27%",
       "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": -0.63,
+      "change_pct": -0.67,
       "constituents": 187,
-      "members": "华为欧拉 -0.63% / 华为昇腾 -1.57% / 华为鲲鹏 -2.26%",
+      "members": "华为欧拉 -0.67% / 华为昇腾 -1.64% / 华为鲲鹏 -2.29%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
-      "theme": "转基因",
-      "representative": "转基因",
-      "change_pct": -0.64,
-      "constituents": 20,
-      "members": "转基因 -0.64%",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": -0.71,
+      "constituents": 18,
+      "members": "水产概念 -0.71%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": -0.76,
+      "change_pct": -0.73,
       "constituents": 38,
-      "members": "电子身份证 -0.76%",
+      "members": "电子身份证 -0.73%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 3,
-      "avg_change_pct": 4.73,
+      "avg_change_pct": 4.72,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04、12-02、11-30"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.41,
+      "avg_change_pct": 2.42,
       "avg_rank": 3.5,
       "latest_rank": 5,
       "dates": "12-04、12-03"
@@ -77,7 +77,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.15,
+      "avg_change_pct": 0.16,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-04"
@@ -87,17 +87,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.23,
+      "avg_change_pct": -0.27,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
     },
     {
-      "theme": "转基因",
+      "theme": "水产概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.64,
+      "avg_change_pct": -0.71,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
