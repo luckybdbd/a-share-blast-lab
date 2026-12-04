@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:07:55+08:00",
+  "generated_at": "2026-12-04T10:08:46+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,78 +9,68 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 3.56,
+      "change_pct": 3.43,
       "constituents": 86,
-      "members": "量子科技 +3.56%",
+      "members": "量子科技 +3.43%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "芯片概念/汽车电子/消费电子概念",
       "representative": "AI芯片",
-      "change_pct": 3.14,
+      "change_pct": 2.99,
       "constituents": 1060,
-      "members": "AI芯片 +3.14% / MCU芯片 +3.01% / 汽车芯片 +2.88% / 存储芯片 +2.20% / 汽车电子 +1.71% / 芯片概念 +1.62%",
+      "members": "AI芯片 +2.99% / MCU芯片 +2.83% / 汽车芯片 +2.71% / 存储芯片 +1.96% / 汽车电子 +1.55% / 芯片概念 +1.46%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "EDR概念",
-      "representative": "EDR概念",
-      "change_pct": 2.75,
-      "constituents": 14,
-      "members": "EDR概念 +2.75%",
-      "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 2.66,
+      "change_pct": 2.6,
       "constituents": 38,
-      "members": "电子身份证 +2.66%",
+      "members": "电子身份证 +2.60%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "EDR概念",
+      "representative": "EDR概念",
+      "change_pct": 2.57,
+      "constituents": 14,
+      "members": "EDR概念 +2.57%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 2.32,
-      "constituents": 28,
-      "members": "高带宽内存 +2.32%",
+      "theme": "数字货币",
+      "representative": "数字货币",
+      "change_pct": 2.18,
+      "constituents": 82,
+      "members": "数字货币 +2.18%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "量子科技",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 4.01,
-      "avg_rank": 2.5,
-      "latest_rank": 1,
-      "dates": "12-04、12-03"
-    },
-    {
       "theme": "电子身份证",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.12,
-      "avg_rank": 3.0,
-      "latest_rank": 4,
+      "avg_change_pct": 4.09,
+      "avg_rank": 2.5,
+      "latest_rank": 3,
       "dates": "12-04、12-03"
     },
     {
-      "theme": "高带宽内存",
-      "current_streak": 1,
-      "max_streak": 1,
+      "theme": "量子科技",
+      "current_streak": 2,
+      "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 6.39,
-      "avg_rank": 3.0,
-      "latest_rank": 5,
-      "dates": "12-04、11-30"
+      "avg_change_pct": 3.95,
+      "avg_rank": 2.5,
+      "latest_rank": 1,
+      "dates": "12-04、12-03"
     },
     {
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
@@ -97,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.14,
+      "avg_change_pct": 2.99,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
@@ -107,10 +97,30 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.75,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.57,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-04"
+    },
+    {
+      "theme": "数字货币",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.18,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-04"
+    },
+    {
+      "theme": "高带宽内存",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 10.46,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "11-30"
     },
     {
       "theme": "民爆概念",
