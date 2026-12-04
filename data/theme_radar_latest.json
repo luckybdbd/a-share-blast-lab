@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:25:32+08:00",
+  "generated_at": "2026-12-04T09:29:25+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -25,29 +25,29 @@
     },
     {
       "date": "2026-12-04",
+      "theme": "数据要素/安全",
+      "representative": "数据安全",
+      "change_pct": 2.45,
+      "constituents": 349,
+      "members": "数据安全 +2.45% / 网络安全 +2.01% / 数字水印 +1.72% / 数据确权 +1.12% / 数据要素 +0.68% / 时空大数据 +0.43%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-04",
       "theme": "数字货币",
       "representative": "数字货币",
       "change_pct": 2.13,
       "constituents": 82,
       "members": "数字货币 +2.13%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "数据要素/安全",
-      "representative": "网络安全",
-      "change_pct": 2.01,
-      "constituents": 178,
-      "members": "网络安全 +2.01% / 数字水印 +1.72% / 时空大数据 +0.43%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
-      "theme": "汽车芯片/MCU芯片/AI芯片",
+      "theme": "芯片概念/汽车电子/消费电子概念",
       "representative": "AI芯片",
       "change_pct": 1.9,
-      "constituents": 145,
-      "members": "AI芯片 +1.90% / MCU芯片 +1.71% / 汽车芯片 +1.61%",
+      "constituents": 1060,
+      "members": "AI芯片 +1.90% / MCU芯片 +1.71% / 汽车芯片 +1.61% / 存储芯片 +1.57% / 芯片概念 +1.06% / 汽车电子 +0.87%",
       "rank": 5
     }
   ],
@@ -77,9 +77,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.96,
-      "avg_rank": 4.5,
-      "latest_rank": 4,
+      "avg_change_pct": 4.18,
+      "avg_rank": 4.0,
+      "latest_rank": 3,
       "dates": "12-04、12-02"
     },
     {
@@ -87,8 +87,8 @@
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 7.46,
-      "avg_rank": 2.5,
+      "avg_change_pct": 7.42,
+      "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-02、11-30"
     },
@@ -98,12 +98,12 @@
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 2.13,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-04"
     },
     {
-      "theme": "汽车芯片/MCU芯片/AI芯片",
+      "theme": "芯片概念/汽车电子/消费电子概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
@@ -133,11 +133,11 @@
       "dates": "12-03"
     },
     {
-      "theme": "稀土永磁",
+      "theme": "MLCC",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.31,
+      "avg_change_pct": 2.22,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -163,21 +163,21 @@
       "dates": "12-02"
     },
     {
-      "theme": "MLCC",
+      "theme": "小金属概念/金属回收/金属锌",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.22,
+      "avg_change_pct": 1.09,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
     },
     {
-      "theme": "大基金持股",
+      "theme": "机器人",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 8.13,
+      "avg_change_pct": 8.77,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30"
@@ -213,6 +213,16 @@
       "dates": "12-01"
     },
     {
+      "theme": "大基金持股",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 8.13,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "11-30"
+    },
+    {
       "theme": "MLOps概念",
       "current_streak": 0,
       "max_streak": 1,
@@ -223,24 +233,14 @@
       "dates": "12-02"
     },
     {
-      "theme": "被动元件概念",
+      "theme": "REITs概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.85,
+      "avg_change_pct": 1.03,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
-    },
-    {
-      "theme": "先进封装",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 7.87,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "11-30"
     },
     {
       "theme": "PVDF概念",
@@ -253,11 +253,11 @@
       "dates": "12-03"
     },
     {
-      "theme": "生物质能发电",
+      "theme": "被动元件概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.48,
+      "avg_change_pct": 0.85,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
