@@ -1,53 +1,53 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T14:59:21+08:00",
+  "generated_at": "2026-12-03T16:18:37+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
-  "period_label": "12-03午盘",
+  "period_label": "12-03收盘",
   "daily_top": [
     {
       "date": "2026-12-03",
       "theme": "民爆概念",
       "representative": "民爆概念",
-      "change_pct": 6.12,
+      "change_pct": 6.22,
       "constituents": 22,
-      "members": "民爆概念 +6.12%",
+      "members": "民爆概念 +6.22%",
       "rank": 1
     },
     {
       "date": "2026-12-03",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 5.51,
+      "change_pct": 5.58,
       "constituents": 38,
-      "members": "电子身份证 +5.51%",
+      "members": "电子身份证 +5.58%",
       "rank": 2
     },
     {
       "date": "2026-12-03",
       "theme": "工业气体/氦气概念",
       "representative": "氦气概念",
-      "change_pct": 5.26,
+      "change_pct": 5.27,
       "constituents": 39,
-      "members": "氦气概念 +5.26% / 工业气体 +4.43%",
+      "members": "氦气概念 +5.27% / 工业气体 +4.47%",
       "rank": 3
     },
     {
       "date": "2026-12-03",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 4.42,
+      "change_pct": 4.47,
       "constituents": 86,
-      "members": "量子科技 +4.42%",
+      "members": "量子科技 +4.47%",
       "rank": 4
     },
     {
       "date": "2026-12-03",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 4.33,
+      "change_pct": 4.37,
       "constituents": 15,
-      "members": "PVDF概念 +4.33%",
+      "members": "PVDF概念 +4.37%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.12,
+      "avg_change_pct": 6.22,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-03"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.51,
+      "avg_change_pct": 5.58,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.26,
+      "avg_change_pct": 5.27,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-03"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.42,
+      "avg_change_pct": 4.47,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
@@ -147,7 +147,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.33,
+      "avg_change_pct": 4.37,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
