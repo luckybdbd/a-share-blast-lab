@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T13:03:36+08:00",
+  "generated_at": "2026-12-04T13:05:47+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 0.82,
+      "change_pct": 0.93,
       "constituents": 187,
-      "members": "华为欧拉 +0.82% / 华为昇腾 -0.35% / 华为鲲鹏 -1.07%",
+      "members": "华为欧拉 +0.93% / 华为昇腾 -0.16% / 华为鲲鹏 -0.95%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "水产概念",
-      "representative": "水产概念",
-      "change_pct": 0.51,
-      "constituents": 18,
-      "members": "水产概念 +0.51%",
-      "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": 0.42,
+      "change_pct": 0.56,
       "constituents": 119,
-      "members": "跨境支付 +0.42% / 移动支付 -0.35%",
-      "rank": 3
+      "members": "跨境支付 +0.56% / 移动支付 -0.35%",
+      "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 0.39,
+      "change_pct": 0.5,
       "constituents": 86,
-      "members": "量子科技 +0.39%",
+      "members": "量子科技 +0.50%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": 0.45,
+      "constituents": 18,
+      "members": "水产概念 +0.45%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
-      "theme": "转基因",
-      "representative": "转基因",
-      "change_pct": 0.26,
-      "constituents": 20,
-      "members": "转基因 +0.26%",
+      "theme": "数字货币",
+      "representative": "数字货币",
+      "change_pct": 0.31,
+      "constituents": 82,
+      "members": "数字货币 +0.31%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 3,
-      "avg_change_pct": 5.22,
+      "avg_change_pct": 5.25,
       "avg_rank": 2.3,
       "latest_rank": 1,
       "dates": "12-04、12-02、11-30"
@@ -67,37 +67,37 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.43,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.48,
+      "avg_rank": 3.5,
+      "latest_rank": 3,
       "dates": "12-04、12-03"
-    },
-    {
-      "theme": "水产概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.51,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-04"
     },
     {
       "theme": "移动支付/跨境支付",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.42,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 0.56,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-04"
     },
     {
-      "theme": "转基因",
+      "theme": "水产概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.26,
+      "avg_change_pct": 0.45,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-04"
+    },
+    {
+      "theme": "数字货币",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.31,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
