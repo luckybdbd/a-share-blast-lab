@@ -1,7 +1,7 @@
 {
   "dataDate": "2026-12-04",
   "generatedAt": "2026-12-04 15:00",
-  "reportGeneratedAt": "2026-12-04 15:08",
+  "reportGeneratedAt": "2026-12-04 22:36",
   "isIntraday": false,
   "session": "postmarket",
   "sourceReport": "多空阶段_2026-12-04.xlsx",
@@ -10,7 +10,7 @@
   "summary": "  AI硬件 · 近 7 个交易日（11-26 ~ 12-04）：多明显变多（+222 只）、空也在收（-274 只），可以慢慢介入｜多 9→231 只、空 274→0 只、空转多 34→1、多转空 13→98｜半导体 最明显：多 4→100 只、空 123→0 只",
   "overview": {
     "groups": 23,
-    "uniqueStocks": 974,
+    "uniqueStocks": 973,
     "positiveGroups": 1,
     "negativeGroups": 21,
     "positiveTransitions": 21,
@@ -142,8 +142,8 @@
     {
       "name": "网络安全",
       "date": "2026-12-04",
-      "total": 40,
-      "bull": 40,
+      "total": 39,
+      "bull": 39,
       "turnBull": 0,
       "turnBear": 0,
       "bear": 0,
@@ -155,12 +155,12 @@
       "bullPct": 100.0,
       "state": "结构分化",
       "action": "等下一次候选池方向变化",
-      "change": "多 40→40；空转多 0→0；多转空 0→0；空 0→0",
+      "change": "多 40→39；空转多 0→0；多转空 0→0；空 0→0",
       "id": "网络安全",
       "code": "网络安全",
       "score": 0.0,
       "fulfilled": 0,
-      "netBias": 40,
+      "netBias": 39,
       "phase": "结构分化",
       "badge": "临界观察",
       "tone": "amber",
@@ -168,20 +168,20 @@
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 40/40，空头 0；空转多候选 0，今日转多确认 0，反向转空 0。多 40→40；空转多 0→0；多转空 0→0；空 0→0，等下一次候选池方向变化。",
+      "thesis": "多头 39/39，空头 0；空转多候选 0，今日转多确认 0，反向转空 0。多 40→39；空转多 0→0；多转空 0→0；空 0→0，等下一次候选池方向变化。",
       "history": [
         {
           "date": "2026-11-26",
           "bull": 0,
           "turnBull": 1,
           "turnBear": 0,
-          "bear": 39,
+          "bear": 38,
           "bullPct": 0.0
         },
         {
           "date": "2026-11-27",
           "bull": 0,
-          "turnBull": 39,
+          "turnBull": 38,
           "turnBear": 0,
           "bear": 1,
           "bullPct": 0.0
@@ -189,30 +189,30 @@
         {
           "date": "2026-11-30",
           "bull": 8,
-          "turnBull": 32,
+          "turnBull": 31,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 20.0
+          "bullPct": 20.51
         },
         {
           "date": "2026-12-01",
           "bull": 24,
-          "turnBull": 16,
+          "turnBull": 15,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 60.0
+          "bullPct": 61.54
         },
         {
           "date": "2026-12-02",
-          "bull": 39,
+          "bull": 38,
           "turnBull": 1,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 97.5
+          "bullPct": 97.44
         },
         {
           "date": "2026-12-03",
-          "bull": 40,
+          "bull": 39,
           "turnBull": 0,
           "turnBear": 0,
           "bear": 0,
@@ -220,8 +220,8 @@
         },
         {
           "date": "2026-12-04",
-          "total": 40,
-          "bull": 40,
+          "total": 39,
+          "bull": 39,
           "turnBull": 0,
           "turnBear": 0,
           "bear": 0,
