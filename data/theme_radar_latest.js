@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T14:10:47+08:00",
+  "generated_at": "2026-12-04T14:12:27+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": 0.43,
+      "change_pct": 0.27,
       "constituents": 119,
-      "members": "跨境支付 +0.43% / 移动支付 -0.92%",
+      "members": "跨境支付 +0.27% / 移动支付 -1.01%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 0.17,
+      "change_pct": 0.08,
       "constituents": 38,
-      "members": "电子身份证 +0.17%",
+      "members": "电子身份证 +0.08%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为欧拉",
-      "change_pct": 0.14,
-      "constituents": 187,
-      "members": "华为欧拉 +0.14% / 华为昇腾 -0.93% / 华为鲲鹏 -1.57%",
-      "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 0.08,
+      "change_pct": -0.03,
       "constituents": 86,
-      "members": "量子科技 +0.08%",
+      "members": "量子科技 -0.03%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为欧拉",
+      "change_pct": -0.04,
+      "constituents": 187,
+      "members": "华为欧拉 -0.04% / 华为昇腾 -1.07% / 华为鲲鹏 -1.74%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": -0.11,
+      "change_pct": -0.12,
       "constituents": 41,
-      "members": "白酒 -0.11%",
+      "members": "白酒 -0.12%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 3,
-      "avg_change_pct": 4.99,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 4.93,
+      "avg_rank": 3.3,
+      "latest_rank": 4,
       "dates": "12-04、12-02、11-30"
     },
     {
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.88,
+      "avg_change_pct": 2.83,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04、12-03"
@@ -77,9 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.27,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.22,
+      "avg_rank": 3.5,
+      "latest_rank": 3,
       "dates": "12-04、12-03"
     },
     {
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.43,
+      "avg_change_pct": 0.27,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-04"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.11,
+      "avg_change_pct": -0.12,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
