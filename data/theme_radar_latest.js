@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T11:02:02+08:00",
+  "generated_at": "2026-12-04T11:03:04+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 0.83,
+      "change_pct": 0.69,
       "constituents": 86,
-      "members": "量子科技 +0.83%",
+      "members": "量子科技 +0.69%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "转基因",
-      "representative": "转基因",
-      "change_pct": 0.61,
-      "constituents": 20,
-      "members": "转基因 +0.61%",
-      "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 0.6,
+      "change_pct": 0.67,
       "constituents": 18,
-      "members": "水产概念 +0.60%",
+      "members": "水产概念 +0.67%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "转基因",
+      "representative": "转基因",
+      "change_pct": 0.65,
+      "constituents": 20,
+      "members": "转基因 +0.65%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": 0.54,
+      "change_pct": 0.62,
       "constituents": 41,
-      "members": "白酒 +0.54%",
+      "members": "白酒 +0.62%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": 0.28,
+      "change_pct": 0.17,
       "constituents": 119,
-      "members": "跨境支付 +0.28% / 移动支付 -0.21%",
+      "members": "跨境支付 +0.17% / 移动支付 -0.28%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.65,
+      "avg_change_pct": 2.58,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-04、12-03"
@@ -73,21 +73,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-02、11-30"
     },
     {
-      "theme": "转基因",
+      "theme": "水产概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.61,
+      "avg_change_pct": 0.67,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
     },
     {
-      "theme": "水产概念",
+      "theme": "转基因",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.6,
+      "avg_change_pct": 0.65,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.54,
+      "avg_change_pct": 0.62,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.28,
+      "avg_change_pct": 0.17,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
