@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:57:15+08:00",
+  "generated_at": "2026-12-04T10:58:02+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
   "daily_top": [
     {
       "date": "2026-12-04",
-      "theme": "量子科技",
-      "representative": "量子科技",
-      "change_pct": 0.99,
-      "constituents": 86,
-      "members": "量子科技 +0.99%",
+      "theme": "转基因",
+      "representative": "转基因",
+      "change_pct": 0.71,
+      "constituents": 20,
+      "members": "转基因 +0.71%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
-      "theme": "转基因",
-      "representative": "转基因",
-      "change_pct": 0.93,
-      "constituents": 20,
-      "members": "转基因 +0.93%",
+      "theme": "量子科技",
+      "representative": "量子科技",
+      "change_pct": 0.7,
+      "constituents": 86,
+      "members": "量子科技 +0.70%",
       "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 0.81,
+      "change_pct": 0.58,
       "constituents": 18,
-      "members": "水产概念 +0.81%",
+      "members": "水产概念 +0.58%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": 0.66,
+      "change_pct": 0.54,
       "constituents": 41,
-      "members": "白酒 +0.66%",
+      "members": "白酒 +0.54%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
-      "theme": "芯片概念/汽车电子/消费电子概念",
-      "representative": "AI芯片",
-      "change_pct": 0.6,
-      "constituents": 1060,
-      "members": "AI芯片 +0.60% / MCU芯片 +0.43% / 汽车芯片 +0.06% / 存储芯片 -0.57% / 芯片概念 -0.87% / 智能穿戴 -1.06%",
+      "theme": "移动支付/跨境支付",
+      "representative": "跨境支付",
+      "change_pct": 0.31,
+      "constituents": 119,
+      "members": "跨境支付 +0.31% / 移动支付 -0.15%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.73,
-      "avg_rank": 2.5,
-      "latest_rank": 1,
+      "avg_change_pct": 2.58,
+      "avg_rank": 3.0,
+      "latest_rank": 2,
       "dates": "12-04、12-03"
     },
     {
@@ -77,9 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.93,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 0.71,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-04"
     },
     {
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.81,
+      "avg_change_pct": 0.58,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
@@ -97,17 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.66,
+      "avg_change_pct": 0.54,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
     },
     {
-      "theme": "芯片概念/汽车电子/消费电子概念",
+      "theme": "移动支付/跨境支付",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.6,
+      "avg_change_pct": 0.31,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
