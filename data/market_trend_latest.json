@@ -1,7 +1,7 @@
 {
   "dataDate": "2026-12-04",
-  "generatedAt": "2026-12-04 10:54",
-  "reportGeneratedAt": "2026-12-04 10:54",
+  "generatedAt": "2026-12-04 10:55",
+  "reportGeneratedAt": "2026-12-04 10:55",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-04.xlsx",
@@ -14,7 +14,7 @@
     "positiveGroups": 7,
     "negativeGroups": 13,
     "positiveTransitions": 51,
-    "negativeTransitions": 171
+    "negativeTransitions": 170
   },
   "phaseLegend": [
     {
@@ -320,96 +320,6 @@
       ]
     },
     {
-      "name": "军工",
-      "date": "2026-12-04",
-      "total": 29,
-      "bull": 20,
-      "turnBull": 0,
-      "turnBear": 9,
-      "bear": 0,
-      "newBull": 0,
-      "confirm": 4,
-      "direct": 0,
-      "positive": 4,
-      "negative": 6,
-      "bullPct": 68.97,
-      "state": "转多确认",
-      "action": "修复进入确认，观察扩散",
-      "change": "多 22→20；空转多 6→0；多转空 1→9；空 0→0",
-      "id": "defense",
-      "code": "DEFENSE",
-      "score": 6.9,
-      "fulfilled": 4,
-      "netBias": 20,
-      "phase": "温和修复",
-      "badge": "边际改善",
-      "tone": "amber",
-      "setup": "0",
-      "setupCaption": "空转多候选",
-      "confirmValue": "4",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 20/29，空头 0；空转多候选 0，今日转多确认 4，反向转空 9。多 22→20；空转多 6→0；多转空 1→9；空 0→0，修复进入确认，观察扩散。",
-      "history": [
-        {
-          "date": "2026-11-26",
-          "bull": 2,
-          "turnBull": 1,
-          "turnBear": 1,
-          "bear": 25,
-          "bullPct": 6.9
-        },
-        {
-          "date": "2026-11-27",
-          "bull": 3,
-          "turnBull": 25,
-          "turnBear": 0,
-          "bear": 1,
-          "bullPct": 10.34
-        },
-        {
-          "date": "2026-11-30",
-          "bull": 7,
-          "turnBull": 22,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 24.14
-        },
-        {
-          "date": "2026-12-01",
-          "bull": 7,
-          "turnBull": 21,
-          "turnBear": 1,
-          "bear": 0,
-          "bullPct": 24.14
-        },
-        {
-          "date": "2026-12-02",
-          "bull": 18,
-          "turnBull": 11,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 62.07
-        },
-        {
-          "date": "2026-12-03",
-          "bull": 22,
-          "turnBull": 6,
-          "turnBear": 1,
-          "bear": 0,
-          "bullPct": 75.86
-        },
-        {
-          "date": "2026-12-04",
-          "total": 29,
-          "bull": 20,
-          "turnBull": 0,
-          "turnBear": 9,
-          "bear": 0,
-          "bullPct": 68.97
-        }
-      ]
-    },
-    {
       "name": "AIDC",
       "date": "2026-12-04",
       "total": 31,
@@ -586,6 +496,96 @@
           "turnBear": 1,
           "bear": 0,
           "bullPct": 97.92
+        }
+      ]
+    },
+    {
+      "name": "军工",
+      "date": "2026-12-04",
+      "total": 29,
+      "bull": 19,
+      "turnBull": 0,
+      "turnBear": 10,
+      "bear": 0,
+      "newBull": 0,
+      "confirm": 4,
+      "direct": 0,
+      "positive": 4,
+      "negative": 7,
+      "bullPct": 65.52,
+      "state": "转多确认",
+      "action": "修复进入确认，观察扩散",
+      "change": "多 22→19；空转多 6→0；多转空 1→10；空 0→0",
+      "id": "defense",
+      "code": "DEFENSE",
+      "score": 3.4,
+      "fulfilled": 4,
+      "netBias": 19,
+      "phase": "温和修复",
+      "badge": "边际改善",
+      "tone": "amber",
+      "setup": "0",
+      "setupCaption": "空转多候选",
+      "confirmValue": "4",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 19/29，空头 0；空转多候选 0，今日转多确认 4，反向转空 10。多 22→19；空转多 6→0；多转空 1→10；空 0→0，修复进入确认，观察扩散。",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "bull": 2,
+          "turnBull": 1,
+          "turnBear": 1,
+          "bear": 25,
+          "bullPct": 6.9
+        },
+        {
+          "date": "2026-11-27",
+          "bull": 3,
+          "turnBull": 25,
+          "turnBear": 0,
+          "bear": 1,
+          "bullPct": 10.34
+        },
+        {
+          "date": "2026-11-30",
+          "bull": 7,
+          "turnBull": 22,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 24.14
+        },
+        {
+          "date": "2026-12-01",
+          "bull": 7,
+          "turnBull": 21,
+          "turnBear": 1,
+          "bear": 0,
+          "bullPct": 24.14
+        },
+        {
+          "date": "2026-12-02",
+          "bull": 18,
+          "turnBull": 11,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 62.07
+        },
+        {
+          "date": "2026-12-03",
+          "bull": 22,
+          "turnBull": 6,
+          "turnBear": 1,
+          "bear": 0,
+          "bullPct": 75.86
+        },
+        {
+          "date": "2026-12-04",
+          "total": 29,
+          "bull": 19,
+          "turnBull": 0,
+          "turnBear": 10,
+          "bear": 0,
+          "bullPct": 65.52
         }
       ]
     },
@@ -1400,6 +1400,96 @@
       ]
     },
     {
+      "name": "金属矿业",
+      "date": "2026-12-04",
+      "total": 39,
+      "bull": 25,
+      "turnBull": 0,
+      "turnBear": 14,
+      "bear": 0,
+      "newBull": 0,
+      "confirm": 1,
+      "direct": 0,
+      "positive": 1,
+      "negative": 8,
+      "bullPct": 64.1,
+      "state": "转多确认",
+      "action": "修复进入确认，观察扩散",
+      "change": "多 32→25；空转多 7→0；多转空 0→14；空 0→0",
+      "id": "metal-mining",
+      "code": "METAL MINING",
+      "score": -15.4,
+      "fulfilled": 1,
+      "netBias": 25,
+      "phase": "转空加速",
+      "badge": "风险升高",
+      "tone": "red",
+      "setup": "0",
+      "setupCaption": "空转多候选",
+      "confirmValue": "1",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 25/39，空头 0；空转多候选 0，今日转多确认 1，反向转空 14。多 32→25；空转多 7→0；多转空 0→14；空 0→0，修复进入确认，观察扩散。",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "bull": 0,
+          "turnBull": 2,
+          "turnBear": 0,
+          "bear": 37,
+          "bullPct": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "bull": 2,
+          "turnBull": 30,
+          "turnBear": 0,
+          "bear": 7,
+          "bullPct": 5.13
+        },
+        {
+          "date": "2026-11-30",
+          "bull": 5,
+          "turnBull": 26,
+          "turnBear": 0,
+          "bear": 8,
+          "bullPct": 12.82
+        },
+        {
+          "date": "2026-12-01",
+          "bull": 10,
+          "turnBull": 28,
+          "turnBear": 0,
+          "bear": 1,
+          "bullPct": 25.64
+        },
+        {
+          "date": "2026-12-02",
+          "bull": 19,
+          "turnBull": 20,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 48.72
+        },
+        {
+          "date": "2026-12-03",
+          "bull": 32,
+          "turnBull": 7,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 82.05
+        },
+        {
+          "date": "2026-12-04",
+          "total": 39,
+          "bull": 25,
+          "turnBull": 0,
+          "turnBear": 14,
+          "bear": 0,
+          "bullPct": 64.1
+        }
+      ]
+    },
+    {
       "name": "半导体芯片",
       "date": "2026-12-04",
       "total": 44,
@@ -1666,96 +1756,6 @@
           "turnBear": 19,
           "bear": 0,
           "bullPct": 68.85
-        }
-      ]
-    },
-    {
-      "name": "金属矿业",
-      "date": "2026-12-04",
-      "total": 39,
-      "bull": 23,
-      "turnBull": 0,
-      "turnBear": 16,
-      "bear": 0,
-      "newBull": 0,
-      "confirm": 1,
-      "direct": 0,
-      "positive": 1,
-      "negative": 10,
-      "bullPct": 58.97,
-      "state": "转多确认",
-      "action": "修复进入确认，观察扩散",
-      "change": "多 32→23；空转多 7→0；多转空 0→16；空 0→0",
-      "id": "metal-mining",
-      "code": "METAL MINING",
-      "score": -20.5,
-      "fulfilled": 1,
-      "netBias": 23,
-      "phase": "转空加速",
-      "badge": "风险升高",
-      "tone": "red",
-      "setup": "0",
-      "setupCaption": "空转多候选",
-      "confirmValue": "1",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 23/39，空头 0；空转多候选 0，今日转多确认 1，反向转空 16。多 32→23；空转多 7→0；多转空 0→16；空 0→0，修复进入确认，观察扩散。",
-      "history": [
-        {
-          "date": "2026-11-26",
-          "bull": 0,
-          "turnBull": 2,
-          "turnBear": 0,
-          "bear": 37,
-          "bullPct": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "bull": 2,
-          "turnBull": 30,
-          "turnBear": 0,
-          "bear": 7,
-          "bullPct": 5.13
-        },
-        {
-          "date": "2026-11-30",
-          "bull": 5,
-          "turnBull": 26,
-          "turnBear": 0,
-          "bear": 8,
-          "bullPct": 12.82
-        },
-        {
-          "date": "2026-12-01",
-          "bull": 10,
-          "turnBull": 28,
-          "turnBear": 0,
-          "bear": 1,
-          "bullPct": 25.64
-        },
-        {
-          "date": "2026-12-02",
-          "bull": 19,
-          "turnBull": 20,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 48.72
-        },
-        {
-          "date": "2026-12-03",
-          "bull": 32,
-          "turnBull": 7,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 82.05
-        },
-        {
-          "date": "2026-12-04",
-          "total": 39,
-          "bull": 23,
-          "turnBull": 0,
-          "turnBear": 16,
-          "bear": 0,
-          "bullPct": 58.97
         }
       ]
     },

@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:54:02+08:00",
+  "generated_at": "2026-12-04T10:56:04+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 1.13,
+      "change_pct": 1.1,
       "constituents": 86,
-      "members": "量子科技 +1.13%",
+      "members": "量子科技 +1.10%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
-      "theme": "芯片概念/汽车电子/消费电子概念",
-      "representative": "AI芯片",
-      "change_pct": 0.74,
-      "constituents": 1060,
-      "members": "AI芯片 +0.74% / MCU芯片 +0.54% / 汽车芯片 +0.20% / 存储芯片 -0.45% / 芯片概念 -0.78% / 汽车电子 -0.95%",
+      "theme": "转基因",
+      "representative": "转基因",
+      "change_pct": 0.97,
+      "constituents": 20,
+      "members": "转基因 +0.97%",
       "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 0.73,
+      "change_pct": 0.81,
       "constituents": 18,
-      "members": "水产概念 +0.73%",
+      "members": "水产概念 +0.81%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
-      "theme": "转基因",
-      "representative": "转基因",
-      "change_pct": 0.67,
-      "constituents": 20,
-      "members": "转基因 +0.67%",
+      "theme": "芯片概念/汽车电子/消费电子概念",
+      "representative": "AI芯片",
+      "change_pct": 0.77,
+      "constituents": 1060,
+      "members": "AI芯片 +0.77% / MCU芯片 +0.58% / 汽车芯片 +0.25% / 存储芯片 -0.37% / 芯片概念 -0.71% / 汽车电子 -0.90%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": 0.63,
+      "change_pct": 0.69,
       "constituents": 41,
-      "members": "白酒 +0.63%",
+      "members": "白酒 +0.69%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.8,
+      "avg_change_pct": 2.79,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-04、12-03"
@@ -73,11 +73,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-02、11-30"
     },
     {
-      "theme": "芯片概念/汽车电子/消费电子概念",
+      "theme": "转基因",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.74,
+      "avg_change_pct": 0.97,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
@@ -87,17 +87,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.73,
+      "avg_change_pct": 0.81,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
     },
     {
-      "theme": "转基因",
+      "theme": "芯片概念/汽车电子/消费电子概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.67,
+      "avg_change_pct": 0.77,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.63,
+      "avg_change_pct": 0.69,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
