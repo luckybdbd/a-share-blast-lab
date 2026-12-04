@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:58:49+08:00",
+  "generated_at": "2026-12-04T10:00:35+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,36 +9,36 @@
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 4.23,
+      "change_pct": 4.05,
       "constituents": 86,
-      "members": "量子科技 +4.23%",
+      "members": "量子科技 +4.05%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 3.65,
+      "change_pct": 3.32,
       "constituents": 38,
-      "members": "电子身份证 +3.65%",
+      "members": "电子身份证 +3.32%",
       "rank": 2
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "芯片概念/汽车电子/消费电子概念",
+      "representative": "MCU芯片",
+      "change_pct": 2.97,
+      "constituents": 1060,
+      "members": "MCU芯片 +2.97% / AI芯片 +2.93% / 汽车芯片 +2.92% / 存储芯片 +2.38% / 芯片概念 +1.75% / 汽车电子 +1.72%",
+      "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "数字货币",
       "representative": "数字货币",
-      "change_pct": 3.2,
+      "change_pct": 2.84,
       "constituents": 82,
-      "members": "数字货币 +3.20%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "芯片概念/汽车电子/消费电子概念",
-      "representative": "AI芯片",
-      "change_pct": 2.97,
-      "constituents": 1060,
-      "members": "AI芯片 +2.97% / MCU芯片 +2.91% / 汽车芯片 +2.88% / 存储芯片 +2.29% / 芯片概念 +1.76% / 汽车电子 +1.71%",
+      "members": "数字货币 +2.84%",
       "rank": 4
     },
     {
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.62,
+      "avg_change_pct": 4.45,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04、12-03"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.35,
+      "avg_change_pct": 4.26,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-04、12-03"
@@ -83,21 +83,21 @@
       "dates": "12-02、11-30"
     },
     {
-      "theme": "数字货币",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.2,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-04"
-    },
-    {
       "theme": "芯片概念/汽车电子/消费电子概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 2.97,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-04"
+    },
+    {
+      "theme": "数字货币",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.84,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
