@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:51:50+08:00",
+  "generated_at": "2026-12-04T09:52:51+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 4.15,
+      "change_pct": 4.21,
       "constituents": 86,
-      "members": "量子科技 +4.15%",
+      "members": "量子科技 +4.21%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 3.46,
+      "change_pct": 3.37,
       "constituents": 38,
-      "members": "电子身份证 +3.46%",
+      "members": "电子身份证 +3.37%",
       "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "芯片概念/汽车电子/消费电子概念",
       "representative": "AI芯片",
-      "change_pct": 2.96,
+      "change_pct": 3.24,
       "constituents": 1060,
-      "members": "AI芯片 +2.96% / 汽车芯片 +2.84% / MCU芯片 +2.80% / 存储芯片 +2.15% / 汽车电子 +1.71% / 芯片概念 +1.70%",
+      "members": "AI芯片 +3.24% / MCU芯片 +3.18% / 汽车芯片 +3.17% / 存储芯片 +2.48% / 芯片概念 +1.91% / 汽车电子 +1.91%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "数字货币",
       "representative": "数字货币",
-      "change_pct": 2.81,
+      "change_pct": 2.75,
       "constituents": 82,
-      "members": "数字货币 +2.81%",
+      "members": "数字货币 +2.75%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
-      "theme": "数据要素/安全",
-      "representative": "数据安全",
-      "change_pct": 2.62,
-      "constituents": 349,
-      "members": "数据安全 +2.62% / 网络安全 +1.95% / 数字水印 +1.92% / 数据确权 +1.76% / 数据要素 +1.18% / 时空大数据 +0.67%",
+      "theme": "EDR概念",
+      "representative": "EDR概念",
+      "change_pct": 2.67,
+      "constituents": 14,
+      "members": "EDR概念 +2.67%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.52,
+      "avg_change_pct": 4.47,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04、12-03"
@@ -67,20 +67,10 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.31,
+      "avg_change_pct": 4.34,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-04、12-03"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 4.27,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-04、12-02"
     },
     {
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
@@ -97,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.96,
+      "avg_change_pct": 3.24,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
@@ -107,9 +97,19 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.81,
+      "avg_change_pct": 2.75,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-04"
+    },
+    {
+      "theme": "EDR概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.67,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-04"
     },
     {
@@ -241,6 +241,16 @@
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.91,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-02"
     },
     {
       "theme": "PVDF概念",
