@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T14:13:48+08:00",
+  "generated_at": "2026-12-04T14:15:26+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
   "daily_top": [
     {
       "date": "2026-12-04",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为欧拉",
+      "change_pct": 0.79,
+      "constituents": 187,
+      "members": "华为欧拉 +0.79% / 华为昇腾 -0.49% / 华为鲲鹏 -1.19%",
+      "rank": 1
+    },
+    {
+      "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": 0.37,
+      "change_pct": 0.59,
       "constituents": 119,
-      "members": "跨境支付 +0.37% / 移动支付 -0.94%",
-      "rank": 1
+      "members": "跨境支付 +0.59% / 移动支付 -0.71%",
+      "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 0.23,
+      "change_pct": 0.44,
       "constituents": 38,
-      "members": "电子身份证 +0.23%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为欧拉",
-      "change_pct": 0.14,
-      "constituents": 187,
-      "members": "华为欧拉 +0.14% / 华为昇腾 -0.95% / 华为鲲鹏 -1.59%",
+      "members": "电子身份证 +0.44%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 0.06,
+      "change_pct": 0.28,
       "constituents": 86,
-      "members": "量子科技 +0.06%",
+      "members": "量子科技 +0.28%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
-      "theme": "白酒",
-      "representative": "白酒",
-      "change_pct": -0.03,
-      "constituents": 41,
-      "members": "白酒 -0.03%",
+      "theme": "数字货币",
+      "representative": "数字货币",
+      "change_pct": 0.04,
+      "constituents": 82,
+      "members": "数字货币 +0.04%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 3,
-      "avg_change_pct": 4.99,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 5.21,
+      "avg_rank": 2.3,
+      "latest_rank": 1,
       "dates": "12-04、12-02、11-30"
     },
     {
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.91,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 3.01,
+      "avg_rank": 2.5,
+      "latest_rank": 3,
       "dates": "12-04、12-03"
     },
     {
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.26,
+      "avg_change_pct": 2.38,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04、12-03"
@@ -87,17 +87,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.37,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
+      "avg_change_pct": 0.59,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-04"
     },
     {
-      "theme": "白酒",
+      "theme": "数字货币",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.03,
+      "avg_change_pct": 0.04,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
