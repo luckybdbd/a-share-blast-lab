@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T14:53:26+08:00",
+  "generated_at": "2026-12-04T14:54:31+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,27 +9,27 @@
       "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": -0.16,
+      "change_pct": -0.12,
       "constituents": 119,
-      "members": "跨境支付 -0.16% / 移动支付 -1.73%",
+      "members": "跨境支付 -0.12% / 移动支付 -1.73%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": -0.43,
+      "change_pct": -0.37,
       "constituents": 41,
-      "members": "白酒 -0.43%",
+      "members": "白酒 -0.37%",
       "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "券商金股",
       "representative": "券商金股",
-      "change_pct": -0.63,
+      "change_pct": -0.58,
       "constituents": 24,
-      "members": "券商金股 -0.63%",
+      "members": "券商金股 -0.58%",
       "rank": 3
     },
     {
@@ -45,9 +45,9 @@
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": -0.91,
+      "change_pct": -0.9,
       "constituents": 86,
-      "members": "量子科技 -0.91%",
+      "members": "量子科技 -0.90%",
       "rank": 5
     }
   ],
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.16,
+      "avg_change_pct": -0.12,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-04"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.43,
+      "avg_change_pct": -0.37,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.63,
+      "avg_change_pct": -0.58,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
