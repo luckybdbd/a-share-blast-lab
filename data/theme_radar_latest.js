@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:10:37+08:00",
+  "generated_at": "2026-12-04T10:12:53+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 3.36,
+      "change_pct": 3.31,
       "constituents": 86,
-      "members": "量子科技 +3.36%",
+      "members": "量子科技 +3.31%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "芯片概念/汽车电子/消费电子概念",
       "representative": "AI芯片",
-      "change_pct": 3.12,
+      "change_pct": 2.94,
       "constituents": 1060,
-      "members": "AI芯片 +3.12% / MCU芯片 +2.99% / 汽车芯片 +2.82% / 存储芯片 +2.20% / 汽车电子 +1.70% / 智能穿戴 +1.63%",
+      "members": "AI芯片 +2.94% / MCU芯片 +2.86% / 汽车芯片 +2.63% / 存储芯片 +2.00% / 汽车电子 +1.43% / 芯片概念 +1.43%",
       "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "EDR概念",
       "representative": "EDR概念",
-      "change_pct": 2.79,
+      "change_pct": 2.72,
       "constituents": 14,
-      "members": "EDR概念 +2.79%",
+      "members": "EDR概念 +2.72%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 2.36,
+      "change_pct": 2.45,
       "constituents": 38,
-      "members": "电子身份证 +2.36%",
+      "members": "电子身份证 +2.45%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 2.29,
-      "constituents": 28,
-      "members": "高带宽内存 +2.29%",
+      "theme": "数字货币",
+      "representative": "数字货币",
+      "change_pct": 2.14,
+      "constituents": 82,
+      "members": "数字货币 +2.14%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 3.92,
+      "avg_change_pct": 3.96,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-04、12-03"
@@ -67,28 +67,18 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 3.97,
+      "avg_change_pct": 4.02,
       "avg_rank": 3.0,
       "latest_rank": 4,
       "dates": "12-04、12-03"
-    },
-    {
-      "theme": "高带宽内存",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 6.38,
-      "avg_rank": 3.0,
-      "latest_rank": 5,
-      "dates": "12-04、11-30"
     },
     {
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 7.42,
-      "avg_rank": 3.0,
+      "avg_change_pct": 7.62,
+      "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-02、11-30"
     },
@@ -97,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.12,
+      "avg_change_pct": 2.94,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
@@ -107,10 +97,30 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.79,
+      "avg_change_pct": 2.72,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
+    },
+    {
+      "theme": "数字货币",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.14,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-04"
+    },
+    {
+      "theme": "高带宽内存",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 10.25,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "11-30"
     },
     {
       "theme": "民爆概念",
@@ -127,17 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.22,
+      "avg_change_pct": 2.17,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
     },
     {
-      "theme": "光刻机",
+      "theme": "机器人",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 9.2,
+      "avg_change_pct": 9.23,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-30"
@@ -157,17 +167,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.09,
+      "avg_change_pct": 1.11,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
     },
     {
-      "theme": "机器人",
+      "theme": "光刻机",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 8.77,
+      "avg_change_pct": 8.78,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30"
@@ -203,21 +213,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01"
     },
     {
-      "theme": "大基金持股",
+      "theme": "数据要素/安全",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 8.13,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "11-30"
-    },
-    {
-      "theme": "MLOps概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.93,
+      "avg_change_pct": 6.1,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
@@ -233,11 +233,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01"
     },
     {
-      "theme": "数据要素/安全",
+      "theme": "大基金持股",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.91,
+      "avg_change_pct": 8.13,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "11-30"
+    },
+    {
+      "theme": "MLOps概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.93,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
@@ -257,7 +267,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.85,
+      "avg_change_pct": 0.74,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
