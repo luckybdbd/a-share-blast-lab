@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T11:17:32+08:00",
+  "generated_at": "2026-12-04T11:19:31+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 0.59,
+      "change_pct": 0.39,
       "constituents": 18,
-      "members": "水产概念 +0.59%",
+      "members": "水产概念 +0.39%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": 0.42,
+      "change_pct": 0.18,
       "constituents": 41,
-      "members": "白酒 +0.42%",
+      "members": "白酒 +0.18%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "量子科技",
-      "representative": "量子科技",
-      "change_pct": 0.39,
-      "constituents": 86,
-      "members": "量子科技 +0.39%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "移动支付/跨境支付",
-      "representative": "跨境支付",
-      "change_pct": 0.31,
-      "constituents": 119,
-      "members": "跨境支付 +0.31% / 移动支付 -0.31%",
-      "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "转基因",
       "representative": "转基因",
-      "change_pct": 0.28,
+      "change_pct": 0.11,
       "constituents": 20,
-      "members": "转基因 +0.28%",
+      "members": "转基因 +0.11%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "量子科技",
+      "representative": "量子科技",
+      "change_pct": 0.07,
+      "constituents": 86,
+      "members": "量子科技 +0.07%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "移动支付/跨境支付",
+      "representative": "跨境支付",
+      "change_pct": 0.03,
+      "constituents": 119,
+      "members": "跨境支付 +0.03% / 移动支付 -0.63%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.43,
-      "avg_rank": 3.5,
-      "latest_rank": 3,
+      "avg_change_pct": 2.27,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-04、12-03"
     },
     {
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.59,
+      "avg_change_pct": 0.39,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-04"
@@ -87,19 +87,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.42,
+      "avg_change_pct": 0.18,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-04"
-    },
-    {
-      "theme": "移动支付/跨境支付",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.31,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-04"
     },
     {
@@ -107,7 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.28,
+      "avg_change_pct": 0.11,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-04"
+    },
+    {
+      "theme": "移动支付/跨境支付",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.03,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
