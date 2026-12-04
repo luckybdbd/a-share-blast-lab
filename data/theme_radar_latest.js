@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T13:35:26+08:00",
+  "generated_at": "2026-12-04T13:36:15+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": 0.39,
+      "change_pct": 0.34,
       "constituents": 119,
-      "members": "跨境支付 +0.39% / 移动支付 -1.05%",
+      "members": "跨境支付 +0.34% / 移动支付 -1.15%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为欧拉",
-      "change_pct": 0.04,
-      "constituents": 187,
-      "members": "华为欧拉 +0.04% / 华为昇腾 -1.07% / 华为鲲鹏 -1.79%",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": -0.01,
+      "constituents": 18,
+      "members": "水产概念 -0.01%",
       "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": 0.02,
+      "change_pct": -0.06,
       "constituents": 41,
-      "members": "白酒 +0.02%",
+      "members": "白酒 -0.06%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
-      "theme": "水产概念",
-      "representative": "水产概念",
-      "change_pct": -0.02,
-      "constituents": 18,
-      "members": "水产概念 -0.02%",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为欧拉",
+      "change_pct": -0.12,
+      "constituents": 187,
+      "members": "华为欧拉 -0.12% / 华为昇腾 -1.10% / 华为鲲鹏 -1.88%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": -0.21,
+      "change_pct": -0.31,
       "constituents": 38,
-      "members": "电子身份证 -0.21%",
+      "members": "电子身份证 -0.31%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 3,
-      "avg_change_pct": 4.96,
-      "avg_rank": 2.7,
-      "latest_rank": 2,
+      "avg_change_pct": 4.9,
+      "avg_rank": 3.3,
+      "latest_rank": 4,
       "dates": "12-04、12-02、11-30"
     },
     {
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.69,
+      "avg_change_pct": 2.64,
       "avg_rank": 3.5,
       "latest_rank": 5,
       "dates": "12-04、12-03"
@@ -77,19 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.39,
+      "avg_change_pct": 0.34,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-04"
-    },
-    {
-      "theme": "白酒",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.02,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-04"
     },
     {
@@ -97,9 +87,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.02,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": -0.01,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-04"
+    },
+    {
+      "theme": "白酒",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": -0.06,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-04"
     },
     {
