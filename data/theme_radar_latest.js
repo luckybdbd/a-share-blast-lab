@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:39:21+08:00",
+  "generated_at": "2026-12-04T09:40:19+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,28 +9,19 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 3.38,
+      "change_pct": 3.31,
       "constituents": 86,
-      "members": "量子科技 +3.38%",
+      "members": "量子科技 +3.31%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 2.98,
+      "change_pct": 3.01,
       "constituents": 38,
-      "members": "电子身份证 +2.98%",
+      "members": "电子身份证 +3.01%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "芯片概念/汽车电子/消费电子概念",
-      "representative": "AI芯片",
-      "change_pct": 2.57,
-      "constituents": 1060,
-      "members": "AI芯片 +2.57% / 汽车芯片 +2.52% / MCU芯片 +2.45% / 存储芯片 +2.09% / 芯片概念 +1.46% / 汽车电子 +1.41%",
-      "rank": 3
     },
     {
       "date": "2026-12-04",
@@ -39,15 +30,24 @@ window.THEME_RADAR_DATA = {
       "change_pct": 2.51,
       "constituents": 82,
       "members": "数字货币 +2.51%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "芯片概念/汽车电子/消费电子概念",
+      "representative": "AI芯片",
+      "change_pct": 2.27,
+      "constituents": 1060,
+      "members": "AI芯片 +2.27% / 汽车芯片 +2.18% / MCU芯片 +2.11% / 存储芯片 +1.67% / 芯片概念 +1.23% / 汽车电子 +1.17%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 2.23,
+      "change_pct": 2.2,
       "constituents": 349,
-      "members": "数据安全 +2.23% / 网络安全 +1.67% / 数字水印 +1.58% / 数据确权 +1.16% / 数据要素 +0.72% / 时空大数据 +0.10%",
+      "members": "数据安全 +2.20% / 网络安全 +1.61% / 数字水印 +1.46% / 数据确权 +1.13% / 数据要素 +0.62% / 时空大数据 +0.06%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.28,
+      "avg_change_pct": 4.29,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04、12-03"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 3.92,
+      "avg_change_pct": 3.89,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-04、12-03"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.07,
+      "avg_change_pct": 4.05,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04、12-02"
@@ -93,21 +93,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-02、11-30"
     },
     {
-      "theme": "芯片概念/汽车电子/消费电子概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.57,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-04"
-    },
-    {
       "theme": "数字货币",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 2.51,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-04"
+    },
+    {
+      "theme": "芯片概念/汽车电子/消费电子概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.27,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
