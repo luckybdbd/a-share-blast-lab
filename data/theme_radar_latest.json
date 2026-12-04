@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:00:35+08:00",
+  "generated_at": "2026-12-04T10:01:43+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 4.05,
+      "change_pct": 4.17,
       "constituents": 86,
-      "members": "量子科技 +4.05%",
+      "members": "量子科技 +4.17%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 3.32,
+      "change_pct": 3.57,
       "constituents": 38,
-      "members": "电子身份证 +3.32%",
+      "members": "电子身份证 +3.57%",
       "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "芯片概念/汽车电子/消费电子概念",
       "representative": "MCU芯片",
-      "change_pct": 2.97,
+      "change_pct": 3.22,
       "constituents": 1060,
-      "members": "MCU芯片 +2.97% / AI芯片 +2.93% / 汽车芯片 +2.92% / 存储芯片 +2.38% / 芯片概念 +1.75% / 汽车电子 +1.72%",
+      "members": "MCU芯片 +3.22% / AI芯片 +3.22% / 汽车芯片 +3.10% / 存储芯片 +2.53% / 芯片概念 +1.90% / 汽车电子 +1.87%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "数字货币",
       "representative": "数字货币",
-      "change_pct": 2.84,
+      "change_pct": 3.04,
       "constituents": 82,
-      "members": "数字货币 +2.84%",
+      "members": "数字货币 +3.04%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "EDR概念",
       "representative": "EDR概念",
-      "change_pct": 2.73,
+      "change_pct": 2.97,
       "constituents": 14,
-      "members": "EDR概念 +2.73%",
+      "members": "EDR概念 +2.97%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.45,
+      "avg_change_pct": 4.58,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04、12-03"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.26,
+      "avg_change_pct": 4.32,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-04、12-03"
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.97,
+      "avg_change_pct": 3.22,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.84,
+      "avg_change_pct": 3.04,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.73,
+      "avg_change_pct": 2.97,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
