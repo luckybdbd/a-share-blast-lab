@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:36:57+08:00",
+  "generated_at": "2026-12-04T10:39:01+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 1.72,
+      "change_pct": 1.48,
       "constituents": 86,
-      "members": "量子科技 +1.72%",
+      "members": "量子科技 +1.48%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "白酒",
-      "representative": "白酒",
-      "change_pct": 1.24,
-      "constituents": 41,
-      "members": "白酒 +1.24%",
-      "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 1.08,
+      "change_pct": 1.3,
       "constituents": 18,
-      "members": "水产概念 +1.08%",
+      "members": "水产概念 +1.30%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "白酒",
+      "representative": "白酒",
+      "change_pct": 1.17,
+      "constituents": 41,
+      "members": "白酒 +1.17%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "转基因",
       "representative": "转基因",
-      "change_pct": 0.87,
+      "change_pct": 0.93,
       "constituents": 20,
-      "members": "转基因 +0.87%",
+      "members": "转基因 +0.93%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 0.82,
+      "change_pct": 0.57,
       "constituents": 38,
-      "members": "电子身份证 +0.82%",
+      "members": "电子身份证 +0.57%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 3.09,
+      "avg_change_pct": 2.97,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-04、12-03"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 3.2,
+      "avg_change_pct": 3.08,
       "avg_rank": 3.5,
       "latest_rank": 5,
       "dates": "12-04、12-03"
@@ -83,21 +83,21 @@
       "dates": "12-02、11-30"
     },
     {
-      "theme": "白酒",
+      "theme": "水产概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.24,
+      "avg_change_pct": 1.3,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
     },
     {
-      "theme": "水产概念",
+      "theme": "白酒",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.08,
+      "avg_change_pct": 1.17,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.87,
+      "avg_change_pct": 0.93,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
