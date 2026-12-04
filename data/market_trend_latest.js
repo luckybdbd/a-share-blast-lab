@@ -1,16 +1,16 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-04",
-  "generatedAt": "2026-12-04 11:34",
-  "reportGeneratedAt": "2026-12-04 11:34",
+  "generatedAt": "2026-12-04 12:45",
+  "reportGeneratedAt": "2026-12-04 12:45",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-04.xlsx",
   "sourcePath": "C:\\Users\\jiach\\Desktop\\今日盘中\\多空趋势\\多空阶段_2026-12-04.xlsx",
-  "sourceBrief": "",
+  "sourceBrief": "assets/多空阶段简报_2026-12-04.pptx",
   "summary": "  AI硬件 · 近 7 个交易日（11-26 ~ 12-04）：多明显变多（+286 只）、空也在收（-274 只），可以慢慢介入｜多 9→295 只、空 274→0 只、空转多 34→2、多转空 13→33｜半导体 最明显：多 4→126 只、空 123→0 只",
   "overview": {
     "groups": 23,
-    "uniqueStocks": 973,
+    "uniqueStocks": 974,
     "positiveGroups": 6,
     "negativeGroups": 13,
     "positiveTransitions": 45,
@@ -1042,8 +1042,8 @@ window.MARKET_TREND_DATA = {
     {
       "name": "算力",
       "date": "2026-12-04",
-      "total": 64,
-      "bull": 57,
+      "total": 65,
+      "bull": 58,
       "turnBull": 0,
       "turnBear": 7,
       "bear": 0,
@@ -1052,15 +1052,15 @@ window.MARKET_TREND_DATA = {
       "direct": 0,
       "positive": 1,
       "negative": 6,
-      "bullPct": 89.06,
+      "bullPct": 89.23,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 62→57；空转多 1→0；多转空 1→7；空 0→0",
+      "change": "多 62→58；空转多 1→0；多转空 1→7；空 0→0",
       "id": "compute",
       "code": "COMPUTE",
       "score": -6.2,
       "fulfilled": 1,
-      "netBias": 57,
+      "netBias": 58,
       "phase": "结构承压",
       "badge": "等待止跌",
       "tone": "cyan",
@@ -1068,64 +1068,64 @@ window.MARKET_TREND_DATA = {
       "setupCaption": "空转多候选",
       "confirmValue": "1",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 57/64，空头 0；空转多候选 0，今日转多确认 1，反向转空 7。多 62→57；空转多 1→0；多转空 1→7；空 0→0，修复进入确认，观察扩散。",
+      "thesis": "多头 58/65，空头 0；空转多候选 0，今日转多确认 1，反向转空 7。多 62→58；空转多 1→0；多转空 1→7；空 0→0，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-11-26",
-          "bull": 7,
+          "bull": 8,
           "turnBull": 3,
           "turnBear": 4,
           "bear": 50,
-          "bullPct": 10.94
+          "bullPct": 12.31
         },
         {
           "date": "2026-11-27",
-          "bull": 13,
+          "bull": 14,
           "turnBull": 50,
           "turnBear": 1,
           "bear": 0,
-          "bullPct": 20.31
+          "bullPct": 21.54
         },
         {
           "date": "2026-11-30",
-          "bull": 25,
+          "bull": 26,
           "turnBull": 39,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 39.06
+          "bullPct": 40.0
         },
         {
           "date": "2026-12-01",
-          "bull": 45,
+          "bull": 46,
           "turnBull": 19,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 70.31
+          "bullPct": 70.77
         },
         {
           "date": "2026-12-02",
-          "bull": 53,
+          "bull": 54,
           "turnBull": 11,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 82.81
+          "bullPct": 83.08
         },
         {
           "date": "2026-12-03",
-          "bull": 62,
+          "bull": 63,
           "turnBull": 1,
           "turnBear": 1,
           "bear": 0,
-          "bullPct": 96.88
+          "bullPct": 96.92
         },
         {
           "date": "2026-12-04",
-          "total": 64,
-          "bull": 57,
+          "total": 65,
+          "bull": 58,
           "turnBull": 0,
           "turnBear": 7,
           "bear": 0,
-          "bullPct": 89.06
+          "bullPct": 89.23
         }
       ]
     },
@@ -1358,11 +1358,11 @@ window.MARKET_TREND_DATA = {
         },
         {
           "date": "2026-11-30",
-          "bull": 18,
-          "turnBull": 25,
+          "bull": 19,
+          "turnBull": 24,
           "turnBear": 0,
           "bear": 1,
-          "bullPct": 40.91
+          "bullPct": 43.18
         },
         {
           "date": "2026-12-01",
@@ -1472,7 +1472,7 @@ window.MARKET_TREND_DATA = {
         },
         {
           "date": "2026-12-03",
-          "bull": 67,
+          "bull": 66,
           "turnBull": 0,
           "turnBear": 0,
           "bear": 0,
@@ -1621,17 +1621,17 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-11-27",
           "bull": 2,
-          "turnBull": 30,
+          "turnBull": 31,
           "turnBear": 0,
-          "bear": 7,
+          "bear": 6,
           "bullPct": 5.13
         },
         {
           "date": "2026-11-30",
           "bull": 5,
-          "turnBull": 26,
+          "turnBull": 27,
           "turnBear": 0,
-          "bear": 8,
+          "bear": 7,
           "bullPct": 12.82
         },
         {
@@ -1644,11 +1644,11 @@ window.MARKET_TREND_DATA = {
         },
         {
           "date": "2026-12-02",
-          "bull": 19,
-          "turnBull": 20,
+          "bull": 20,
+          "turnBull": 19,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 48.72
+          "bullPct": 51.28
         },
         {
           "date": "2026-12-03",
