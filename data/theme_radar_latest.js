@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T13:00:37+08:00",
+  "generated_at": "2026-12-04T13:01:46+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 0.77,
+      "change_pct": 0.41,
       "constituents": 18,
-      "members": "水产概念 +0.77%",
+      "members": "水产概念 +0.41%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "量子科技",
-      "representative": "量子科技",
-      "change_pct": 0.51,
-      "constituents": 86,
-      "members": "量子科技 +0.51%",
-      "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": 0.47,
+      "change_pct": 0.09,
       "constituents": 119,
-      "members": "跨境支付 +0.47% / 移动支付 -0.22%",
+      "members": "跨境支付 +0.09% / 移动支付 -0.65%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "量子科技",
+      "representative": "量子科技",
+      "change_pct": 0.07,
+      "constituents": 86,
+      "members": "量子科技 +0.07%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
-      "theme": "数字货币",
-      "representative": "数字货币",
-      "change_pct": 0.35,
-      "constituents": 82,
-      "members": "数字货币 +0.35%",
+      "theme": "白酒",
+      "representative": "白酒",
+      "change_pct": 0.07,
+      "constituents": 41,
+      "members": "白酒 +0.07%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
-      "theme": "电子身份证",
-      "representative": "电子身份证",
-      "change_pct": 0.33,
-      "constituents": 38,
-      "members": "电子身份证 +0.33%",
+      "theme": "转基因",
+      "representative": "转基因",
+      "change_pct": 0.06,
+      "constituents": 20,
+      "members": "转基因 +0.06%",
       "rank": 5
     }
   ],
@@ -57,19 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.49,
-      "avg_rank": 3.0,
-      "latest_rank": 2,
-      "dates": "12-04、12-03"
-    },
-    {
-      "theme": "电子身份证",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 2.96,
+      "avg_change_pct": 2.27,
       "avg_rank": 3.5,
-      "latest_rank": 5,
+      "latest_rank": 3,
       "dates": "12-04、12-03"
     },
     {
@@ -87,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.77,
+      "avg_change_pct": 0.41,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-04"
@@ -97,19 +87,29 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.47,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 0.09,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-04"
     },
     {
-      "theme": "数字货币",
+      "theme": "白酒",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.35,
+      "avg_change_pct": 0.07,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-04"
+    },
+    {
+      "theme": "转基因",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.06,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-04"
     },
     {
@@ -161,6 +161,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-02"
+    },
+    {
+      "theme": "电子身份证",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.58,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-03"
     },
     {
       "theme": "小金属概念/金属回收/金属锌",
