@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-04",
-  "generatedAt": "2026-12-04 12:45",
-  "reportGeneratedAt": "2026-12-04 12:45",
+  "generatedAt": "2026-12-04 12:55",
+  "reportGeneratedAt": "2026-12-04 12:55",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-04.xlsx",
@@ -1358,11 +1358,11 @@ window.MARKET_TREND_DATA = {
         },
         {
           "date": "2026-11-30",
-          "bull": 19,
-          "turnBull": 24,
+          "bull": 18,
+          "turnBull": 25,
           "turnBear": 0,
           "bear": 1,
-          "bullPct": 43.18
+          "bullPct": 40.91
         },
         {
           "date": "2026-12-01",
@@ -1472,7 +1472,7 @@ window.MARKET_TREND_DATA = {
         },
         {
           "date": "2026-12-03",
-          "bull": 66,
+          "bull": 67,
           "turnBull": 0,
           "turnBear": 0,
           "bear": 0,
@@ -1621,17 +1621,17 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-11-27",
           "bull": 2,
-          "turnBull": 31,
+          "turnBull": 30,
           "turnBear": 0,
-          "bear": 6,
+          "bear": 7,
           "bullPct": 5.13
         },
         {
           "date": "2026-11-30",
           "bull": 5,
-          "turnBull": 27,
+          "turnBull": 26,
           "turnBear": 0,
-          "bear": 7,
+          "bear": 8,
           "bullPct": 12.82
         },
         {
@@ -1644,11 +1644,11 @@ window.MARKET_TREND_DATA = {
         },
         {
           "date": "2026-12-02",
-          "bull": 20,
-          "turnBull": 19,
+          "bull": 19,
+          "turnBull": 20,
           "turnBear": 0,
           "bear": 0,
-          "bullPct": 51.28
+          "bullPct": 48.72
         },
         {
           "date": "2026-12-03",
