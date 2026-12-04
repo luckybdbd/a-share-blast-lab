@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T13:30:38+08:00",
+  "generated_at": "2026-12-04T13:32:22+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": 0.35,
+      "change_pct": 0.26,
       "constituents": 119,
-      "members": "跨境支付 +0.35% / 移动支付 -1.18%",
+      "members": "跨境支付 +0.26% / 移动支付 -1.23%",
       "rank": 1
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "转基因",
+      "representative": "转基因",
+      "change_pct": 0.08,
+      "constituents": 20,
+      "members": "转基因 +0.08%",
+      "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 0.2,
+      "change_pct": 0.01,
       "constituents": 18,
-      "members": "水产概念 +0.20%",
-      "rank": 2
+      "members": "水产概念 +0.01%",
+      "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": 0.05,
+      "change_pct": -0.07,
       "constituents": 41,
-      "members": "白酒 +0.05%",
-      "rank": 3
+      "members": "白酒 -0.07%",
+      "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": -0.02,
+      "change_pct": -0.22,
       "constituents": 187,
-      "members": "华为欧拉 -0.02% / 华为昇腾 -1.07% / 华为鲲鹏 -1.77%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "电子身份证",
-      "representative": "电子身份证",
-      "change_pct": -0.19,
-      "constituents": 38,
-      "members": "电子身份证 -0.19%",
+      "members": "华为欧拉 -0.22% / 华为昇腾 -1.28% / 华为鲲鹏 -1.74%",
       "rank": 5
     }
   ],
@@ -57,29 +57,29 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 3,
-      "avg_change_pct": 4.94,
+      "avg_change_pct": 5.0,
       "avg_rank": 3.3,
-      "latest_rank": 4,
-      "dates": "12-04、12-02、11-30"
-    },
-    {
-      "theme": "电子身份证",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 2.69,
-      "avg_rank": 3.5,
       "latest_rank": 5,
-      "dates": "12-04、12-03"
+      "dates": "12-04、12-02、11-30"
     },
     {
       "theme": "移动支付/跨境支付",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.35,
+      "avg_change_pct": 0.26,
       "avg_rank": 1.0,
       "latest_rank": 1,
+      "dates": "12-04"
+    },
+    {
+      "theme": "转基因",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.08,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-04"
     },
     {
@@ -87,9 +87,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.2,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 0.01,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-04"
     },
     {
@@ -97,9 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.05,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": -0.07,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-04"
     },
     {
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 10.46,
+      "avg_change_pct": 10.25,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "11-30"
@@ -127,17 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.22,
+      "avg_change_pct": 2.17,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
     },
     {
-      "theme": "光刻机",
+      "theme": "机器人",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 9.2,
+      "avg_change_pct": 9.23,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-30"
@@ -153,21 +153,31 @@ window.THEME_RADAR_DATA = {
       "dates": "12-02"
     },
     {
+      "theme": "电子身份证",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.58,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-03"
+    },
+    {
       "theme": "小金属概念/金属回收/金属锌",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.09,
+      "avg_change_pct": 1.11,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
     },
     {
-      "theme": "机器人",
+      "theme": "光刻机",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 8.77,
+      "avg_change_pct": 8.78,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30"
@@ -203,21 +213,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01"
     },
     {
-      "theme": "大基金持股",
+      "theme": "数据要素/安全",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 8.13,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "11-30"
-    },
-    {
-      "theme": "MLOps概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.93,
+      "avg_change_pct": 6.1,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
@@ -227,7 +227,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.47,
+      "avg_change_pct": 4.62,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
@@ -243,11 +243,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01"
     },
     {
-      "theme": "数据要素/安全",
+      "theme": "大基金持股",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.91,
+      "avg_change_pct": 8.13,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "11-30"
+    },
+    {
+      "theme": "MLOps概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.93,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
@@ -267,7 +277,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.85,
+      "avg_change_pct": 0.74,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
