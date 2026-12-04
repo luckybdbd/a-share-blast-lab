@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T13:47:18+08:00",
+  "generated_at": "2026-12-04T13:49:19+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": 0.05,
+      "change_pct": 0.11,
       "constituents": 119,
-      "members": "跨境支付 +0.05% / 移动支付 -1.54%",
+      "members": "跨境支付 +0.11% / 移动支付 -1.45%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": -0.29,
+      "change_pct": -0.23,
       "constituents": 41,
-      "members": "白酒 -0.29%",
+      "members": "白酒 -0.23%",
       "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": -0.4,
+      "change_pct": -0.35,
       "constituents": 18,
-      "members": "水产概念 -0.40%",
+      "members": "水产概念 -0.35%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "转基因",
-      "representative": "转基因",
-      "change_pct": -0.64,
-      "constituents": 20,
-      "members": "转基因 -0.64%",
-      "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": -0.66,
+      "change_pct": -0.55,
       "constituents": 187,
-      "members": "华为欧拉 -0.66% / 华为昇腾 -1.51% / 华为鲲鹏 -2.26%",
+      "members": "华为欧拉 -0.55% / 华为昇腾 -1.37% / 华为鲲鹏 -2.17%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "量子科技",
+      "representative": "量子科技",
+      "change_pct": -0.56,
+      "constituents": 86,
+      "members": "量子科技 -0.56%",
       "rank": 5
     }
   ],
@@ -57,17 +57,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 3,
-      "avg_change_pct": 4.72,
-      "avg_rank": 3.7,
-      "latest_rank": 5,
+      "avg_change_pct": 4.76,
+      "avg_rank": 3.3,
+      "latest_rank": 4,
       "dates": "12-04、12-02、11-30"
+    },
+    {
+      "theme": "量子科技",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 1.95,
+      "avg_rank": 4.5,
+      "latest_rank": 5,
+      "dates": "12-04、12-03"
     },
     {
       "theme": "移动支付/跨境支付",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.05,
+      "avg_change_pct": 0.11,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-04"
@@ -77,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.29,
+      "avg_change_pct": -0.23,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
@@ -87,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.4,
+      "avg_change_pct": -0.35,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-04"
-    },
-    {
-      "theme": "转基因",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -0.64,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-04"
     },
     {
@@ -231,16 +231,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
-    },
-    {
-      "theme": "量子科技",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.47,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-03"
     },
     {
       "theme": "REITs概念",
