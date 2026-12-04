@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:41:32+08:00",
+  "generated_at": "2026-12-04T09:42:24+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 3.17,
+      "change_pct": 3.38,
       "constituents": 86,
-      "members": "量子科技 +3.17%",
+      "members": "量子科技 +3.38%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 2.84,
+      "change_pct": 2.97,
       "constituents": 38,
-      "members": "电子身份证 +2.84%",
+      "members": "电子身份证 +2.97%",
       "rank": 2
     },
     {
       "date": "2026-12-04",
       "theme": "数字货币",
       "representative": "数字货币",
-      "change_pct": 2.37,
+      "change_pct": 2.51,
       "constituents": 82,
-      "members": "数字货币 +2.37%",
+      "members": "数字货币 +2.51%",
       "rank": 3
     },
     {
       "date": "2026-12-04",
       "theme": "芯片概念/汽车电子/消费电子概念",
       "representative": "AI芯片",
-      "change_pct": 2.14,
+      "change_pct": 2.42,
       "constituents": 1060,
-      "members": "AI芯片 +2.14% / 汽车芯片 +2.11% / MCU芯片 +2.04% / 存储芯片 +1.54% / 芯片概念 +1.16% / 汽车电子 +1.15%",
+      "members": "AI芯片 +2.42% / 汽车芯片 +2.36% / MCU芯片 +2.34% / 存储芯片 +1.76% / 芯片概念 +1.30% / 汽车电子 +1.24%",
       "rank": 4
     },
     {
       "date": "2026-12-04",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 2.06,
+      "change_pct": 2.2,
       "constituents": 349,
-      "members": "数据安全 +2.06% / 网络安全 +1.50% / 数字水印 +1.40% / 数据确权 +1.23% / 数据要素 +0.66% / 时空大数据 +0.08%",
+      "members": "数据安全 +2.20% / 网络安全 +1.69% / 数字水印 +1.62% / 数据确权 +1.39% / 数据要素 +0.75% / 时空大数据 +0.32%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.21,
+      "avg_change_pct": 4.28,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04、12-03"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 3.82,
+      "avg_change_pct": 4.0,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-04、12-03"
@@ -77,8 +77,8 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.99,
-      "avg_rank": 5.0,
+      "avg_change_pct": 4.15,
+      "avg_rank": 4.5,
       "latest_rank": 5,
       "dates": "12-04、12-02"
     },
@@ -87,8 +87,8 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 7.42,
-      "avg_rank": 3.0,
+      "avg_change_pct": 7.62,
+      "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-02、11-30"
     },
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.37,
+      "avg_change_pct": 2.51,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.14,
+      "avg_change_pct": 2.42,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 10.46,
+      "avg_change_pct": 10.25,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "11-30"
@@ -137,17 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.22,
+      "avg_change_pct": 2.17,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
     },
     {
-      "theme": "光刻机",
+      "theme": "机器人",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 9.2,
+      "avg_change_pct": 9.23,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "11-30"
@@ -167,17 +167,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.09,
+      "avg_change_pct": 1.11,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
     },
     {
-      "theme": "机器人",
+      "theme": "光刻机",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 8.77,
+      "avg_change_pct": 8.78,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "11-30"
@@ -213,26 +213,6 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01"
     },
     {
-      "theme": "大基金持股",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 8.13,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "11-30"
-    },
-    {
-      "theme": "MLOps概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.93,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-02"
-    },
-    {
       "theme": "REITs概念",
       "current_streak": 0,
       "max_streak": 1,
@@ -241,6 +221,26 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-01"
+    },
+    {
+      "theme": "大基金持股",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 8.13,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "11-30"
+    },
+    {
+      "theme": "MLOps概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.93,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-02"
     },
     {
       "theme": "PVDF概念",
@@ -257,7 +257,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.85,
+      "avg_change_pct": 0.74,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-01"
