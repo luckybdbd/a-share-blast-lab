@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T13:52:24+08:00",
+  "generated_at": "2026-12-04T13:54:24+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-04午盘",
@@ -9,28 +9,19 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-04",
       "theme": "移动支付/跨境支付",
       "representative": "跨境支付",
-      "change_pct": 0.1,
+      "change_pct": 0.13,
       "constituents": 119,
-      "members": "跨境支付 +0.10% / 移动支付 -1.57%",
+      "members": "跨境支付 +0.13% / 移动支付 -1.60%",
       "rank": 1
     },
     {
       "date": "2026-12-04",
       "theme": "白酒",
       "representative": "白酒",
-      "change_pct": -0.21,
+      "change_pct": -0.2,
       "constituents": 41,
-      "members": "白酒 -0.21%",
+      "members": "白酒 -0.20%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "水产概念",
-      "representative": "水产概念",
-      "change_pct": -0.47,
-      "constituents": 18,
-      "members": "水产概念 -0.47%",
-      "rank": 3
     },
     {
       "date": "2026-12-04",
@@ -39,7 +30,7 @@ window.THEME_RADAR_DATA = {
       "change_pct": -0.61,
       "constituents": 20,
       "members": "转基因 -0.61%",
-      "rank": 4
+      "rank": 3
     },
     {
       "date": "2026-12-04",
@@ -47,7 +38,16 @@ window.THEME_RADAR_DATA = {
       "representative": "华为欧拉",
       "change_pct": -0.63,
       "constituents": 187,
-      "members": "华为欧拉 -0.63% / 华为昇腾 -1.54% / 华为鲲鹏 -2.24%",
+      "members": "华为欧拉 -0.63% / 华为昇腾 -1.56% / 华为鲲鹏 -2.27%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": -0.74,
+      "constituents": 18,
+      "members": "水产概念 -0.74%",
       "rank": 5
     }
   ],
@@ -58,8 +58,8 @@ window.THEME_RADAR_DATA = {
       "max_streak": 1,
       "appearances": 3,
       "avg_change_pct": 4.73,
-      "avg_rank": 3.7,
-      "latest_rank": 5,
+      "avg_rank": 3.3,
+      "latest_rank": 4,
       "dates": "12-04、12-02、11-30"
     },
     {
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.1,
+      "avg_change_pct": 0.13,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-04"
@@ -77,19 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.21,
+      "avg_change_pct": -0.2,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-04"
-    },
-    {
-      "theme": "水产概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -0.47,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-04"
     },
     {
@@ -98,8 +88,18 @@ window.THEME_RADAR_DATA = {
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": -0.61,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-04"
+    },
+    {
+      "theme": "水产概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": -0.74,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-04"
     },
     {
