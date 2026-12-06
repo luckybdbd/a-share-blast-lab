@@ -1,7 +1,7 @@
 window.BOARD_FUND_DATA = {
   "source": "东方财富板块资金流 daykline",
   "definition": "f52 主力净流入，原始单位元",
-  "captured_at": "2026-12-04T22:53:58+08:00",
+  "captured_at": "2026-12-07T07:36:42+08:00",
   "date": "2026-12-04",
   "boards": {
     "BK0917": {
@@ -26,14 +26,6 @@ window.BOARD_FUND_DATA = {
       },
       "main_net_change_yi": -103.5777,
       "recent": [
-        {
-          "date": "2026-11-27",
-          "main_net_yi": 340.2991,
-          "small_net_yi": -118.8719,
-          "medium_net_yi": -217.1578,
-          "large_net_yi": 46.7773,
-          "super_large_net_yi": 293.5218
-        },
         {
           "date": "2026-11-30",
           "main_net_yi": 204.2427,
@@ -73,12 +65,20 @@ window.BOARD_FUND_DATA = {
           "medium_net_yi": 13.1908,
           "large_net_yi": -59.6159,
           "super_large_net_yi": -90.3143
+        },
+        {
+          "date": "2026-12-05",
+          "main_net_yi": -0.8422,
+          "small_net_yi": 0.1722,
+          "medium_net_yi": 0.67,
+          "large_net_yi": 0.2216,
+          "super_large_net_yi": -1.0638
         }
       ]
     },
     "BK0891": {
       "board_code": "BK0891",
-      "board_name": "国产芯片",
+      "board_name": "芯片概念",
       "source_host": "https://push2test.eastmoney.com",
       "current": {
         "date": "2026-12-04",
@@ -98,14 +98,6 @@ window.BOARD_FUND_DATA = {
       },
       "main_net_change_yi": 15.9011,
       "recent": [
-        {
-          "date": "2026-11-27",
-          "main_net_yi": 334.95,
-          "small_net_yi": -142.966,
-          "medium_net_yi": -190.2041,
-          "large_net_yi": 50.2131,
-          "super_large_net_yi": 284.7369
-        },
         {
           "date": "2026-11-30",
           "main_net_yi": 164.1037,
@@ -145,6 +137,14 @@ window.BOARD_FUND_DATA = {
           "medium_net_yi": -37.0237,
           "large_net_yi": -65.2345,
           "super_large_net_yi": -0.2424
+        },
+        {
+          "date": "2026-12-05",
+          "main_net_yi": -0.4168,
+          "small_net_yi": 0.0136,
+          "medium_net_yi": 0.4032,
+          "large_net_yi": 0.3174,
+          "super_large_net_yi": -0.7342
         }
       ]
     },
@@ -170,14 +170,6 @@ window.BOARD_FUND_DATA = {
       },
       "main_net_change_yi": -0.6076,
       "recent": [
-        {
-          "date": "2026-11-27",
-          "main_net_yi": 205.5659,
-          "small_net_yi": -66.8988,
-          "medium_net_yi": -137.6913,
-          "large_net_yi": 26.5271,
-          "super_large_net_yi": 179.0388
-        },
         {
           "date": "2026-11-30",
           "main_net_yi": 114.7847,
@@ -217,6 +209,14 @@ window.BOARD_FUND_DATA = {
           "medium_net_yi": 7.045,
           "large_net_yi": -1.583,
           "super_large_net_yi": -44.476
+        },
+        {
+          "date": "2026-12-05",
+          "main_net_yi": -0.5512,
+          "small_net_yi": 0.069,
+          "medium_net_yi": 0.4823,
+          "large_net_yi": 0.2295,
+          "super_large_net_yi": -0.7808
         }
       ]
     }
