@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T14:36:40+08:00",
+  "generated_at": "2026-12-07T14:38:28+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 3.38,
+      "change_pct": 3.39,
       "constituents": 56,
-      "members": "酿酒概念 +3.38% / 白酒 +2.16%",
+      "members": "酿酒概念 +3.39% / 白酒 +2.21%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.93,
+      "change_pct": 2.08,
       "constituents": 33,
-      "members": "调味品概念 +1.93%",
+      "members": "调味品概念 +2.08%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "味蕾经济",
-      "representative": "味蕾经济",
-      "change_pct": 1.42,
-      "constituents": 91,
-      "members": "味蕾经济 +1.42%",
-      "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 1.37,
+      "change_pct": 1.59,
       "constituents": 21,
-      "members": "毛发医疗 +1.37%",
+      "members": "毛发医疗 +1.59%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "味蕾经济",
+      "representative": "味蕾经济",
+      "change_pct": 1.53,
+      "constituents": 91,
+      "members": "味蕾经济 +1.53%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
-      "theme": "乳业",
-      "representative": "乳业",
-      "change_pct": 0.77,
-      "constituents": 34,
-      "members": "乳业 +0.77%",
+      "theme": "长寿药",
+      "representative": "长寿药",
+      "change_pct": 0.91,
+      "constituents": 14,
+      "members": "长寿药 +0.91%",
       "rank": 5
     }
   ],
@@ -87,19 +87,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.93,
+      "avg_change_pct": 2.08,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-07"
-    },
-    {
-      "theme": "味蕾经济",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.42,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-07"
     },
     {
@@ -107,17 +97,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.37,
+      "avg_change_pct": 1.59,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-07"
+    },
+    {
+      "theme": "味蕾经济",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.53,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
     },
     {
-      "theme": "乳业",
+      "theme": "长寿药",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.77,
+      "avg_change_pct": 0.91,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
