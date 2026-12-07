@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T09:42:02+08:00",
+  "generated_at": "2026-12-07T09:42:58+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,78 +9,68 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.48,
+      "change_pct": 1.59,
       "constituents": 33,
-      "members": "调味品概念 +1.48%",
+      "members": "调味品概念 +1.59%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 1.48,
+      "change_pct": 1.47,
       "constituents": 21,
-      "members": "毛发医疗 +1.48%",
+      "members": "毛发医疗 +1.47%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "小金属概念/金属回收/金属铜",
-      "representative": "金属锌",
-      "change_pct": 1.45,
-      "constituents": 228,
-      "members": "金属锌 +1.45% / 金属铅 +0.95% / 金属铜 +0.47% / 金属回收 +0.39% / 金属镍 +0.37% / 小金属概念 +0.26%",
-      "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "脑机接口",
       "representative": "脑机接口",
-      "change_pct": 1.34,
+      "change_pct": 1.37,
       "constituents": 63,
-      "members": "脑机接口 +1.34%",
+      "members": "脑机接口 +1.37%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "造纸印刷",
+      "representative": "造纸印刷",
+      "change_pct": 1.3,
+      "constituents": 41,
+      "members": "造纸印刷 +1.30%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
-      "theme": "黄金概念",
-      "representative": "黄金概念",
-      "change_pct": 1.23,
-      "constituents": 76,
-      "members": "黄金概念 +1.23%",
+      "theme": "白酒/酿酒概念",
+      "representative": "酿酒概念",
+      "change_pct": 1.2,
+      "constituents": 56,
+      "members": "酿酒概念 +1.20% / 白酒 +0.47%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "小金属概念/金属回收/金属铜",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 1.28,
-      "avg_rank": 2.5,
-      "latest_rank": 3,
-      "dates": "12-07、12-01"
+      "theme": "白酒/酿酒概念",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 3,
+      "avg_change_pct": 0.89,
+      "avg_rank": 3.7,
+      "latest_rank": 5,
+      "dates": "12-07、12-04、12-01"
     },
     {
       "theme": "数据要素/安全",
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.79,
+      "avg_change_pct": 4.85,
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-03、12-02"
-    },
-    {
-      "theme": "白酒/酿酒概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 0.71,
-      "avg_rank": 3.0,
-      "latest_rank": 1,
-      "dates": "12-04、12-01"
     },
     {
       "theme": "钛白粉概念",
@@ -97,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.48,
+      "avg_change_pct": 1.59,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
@@ -107,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.48,
+      "avg_change_pct": 1.47,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
@@ -117,19 +107,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.34,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 1.37,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-07"
     },
     {
-      "theme": "黄金概念",
+      "theme": "造纸印刷",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.23,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 1.3,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-07"
     },
     {
@@ -137,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.84,
+      "avg_change_pct": 6.82,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-02"
@@ -147,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.6,
+      "avg_change_pct": 5.31,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -157,17 +147,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.73,
+      "avg_change_pct": 3.88,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
+    },
+    {
+      "theme": "小金属概念/金属回收/金属铜",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.09,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-01"
     },
     {
       "theme": "券商金股",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.83,
+      "avg_change_pct": -0.64,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
@@ -177,7 +177,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.85,
+      "avg_change_pct": 4.74,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-02"
@@ -197,7 +197,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.93,
+      "avg_change_pct": -1.2,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
@@ -207,7 +207,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.64,
+      "avg_change_pct": 4.56,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
@@ -223,21 +223,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01"
     },
     {
-      "theme": "大盘价值",
+      "theme": "水产概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -1.11,
+      "avg_change_pct": -1.31,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
     },
     {
-      "theme": "铜缆高速连接",
+      "theme": "Web3.0",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.84,
+      "avg_change_pct": 4.01,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
@@ -247,17 +247,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.67,
+      "avg_change_pct": 2.74,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
     },
     {
-      "theme": "水产概念",
+      "theme": "鸡肉概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -1.31,
+      "avg_change_pct": -1.34,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
