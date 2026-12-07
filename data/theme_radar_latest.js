@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T13:54:06+08:00",
+  "generated_at": "2026-12-07T13:55:20+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,27 +9,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.88,
+      "change_pct": 2.85,
       "constituents": 56,
-      "members": "酿酒概念 +2.88% / 白酒 +1.49%",
+      "members": "酿酒概念 +2.85% / 白酒 +1.50%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.8,
+      "change_pct": 1.81,
       "constituents": 33,
-      "members": "调味品概念 +1.80%",
+      "members": "调味品概念 +1.81%",
       "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 1.22,
+      "change_pct": 1.3,
       "constituents": 21,
-      "members": "毛发医疗 +1.22%",
+      "members": "毛发医疗 +1.30%",
       "rank": 3
     },
     {
@@ -45,9 +45,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 0.75,
+      "change_pct": 0.78,
       "constituents": 34,
-      "members": "乳业 +0.75%",
+      "members": "乳业 +0.78%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.45,
+      "avg_change_pct": 1.44,
       "avg_rank": 2.3,
       "latest_rank": 1,
       "dates": "12-07、12-04、12-01"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.8,
+      "avg_change_pct": 1.81,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.22,
+      "avg_change_pct": 1.3,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.75,
+      "avg_change_pct": 0.78,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
