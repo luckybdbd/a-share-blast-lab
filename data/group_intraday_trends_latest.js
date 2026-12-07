@@ -1,6 +1,6 @@
 window.GROUP_INTRADAY_TRENDS = {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T14:57:44+08:00",
+  "updated_at": "2026-12-07T14:59:24+08:00",
   "source": "real-time multi-stage snapshots",
   "groups": {
     "pcb": [
@@ -2486,7 +2486,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 5.97,
         "bull": 4,
         "total": 67,
@@ -2495,8 +2495,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 0
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 5.97,
+        "bull": 4,
+        "total": 67,
+        "turnBull": 0,
+        "turnBear": 63,
+        "bear": 0
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 5.97,
         "bull": 4,
         "total": 67,
@@ -4988,7 +4998,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 6.67,
         "bull": 3,
         "total": 45,
@@ -4997,8 +5007,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 1
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 6.67,
+        "bull": 3,
+        "total": 45,
+        "turnBull": 0,
+        "turnBear": 41,
+        "bear": 1
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 6.67,
         "bull": 3,
         "total": 45,
@@ -7490,7 +7510,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 0.0,
         "bull": 0,
         "total": 23,
@@ -7499,8 +7519,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 1
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 0.0,
+        "bull": 0,
+        "total": 23,
+        "turnBull": 0,
+        "turnBear": 22,
+        "bear": 1
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 0.0,
         "bull": 0,
         "total": 23,
@@ -9992,7 +10022,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 6.82,
         "bull": 3,
         "total": 44,
@@ -10001,8 +10031,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 2
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 6.82,
+        "bull": 3,
+        "total": 44,
+        "turnBull": 0,
+        "turnBear": 39,
+        "bear": 2
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 6.82,
         "bull": 3,
         "total": 44,
@@ -12494,7 +12534,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 16.67,
         "bull": 8,
         "total": 48,
@@ -12503,8 +12543,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 1
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 16.67,
+        "bull": 8,
+        "total": 48,
+        "turnBull": 0,
+        "turnBear": 39,
+        "bear": 1
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 16.67,
         "bull": 8,
         "total": 48,
@@ -14996,7 +15046,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 2.08,
         "bull": 1,
         "total": 48,
@@ -15005,8 +15055,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 1
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 2.08,
+        "bull": 1,
+        "total": 48,
+        "turnBull": 0,
+        "turnBear": 46,
+        "bear": 1
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 2.08,
         "bull": 1,
         "total": 48,
@@ -17498,7 +17558,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 15.38,
         "bull": 2,
         "total": 13,
@@ -17507,8 +17567,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 0
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 15.38,
+        "bull": 2,
+        "total": 13,
+        "turnBull": 0,
+        "turnBear": 11,
+        "bear": 0
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 15.38,
         "bull": 2,
         "total": 13,
@@ -20000,7 +20070,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 9.09,
         "bull": 1,
         "total": 11,
@@ -20009,8 +20079,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 0
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 9.09,
+        "bull": 1,
+        "total": 11,
+        "turnBull": 0,
+        "turnBear": 10,
+        "bear": 0
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 9.09,
         "bull": 1,
         "total": 11,
@@ -22502,7 +22582,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 0.0,
         "bull": 0,
         "total": 31,
@@ -22511,8 +22591,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 1
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 0.0,
+        "bull": 0,
+        "total": 31,
+        "turnBull": 0,
+        "turnBear": 30,
+        "bear": 1
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 0.0,
         "bull": 0,
         "total": 31,
@@ -25004,7 +25094,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 30.77,
         "bull": 20,
         "total": 65,
@@ -25013,8 +25103,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 1
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 30.77,
+        "bull": 20,
+        "total": 65,
+        "turnBull": 0,
+        "turnBear": 44,
+        "bear": 1
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 30.77,
         "bull": 20,
         "total": 65,
@@ -27506,7 +27606,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 8.47,
         "bull": 5,
         "total": 59,
@@ -27515,8 +27615,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 20
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 8.47,
+        "bull": 5,
+        "total": 59,
+        "turnBull": 0,
+        "turnBear": 34,
+        "bear": 20
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 8.47,
         "bull": 5,
         "total": 59,
@@ -30008,7 +30118,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 92.31,
         "bull": 36,
         "total": 39,
@@ -30017,8 +30127,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 0
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 92.31,
+        "bull": 36,
+        "total": 39,
+        "turnBull": 0,
+        "turnBear": 3,
+        "bear": 0
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 92.31,
         "bull": 36,
         "total": 39,
@@ -32510,7 +32630,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 3.28,
         "bull": 2,
         "total": 61,
@@ -32519,8 +32639,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 9
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 3.28,
+        "bull": 2,
+        "total": 61,
+        "turnBull": 0,
+        "turnBear": 50,
+        "bear": 9
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 3.28,
         "bull": 2,
         "total": 61,
@@ -35012,7 +35142,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 10.47,
         "bull": 9,
         "total": 86,
@@ -35021,8 +35151,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 18
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 10.47,
+        "bull": 9,
+        "total": 86,
+        "turnBull": 2,
+        "turnBear": 57,
+        "bear": 18
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 10.47,
         "bull": 9,
         "total": 86,
@@ -37514,7 +37654,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 3.33,
         "bull": 2,
         "total": 60,
@@ -37523,8 +37663,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 28
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 3.33,
+        "bull": 2,
+        "total": 60,
+        "turnBull": 0,
+        "turnBear": 30,
+        "bear": 28
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 3.33,
         "bull": 2,
         "total": 60,
@@ -40016,7 +40166,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 1.82,
         "bull": 1,
         "total": 55,
@@ -40025,8 +40175,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 4
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 1.82,
+        "bull": 1,
+        "total": 55,
+        "turnBull": 0,
+        "turnBear": 50,
+        "bear": 4
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 1.82,
         "bull": 1,
         "total": 55,
@@ -42518,7 +42678,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 9.09,
         "bull": 3,
         "total": 33,
@@ -42527,8 +42687,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 2
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 9.09,
+        "bull": 3,
+        "total": 33,
+        "turnBull": 2,
+        "turnBear": 26,
+        "bear": 2
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 9.09,
         "bull": 3,
         "total": 33,
@@ -45020,7 +45190,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 11.11,
         "bull": 5,
         "total": 45,
@@ -45029,8 +45199,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 2
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 11.11,
+        "bull": 5,
+        "total": 45,
+        "turnBull": 1,
+        "turnBear": 37,
+        "bear": 2
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 11.11,
         "bull": 5,
         "total": 45,
@@ -47522,7 +47702,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 0.0,
         "bull": 0,
         "total": 9,
@@ -47531,8 +47711,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 3
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 0.0,
+        "bull": 0,
+        "total": 9,
+        "turnBull": 0,
+        "turnBear": 6,
+        "bear": 3
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 0.0,
         "bull": 0,
         "total": 9,
@@ -50024,7 +50214,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 0.0,
         "bull": 0,
         "total": 44,
@@ -50033,8 +50223,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 0
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 0.0,
+        "bull": 0,
+        "total": 44,
+        "turnBull": 0,
+        "turnBear": 44,
+        "bear": 0
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 0.0,
         "bull": 0,
         "total": 44,
@@ -52526,7 +52726,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 22.73,
         "bull": 5,
         "total": 22,
@@ -52535,8 +52735,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 1
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 22.73,
+        "bull": 5,
+        "total": 22,
+        "turnBull": 0,
+        "turnBear": 16,
+        "bear": 1
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 22.73,
         "bull": 5,
         "total": 22,
@@ -55028,7 +55238,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 10.26,
         "bull": 4,
         "total": 39,
@@ -55037,8 +55247,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 0
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 10.26,
+        "bull": 4,
+        "total": 39,
+        "turnBull": 1,
+        "turnBear": 34,
+        "bear": 0
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 10.26,
         "bull": 4,
         "total": 39,
@@ -57530,7 +57750,7 @@ window.GROUP_INTRADAY_TRENDS = {
       },
       {
         "time": "14:57",
-        "timestamp": "2026-12-07T14:57+08:00",
+        "timestamp": "2026-12-07T14:57:41+08:00",
         "bullPct": 3.45,
         "bull": 1,
         "total": 29,
@@ -57539,8 +57759,18 @@ window.GROUP_INTRADAY_TRENDS = {
         "bear": 0
       },
       {
-        "time": "14:57",
-        "timestamp": "2026-12-07T14:57:41+08:00",
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58+08:00",
+        "bullPct": 3.45,
+        "bull": 1,
+        "total": 29,
+        "turnBull": 0,
+        "turnBear": 28,
+        "bear": 0
+      },
+      {
+        "time": "14:58",
+        "timestamp": "2026-12-07T14:58:46+08:00",
         "bullPct": 3.45,
         "bull": 1,
         "total": 29,
