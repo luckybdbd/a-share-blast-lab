@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T10:31:20+08:00",
+  "generated_at": "2026-12-07T10:33:00+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.55,
+      "change_pct": 2.38,
       "constituents": 56,
-      "members": "酿酒概念 +2.55% / 白酒 +1.62%",
+      "members": "酿酒概念 +2.38% / 白酒 +1.46%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "调味品概念",
-      "representative": "调味品概念",
-      "change_pct": 2.36,
-      "constituents": 33,
-      "members": "调味品概念 +2.36%",
-      "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 2.28,
+      "change_pct": 2.2,
       "constituents": 21,
-      "members": "毛发医疗 +2.28%",
+      "members": "毛发医疗 +2.20%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "调味品概念",
+      "representative": "调味品概念",
+      "change_pct": 2.17,
+      "constituents": 33,
+      "members": "调味品概念 +2.17%",
       "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "味蕾经济",
       "representative": "味蕾经济",
-      "change_pct": 1.63,
+      "change_pct": 1.47,
       "constituents": 91,
-      "members": "味蕾经济 +1.63%",
+      "members": "味蕾经济 +1.47%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
       "theme": "脑机接口",
       "representative": "脑机接口",
-      "change_pct": 1.58,
+      "change_pct": 1.47,
       "constituents": 63,
-      "members": "脑机接口 +1.58%",
+      "members": "脑机接口 +1.47%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.34,
+      "avg_change_pct": 1.28,
       "avg_rank": 2.3,
       "latest_rank": 1,
       "dates": "12-07、12-04、12-01"
@@ -83,21 +83,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-03、12-01"
     },
     {
-      "theme": "调味品概念",
+      "theme": "毛发医疗",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.36,
+      "avg_change_pct": 2.2,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
     },
     {
-      "theme": "毛发医疗",
+      "theme": "调味品概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.28,
+      "avg_change_pct": 2.17,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.63,
+      "avg_change_pct": 1.47,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.58,
+      "avg_change_pct": 1.47,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
