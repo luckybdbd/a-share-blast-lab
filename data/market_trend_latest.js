@@ -1,20 +1,20 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-07",
-  "generatedAt": "2026-12-07 10:41",
-  "reportGeneratedAt": "2026-12-07 10:41",
+  "generatedAt": "2026-12-07 10:42",
+  "reportGeneratedAt": "2026-12-07 10:42",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-07.xlsx",
   "sourcePath": "C:\\Users\\jiach\\Desktop\\今日盘中\\多空趋势\\多空阶段_2026-12-07.xlsx",
   "sourceBrief": "",
-  "summary": "  AI硬件 · 近 7 个交易日（11-27 ~ 12-07）：空小幅变多（+1）、多没再增（-26），仓位留意减一减｜多 61→35 只、空 4→5 只、空转多 264→0、多转空 1→290｜MLCC 最明显：多 2→5 只、空 0→0 只",
+  "summary": "  AI硬件 · 近 7 个交易日（11-27 ~ 12-07）：空小幅变多（+1）、多没再增（-27），仓位留意减一减｜多 61→34 只、空 4→5 只、空转多 264→0、多转空 1→291｜MLCC 最明显：多 2→5 只、空 0→0 只",
   "overview": {
     "groups": 23,
     "uniqueStocks": 973,
     "positiveGroups": 0,
     "negativeGroups": 22,
     "positiveTransitions": 7,
-    "negativeTransitions": 410
+    "negativeTransitions": 412
   },
   "phaseLegend": [
     {
@@ -1043,24 +1043,24 @@ window.MARKET_TREND_DATA = {
       "name": "电网设备",
       "date": "2026-12-07",
       "total": 45,
-      "bull": 8,
+      "bull": 7,
       "turnBull": 1,
-      "turnBear": 34,
+      "turnBear": 35,
       "bear": 2,
       "newBull": 1,
       "confirm": 0,
       "direct": 0,
       "positive": 1,
-      "negative": 21,
-      "bullPct": 17.78,
+      "negative": 22,
+      "bullPct": 15.56,
       "state": "空转多试探",
       "action": "候选回升，等待 5破10 推进",
-      "change": "多 27→8；空转多 0→1；多转空 16→34；空 2→2",
+      "change": "多 27→7；空转多 0→1；多转空 16→35；空 2→2",
       "id": "grid-equipment",
       "code": "GRID EQUIPMENT",
-      "score": -44.4,
+      "score": -46.7,
       "fulfilled": 0,
-      "netBias": 6,
+      "netBias": 5,
       "phase": "转空加速",
       "badge": "风险升高",
       "tone": "red",
@@ -1068,7 +1068,7 @@ window.MARKET_TREND_DATA = {
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 8/45，空头 2；空转多候选 1，今日转多确认 0，反向转空 34。多 27→8；空转多 0→1；多转空 16→34；空 2→2，候选回升，等待 5破10 推进。",
+      "thesis": "多头 7/45，空头 2；空转多候选 1，今日转多确认 0，反向转空 35。多 27→7；空转多 0→1；多转空 16→35；空 2→2，候选回升，等待 5破10 推进。",
       "history": [
         {
           "date": "2026-11-27",
@@ -1121,11 +1121,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-07",
           "total": 45,
-          "bull": 8,
+          "bull": 7,
           "turnBull": 1,
-          "turnBear": 34,
+          "turnBear": 35,
           "bear": 2,
-          "bullPct": 17.78
+          "bullPct": 15.56
         }
       ]
     },
@@ -1403,24 +1403,24 @@ window.MARKET_TREND_DATA = {
       "name": "半导体设备",
       "date": "2026-12-07",
       "total": 48,
-      "bull": 10,
+      "bull": 9,
       "turnBull": 0,
-      "turnBear": 37,
+      "turnBear": 38,
       "bear": 1,
       "newBull": 0,
       "confirm": 0,
       "direct": 0,
       "positive": 0,
-      "negative": 34,
-      "bullPct": 20.83,
+      "negative": 35,
+      "bullPct": 18.75,
       "state": "转空扩散",
       "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 43→10；空转多 1→0；多转空 4→37；空 0→1",
+      "change": "多 43→9；空转多 1→0；多转空 4→38；空 0→1",
       "id": "equipment",
       "code": "SEMI CAP",
       "score": -50.0,
       "fulfilled": 0,
-      "netBias": 9,
+      "netBias": 8,
       "phase": "转空加速",
       "badge": "风险升高",
       "tone": "red",
@@ -1428,7 +1428,7 @@ window.MARKET_TREND_DATA = {
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 10/48，空头 1；空转多候选 0，今日转多确认 0，反向转空 37。多 43→10；空转多 1→0；多转空 4→37；空 0→1，先处理跌破 MA5 / MA10 的标的。",
+      "thesis": "多头 9/48，空头 1；空转多候选 0，今日转多确认 0，反向转空 38。多 43→9；空转多 1→0；多转空 4→38；空 0→1，先处理跌破 MA5 / MA10 的标的。",
       "history": [
         {
           "date": "2026-11-27",
@@ -1481,11 +1481,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-07",
           "total": 48,
-          "bull": 10,
+          "bull": 9,
           "turnBull": 0,
-          "turnBear": 37,
+          "turnBear": 38,
           "bear": 1,
-          "bullPct": 20.83
+          "bullPct": 18.75
         }
       ]
     },
