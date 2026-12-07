@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T13:25:43+08:00",
+  "generated_at": "2026-12-07T13:26:33+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,36 +9,36 @@
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.96,
+      "change_pct": 3.1,
       "constituents": 56,
-      "members": "酿酒概念 +2.96% / 白酒 +1.61%",
+      "members": "酿酒概念 +3.10% / 白酒 +1.71%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.85,
+      "change_pct": 1.9,
       "constituents": 33,
-      "members": "调味品概念 +1.85%",
+      "members": "调味品概念 +1.90%",
       "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 1.29,
+      "change_pct": 1.31,
       "constituents": 21,
-      "members": "毛发医疗 +1.29%",
+      "members": "毛发医疗 +1.31%",
       "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "味蕾经济",
       "representative": "味蕾经济",
-      "change_pct": 1.18,
+      "change_pct": 1.26,
       "constituents": 91,
-      "members": "味蕾经济 +1.18%",
+      "members": "味蕾经济 +1.26%",
       "rank": 4
     },
     {
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.48,
+      "avg_change_pct": 1.52,
       "avg_rank": 2.3,
       "latest_rank": 1,
       "dates": "12-07、12-04、12-01"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.85,
+      "avg_change_pct": 1.9,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.29,
+      "avg_change_pct": 1.31,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.18,
+      "avg_change_pct": 1.26,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
