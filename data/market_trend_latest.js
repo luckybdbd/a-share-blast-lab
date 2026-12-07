@@ -1,20 +1,20 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-07",
-  "generatedAt": "2026-12-07 13:05",
-  "reportGeneratedAt": "2026-12-07 13:05",
+  "generatedAt": "2026-12-07 13:06",
+  "reportGeneratedAt": "2026-12-07 13:06",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-07.xlsx",
   "sourcePath": "C:\\Users\\jiach\\Desktop\\今日盘中\\多空趋势\\多空阶段_2026-12-07.xlsx",
   "sourceBrief": "",
-  "summary": "  AI硬件 · 近 7 个交易日（11-27 ~ 12-07）：空小幅变多（+2）、多没再增（-34），仓位留意减一减｜多 61→27 只、空 4→6 只、空转多 264→0、多转空 1→297",
+  "summary": "  AI硬件 · 近 7 个交易日（11-27 ~ 12-07）：空小幅变多（+2）、多没再增（-35），仓位留意减一减｜多 61→26 只、空 4→6 只、空转多 264→0、多转空 1→298",
   "overview": {
     "groups": 23,
     "uniqueStocks": 973,
     "positiveGroups": 0,
     "negativeGroups": 23,
     "positiveTransitions": 8,
-    "negativeTransitions": 441
+    "negativeTransitions": 442
   },
   "phaseLegend": [
     {
@@ -1043,24 +1043,24 @@ window.MARKET_TREND_DATA = {
       "name": "MLCC",
       "date": "2026-12-07",
       "total": 13,
-      "bull": 4,
+      "bull": 3,
       "turnBull": 0,
-      "turnBear": 9,
+      "turnBear": 10,
       "bear": 0,
       "newBull": 0,
       "confirm": 0,
       "direct": 0,
       "positive": 0,
-      "negative": 8,
-      "bullPct": 30.77,
+      "negative": 9,
+      "bullPct": 23.08,
       "state": "转空扩散",
       "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 12→4；空转多 0→0；多转空 1→9；空 0→0",
+      "change": "多 12→3；空转多 0→0；多转空 1→10；空 0→0",
       "id": "mlcc",
       "code": "PASSIVE",
       "score": -50.0,
       "fulfilled": 0,
-      "netBias": 4,
+      "netBias": 3,
       "phase": "转空加速",
       "badge": "风险升高",
       "tone": "red",
@@ -1068,7 +1068,7 @@ window.MARKET_TREND_DATA = {
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 4/13，空头 0；空转多候选 0，今日转多确认 0，反向转空 9。多 12→4；空转多 0→0；多转空 1→9；空 0→0，先处理跌破 MA5 / MA10 的标的。",
+      "thesis": "多头 3/13，空头 0；空转多候选 0，今日转多确认 0，反向转空 10。多 12→3；空转多 0→0；多转空 1→10；空 0→0，先处理跌破 MA5 / MA10 的标的。",
       "history": [
         {
           "date": "2026-11-27",
@@ -1121,11 +1121,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-07",
           "total": 13,
-          "bull": 4,
+          "bull": 3,
           "turnBull": 0,
-          "turnBear": 9,
+          "turnBear": 10,
           "bear": 0,
-          "bullPct": 30.77
+          "bullPct": 23.08
         }
       ]
     },
