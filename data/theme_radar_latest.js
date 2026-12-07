@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T09:51:30+08:00",
+  "generated_at": "2026-12-07T09:52:31+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,49 +9,59 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "脑机接口",
       "representative": "脑机接口",
-      "change_pct": 2.53,
+      "change_pct": 2.44,
       "constituents": 63,
-      "members": "脑机接口 +2.53%",
+      "members": "脑机接口 +2.44%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 1.75,
+      "change_pct": 1.91,
       "constituents": 21,
-      "members": "毛发医疗 +1.75%",
+      "members": "毛发医疗 +1.91%",
       "rank": 2
     },
     {
       "date": "2026-12-07",
-      "theme": "造纸印刷",
-      "representative": "造纸印刷",
-      "change_pct": 1.56,
-      "constituents": 41,
-      "members": "造纸印刷 +1.56%",
+      "theme": "白酒/酿酒概念",
+      "representative": "酿酒概念",
+      "change_pct": 1.7,
+      "constituents": 56,
+      "members": "酿酒概念 +1.70% / 白酒 +0.90%",
       "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.51,
+      "change_pct": 1.65,
       "constituents": 33,
-      "members": "调味品概念 +1.51%",
+      "members": "调味品概念 +1.65%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
-      "theme": "WiFi",
-      "representative": "WiFi",
-      "change_pct": 1.51,
+      "theme": "造纸印刷",
+      "representative": "造纸印刷",
+      "change_pct": 1.64,
       "constituents": 41,
-      "members": "WiFi +1.51%",
+      "members": "造纸印刷 +1.64%",
       "rank": 5
     }
   ],
   "five_day": [
+    {
+      "theme": "白酒/酿酒概念",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 3,
+      "avg_change_pct": 1.06,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-07、12-04、12-01"
+    },
     {
       "theme": "数据要素/安全",
       "current_streak": 0,
@@ -61,16 +71,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-03、12-02"
-    },
-    {
-      "theme": "白酒/酿酒概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 0.74,
-      "avg_rank": 3.0,
-      "latest_rank": 1,
-      "dates": "12-04、12-01"
     },
     {
       "theme": "钛白粉概念",
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.53,
+      "avg_change_pct": 2.44,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
@@ -97,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.75,
+      "avg_change_pct": 1.91,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-07"
-    },
-    {
-      "theme": "造纸印刷",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.56,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-07"
     },
     {
@@ -117,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.51,
+      "avg_change_pct": 1.65,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
     },
     {
-      "theme": "WiFi",
+      "theme": "造纸印刷",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.51,
+      "avg_change_pct": 1.64,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
