@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T09:47:28+08:00",
+  "generated_at": "2026-12-07T09:48:52+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
   "daily_top": [
     {
       "date": "2026-12-07",
-      "theme": "调味品概念",
-      "representative": "调味品概念",
-      "change_pct": 1.47,
-      "constituents": 33,
-      "members": "调味品概念 +1.47%",
+      "theme": "脑机接口",
+      "representative": "脑机接口",
+      "change_pct": 1.84,
+      "constituents": 63,
+      "members": "脑机接口 +1.84%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 1.44,
+      "change_pct": 1.7,
       "constituents": 21,
-      "members": "毛发医疗 +1.44%",
+      "members": "毛发医疗 +1.70%",
       "rank": 2
     },
     {
       "date": "2026-12-07",
-      "theme": "脑机接口",
-      "representative": "脑机接口",
-      "change_pct": 1.42,
-      "constituents": 63,
-      "members": "脑机接口 +1.42%",
+      "theme": "调味品概念",
+      "representative": "调味品概念",
+      "change_pct": 1.56,
+      "constituents": 33,
+      "members": "调味品概念 +1.56%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "CAR-T细胞疗法",
+      "representative": "CAR-T细胞疗法",
+      "change_pct": 1.41,
+      "constituents": 31,
+      "members": "CAR-T细胞疗法 +1.41%",
+      "rank": 4
     },
     {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 1.35,
+      "change_pct": 1.31,
       "constituents": 56,
-      "members": "酿酒概念 +1.35% / 白酒 +0.56%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "造纸印刷",
-      "representative": "造纸印刷",
-      "change_pct": 1.08,
-      "constituents": 41,
-      "members": "造纸印刷 +1.08%",
+      "members": "酿酒概念 +1.31% / 白酒 +0.63%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 0.94,
-      "avg_rank": 3.3,
-      "latest_rank": 4,
+      "avg_change_pct": 0.93,
+      "avg_rank": 3.7,
+      "latest_rank": 5,
       "dates": "12-07、12-04、12-01"
     },
     {
@@ -83,11 +83,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-03、12-01"
     },
     {
-      "theme": "调味品概念",
+      "theme": "脑机接口",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.47,
+      "avg_change_pct": 1.84,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
@@ -97,29 +97,29 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.44,
+      "avg_change_pct": 1.7,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
     },
     {
-      "theme": "脑机接口",
+      "theme": "调味品概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.42,
+      "avg_change_pct": 1.56,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07"
     },
     {
-      "theme": "造纸印刷",
+      "theme": "CAR-T细胞疗法",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.08,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 1.41,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-07"
     },
     {
