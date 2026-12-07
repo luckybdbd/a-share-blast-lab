@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T11:21:15+08:00",
+  "generated_at": "2026-12-07T11:23:15+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 2.53,
+      "change_pct": 2.52,
       "constituents": 21,
-      "members": "毛发医疗 +2.53%",
+      "members": "毛发医疗 +2.52%",
       "rank": 1
     },
     {
@@ -27,27 +27,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.2,
+      "change_pct": 2.35,
       "constituents": 56,
-      "members": "酿酒概念 +2.20% / 白酒 +1.30%",
+      "members": "酿酒概念 +2.35% / 白酒 +1.40%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "脑机接口",
-      "representative": "脑机接口",
-      "change_pct": 1.78,
-      "constituents": 63,
-      "members": "脑机接口 +1.78%",
-      "rank": 4
     },
     {
       "date": "2026-12-07",
       "theme": "造纸印刷",
       "representative": "造纸印刷",
-      "change_pct": 1.77,
+      "change_pct": 1.78,
       "constituents": 41,
-      "members": "造纸印刷 +1.77%",
+      "members": "造纸印刷 +1.78%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "脑机接口",
+      "representative": "脑机接口",
+      "change_pct": 1.71,
+      "constituents": 63,
+      "members": "脑机接口 +1.71%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.22,
+      "avg_change_pct": 1.27,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07、12-04、12-01"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.53,
+      "avg_change_pct": 2.52,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
@@ -103,7 +103,7 @@ window.THEME_RADAR_DATA = {
       "dates": "12-07"
     },
     {
-      "theme": "脑机接口",
+      "theme": "造纸印刷",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
@@ -113,11 +113,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-07"
     },
     {
-      "theme": "造纸印刷",
+      "theme": "脑机接口",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.77,
+      "avg_change_pct": 1.71,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
