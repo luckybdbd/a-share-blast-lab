@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T11:27:15+08:00",
+  "generated_at": "2026-12-07T11:28:13+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 2.4,
+      "change_pct": 2.28,
       "constituents": 21,
-      "members": "毛发医疗 +2.40%",
+      "members": "毛发医疗 +2.28%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "调味品概念",
-      "representative": "调味品概念",
-      "change_pct": 2.33,
-      "constituents": 33,
-      "members": "调味品概念 +2.33%",
-      "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.33,
+      "change_pct": 2.24,
       "constituents": 56,
-      "members": "酿酒概念 +2.33% / 白酒 +1.39%",
+      "members": "酿酒概念 +2.24% / 白酒 +1.22%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "调味品概念",
+      "representative": "调味品概念",
+      "change_pct": 2.2,
+      "constituents": 33,
+      "members": "调味品概念 +2.20%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "民营医院",
+      "representative": "民营医院",
+      "change_pct": 1.43,
+      "constituents": 42,
+      "members": "民营医院 +1.43%",
+      "rank": 4
     },
     {
       "date": "2026-12-07",
       "theme": "造纸印刷",
       "representative": "造纸印刷",
-      "change_pct": 1.54,
+      "change_pct": 1.42,
       "constituents": 41,
-      "members": "造纸印刷 +1.54%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "黄金概念",
-      "representative": "黄金概念",
-      "change_pct": 1.52,
-      "constituents": 76,
-      "members": "黄金概念 +1.52%",
+      "members": "造纸印刷 +1.42%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.27,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.24,
+      "avg_rank": 2.7,
+      "latest_rank": 2,
       "dates": "12-07、12-04、12-01"
     },
     {
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.4,
+      "avg_change_pct": 2.28,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
@@ -97,9 +97,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.33,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 2.2,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-07"
+    },
+    {
+      "theme": "民营医院",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.43,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-07"
     },
     {
@@ -107,17 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.54,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-07"
-    },
-    {
-      "theme": "黄金概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.52,
+      "avg_change_pct": 1.42,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
