@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T09:35:35+08:00",
+  "generated_at": "2026-12-07T09:37:24+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "WiFi",
       "representative": "WiFi",
-      "change_pct": 1.61,
+      "change_pct": 1.34,
       "constituents": 41,
-      "members": "WiFi +1.61%",
+      "members": "WiFi +1.34%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "脑机接口",
       "representative": "脑机接口",
-      "change_pct": 1.52,
+      "change_pct": 1.27,
       "constituents": 63,
-      "members": "脑机接口 +1.52%",
+      "members": "脑机接口 +1.27%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "软件信创",
-      "representative": "财税数字化",
-      "change_pct": 1.46,
-      "constituents": 255,
-      "members": "财税数字化 +1.46% / 信创 +0.87%",
-      "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "小金属概念/金属回收/金属铜",
       "representative": "金属锌",
-      "change_pct": 1.36,
+      "change_pct": 1.17,
       "constituents": 228,
-      "members": "金属锌 +1.36% / 金属铅 +1.21% / 金属铜 +0.96% / 金属回收 +0.94% / 小金属概念 +0.86% / 金属镍 +0.82%",
+      "members": "金属锌 +1.17% / 金属铅 +1.00% / 金属铜 +0.69% / 金属回收 +0.66% / 小金属概念 +0.63% / 金属镍 +0.57%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "密集调研",
+      "representative": "密集调研",
+      "change_pct": 1.05,
+      "constituents": 31,
+      "members": "密集调研 +1.05%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
-      "theme": "DRG/DIP",
-      "representative": "DRG/DIP",
-      "change_pct": 1.34,
-      "constituents": 16,
-      "members": "DRG/DIP +1.34%",
+      "theme": "铜缆高速连接",
+      "representative": "铜缆高速连接",
+      "change_pct": 1.0,
+      "constituents": 41,
+      "members": "铜缆高速连接 +1.00%",
       "rank": 5
     }
   ],
@@ -57,20 +57,10 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.23,
-      "avg_rank": 3.0,
-      "latest_rank": 4,
-      "dates": "12-07、12-01"
-    },
-    {
-      "theme": "软件信创",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 3.01,
-      "avg_rank": 3.5,
+      "avg_change_pct": 1.13,
+      "avg_rank": 2.5,
       "latest_rank": 3,
-      "dates": "12-07、12-02"
+      "dates": "12-07、12-01"
     },
     {
       "theme": "数据要素/安全",
@@ -107,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.61,
+      "avg_change_pct": 1.34,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
@@ -117,17 +107,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.52,
+      "avg_change_pct": 1.27,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
     },
     {
-      "theme": "DRG/DIP",
+      "theme": "密集调研",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.34,
+      "avg_change_pct": 1.05,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-07"
+    },
+    {
+      "theme": "铜缆高速连接",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.0,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
@@ -201,6 +201,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
+    },
+    {
+      "theme": "软件信创",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.56,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-02"
     },
     {
       "theme": "稀缺资源",
