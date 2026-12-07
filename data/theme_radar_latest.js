@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T10:43:05+08:00",
+  "generated_at": "2026-12-07T10:44:08+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 2.43,
+      "change_pct": 2.34,
       "constituents": 33,
-      "members": "调味品概念 +2.43%",
+      "members": "调味品概念 +2.34%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 2.31,
+      "change_pct": 2.21,
       "constituents": 21,
-      "members": "毛发医疗 +2.31%",
+      "members": "毛发医疗 +2.21%",
       "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.18,
+      "change_pct": 1.99,
       "constituents": 56,
-      "members": "酿酒概念 +2.18% / 白酒 +1.41%",
+      "members": "酿酒概念 +1.99% / 白酒 +1.22%",
       "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "农村电商",
       "representative": "农村电商",
-      "change_pct": 1.66,
+      "change_pct": 1.54,
       "constituents": 9,
-      "members": "农村电商 +1.66%",
+      "members": "农村电商 +1.54%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
       "theme": "造纸印刷",
       "representative": "造纸印刷",
-      "change_pct": 1.6,
+      "change_pct": 1.52,
       "constituents": 41,
-      "members": "造纸印刷 +1.60%",
+      "members": "造纸印刷 +1.52%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.22,
+      "avg_change_pct": 1.15,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07、12-04、12-01"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.43,
+      "avg_change_pct": 2.34,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.31,
+      "avg_change_pct": 2.21,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.66,
+      "avg_change_pct": 1.54,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.6,
+      "avg_change_pct": 1.52,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
