@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T10:11:34+08:00",
+  "generated_at": "2026-12-07T10:13:14+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
   "daily_top": [
     {
       "date": "2026-12-07",
-      "theme": "脑机接口",
-      "representative": "脑机接口",
-      "change_pct": 2.27,
-      "constituents": 63,
-      "members": "脑机接口 +2.27%",
+      "theme": "小金属概念/金属回收/金属铜",
+      "representative": "金属锌",
+      "change_pct": 2.3,
+      "constituents": 228,
+      "members": "金属锌 +2.30% / 金属铅 +2.23% / 金属铜 +1.62% / 金属镍 +1.41% / 小金属概念 +1.18% / 金属回收 +1.15%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
-      "theme": "小金属概念/金属回收/金属铜",
-      "representative": "金属锌",
-      "change_pct": 2.2,
-      "constituents": 228,
-      "members": "金属锌 +2.20% / 金属铅 +2.12% / 金属铜 +1.56% / 金属镍 +1.30% / 金属回收 +1.09% / 小金属概念 +1.08%",
+      "theme": "脑机接口",
+      "representative": "脑机接口",
+      "change_pct": 2.23,
+      "constituents": 63,
+      "members": "脑机接口 +2.23%",
       "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 2.17,
+      "change_pct": 2.22,
       "constituents": 21,
-      "members": "毛发医疗 +2.17%",
+      "members": "毛发医疗 +2.22%",
       "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "黄金概念",
       "representative": "黄金概念",
-      "change_pct": 2.08,
+      "change_pct": 2.16,
       "constituents": 76,
-      "members": "黄金概念 +2.08%",
+      "members": "黄金概念 +2.16%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 2.01,
+      "change_pct": 2.11,
       "constituents": 33,
-      "members": "调味品概念 +2.01%",
+      "members": "调味品概念 +2.11%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.65,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 1.69,
+      "avg_rank": 1.5,
+      "latest_rank": 1,
       "dates": "12-07、12-01"
     },
     {
@@ -97,9 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.27,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
+      "avg_change_pct": 2.23,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-07"
     },
     {
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.17,
+      "avg_change_pct": 2.22,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.08,
+      "avg_change_pct": 2.16,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.01,
+      "avg_change_pct": 2.11,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
