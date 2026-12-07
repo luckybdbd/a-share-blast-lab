@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-07",
-  "generatedAt": "2026-12-07 14:35",
-  "reportGeneratedAt": "2026-12-07 14:35",
+  "generatedAt": "2026-12-07 14:36",
+  "reportGeneratedAt": "2026-12-07 14:36",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-07.xlsx",
@@ -14,7 +14,7 @@ window.MARKET_TREND_DATA = {
     "positiveGroups": 0,
     "negativeGroups": 23,
     "positiveTransitions": 8,
-    "negativeTransitions": 463
+    "negativeTransitions": 464
   },
   "phaseLegend": [
     {
@@ -770,96 +770,6 @@ window.MARKET_TREND_DATA = {
       ]
     },
     {
-      "name": "互金证券",
-      "date": "2026-12-07",
-      "total": 60,
-      "bull": 2,
-      "turnBull": 0,
-      "turnBear": 29,
-      "bear": 29,
-      "newBull": 0,
-      "confirm": 0,
-      "direct": 0,
-      "positive": 0,
-      "negative": 28,
-      "bullPct": 3.33,
-      "state": "转空扩散",
-      "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 8→2；空转多 0→0；多转空 45→29；空 7→29",
-      "id": "fintech",
-      "code": "FINTECH",
-      "score": -46.7,
-      "fulfilled": 0,
-      "netBias": -27,
-      "phase": "转空加速",
-      "badge": "风险升高",
-      "tone": "red",
-      "setup": "0",
-      "setupCaption": "空转多候选",
-      "confirmValue": "0",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 2/60，空头 29；空转多候选 0，今日转多确认 0，反向转空 29。多 8→2；空转多 0→0；多转空 45→29；空 7→29，先处理跌破 MA5 / MA10 的标的。",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "bull": 6,
-          "turnBull": 50,
-          "turnBear": 1,
-          "bear": 3,
-          "bullPct": 10.0
-        },
-        {
-          "date": "2026-11-30",
-          "bull": 8,
-          "turnBull": 47,
-          "turnBear": 0,
-          "bear": 5,
-          "bullPct": 13.33
-        },
-        {
-          "date": "2026-12-01",
-          "bull": 11,
-          "turnBull": 41,
-          "turnBear": 2,
-          "bear": 6,
-          "bullPct": 18.33
-        },
-        {
-          "date": "2026-12-02",
-          "bull": 18,
-          "turnBull": 41,
-          "turnBear": 0,
-          "bear": 1,
-          "bullPct": 30.0
-        },
-        {
-          "date": "2026-12-03",
-          "bull": 23,
-          "turnBull": 37,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 38.33
-        },
-        {
-          "date": "2026-12-04",
-          "bull": 8,
-          "turnBull": 0,
-          "turnBear": 45,
-          "bear": 7,
-          "bullPct": 13.33
-        },
-        {
-          "date": "2026-12-07",
-          "total": 60,
-          "bull": 2,
-          "turnBull": 0,
-          "turnBear": 29,
-          "bear": 29,
-          "bullPct": 3.33
-        }
-      ]
-    },
-    {
       "name": "算力",
       "date": "2026-12-07",
       "total": 65,
@@ -1036,6 +946,96 @@ window.MARKET_TREND_DATA = {
           "turnBear": 27,
           "bear": 0,
           "bullPct": 6.9
+        }
+      ]
+    },
+    {
+      "name": "互金证券",
+      "date": "2026-12-07",
+      "total": 60,
+      "bull": 2,
+      "turnBull": 0,
+      "turnBear": 28,
+      "bear": 30,
+      "newBull": 0,
+      "confirm": 0,
+      "direct": 0,
+      "positive": 0,
+      "negative": 29,
+      "bullPct": 3.33,
+      "state": "转空扩散",
+      "action": "先处理跌破 MA5 / MA10 的标的",
+      "change": "多 8→2；空转多 0→0；多转空 45→28；空 7→30",
+      "id": "fintech",
+      "code": "FINTECH",
+      "score": -48.3,
+      "fulfilled": 0,
+      "netBias": -28,
+      "phase": "转空加速",
+      "badge": "风险升高",
+      "tone": "red",
+      "setup": "0",
+      "setupCaption": "空转多候选",
+      "confirmValue": "0",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 2/60，空头 30；空转多候选 0，今日转多确认 0，反向转空 28。多 8→2；空转多 0→0；多转空 45→28；空 7→30，先处理跌破 MA5 / MA10 的标的。",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "bull": 6,
+          "turnBull": 50,
+          "turnBear": 1,
+          "bear": 3,
+          "bullPct": 10.0
+        },
+        {
+          "date": "2026-11-30",
+          "bull": 8,
+          "turnBull": 47,
+          "turnBear": 0,
+          "bear": 5,
+          "bullPct": 13.33
+        },
+        {
+          "date": "2026-12-01",
+          "bull": 11,
+          "turnBull": 41,
+          "turnBear": 2,
+          "bear": 6,
+          "bullPct": 18.33
+        },
+        {
+          "date": "2026-12-02",
+          "bull": 18,
+          "turnBull": 41,
+          "turnBear": 0,
+          "bear": 1,
+          "bullPct": 30.0
+        },
+        {
+          "date": "2026-12-03",
+          "bull": 23,
+          "turnBull": 37,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 38.33
+        },
+        {
+          "date": "2026-12-04",
+          "bull": 8,
+          "turnBull": 0,
+          "turnBear": 45,
+          "bear": 7,
+          "bullPct": 13.33
+        },
+        {
+          "date": "2026-12-07",
+          "total": 60,
+          "bull": 2,
+          "turnBull": 0,
+          "turnBear": 28,
+          "bear": 30,
+          "bullPct": 3.33
         }
       ]
     },
