@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T13:31:37+08:00",
+  "generated_at": "2026-12-07T13:32:18+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 3.13,
+      "change_pct": 3.22,
       "constituents": 56,
-      "members": "酿酒概念 +3.13% / 白酒 +1.71%",
+      "members": "酿酒概念 +3.22% / 白酒 +1.82%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.8,
+      "change_pct": 1.91,
       "constituents": 33,
-      "members": "调味品概念 +1.80%",
+      "members": "调味品概念 +1.91%",
       "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 1.27,
+      "change_pct": 1.38,
       "constituents": 21,
-      "members": "毛发医疗 +1.27%",
+      "members": "毛发医疗 +1.38%",
       "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "味蕾经济",
       "representative": "味蕾经济",
-      "change_pct": 1.21,
+      "change_pct": 1.34,
       "constituents": 91,
-      "members": "味蕾经济 +1.21%",
+      "members": "味蕾经济 +1.34%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
-      "theme": "券商金股",
-      "representative": "券商金股",
-      "change_pct": 0.79,
-      "constituents": 25,
-      "members": "券商金股 +0.79%",
+      "theme": "草甘膦",
+      "representative": "草甘膦",
+      "change_pct": 1.0,
+      "constituents": 13,
+      "members": "草甘膦 +1.00%",
       "rank": 5
     }
   ],
@@ -57,20 +57,10 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.53,
+      "avg_change_pct": 1.56,
       "avg_rank": 2.3,
       "latest_rank": 1,
       "dates": "12-07、12-04、12-01"
-    },
-    {
-      "theme": "券商金股",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 0.08,
-      "avg_rank": 3.5,
-      "latest_rank": 5,
-      "dates": "12-07、12-04"
     },
     {
       "theme": "数据要素/安全",
@@ -97,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.8,
+      "avg_change_pct": 1.91,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
@@ -107,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.27,
+      "avg_change_pct": 1.38,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07"
@@ -117,9 +107,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.21,
+      "avg_change_pct": 1.34,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-07"
+    },
+    {
+      "theme": "草甘膦",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.0,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-07"
     },
     {
@@ -161,6 +161,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
+    },
+    {
+      "theme": "券商金股",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": -0.64,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-04"
     },
     {
       "theme": "东数西算",
