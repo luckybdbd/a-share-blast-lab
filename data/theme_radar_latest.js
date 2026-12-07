@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T13:17:32+08:00",
+  "generated_at": "2026-12-07T13:18:33+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 3.08,
+      "change_pct": 2.86,
       "constituents": 56,
-      "members": "酿酒概念 +3.08% / 白酒 +1.70%",
+      "members": "酿酒概念 +2.86% / 白酒 +1.61%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.61,
+      "change_pct": 1.66,
       "constituents": 33,
-      "members": "调味品概念 +1.61%",
+      "members": "调味品概念 +1.66%",
       "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 1.28,
+      "change_pct": 1.25,
       "constituents": 21,
-      "members": "毛发医疗 +1.28%",
+      "members": "毛发医疗 +1.25%",
       "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "味蕾经济",
       "representative": "味蕾经济",
-      "change_pct": 1.09,
+      "change_pct": 1.06,
       "constituents": 91,
-      "members": "味蕾经济 +1.09%",
+      "members": "味蕾经济 +1.06%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
       "theme": "券商金股",
       "representative": "券商金股",
-      "change_pct": 0.82,
+      "change_pct": 0.83,
       "constituents": 25,
-      "members": "券商金股 +0.82%",
+      "members": "券商金股 +0.83%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.52,
+      "avg_change_pct": 1.44,
       "avg_rank": 2.3,
       "latest_rank": 1,
       "dates": "12-07、12-04、12-01"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.61,
+      "avg_change_pct": 1.66,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.28,
+      "avg_change_pct": 1.25,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.09,
+      "avg_change_pct": 1.06,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
