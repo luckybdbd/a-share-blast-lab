@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T10:54:44+08:00",
+  "generated_at": "2026-12-07T10:55:45+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 2.52,
+      "change_pct": 2.56,
       "constituents": 33,
-      "members": "调味品概念 +2.52%",
+      "members": "调味品概念 +2.56%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "白酒/酿酒概念",
-      "representative": "酿酒概念",
-      "change_pct": 2.38,
-      "constituents": 56,
-      "members": "酿酒概念 +2.38% / 白酒 +1.57%",
-      "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 2.33,
+      "change_pct": 2.41,
       "constituents": 21,
-      "members": "毛发医疗 +2.33%",
+      "members": "毛发医疗 +2.41%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "白酒/酿酒概念",
+      "representative": "酿酒概念",
+      "change_pct": 2.31,
+      "constituents": 56,
+      "members": "酿酒概念 +2.31% / 白酒 +1.52%",
       "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "味蕾经济",
       "representative": "味蕾经济",
-      "change_pct": 1.69,
+      "change_pct": 1.71,
       "constituents": 91,
-      "members": "味蕾经济 +1.69%",
+      "members": "味蕾经济 +1.71%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
-      "theme": "乳业",
-      "representative": "乳业",
-      "change_pct": 1.62,
-      "constituents": 34,
-      "members": "乳业 +1.62%",
+      "theme": "脑机接口",
+      "representative": "脑机接口",
+      "change_pct": 1.69,
+      "constituents": 63,
+      "members": "脑机接口 +1.69%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.28,
-      "avg_rank": 2.7,
-      "latest_rank": 2,
+      "avg_change_pct": 1.26,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-07、12-04、12-01"
     },
     {
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.52,
+      "avg_change_pct": 2.56,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
@@ -97,9 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.33,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.41,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-07"
     },
     {
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.69,
+      "avg_change_pct": 1.71,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
     },
     {
-      "theme": "乳业",
+      "theme": "脑机接口",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.62,
+      "avg_change_pct": 1.69,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
