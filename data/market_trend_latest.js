@@ -1,20 +1,20 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-07",
-  "generatedAt": "2026-12-07 13:08",
-  "reportGeneratedAt": "2026-12-07 13:08",
+  "generatedAt": "2026-12-07 13:09",
+  "reportGeneratedAt": "2026-12-07 13:09",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-07.xlsx",
   "sourcePath": "C:\\Users\\jiach\\Desktop\\今日盘中\\多空趋势\\多空阶段_2026-12-07.xlsx",
   "sourceBrief": "",
-  "summary": "  AI硬件 · 近 7 个交易日（11-27 ~ 12-07）：空小幅变多（+2）、多没再增（-36），仓位留意减一减｜多 61→25 只、空 4→6 只、空转多 264→0、多转空 1→299",
+  "summary": "  AI硬件 · 近 7 个交易日（11-27 ~ 12-07）：空小幅变多（+2）、多没再增（-37），仓位留意减一减｜多 61→24 只、空 4→6 只、空转多 264→0、多转空 1→300",
   "overview": {
     "groups": 23,
     "uniqueStocks": 973,
     "positiveGroups": 0,
     "negativeGroups": 23,
     "positiveTransitions": 8,
-    "negativeTransitions": 445
+    "negativeTransitions": 447
   },
   "phaseLegend": [
     {
@@ -53,24 +53,24 @@ window.MARKET_TREND_DATA = {
       "name": "网络安全",
       "date": "2026-12-07",
       "total": 39,
-      "bull": 37,
+      "bull": 36,
       "turnBull": 0,
-      "turnBear": 2,
+      "turnBear": 3,
       "bear": 0,
       "newBull": 0,
       "confirm": 0,
       "direct": 0,
       "positive": 0,
-      "negative": 2,
-      "bullPct": 94.87,
+      "negative": 3,
+      "bullPct": 92.31,
       "state": "转空扩散",
       "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 39→37；空转多 0→0；多转空 0→2；空 0→0",
+      "change": "多 39→36；空转多 0→0；多转空 0→3；空 0→0",
       "id": "网络安全",
       "code": "网络安全",
-      "score": -5.1,
+      "score": -7.7,
       "fulfilled": 0,
-      "netBias": 37,
+      "netBias": 36,
       "phase": "结构承压",
       "badge": "等待止跌",
       "tone": "cyan",
@@ -78,7 +78,7 @@ window.MARKET_TREND_DATA = {
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 37/39，空头 0；空转多候选 0，今日转多确认 0，反向转空 2。多 39→37；空转多 0→0；多转空 0→2；空 0→0，先处理跌破 MA5 / MA10 的标的。",
+      "thesis": "多头 36/39，空头 0；空转多候选 0，今日转多确认 0，反向转空 3。多 39→36；空转多 0→0；多转空 0→3；空 0→0，先处理跌破 MA5 / MA10 的标的。",
       "history": [
         {
           "date": "2026-11-27",
@@ -131,11 +131,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-07",
           "total": 39,
-          "bull": 37,
+          "bull": 36,
           "turnBull": 0,
-          "turnBear": 2,
+          "turnBear": 3,
           "bear": 0,
-          "bullPct": 94.87
+          "bullPct": 92.31
         }
       ]
     },
@@ -1670,96 +1670,6 @@ window.MARKET_TREND_DATA = {
       ]
     },
     {
-      "name": "光上游",
-      "date": "2026-12-07",
-      "total": 23,
-      "bull": 1,
-      "turnBull": 0,
-      "turnBear": 21,
-      "bear": 1,
-      "newBull": 0,
-      "confirm": 0,
-      "direct": 0,
-      "positive": 0,
-      "negative": 16,
-      "bullPct": 4.35,
-      "state": "转空扩散",
-      "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 16→1；空转多 0→0；多转空 7→21；空 0→1",
-      "id": "optics",
-      "code": "OPTICS",
-      "score": -50.0,
-      "fulfilled": 0,
-      "netBias": 0,
-      "phase": "转空加速",
-      "badge": "风险升高",
-      "tone": "red",
-      "setup": "0",
-      "setupCaption": "空转多候选",
-      "confirmValue": "0",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 1/23，空头 1；空转多候选 0，今日转多确认 0，反向转空 21。多 16→1；空转多 0→0；多转空 7→21；空 0→1，先处理跌破 MA5 / MA10 的标的。",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "bull": 3,
-          "turnBull": 20,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 13.04
-        },
-        {
-          "date": "2026-11-30",
-          "bull": 10,
-          "turnBull": 13,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 43.48
-        },
-        {
-          "date": "2026-12-01",
-          "bull": 19,
-          "turnBull": 4,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 82.61
-        },
-        {
-          "date": "2026-12-02",
-          "bull": 22,
-          "turnBull": 1,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 95.65
-        },
-        {
-          "date": "2026-12-03",
-          "bull": 23,
-          "turnBull": 0,
-          "turnBear": 0,
-          "bear": 0,
-          "bullPct": 100.0
-        },
-        {
-          "date": "2026-12-04",
-          "bull": 16,
-          "turnBull": 0,
-          "turnBear": 7,
-          "bear": 0,
-          "bullPct": 69.57
-        },
-        {
-          "date": "2026-12-07",
-          "total": 23,
-          "bull": 1,
-          "turnBull": 0,
-          "turnBear": 21,
-          "bear": 1,
-          "bullPct": 4.35
-        }
-      ]
-    },
-    {
       "name": "半导体上游",
       "date": "2026-12-07",
       "total": 48,
@@ -2114,6 +2024,96 @@ window.MARKET_TREND_DATA = {
           "bull": 0,
           "turnBull": 0,
           "turnBear": 30,
+          "bear": 1,
+          "bullPct": 0.0
+        }
+      ]
+    },
+    {
+      "name": "光上游",
+      "date": "2026-12-07",
+      "total": 23,
+      "bull": 0,
+      "turnBull": 0,
+      "turnBear": 22,
+      "bear": 1,
+      "newBull": 0,
+      "confirm": 0,
+      "direct": 0,
+      "positive": 0,
+      "negative": 17,
+      "bullPct": 0.0,
+      "state": "转空扩散",
+      "action": "先处理跌破 MA5 / MA10 的标的",
+      "change": "多 16→0；空转多 0→0；多转空 7→22；空 0→1",
+      "id": "optics",
+      "code": "OPTICS",
+      "score": -50.0,
+      "fulfilled": 0,
+      "netBias": -1,
+      "phase": "转空加速",
+      "badge": "风险升高",
+      "tone": "red",
+      "setup": "0",
+      "setupCaption": "空转多候选",
+      "confirmValue": "0",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 0/23，空头 1；空转多候选 0，今日转多确认 0，反向转空 22。多 16→0；空转多 0→0；多转空 7→22；空 0→1，先处理跌破 MA5 / MA10 的标的。",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "bull": 3,
+          "turnBull": 20,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 13.04
+        },
+        {
+          "date": "2026-11-30",
+          "bull": 10,
+          "turnBull": 13,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 43.48
+        },
+        {
+          "date": "2026-12-01",
+          "bull": 19,
+          "turnBull": 4,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 82.61
+        },
+        {
+          "date": "2026-12-02",
+          "bull": 22,
+          "turnBull": 1,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 95.65
+        },
+        {
+          "date": "2026-12-03",
+          "bull": 23,
+          "turnBull": 0,
+          "turnBear": 0,
+          "bear": 0,
+          "bullPct": 100.0
+        },
+        {
+          "date": "2026-12-04",
+          "bull": 16,
+          "turnBull": 0,
+          "turnBear": 7,
+          "bear": 0,
+          "bullPct": 69.57
+        },
+        {
+          "date": "2026-12-07",
+          "total": 23,
+          "bull": 0,
+          "turnBull": 0,
+          "turnBear": 22,
           "bear": 1,
           "bullPct": 0.0
         }

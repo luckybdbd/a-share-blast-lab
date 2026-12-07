@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T13:07:53+08:00",
+  "generated_at": "2026-12-07T13:09:42+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,18 +9,18 @@
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.07,
+      "change_pct": 2.32,
       "constituents": 56,
-      "members": "酿酒概念 +2.07% / 白酒 +0.91%",
+      "members": "酿酒概念 +2.32% / 白酒 +1.12%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.66,
+      "change_pct": 1.73,
       "constituents": 33,
-      "members": "调味品概念 +1.66%",
+      "members": "调味品概念 +1.73%",
       "rank": 2
     },
     {
@@ -34,20 +34,20 @@
     },
     {
       "date": "2026-12-07",
-      "theme": "券商金股",
-      "representative": "券商金股",
-      "change_pct": 0.84,
-      "constituents": 25,
-      "members": "券商金股 +0.84%",
+      "theme": "味蕾经济",
+      "representative": "味蕾经济",
+      "change_pct": 0.92,
+      "constituents": 91,
+      "members": "味蕾经济 +0.92%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
-      "theme": "味蕾经济",
-      "representative": "味蕾经济",
-      "change_pct": 0.82,
-      "constituents": 91,
-      "members": "味蕾经济 +0.82%",
+      "theme": "券商金股",
+      "representative": "券商金股",
+      "change_pct": 0.81,
+      "constituents": 25,
+      "members": "券商金股 +0.81%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.18,
+      "avg_change_pct": 1.26,
       "avg_rank": 2.3,
       "latest_rank": 1,
       "dates": "12-07、12-04、12-01"
@@ -67,9 +67,9 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 0.1,
-      "avg_rank": 3.0,
-      "latest_rank": 4,
+      "avg_change_pct": 0.09,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
       "dates": "12-07、12-04"
     },
     {
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.66,
+      "avg_change_pct": 1.73,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
@@ -117,9 +117,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.82,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 0.92,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-07"
     },
     {
