@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T13:38:40+08:00",
+  "generated_at": "2026-12-07T13:40:42+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,9 +9,9 @@
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 3.13,
+      "change_pct": 3.09,
       "constituents": 56,
-      "members": "酿酒概念 +3.13% / 白酒 +1.80%",
+      "members": "酿酒概念 +3.09% / 白酒 +1.74%",
       "rank": 1
     },
     {
@@ -27,27 +27,27 @@
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 1.46,
+      "change_pct": 1.53,
       "constituents": 21,
-      "members": "毛发医疗 +1.46%",
+      "members": "毛发医疗 +1.53%",
       "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "味蕾经济",
       "representative": "味蕾经济",
-      "change_pct": 1.41,
+      "change_pct": 1.44,
       "constituents": 91,
-      "members": "味蕾经济 +1.41%",
+      "members": "味蕾经济 +1.44%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
-      "theme": "券商金股",
-      "representative": "券商金股",
-      "change_pct": 0.92,
-      "constituents": 25,
-      "members": "券商金股 +0.92%",
+      "theme": "乳业",
+      "representative": "乳业",
+      "change_pct": 0.99,
+      "constituents": 34,
+      "members": "乳业 +0.99%",
       "rank": 5
     }
   ],
@@ -57,20 +57,10 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.53,
+      "avg_change_pct": 1.52,
       "avg_rank": 2.3,
       "latest_rank": 1,
       "dates": "12-07、12-04、12-01"
-    },
-    {
-      "theme": "券商金股",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 0.14,
-      "avg_rank": 3.5,
-      "latest_rank": 5,
-      "dates": "12-07、12-04"
     },
     {
       "theme": "数据要素/安全",
@@ -107,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.46,
+      "avg_change_pct": 1.53,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07"
@@ -117,9 +107,19 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.41,
+      "avg_change_pct": 1.44,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-07"
+    },
+    {
+      "theme": "乳业",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.99,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-07"
     },
     {
@@ -161,6 +161,16 @@
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
+    },
+    {
+      "theme": "券商金股",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": -0.64,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-04"
     },
     {
       "theme": "东数西算",
