@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T10:17:38+08:00",
+  "generated_at": "2026-12-07T10:19:16+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,58 +9,58 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 2.42,
+      "change_pct": 2.28,
       "constituents": 33,
-      "members": "调味品概念 +2.42%",
+      "members": "调味品概念 +2.28%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 2.39,
+      "change_pct": 2.28,
       "constituents": 21,
-      "members": "毛发医疗 +2.39%",
+      "members": "毛发医疗 +2.28%",
       "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "脑机接口",
       "representative": "脑机接口",
-      "change_pct": 2.26,
+      "change_pct": 2.05,
       "constituents": 63,
-      "members": "脑机接口 +2.26%",
+      "members": "脑机接口 +2.05%",
       "rank": 3
     },
     {
       "date": "2026-12-07",
-      "theme": "小金属概念/金属回收/金属铜",
-      "representative": "金属锌",
-      "change_pct": 1.85,
-      "constituents": 228,
-      "members": "金属锌 +1.85% / 金属铅 +1.70% / 金属铜 +1.20% / 金属镍 +0.95% / 金属回收 +0.84% / 小金属概念 +0.76%",
+      "theme": "白酒/酿酒概念",
+      "representative": "酿酒概念",
+      "change_pct": 1.77,
+      "constituents": 56,
+      "members": "酿酒概念 +1.77% / 白酒 +0.97%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
       "theme": "黄金概念",
       "representative": "黄金概念",
-      "change_pct": 1.85,
+      "change_pct": 1.61,
       "constituents": 76,
-      "members": "黄金概念 +1.85%",
+      "members": "黄金概念 +1.61%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "小金属概念/金属回收/金属铜",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 1.47,
-      "avg_rank": 3.0,
+      "theme": "白酒/酿酒概念",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 3,
+      "avg_change_pct": 1.08,
+      "avg_rank": 3.3,
       "latest_rank": 4,
-      "dates": "12-07、12-01"
+      "dates": "12-07、12-04、12-01"
     },
     {
       "theme": "数据要素/安全",
@@ -71,16 +71,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-03、12-02"
-    },
-    {
-      "theme": "白酒/酿酒概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 0.74,
-      "avg_rank": 3.0,
-      "latest_rank": 1,
-      "dates": "12-04、12-01"
     },
     {
       "theme": "钛白粉概念",
@@ -97,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.42,
+      "avg_change_pct": 2.28,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
@@ -107,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.39,
+      "avg_change_pct": 2.28,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
@@ -117,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.26,
+      "avg_change_pct": 2.05,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07"
@@ -127,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.85,
+      "avg_change_pct": 1.61,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
@@ -161,6 +151,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
+    },
+    {
+      "theme": "小金属概念/金属回收/金属铜",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.09,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-01"
     },
     {
       "theme": "券商金股",
