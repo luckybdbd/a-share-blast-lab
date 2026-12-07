@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T11:18:32+08:00",
+  "generated_at": "2026-12-07T11:19:13+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 2.48,
+      "change_pct": 2.59,
       "constituents": 21,
-      "members": "毛发医疗 +2.48%",
+      "members": "毛发医疗 +2.59%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 2.43,
+      "change_pct": 2.49,
       "constituents": 33,
-      "members": "调味品概念 +2.43%",
+      "members": "调味品概念 +2.49%",
       "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.17,
+      "change_pct": 2.18,
       "constituents": 56,
-      "members": "酿酒概念 +2.17% / 白酒 +1.27%",
+      "members": "酿酒概念 +2.18% / 白酒 +1.29%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "造纸印刷",
-      "representative": "造纸印刷",
-      "change_pct": 1.71,
-      "constituents": 41,
-      "members": "造纸印刷 +1.71%",
-      "rank": 4
     },
     {
       "date": "2026-12-07",
       "theme": "脑机接口",
       "representative": "脑机接口",
-      "change_pct": 1.71,
+      "change_pct": 1.89,
       "constituents": 63,
-      "members": "脑机接口 +1.71%",
+      "members": "脑机接口 +1.89%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "造纸印刷",
+      "representative": "造纸印刷",
+      "change_pct": 1.8,
+      "constituents": 41,
+      "members": "造纸印刷 +1.80%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.21,
+      "avg_change_pct": 1.22,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07、12-04、12-01"
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.48,
+      "avg_change_pct": 2.59,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
@@ -97,19 +97,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.43,
+      "avg_change_pct": 2.49,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-07"
-    },
-    {
-      "theme": "造纸印刷",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.71,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-07"
     },
     {
@@ -117,7 +107,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.71,
+      "avg_change_pct": 1.89,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-07"
+    },
+    {
+      "theme": "造纸印刷",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.8,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
