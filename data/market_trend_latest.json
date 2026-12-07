@@ -1,20 +1,20 @@
 {
   "dataDate": "2026-12-07",
-  "generatedAt": "2026-12-07 11:29",
-  "reportGeneratedAt": "2026-12-07 11:29",
+  "generatedAt": "2026-12-07 11:31",
+  "reportGeneratedAt": "2026-12-07 11:31",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-07.xlsx",
   "sourcePath": "C:\\Users\\jiach\\Desktop\\今日盘中\\多空趋势\\多空阶段_2026-12-07.xlsx",
   "sourceBrief": "",
-  "summary": "  AI硬件 · 近 7 个交易日（11-27 ~ 12-07）：空小幅变多（+1）、多没再增（-31），仓位留意减一减｜多 61→30 只、空 4→5 只、空转多 264→0、多转空 1→295｜MLCC 最明显：多 2→5 只、空 0→0 只",
+  "summary": "  AI硬件 · 近 7 个交易日（11-27 ~ 12-07）：空小幅变多（+1）、多没再增（-30），仓位留意减一减｜多 61→31 只、空 4→5 只、空转多 264→0、多转空 1→294｜MLCC 最明显：多 2→5 只、空 0→0 只",
   "overview": {
     "groups": 23,
     "uniqueStocks": 973,
     "positiveGroups": 0,
     "negativeGroups": 23,
     "positiveTransitions": 8,
-    "negativeTransitions": 426
+    "negativeTransitions": 425
   },
   "phaseLegend": [
     {
@@ -414,8 +414,8 @@
       "date": "2026-12-07",
       "total": 39,
       "bull": 5,
-      "turnBull": 2,
-      "turnBear": 32,
+      "turnBull": 1,
+      "turnBear": 33,
       "bear": 0,
       "newBull": 0,
       "confirm": 0,
@@ -425,7 +425,7 @@
       "bullPct": 12.82,
       "state": "转空扩散",
       "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 10→5；空转多 1→2；多转空 28→32；空 0→0",
+      "change": "多 10→5；空转多 1→1；多转空 28→33；空 0→0",
       "id": "metal-mining",
       "code": "METAL MINING",
       "score": -12.8,
@@ -434,11 +434,11 @@
       "phase": "结构承压",
       "badge": "等待止跌",
       "tone": "cyan",
-      "setup": "2",
+      "setup": "1",
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 5/39，空头 0；空转多候选 2，今日转多确认 0，反向转空 32。多 10→5；空转多 1→2；多转空 28→32；空 0→0，先处理跌破 MA5 / MA10 的标的。",
+      "thesis": "多头 5/39，空头 0；空转多候选 1，今日转多确认 0，反向转空 33。多 10→5；空转多 1→1；多转空 28→33；空 0→0，先处理跌破 MA5 / MA10 的标的。",
       "history": [
         {
           "date": "2026-11-27",
@@ -492,8 +492,8 @@
           "date": "2026-12-07",
           "total": 39,
           "bull": 5,
-          "turnBull": 2,
-          "turnBear": 32,
+          "turnBull": 1,
+          "turnBear": 33,
           "bear": 0,
           "bullPct": 12.82
         }
@@ -1583,24 +1583,24 @@
       "name": "CPO",
       "date": "2026-12-07",
       "total": 45,
-      "bull": 3,
+      "bull": 4,
       "turnBull": 0,
-      "turnBear": 41,
+      "turnBear": 40,
       "bear": 1,
       "newBull": 0,
       "confirm": 0,
       "direct": 0,
       "positive": 0,
-      "negative": 32,
-      "bullPct": 6.67,
+      "negative": 31,
+      "bullPct": 8.89,
       "state": "转空扩散",
       "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 34→3；空转多 0→0；多转空 11→41；空 0→1",
+      "change": "多 34→4；空转多 0→0；多转空 11→40；空 0→1",
       "id": "cpo",
       "code": "CPO",
       "score": -50.0,
       "fulfilled": 0,
-      "netBias": 2,
+      "netBias": 3,
       "phase": "转空加速",
       "badge": "风险升高",
       "tone": "red",
@@ -1608,7 +1608,7 @@
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 3/45，空头 1；空转多候选 0，今日转多确认 0，反向转空 41。多 34→3；空转多 0→0；多转空 11→41；空 0→1，先处理跌破 MA5 / MA10 的标的。",
+      "thesis": "多头 4/45，空头 1；空转多候选 0，今日转多确认 0，反向转空 40。多 34→4；空转多 0→0；多转空 11→40；空 0→1，先处理跌破 MA5 / MA10 的标的。",
       "history": [
         {
           "date": "2026-11-27",
@@ -1661,11 +1661,11 @@
         {
           "date": "2026-12-07",
           "total": 45,
-          "bull": 3,
+          "bull": 4,
           "turnBull": 0,
-          "turnBear": 41,
+          "turnBear": 40,
           "bear": 1,
-          "bullPct": 6.67
+          "bullPct": 8.89
         }
       ]
     },
