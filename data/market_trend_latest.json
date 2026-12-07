@@ -1,7 +1,7 @@
 {
   "dataDate": "2026-12-07",
-  "generatedAt": "2026-12-07 13:20",
-  "reportGeneratedAt": "2026-12-07 13:20",
+  "generatedAt": "2026-12-07 13:21",
+  "reportGeneratedAt": "2026-12-07 13:21",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-07.xlsx",
@@ -53,24 +53,24 @@
       "name": "网络安全",
       "date": "2026-12-07",
       "total": 39,
-      "bull": 37,
+      "bull": 36,
       "turnBull": 0,
-      "turnBear": 2,
+      "turnBear": 3,
       "bear": 0,
       "newBull": 0,
       "confirm": 0,
       "direct": 0,
       "positive": 0,
-      "negative": 2,
-      "bullPct": 94.87,
+      "negative": 3,
+      "bullPct": 92.31,
       "state": "转空扩散",
       "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 39→37；空转多 0→0；多转空 0→2；空 0→0",
+      "change": "多 39→36；空转多 0→0；多转空 0→3；空 0→0",
       "id": "网络安全",
       "code": "网络安全",
-      "score": -5.1,
+      "score": -7.7,
       "fulfilled": 0,
-      "netBias": 37,
+      "netBias": 36,
       "phase": "结构承压",
       "badge": "等待止跌",
       "tone": "cyan",
@@ -78,7 +78,7 @@
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 37/39，空头 0；空转多候选 0，今日转多确认 0，反向转空 2。多 39→37；空转多 0→0；多转空 0→2；空 0→0，先处理跌破 MA5 / MA10 的标的。",
+      "thesis": "多头 36/39，空头 0；空转多候选 0，今日转多确认 0，反向转空 3。多 39→36；空转多 0→0；多转空 0→3；空 0→0，先处理跌破 MA5 / MA10 的标的。",
       "history": [
         {
           "date": "2026-11-27",
@@ -131,11 +131,101 @@
         {
           "date": "2026-12-07",
           "total": 39,
-          "bull": 37,
+          "bull": 36,
           "turnBull": 0,
-          "turnBear": 2,
+          "turnBear": 3,
           "bear": 0,
-          "bullPct": 94.87
+          "bullPct": 92.31
+        }
+      ]
+    },
+    {
+      "name": "药",
+      "date": "2026-12-07",
+      "total": 86,
+      "bull": 6,
+      "turnBull": 3,
+      "turnBear": 58,
+      "bear": 19,
+      "newBull": 1,
+      "confirm": 3,
+      "direct": 1,
+      "positive": 5,
+      "negative": 19,
+      "bullPct": 6.98,
+      "state": "空→多跳级",
+      "action": "跳级修复，优先确认持续性",
+      "change": "多 9→6；空转多 4→3；多转空 64→58；空 9→19",
+      "id": "pharma",
+      "code": "PHARMA",
+      "score": -10.5,
+      "fulfilled": 3,
+      "netBias": -13,
+      "phase": "空→多跳级",
+      "badge": "修复加速",
+      "tone": "lime",
+      "setup": "3",
+      "setupCaption": "空转多候选",
+      "confirmValue": "3",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 6/86，空头 19；空转多候选 3，今日转多确认 3，反向转空 58。多 9→6；空转多 4→3；多转空 64→58；空 9→19，跳级修复，优先确认持续性。",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "bull": 9,
+          "turnBull": 64,
+          "turnBear": 2,
+          "bear": 11,
+          "bullPct": 10.47
+        },
+        {
+          "date": "2026-11-30",
+          "bull": 24,
+          "turnBull": 49,
+          "turnBear": 0,
+          "bear": 13,
+          "bullPct": 27.91
+        },
+        {
+          "date": "2026-12-01",
+          "bull": 23,
+          "turnBull": 50,
+          "turnBear": 4,
+          "bear": 9,
+          "bullPct": 26.74
+        },
+        {
+          "date": "2026-12-02",
+          "bull": 37,
+          "turnBull": 42,
+          "turnBear": 2,
+          "bear": 5,
+          "bullPct": 43.02
+        },
+        {
+          "date": "2026-12-03",
+          "bull": 47,
+          "turnBull": 33,
+          "turnBear": 3,
+          "bear": 3,
+          "bullPct": 54.65
+        },
+        {
+          "date": "2026-12-04",
+          "bull": 9,
+          "turnBull": 4,
+          "turnBear": 64,
+          "bear": 9,
+          "bullPct": 10.47
+        },
+        {
+          "date": "2026-12-07",
+          "total": 86,
+          "bull": 6,
+          "turnBull": 3,
+          "turnBear": 58,
+          "bear": 19,
+          "bullPct": 6.98
         }
       ]
     },
@@ -226,96 +316,6 @@
           "turnBear": 6,
           "bear": 3,
           "bullPct": 0.0
-        }
-      ]
-    },
-    {
-      "name": "药",
-      "date": "2026-12-07",
-      "total": 86,
-      "bull": 6,
-      "turnBull": 2,
-      "turnBear": 58,
-      "bear": 20,
-      "newBull": 1,
-      "confirm": 3,
-      "direct": 1,
-      "positive": 5,
-      "negative": 20,
-      "bullPct": 6.98,
-      "state": "空→多跳级",
-      "action": "跳级修复，优先确认持续性",
-      "change": "多 9→6；空转多 4→2；多转空 64→58；空 9→20",
-      "id": "pharma",
-      "code": "PHARMA",
-      "score": -11.6,
-      "fulfilled": 3,
-      "netBias": -14,
-      "phase": "空→多跳级",
-      "badge": "修复加速",
-      "tone": "lime",
-      "setup": "2",
-      "setupCaption": "空转多候选",
-      "confirmValue": "3",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 6/86，空头 20；空转多候选 2，今日转多确认 3，反向转空 58。多 9→6；空转多 4→2；多转空 64→58；空 9→20，跳级修复，优先确认持续性。",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "bull": 9,
-          "turnBull": 64,
-          "turnBear": 2,
-          "bear": 11,
-          "bullPct": 10.47
-        },
-        {
-          "date": "2026-11-30",
-          "bull": 24,
-          "turnBull": 49,
-          "turnBear": 0,
-          "bear": 13,
-          "bullPct": 27.91
-        },
-        {
-          "date": "2026-12-01",
-          "bull": 23,
-          "turnBull": 50,
-          "turnBear": 4,
-          "bear": 9,
-          "bullPct": 26.74
-        },
-        {
-          "date": "2026-12-02",
-          "bull": 37,
-          "turnBull": 42,
-          "turnBear": 2,
-          "bear": 5,
-          "bullPct": 43.02
-        },
-        {
-          "date": "2026-12-03",
-          "bull": 47,
-          "turnBull": 33,
-          "turnBear": 3,
-          "bear": 3,
-          "bullPct": 54.65
-        },
-        {
-          "date": "2026-12-04",
-          "bull": 9,
-          "turnBull": 4,
-          "turnBear": 64,
-          "bear": 9,
-          "bullPct": 10.47
-        },
-        {
-          "date": "2026-12-07",
-          "total": 86,
-          "bull": 6,
-          "turnBull": 2,
-          "turnBear": 58,
-          "bear": 20,
-          "bullPct": 6.98
         }
       ]
     },
@@ -863,19 +863,19 @@
       "name": "互金证券",
       "date": "2026-12-07",
       "total": 60,
-      "bull": 2,
+      "bull": 3,
       "turnBull": 0,
-      "turnBear": 29,
-      "bear": 29,
+      "turnBear": 27,
+      "bear": 30,
       "newBull": 0,
       "confirm": 0,
       "direct": 0,
       "positive": 0,
       "negative": 28,
-      "bullPct": 3.33,
+      "bullPct": 5.0,
       "state": "转空扩散",
       "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 8→2；空转多 0→0；多转空 45→29；空 7→29",
+      "change": "多 8→3；空转多 0→0；多转空 45→27；空 7→30",
       "id": "fintech",
       "code": "FINTECH",
       "score": -46.7,
@@ -888,7 +888,7 @@
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 2/60，空头 29；空转多候选 0，今日转多确认 0，反向转空 29。多 8→2；空转多 0→0；多转空 45→29；空 7→29，先处理跌破 MA5 / MA10 的标的。",
+      "thesis": "多头 3/60，空头 30；空转多候选 0，今日转多确认 0，反向转空 27。多 8→3；空转多 0→0；多转空 45→27；空 7→30，先处理跌破 MA5 / MA10 的标的。",
       "history": [
         {
           "date": "2026-11-27",
@@ -941,11 +941,11 @@
         {
           "date": "2026-12-07",
           "total": 60,
-          "bull": 2,
+          "bull": 3,
           "turnBull": 0,
-          "turnBear": 29,
-          "bear": 29,
-          "bullPct": 3.33
+          "turnBear": 27,
+          "bear": 30,
+          "bullPct": 5.0
         }
       ]
     },
@@ -2148,11 +2148,11 @@
         "name": "药",
         "group_id": "pharma",
         "color": "#187348",
-        "delta": -31,
+        "delta": -30,
         "values": [
           33,
           4,
-          2
+          3
         ]
       }
     ]
