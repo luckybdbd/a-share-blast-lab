@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T14:11:55+08:00",
+  "generated_at": "2026-12-07T14:13:35+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.84,
+      "change_pct": 3.0,
       "constituents": 56,
-      "members": "酿酒概念 +2.84% / 白酒 +1.96%",
+      "members": "酿酒概念 +3.00% / 白酒 +2.01%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 2.42,
+      "change_pct": 2.41,
       "constituents": 33,
-      "members": "调味品概念 +2.42%",
+      "members": "调味品概念 +2.41%",
       "rank": 2
     },
     {
@@ -36,18 +36,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "味蕾经济",
       "representative": "味蕾经济",
-      "change_pct": 1.75,
+      "change_pct": 1.72,
       "constituents": 91,
-      "members": "味蕾经济 +1.75%",
+      "members": "味蕾经济 +1.72%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
-      "theme": "乳业",
-      "representative": "乳业",
-      "change_pct": 1.58,
-      "constituents": 34,
-      "members": "乳业 +1.58%",
+      "theme": "长寿药",
+      "representative": "长寿药",
+      "change_pct": 1.42,
+      "constituents": 14,
+      "members": "长寿药 +1.42%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.42,
+      "avg_change_pct": 1.49,
       "avg_rank": 2.3,
       "latest_rank": 1,
       "dates": "12-07、12-04、12-01"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.79,
+      "avg_change_pct": 4.85,
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-03、12-02"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.42,
+      "avg_change_pct": 2.41,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.75,
+      "avg_change_pct": 1.72,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
     },
     {
-      "theme": "乳业",
+      "theme": "长寿药",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.58,
+      "avg_change_pct": 1.42,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.84,
+      "avg_change_pct": 6.82,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-02"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.6,
+      "avg_change_pct": 5.31,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -147,7 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.73,
+      "avg_change_pct": 3.88,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -157,7 +157,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.11,
+      "avg_change_pct": 1.09,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-01"
@@ -167,7 +167,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.83,
+      "avg_change_pct": -0.64,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
@@ -177,7 +177,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.85,
+      "avg_change_pct": 4.74,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-02"
@@ -197,7 +197,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.93,
+      "avg_change_pct": -1.2,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
@@ -207,7 +207,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.64,
+      "avg_change_pct": 4.56,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
@@ -223,21 +223,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01"
     },
     {
-      "theme": "大盘价值",
+      "theme": "水产概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -1.11,
+      "avg_change_pct": -1.31,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
     },
     {
-      "theme": "铜缆高速连接",
+      "theme": "Web3.0",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.84,
+      "avg_change_pct": 4.01,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
@@ -247,17 +247,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.67,
+      "avg_change_pct": 2.74,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
     },
     {
-      "theme": "水产概念",
+      "theme": "鸡肉概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -1.31,
+      "avg_change_pct": -1.34,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
