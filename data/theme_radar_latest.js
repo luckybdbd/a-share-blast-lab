@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T10:04:24+08:00",
+  "generated_at": "2026-12-07T10:05:08+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "脑机接口",
       "representative": "脑机接口",
-      "change_pct": 2.7,
+      "change_pct": 2.85,
       "constituents": 63,
-      "members": "脑机接口 +2.70%",
+      "members": "脑机接口 +2.85%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
-      "theme": "小金属概念/金属回收/金属铜",
-      "representative": "金属锌",
-      "change_pct": 2.42,
-      "constituents": 228,
-      "members": "金属锌 +2.42% / 金属铅 +2.08% / 金属铜 +1.58% / 金属镍 +1.34% / 小金属概念 +1.16% / 金属回收 +1.15%",
+      "theme": "毛发医疗",
+      "representative": "毛发医疗",
+      "change_pct": 2.53,
+      "constituents": 21,
+      "members": "毛发医疗 +2.53%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "调味品概念",
-      "representative": "调味品概念",
-      "change_pct": 2.18,
-      "constituents": 33,
-      "members": "调味品概念 +2.18%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "黄金概念",
-      "representative": "黄金概念",
-      "change_pct": 2.09,
-      "constituents": 76,
-      "members": "黄金概念 +2.09%",
-      "rank": 4
     },
     {
       "date": "2026-12-07",
       "theme": "造纸印刷",
       "representative": "造纸印刷",
-      "change_pct": 1.94,
+      "change_pct": 2.37,
       "constituents": 41,
-      "members": "造纸印刷 +1.94%",
+      "members": "造纸印刷 +2.37%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "调味品概念",
+      "representative": "调味品概念",
+      "change_pct": 2.32,
+      "constituents": 33,
+      "members": "调味品概念 +2.32%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "小金属概念/金属回收/金属铜",
+      "representative": "金属锌",
+      "change_pct": 2.15,
+      "constituents": 228,
+      "members": "金属锌 +2.15% / 金属铅 +2.05% / 金属铜 +1.71% / 金属镍 +1.42% / 金属回收 +1.31% / 小金属概念 +1.23%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.77,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 1.62,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
       "dates": "12-07、12-01"
     },
     {
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.79,
+      "avg_change_pct": 4.85,
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-03、12-02"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 0.71,
+      "avg_change_pct": 0.74,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-04、12-01"
@@ -97,29 +97,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.7,
+      "avg_change_pct": 2.85,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
     },
     {
-      "theme": "调味品概念",
+      "theme": "毛发医疗",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.18,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-07"
-    },
-    {
-      "theme": "黄金概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.09,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.53,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-07"
     },
     {
@@ -127,9 +117,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.94,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 2.37,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-07"
+    },
+    {
+      "theme": "调味品概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.32,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-07"
     },
     {
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.84,
+      "avg_change_pct": 6.82,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-02"
@@ -147,7 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.6,
+      "avg_change_pct": 5.31,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-01"
@@ -157,7 +157,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.73,
+      "avg_change_pct": 3.88,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
@@ -167,7 +167,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.83,
+      "avg_change_pct": -0.64,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
@@ -177,7 +177,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.85,
+      "avg_change_pct": 4.74,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-02"
@@ -197,7 +197,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.93,
+      "avg_change_pct": -1.2,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
@@ -207,7 +207,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.64,
+      "avg_change_pct": 4.56,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-02"
@@ -223,21 +223,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-01"
     },
     {
-      "theme": "大盘价值",
+      "theme": "水产概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -1.11,
+      "avg_change_pct": -1.31,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-04"
     },
     {
-      "theme": "铜缆高速连接",
+      "theme": "Web3.0",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.84,
+      "avg_change_pct": 4.01,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-02"
@@ -247,17 +247,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.67,
+      "avg_change_pct": 2.74,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
     },
     {
-      "theme": "水产概念",
+      "theme": "鸡肉概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -1.31,
+      "avg_change_pct": -1.34,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
