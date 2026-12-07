@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T11:09:47+08:00",
+  "generated_at": "2026-12-07T11:11:00+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 2.75,
+      "change_pct": 2.63,
       "constituents": 33,
-      "members": "调味品概念 +2.75%",
+      "members": "调味品概念 +2.63%",
       "rank": 1
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 2.71,
+      "change_pct": 2.56,
       "constituents": 21,
-      "members": "毛发医疗 +2.71%",
+      "members": "毛发医疗 +2.56%",
       "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.45,
+      "change_pct": 2.35,
       "constituents": 56,
-      "members": "酿酒概念 +2.45% / 白酒 +1.53%",
+      "members": "酿酒概念 +2.35% / 白酒 +1.39%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "脑机接口",
-      "representative": "脑机接口",
-      "change_pct": 2.11,
-      "constituents": 63,
-      "members": "脑机接口 +2.11%",
-      "rank": 4
     },
     {
       "date": "2026-12-07",
       "theme": "造纸印刷",
       "representative": "造纸印刷",
-      "change_pct": 2.08,
+      "change_pct": 1.89,
       "constituents": 41,
-      "members": "造纸印刷 +2.08%",
+      "members": "造纸印刷 +1.89%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "脑机接口",
+      "representative": "脑机接口",
+      "change_pct": 1.86,
+      "constituents": 63,
+      "members": "脑机接口 +1.86%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.31,
+      "avg_change_pct": 1.27,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07、12-04、12-01"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.75,
+      "avg_change_pct": 2.63,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07"
@@ -97,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.71,
+      "avg_change_pct": 2.56,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-07"
-    },
-    {
-      "theme": "脑机接口",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.11,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-07"
     },
     {
@@ -117,7 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.08,
+      "avg_change_pct": 1.89,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-07"
+    },
+    {
+      "theme": "脑机接口",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.86,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
