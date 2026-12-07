@@ -3,8 +3,8 @@
 用 MA5 / MA10 多空阶段、板块资金迁移、全市场资金和题材强度，持续观察 A 股结构变化。
 
 - 本地地址：`http://127.0.0.1:8771/`
-- GitHub Pages：<https://nancybhc.github.io/a-share-blast-lab/>
-- GitHub 仓库：<https://github.com/nancybhc/a-share-blast-lab>
+- GitHub Pages：<https://luckybdbd.github.io/a-share-blast-lab/>
+- GitHub 仓库：<https://github.com/luckybdbd/a-share-blast-lab>
 
 ## 当前页面
 

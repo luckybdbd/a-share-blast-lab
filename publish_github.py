@@ -20,6 +20,7 @@ DATA_DIR = SITE / "data"
 RUNTIME_STATUS = DATA_DIR / "runtime_status.js"
 PUBLISH_STATUS = DATA_DIR / "github_publish_status.json"
 REPO_NAME = "a-share-blast-lab"
+OWNER = "luckybdbd"
 BRANCH = "main"
 API = "https://api.github.com"
 USER_AGENT = "Codex-Blast-Lab-Deploy"
@@ -214,11 +215,16 @@ def main() -> None:
     print(f"[VERSION] asset_version={asset_version}", flush=True)
 
     user = api("GET", "/user").json()
-    owner = user["login"]
+    owner = OWNER
     repo_path = f"/repos/{owner}/{REPO_NAME}"
 
     lookup = api("GET", repo_path, expected=(200, 404))
     if lookup.status_code == 404:
+        if str(user.get("login") or "").lower() != owner.lower():
+            raise RuntimeError(
+                f"GitHub repository {owner}/{REPO_NAME} does not exist. "
+                f"Sign in as {owner}, or create/transfer the repository first."
+            )
         created = api(
             "POST",
             "/user/repos",
@@ -278,10 +284,12 @@ def main() -> None:
     }
 
     tree_items: list[dict[str, Any]] = []
+    public_paths: set[str] = set()
     uploaded = 0
     reused = 0
     for path in public_files():
         relative = path.relative_to(SITE).as_posix()
+        public_paths.add(relative)
         content = path.read_bytes()
         local_sha = blob_sha(content)
         remote_sha = remote_blobs.get(relative)
@@ -315,6 +323,7 @@ def main() -> None:
             uploaded += 1
         else:
             reused += 1
+            continue
         tree_items.append(
             {
                 "path": relative,
@@ -324,11 +333,24 @@ def main() -> None:
             }
         )
 
+    for relative in sorted(set(remote_blobs) - public_paths):
+        tree_items.append(
+            {
+                "path": relative,
+                "mode": "100644",
+                "type": "blob",
+                "sha": None,
+            }
+        )
+
     tree = api(
         "POST",
         f"{repo_path}/git/trees",
         expected=(201,),
-        json={"tree": tree_items},
+        json={
+            "base_tree": parent_commit["tree"]["sha"],
+            "tree": tree_items,
+        },
     ).json()
     commit = api(
         "POST",
