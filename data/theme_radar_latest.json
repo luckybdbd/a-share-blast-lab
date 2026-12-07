@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T10:01:42+08:00",
+  "generated_at": "2026-12-07T10:02:50+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-07午盘",
@@ -9,49 +9,59 @@
       "date": "2026-12-07",
       "theme": "脑机接口",
       "representative": "脑机接口",
-      "change_pct": 2.94,
+      "change_pct": 2.71,
       "constituents": 63,
-      "members": "脑机接口 +2.94%",
+      "members": "脑机接口 +2.71%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "造纸印刷",
-      "representative": "造纸印刷",
-      "change_pct": 2.47,
-      "constituents": 41,
-      "members": "造纸印刷 +2.47%",
-      "rank": 2
     },
     {
       "date": "2026-12-07",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 2.4,
+      "change_pct": 2.41,
       "constituents": 21,
-      "members": "毛发医疗 +2.40%",
+      "members": "毛发医疗 +2.41%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "造纸印刷",
+      "representative": "造纸印刷",
+      "change_pct": 2.29,
+      "constituents": 41,
+      "members": "造纸印刷 +2.29%",
       "rank": 3
     },
     {
       "date": "2026-12-07",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 2.26,
+      "change_pct": 2.25,
       "constituents": 33,
-      "members": "调味品概念 +2.26%",
+      "members": "调味品概念 +2.25%",
       "rank": 4
     },
     {
       "date": "2026-12-07",
-      "theme": "新消费",
-      "representative": "新消费",
-      "change_pct": 2.0,
-      "constituents": 82,
-      "members": "新消费 +2.00%",
+      "theme": "小金属概念/金属回收/金属铜",
+      "representative": "金属锌",
+      "change_pct": 1.99,
+      "constituents": 228,
+      "members": "金属锌 +1.99% / 金属铅 +1.87% / 金属铜 +1.51% / 金属镍 +1.16% / 金属回收 +1.11% / 小金属概念 +1.02%",
       "rank": 5
     }
   ],
   "five_day": [
+    {
+      "theme": "小金属概念/金属回收/金属铜",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 1.54,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
+      "dates": "12-07、12-01"
+    },
     {
       "theme": "数据要素/安全",
       "current_streak": 0,
@@ -87,19 +97,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.94,
+      "avg_change_pct": 2.71,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-07"
-    },
-    {
-      "theme": "造纸印刷",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.47,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
       "dates": "12-07"
     },
     {
@@ -107,7 +107,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.4,
+      "avg_change_pct": 2.41,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-07"
+    },
+    {
+      "theme": "造纸印刷",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.29,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07"
@@ -117,19 +127,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.26,
+      "avg_change_pct": 2.25,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-07"
-    },
-    {
-      "theme": "新消费",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.0,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-07"
     },
     {
@@ -161,16 +161,6 @@
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-03"
-    },
-    {
-      "theme": "小金属概念/金属回收/金属铜",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.09,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-01"
     },
     {
       "theme": "券商金股",
