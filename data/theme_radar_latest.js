@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T10:39:42+08:00",
+  "generated_at": "2026-12-08T10:41:28+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 4.47,
+      "change_pct": 4.33,
       "constituents": 9,
-      "members": "轮毂电机 +4.47%",
+      "members": "轮毂电机 +4.33%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
       "theme": "黄金概念",
       "representative": "黄金概念",
-      "change_pct": 3.6,
+      "change_pct": 3.53,
       "constituents": 76,
-      "members": "黄金概念 +3.60%",
+      "members": "黄金概念 +3.53%",
       "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "商业航天",
       "representative": "航天航空",
-      "change_pct": 3.53,
+      "change_pct": 3.41,
       "constituents": 409,
-      "members": "航天航空 +3.53% / 商业航天 +2.24% / 空间站概念 +2.12% / 卫星导航 +1.47%",
+      "members": "航天航空 +3.41% / 商业航天 +2.09% / 空间站概念 +1.95% / 卫星导航 +1.37%",
       "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "小金属概念/金属回收/金属铜",
-      "representative": "金属铜",
-      "change_pct": 3.39,
+      "representative": "金属锌",
+      "change_pct": 3.32,
       "constituents": 224,
-      "members": "金属铜 +3.39% / 金属锌 +3.39% / 小金属概念 +3.05% / 金属回收 +2.50% / 动力电池回收 +1.89%",
+      "members": "金属锌 +3.32% / 金属铜 +3.26% / 小金属概念 +2.95% / 金属回收 +2.36% / 动力电池回收 +1.77%",
       "rank": 4
     },
     {
       "date": "2026-12-08",
-      "theme": "铜缆高速连接",
-      "representative": "铜缆高速连接",
-      "change_pct": 3.33,
-      "constituents": 41,
-      "members": "铜缆高速连接 +3.33%",
+      "theme": "托育服务",
+      "representative": "托育服务",
+      "change_pct": 3.29,
+      "constituents": 6,
+      "members": "托育服务 +3.29%",
       "rank": 5
     }
   ],
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.47,
+      "avg_change_pct": 4.33,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.6,
+      "avg_change_pct": 3.53,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.53,
+      "avg_change_pct": 3.41,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-08"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.39,
+      "avg_change_pct": 3.32,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
     },
     {
-      "theme": "铜缆高速连接",
+      "theme": "托育服务",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.33,
+      "avg_change_pct": 3.29,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
