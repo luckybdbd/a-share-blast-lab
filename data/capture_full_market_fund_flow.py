@@ -33,6 +33,7 @@ SINA_HEADERS = {
     "Referer": "https://vip.stock.finance.sina.com.cn/moneyflow/",
 }
 SINA_BOARD_FENLEI = {"industry": "2", "concept": "1"}
+TENCENT_QUOTE_API = "https://qt.gtimg.cn/q="
 EASTMONEY_BACKOFF_FILE = DATA_DIR / ".eastmoney_backoff_until"
 EASTMONEY_BACKOFF_SECONDS = 5 * 60
 UT = "b2884a393a59ad64002292a3e90d46a5"
@@ -396,6 +397,72 @@ def summarize_stocks(stocks: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
+def enrich_top_stock_quotes(stocks: list[dict[str, Any]]) -> None:
+    ranked = sorted(stocks, key=lambda item: item["flow_yi"], reverse=True)
+    targets = [*ranked[:20], *ranked[-20:]]
+    target_codes = {str(row.get("code")) for row in targets if row.get("code")}
+    if not target_codes:
+        return
+
+    def symbol(code: str) -> str:
+        if code.startswith("920"):
+            return f"bj{code}"
+        if code.startswith(("5", "6", "9")):
+            return f"sh{code}"
+        return f"sz{code}"
+
+    quotes: dict[str, dict[str, float]] = {}
+    codes = sorted(target_codes)
+    for offset in range(0, len(codes), 50):
+        batch = codes[offset : offset + 50]
+        try:
+            response = requests.get(
+                TENCENT_QUOTE_API + ",".join(symbol(code) for code in batch),
+                headers=HEADERS,
+                timeout=12,
+            )
+            response.raise_for_status()
+            text = response.content.decode("gbk", "replace")
+        except Exception:  # noqa: BLE001
+            continue
+        for line in text.splitlines():
+            if '="' not in line:
+                continue
+            body = line.split('="', 1)[1].rstrip('";')
+            fields = body.split("~")
+            if len(fields) < 38:
+                continue
+            code = fields[2].strip()
+            try:
+                change_pct = float(fields[32])
+            except (TypeError, ValueError):
+                change_pct = None
+            amount_yi = None
+            trade_parts = fields[35].split("/")
+            if len(trade_parts) >= 3:
+                try:
+                    amount_yi = round(float(trade_parts[2]) / 1e8, 4)
+                except (TypeError, ValueError):
+                    amount_yi = None
+            quotes[code] = {
+                "change_pct": change_pct,
+                "amount_yi": amount_yi,
+            }
+
+    for row in targets:
+        quote = quotes.get(str(row.get("code")))
+        if not quote:
+            continue
+        if quote["change_pct"] is not None:
+            row["change_pct"] = quote["change_pct"]
+        if quote["amount_yi"] is not None:
+            row["amount_yi"] = quote["amount_yi"]
+        amount = row.get("amount_yi")
+        flow = row.get("flow_yi")
+        if amount and flow is not None:
+            row["main_ratio"] = round(float(flow) / float(amount) * 100, 2)
+
+
 def snapshot_once(target_date: str | None = None) -> dict[str, Any]:
     captured_at = now_cn()
     date = target_date or captured_at.date().isoformat()
@@ -414,6 +481,7 @@ def snapshot_once(target_date: str | None = None) -> dict[str, Any]:
         )
 
     stocks = raw["stock"]
+    enrich_top_stock_quotes(stocks)
     market = summarize_stocks(stocks)
     payload = {
         "date": date,
@@ -721,6 +789,7 @@ def append_live_boards(state: dict[str, Any], captured_at: datetime) -> None:
 
 def append_live_market(state: dict[str, Any], captured_at: datetime) -> None:
     stocks, host, _ = fetch_scope("stock")
+    enrich_top_stock_quotes(stocks)
     market = summarize_stocks(stocks)
     latest = {
         "time": captured_at.strftime("%H:%M:%S"),
