@@ -1,76 +1,86 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T09:31:30+08:00",
+  "generated_at": "2026-12-08T09:32:35+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
   "daily_top": [
     {
       "date": "2026-12-08",
-      "theme": "旅游概念",
-      "representative": "旅游概念",
-      "change_pct": 0.91,
-      "constituents": 64,
-      "members": "旅游概念 +0.91%",
+      "theme": "乳业",
+      "representative": "乳业",
+      "change_pct": 1.34,
+      "constituents": 34,
+      "members": "乳业 +1.34%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
-      "theme": "乳业",
-      "representative": "乳业",
-      "change_pct": 0.69,
-      "constituents": 34,
-      "members": "乳业 +0.69%",
+      "theme": "旅游概念",
+      "representative": "旅游概念",
+      "change_pct": 1.15,
+      "constituents": 64,
+      "members": "旅游概念 +1.15%",
       "rank": 2
     },
     {
       "date": "2026-12-08",
-      "theme": "调味品概念",
-      "representative": "调味品概念",
-      "change_pct": 0.65,
-      "constituents": 33,
-      "members": "调味品概念 +0.65%",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": 0.87,
+      "constituents": 18,
+      "members": "水产概念 +0.87%",
       "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "新零售",
       "representative": "新零售",
-      "change_pct": 0.65,
+      "change_pct": 0.79,
       "constituents": 153,
-      "members": "新零售 +0.65%",
+      "members": "新零售 +0.79%",
       "rank": 4
     },
     {
       "date": "2026-12-08",
-      "theme": "内贸流通",
-      "representative": "内贸流通",
-      "change_pct": 0.58,
-      "constituents": 161,
-      "members": "内贸流通 +0.58%",
+      "theme": "调味品概念",
+      "representative": "调味品概念",
+      "change_pct": 0.71,
+      "constituents": 33,
+      "members": "调味品概念 +0.71%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "调味品概念",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 1.43,
-      "avg_rank": 2.5,
-      "latest_rank": 3,
-      "dates": "12-08、12-07"
-    },
-    {
       "theme": "乳业",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.0,
-      "avg_rank": 3.5,
-      "latest_rank": 2,
+      "avg_change_pct": 1.33,
+      "avg_rank": 3.0,
+      "latest_rank": 1,
       "dates": "12-08、12-07"
+    },
+    {
+      "theme": "调味品概念",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 1.46,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
+      "dates": "12-08、12-07"
+    },
+    {
+      "theme": "水产概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": -0.22,
+      "avg_rank": 3.5,
+      "latest_rank": 3,
+      "dates": "12-08、12-04"
     },
     {
       "theme": "白酒/酿酒概念",
@@ -97,9 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.91,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
+      "avg_change_pct": 1.15,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-08"
     },
     {
@@ -107,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.65,
+      "avg_change_pct": 0.79,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-08"
-    },
-    {
-      "theme": "内贸流通",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.58,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-08"
     },
     {
@@ -221,16 +221,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
-    },
-    {
-      "theme": "水产概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -1.31,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-04"
     },
     {
       "theme": "Web3.0",
