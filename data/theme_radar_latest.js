@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T14:36:55+08:00",
+  "generated_at": "2026-12-08T14:38:16+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -18,27 +18,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 6.18,
+      "change_pct": 6.16,
       "constituents": 9,
-      "members": "轮毂电机 +6.18%",
+      "members": "轮毂电机 +6.16%",
       "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "商业航天",
       "representative": "航天航空",
-      "change_pct": 5.95,
+      "change_pct": 5.98,
       "constituents": 409,
-      "members": "航天航空 +5.95% / 空间站概念 +5.18% / 商业航天 +4.81% / 卫星导航 +4.39%",
+      "members": "航天航空 +5.98% / 空间站概念 +5.19% / 商业航天 +4.84% / 卫星导航 +4.46%",
       "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "大飞机",
       "representative": "大飞机",
-      "change_pct": 5.21,
+      "change_pct": 5.24,
       "constituents": 104,
-      "members": "大飞机 +5.21%",
+      "members": "大飞机 +5.24%",
       "rank": 4
     },
     {
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.18,
+      "avg_change_pct": 6.16,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.95,
+      "avg_change_pct": 5.98,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-08"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.21,
+      "avg_change_pct": 5.24,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
