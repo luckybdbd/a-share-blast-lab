@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T13:26:36+08:00",
+  "generated_at": "2026-12-08T13:27:25+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 5.51,
+      "change_pct": 5.53,
       "constituents": 9,
-      "members": "轮毂电机 +5.51%",
+      "members": "轮毂电机 +5.53%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
       "theme": "商业航天",
       "representative": "航天航空",
-      "change_pct": 4.78,
+      "change_pct": 4.7,
       "constituents": 409,
-      "members": "航天航空 +4.78% / 空间站概念 +3.91% / 商业航天 +3.67% / 卫星导航 +3.17%",
+      "members": "航天航空 +4.70% / 空间站概念 +3.81% / 商业航天 +3.58% / 卫星导航 +3.09%",
       "rank": 2
     },
     {
@@ -34,20 +34,20 @@ window.THEME_RADAR_DATA = {
     },
     {
       "date": "2026-12-08",
-      "theme": "大飞机",
-      "representative": "大飞机",
-      "change_pct": 4.1,
-      "constituents": 104,
-      "members": "大飞机 +4.10%",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": 4.13,
+      "constituents": 18,
+      "members": "水产概念 +4.13%",
       "rank": 4
     },
     {
       "date": "2026-12-08",
       "theme": "拼多多概念",
       "representative": "拼多多概念",
-      "change_pct": 4.08,
+      "change_pct": 4.06,
       "constituents": 29,
-      "members": "拼多多概念 +4.08%",
+      "members": "拼多多概念 +4.06%",
       "rank": 5
     }
   ],
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.51,
+      "avg_change_pct": 5.53,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.78,
+      "avg_change_pct": 4.7,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -103,11 +103,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-08"
     },
     {
-      "theme": "大飞机",
+      "theme": "水产概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.1,
+      "avg_change_pct": 4.13,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.08,
+      "avg_change_pct": 4.06,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
