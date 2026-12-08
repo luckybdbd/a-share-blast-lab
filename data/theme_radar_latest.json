@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T09:49:23+08:00",
+  "generated_at": "2026-12-08T09:50:53+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-08",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 2.89,
+      "change_pct": 2.84,
       "constituents": 39,
-      "members": "社区团购 +2.89%",
+      "members": "社区团购 +2.84%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.87,
+      "change_pct": 2.82,
       "constituents": 34,
-      "members": "乳业 +2.87%",
+      "members": "乳业 +2.82%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "水产概念",
-      "representative": "水产概念",
-      "change_pct": 2.52,
-      "constituents": 18,
-      "members": "水产概念 +2.52%",
-      "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 2.47,
+      "change_pct": 2.78,
       "constituents": 9,
-      "members": "轮毂电机 +2.47%",
+      "members": "轮毂电机 +2.78%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "商业航天",
+      "representative": "航天航空",
+      "change_pct": 2.57,
+      "constituents": 409,
+      "members": "航天航空 +2.57% / 空间站概念 +1.01% / 商业航天 +0.94% / 卫星导航 +0.48%",
       "rank": 4
     },
     {
       "date": "2026-12-08",
-      "theme": "预制菜概念",
-      "representative": "预制菜概念",
-      "change_pct": 2.41,
-      "constituents": 67,
-      "members": "预制菜概念 +2.41%",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": 2.54,
+      "constituents": 18,
+      "members": "水产概念 +2.54%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.2,
+      "avg_change_pct": 2.17,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-08、12-07"
@@ -87,19 +87,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.87,
+      "avg_change_pct": 2.82,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-08"
-    },
-    {
-      "theme": "水产概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.52,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-08"
     },
     {
@@ -107,17 +97,27 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.47,
+      "avg_change_pct": 2.78,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-08"
+    },
+    {
+      "theme": "商业航天",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.57,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
     },
     {
-      "theme": "预制菜概念",
+      "theme": "水产概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.41,
+      "avg_change_pct": 2.54,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
