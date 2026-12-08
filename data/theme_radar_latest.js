@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T14:14:50+08:00",
+  "generated_at": "2026-12-08T14:17:07+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "托育服务",
       "representative": "托育服务",
-      "change_pct": 6.16,
+      "change_pct": 6.18,
       "constituents": 6,
-      "members": "托育服务 +6.16%",
+      "members": "托育服务 +6.18%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 5.86,
+      "change_pct": 5.83,
       "constituents": 9,
-      "members": "轮毂电机 +5.86%",
+      "members": "轮毂电机 +5.83%",
       "rank": 2
     },
     {
@@ -29,16 +29,16 @@ window.THEME_RADAR_DATA = {
       "representative": "航天航空",
       "change_pct": 5.34,
       "constituents": 409,
-      "members": "航天航空 +5.34% / 空间站概念 +4.41% / 商业航天 +4.13% / 卫星导航 +3.77%",
+      "members": "航天航空 +5.34% / 空间站概念 +4.43% / 商业航天 +4.13% / 卫星导航 +3.75%",
       "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "拼多多概念",
       "representative": "拼多多概念",
-      "change_pct": 4.74,
+      "change_pct": 4.75,
       "constituents": 29,
-      "members": "拼多多概念 +4.74%",
+      "members": "拼多多概念 +4.75%",
       "rank": 4
     },
     {
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.16,
+      "avg_change_pct": 6.18,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.86,
+      "avg_change_pct": 5.83,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.74,
+      "avg_change_pct": 4.75,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
