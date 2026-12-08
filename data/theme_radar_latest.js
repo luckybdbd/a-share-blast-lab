@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T09:57:28+08:00",
+  "generated_at": "2026-12-08T09:58:46+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,27 +9,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 2.75,
+      "change_pct": 2.72,
       "constituents": 9,
-      "members": "轮毂电机 +2.75%",
+      "members": "轮毂电机 +2.72%",
       "rank": 1
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "商业航天",
+      "representative": "航天航空",
+      "change_pct": 2.55,
+      "constituents": 409,
+      "members": "航天航空 +2.55% / 商业航天 +0.96% / 空间站概念 +0.95% / 卫星导航 +0.55%",
+      "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 2.51,
+      "change_pct": 2.49,
       "constituents": 39,
-      "members": "社区团购 +2.51%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "乳业",
-      "representative": "乳业",
-      "change_pct": 2.39,
-      "constituents": 34,
-      "members": "乳业 +2.39%",
+      "members": "社区团购 +2.49%",
       "rank": 3
     },
     {
@@ -43,11 +43,11 @@ window.THEME_RADAR_DATA = {
     },
     {
       "date": "2026-12-08",
-      "theme": "商业航天",
-      "representative": "航天航空",
-      "change_pct": 2.29,
-      "constituents": 409,
-      "members": "航天航空 +2.29% / 空间站概念 +0.86% / 商业航天 +0.79% / 卫星导航 +0.38%",
+      "theme": "乳业",
+      "representative": "乳业",
+      "change_pct": 2.27,
+      "constituents": 34,
+      "members": "乳业 +2.27%",
       "rank": 5
     }
   ],
@@ -58,8 +58,8 @@ window.THEME_RADAR_DATA = {
       "max_streak": 2,
       "appearances": 2,
       "avg_change_pct": 2.0,
-      "avg_rank": 3.5,
-      "latest_rank": 2,
+      "avg_rank": 4.0,
+      "latest_rank": 3,
       "dates": "12-08、12-07"
     },
     {
@@ -87,19 +87,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.75,
+      "avg_change_pct": 2.72,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
     },
     {
-      "theme": "乳业",
+      "theme": "商业航天",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.39,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.55,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-08"
     },
     {
@@ -113,11 +113,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-08"
     },
     {
-      "theme": "商业航天",
+      "theme": "乳业",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.29,
+      "avg_change_pct": 2.27,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
