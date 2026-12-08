@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T09:58:46+08:00",
+  "generated_at": "2026-12-08T09:59:27+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 2.72,
+      "change_pct": 3.2,
       "constituents": 9,
-      "members": "轮毂电机 +2.72%",
+      "members": "轮毂电机 +3.20%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
       "theme": "商业航天",
       "representative": "航天航空",
-      "change_pct": 2.55,
+      "change_pct": 2.7,
       "constituents": 409,
-      "members": "航天航空 +2.55% / 商业航天 +0.96% / 空间站概念 +0.95% / 卫星导航 +0.55%",
+      "members": "航天航空 +2.70% / 商业航天 +1.21% / 空间站概念 +1.19% / 卫星导航 +0.74%",
       "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 2.49,
+      "change_pct": 2.56,
       "constituents": 39,
-      "members": "社区团购 +2.49%",
+      "members": "社区团购 +2.56%",
       "rank": 3
     },
     {
       "date": "2026-12-08",
-      "theme": "水产概念",
-      "representative": "水产概念",
-      "change_pct": 2.3,
-      "constituents": 18,
-      "members": "水产概念 +2.30%",
+      "theme": "铜缆高速连接",
+      "representative": "铜缆高速连接",
+      "change_pct": 2.42,
+      "constituents": 41,
+      "members": "铜缆高速连接 +2.42%",
       "rank": 4
     },
     {
       "date": "2026-12-08",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.27,
+      "change_pct": 2.35,
       "constituents": 34,
-      "members": "乳业 +2.27%",
+      "members": "乳业 +2.35%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.0,
+      "avg_change_pct": 2.03,
       "avg_rank": 4.0,
       "latest_rank": 3,
       "dates": "12-08、12-07"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.72,
+      "avg_change_pct": 3.2,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
@@ -97,17 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.55,
+      "avg_change_pct": 2.7,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
     },
     {
-      "theme": "水产概念",
+      "theme": "铜缆高速连接",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.3,
+      "avg_change_pct": 2.42,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.27,
+      "avg_change_pct": 2.35,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
