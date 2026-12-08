@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T11:01:58+08:00",
+  "generated_at": "2026-12-08T11:03:56+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 5.25,
+      "change_pct": 5.35,
       "constituents": 9,
-      "members": "轮毂电机 +5.25%",
+      "members": "轮毂电机 +5.35%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "托育服务",
-      "representative": "托育服务",
-      "change_pct": 4.26,
-      "constituents": 6,
-      "members": "托育服务 +4.26%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "CRO",
-      "representative": "CRO",
-      "change_pct": 4.13,
-      "constituents": 53,
-      "members": "CRO +4.13%",
-      "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "铜缆高速连接",
       "representative": "铜缆高速连接",
-      "change_pct": 4.11,
+      "change_pct": 4.63,
       "constituents": 41,
-      "members": "铜缆高速连接 +4.11%",
-      "rank": 4
+      "members": "铜缆高速连接 +4.63%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "托育服务",
+      "representative": "托育服务",
+      "change_pct": 4.59,
+      "constituents": 6,
+      "members": "托育服务 +4.59%",
+      "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 4.03,
+      "change_pct": 4.38,
       "constituents": 19,
-      "members": "智能音箱 +4.03%",
+      "members": "智能音箱 +4.38%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "商业航天",
+      "representative": "航天航空",
+      "change_pct": 4.28,
+      "constituents": 409,
+      "members": "航天航空 +4.28% / 商业航天 +3.46% / 空间站概念 +3.36% / 卫星导航 +2.62%",
       "rank": 5
     }
   ],
@@ -77,29 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.25,
+      "avg_change_pct": 5.35,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-08"
-    },
-    {
-      "theme": "托育服务",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.26,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-08"
-    },
-    {
-      "theme": "CRO",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.13,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-08"
     },
     {
@@ -107,9 +87,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.11,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 4.63,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-08"
+    },
+    {
+      "theme": "托育服务",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.59,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-08"
     },
     {
@@ -117,7 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.03,
+      "avg_change_pct": 4.38,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-08"
+    },
+    {
+      "theme": "商业航天",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.28,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
