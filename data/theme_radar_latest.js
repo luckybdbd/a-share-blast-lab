@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T13:00:07+08:00",
+  "generated_at": "2026-12-08T13:02:18+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 5.64,
+      "change_pct": 5.93,
       "constituents": 9,
-      "members": "轮毂电机 +5.64%",
+      "members": "轮毂电机 +5.93%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "物理AI",
-      "representative": "物理AI",
-      "change_pct": 5.46,
-      "constituents": 87,
-      "members": "物理AI +5.46%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "铜缆高速连接",
-      "representative": "铜缆高速连接",
-      "change_pct": 5.38,
-      "constituents": 41,
-      "members": "铜缆高速连接 +5.38%",
-      "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "托育服务",
       "representative": "托育服务",
-      "change_pct": 5.17,
+      "change_pct": 5.23,
       "constituents": 6,
-      "members": "托育服务 +5.17%",
-      "rank": 4
+      "members": "托育服务 +5.23%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "物理AI",
+      "representative": "物理AI",
+      "change_pct": 5.03,
+      "constituents": 87,
+      "members": "物理AI +5.03%",
+      "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "商业航天",
       "representative": "航天航空",
-      "change_pct": 5.06,
+      "change_pct": 4.82,
       "constituents": 409,
-      "members": "航天航空 +5.06% / 空间站概念 +4.62% / 商业航天 +4.47% / 卫星导航 +3.72%",
+      "members": "航天航空 +4.82% / 空间站概念 +4.24% / 商业航天 +4.07% / 卫星导航 +3.41%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "铜缆高速连接",
+      "representative": "铜缆高速连接",
+      "change_pct": 4.81,
+      "constituents": 41,
+      "members": "铜缆高速连接 +4.81%",
       "rank": 5
     }
   ],
@@ -77,29 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.64,
+      "avg_change_pct": 5.93,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-08"
-    },
-    {
-      "theme": "物理AI",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.46,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-08"
-    },
-    {
-      "theme": "铜缆高速连接",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.38,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-08"
     },
     {
@@ -107,9 +87,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.17,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 5.23,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-08"
+    },
+    {
+      "theme": "物理AI",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.03,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-08"
     },
     {
@@ -117,7 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.06,
+      "avg_change_pct": 4.82,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-08"
+    },
+    {
+      "theme": "铜缆高速连接",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.81,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
