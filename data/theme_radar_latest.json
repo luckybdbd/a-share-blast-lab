@@ -1,53 +1,53 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T14:32:11+08:00",
+  "generated_at": "2026-12-08T14:33:53+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
   "daily_top": [
     {
       "date": "2026-12-08",
-      "theme": "轮毂电机",
-      "representative": "轮毂电机",
-      "change_pct": 6.11,
-      "constituents": 9,
-      "members": "轮毂电机 +6.11%",
+      "theme": "托育服务",
+      "representative": "托育服务",
+      "change_pct": 6.16,
+      "constituents": 6,
+      "members": "托育服务 +6.16%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
-      "theme": "托育服务",
-      "representative": "托育服务",
-      "change_pct": 6.05,
-      "constituents": 6,
-      "members": "托育服务 +6.05%",
+      "theme": "轮毂电机",
+      "representative": "轮毂电机",
+      "change_pct": 6.1,
+      "constituents": 9,
+      "members": "轮毂电机 +6.10%",
       "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "商业航天",
       "representative": "航天航空",
-      "change_pct": 5.67,
+      "change_pct": 5.75,
       "constituents": 409,
-      "members": "航天航空 +5.67% / 空间站概念 +4.82% / 商业航天 +4.49% / 卫星导航 +4.08%",
+      "members": "航天航空 +5.75% / 空间站概念 +4.98% / 商业航天 +4.62% / 卫星导航 +4.18%",
       "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "拼多多概念",
       "representative": "拼多多概念",
-      "change_pct": 5.01,
+      "change_pct": 5.1,
       "constituents": 29,
-      "members": "拼多多概念 +5.01%",
+      "members": "拼多多概念 +5.10%",
       "rank": 4
     },
     {
       "date": "2026-12-08",
       "theme": "大飞机",
       "representative": "大飞机",
-      "change_pct": 4.98,
+      "change_pct": 5.07,
       "constituents": 104,
-      "members": "大飞机 +4.98%",
+      "members": "大飞机 +5.07%",
       "rank": 5
     }
   ],
@@ -73,21 +73,21 @@
       "dates": "12-04、12-02"
     },
     {
-      "theme": "轮毂电机",
+      "theme": "托育服务",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.11,
+      "avg_change_pct": 6.16,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
     },
     {
-      "theme": "托育服务",
+      "theme": "轮毂电机",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.05,
+      "avg_change_pct": 6.1,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.67,
+      "avg_change_pct": 5.75,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-08"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.01,
+      "avg_change_pct": 5.1,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.98,
+      "avg_change_pct": 5.07,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
