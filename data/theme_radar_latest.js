@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T10:54:40+08:00",
+  "generated_at": "2026-12-08T10:55:42+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,59 +9,49 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 4.85,
+      "change_pct": 5.09,
       "constituents": 9,
-      "members": "轮毂电机 +4.85%",
+      "members": "轮毂电机 +5.09%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
       "theme": "CRO",
       "representative": "CRO",
-      "change_pct": 3.65,
+      "change_pct": 4.08,
       "constituents": 53,
-      "members": "CRO +3.65%",
+      "members": "CRO +4.08%",
       "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "托育服务",
       "representative": "托育服务",
-      "change_pct": 3.6,
+      "change_pct": 3.92,
       "constituents": 6,
-      "members": "托育服务 +3.60%",
+      "members": "托育服务 +3.92%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "铜缆高速连接",
+      "representative": "铜缆高速连接",
+      "change_pct": 3.85,
+      "constituents": 41,
+      "members": "铜缆高速连接 +3.85%",
+      "rank": 4
     },
     {
       "date": "2026-12-08",
       "theme": "商业航天",
       "representative": "航天航空",
-      "change_pct": 3.44,
+      "change_pct": 3.82,
       "constituents": 409,
-      "members": "航天航空 +3.44% / 商业航天 +2.30% / 空间站概念 +2.23% / 卫星导航 +1.60%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "社区团购",
-      "representative": "社区团购",
-      "change_pct": 3.37,
-      "constituents": 39,
-      "members": "社区团购 +3.37%",
+      "members": "航天航空 +3.82% / 商业航天 +2.81% / 空间站概念 +2.73% / 卫星导航 +2.07%",
       "rank": 5
     }
   ],
   "five_day": [
-    {
-      "theme": "社区团购",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 2.44,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-08、12-07"
-    },
     {
       "theme": "电子身份证",
       "current_streak": 0,
@@ -87,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.85,
+      "avg_change_pct": 5.09,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
@@ -97,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.65,
+      "avg_change_pct": 4.08,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -107,9 +97,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.6,
+      "avg_change_pct": 3.92,
       "avg_rank": 3.0,
       "latest_rank": 3,
+      "dates": "12-08"
+    },
+    {
+      "theme": "铜缆高速连接",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.85,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-08"
     },
     {
@@ -117,9 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.44,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 3.82,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-08"
     },
     {
@@ -271,6 +271,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-03"
+    },
+    {
+      "theme": "社区团购",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.5,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-07"
     }
   ]
 };
