@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T10:19:56+08:00",
+  "generated_at": "2026-12-08T10:21:46+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
   "daily_top": [
     {
       "date": "2026-12-08",
-      "theme": "商业航天",
-      "representative": "航天航空",
-      "change_pct": 3.93,
-      "constituents": 409,
-      "members": "航天航空 +3.93% / 空间站概念 +2.57% / 商业航天 +2.46% / 卫星导航 +1.94%",
+      "theme": "轮毂电机",
+      "representative": "轮毂电机",
+      "change_pct": 3.71,
+      "constituents": 9,
+      "members": "轮毂电机 +3.71%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
-      "theme": "轮毂电机",
-      "representative": "轮毂电机",
-      "change_pct": 3.78,
-      "constituents": 9,
-      "members": "轮毂电机 +3.78%",
+      "theme": "商业航天",
+      "representative": "航天航空",
+      "change_pct": 3.4,
+      "constituents": 409,
+      "members": "航天航空 +3.40% / 空间站概念 +2.10% / 商业航天 +2.01% / 卫星导航 +1.46%",
       "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "铜缆高速连接",
       "representative": "铜缆高速连接",
-      "change_pct": 3.57,
+      "change_pct": 3.19,
       "constituents": 41,
-      "members": "铜缆高速连接 +3.57%",
+      "members": "铜缆高速连接 +3.19%",
       "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "大飞机",
       "representative": "大飞机",
-      "change_pct": 3.39,
+      "change_pct": 2.98,
       "constituents": 104,
-      "members": "大飞机 +3.39%",
+      "members": "大飞机 +2.98%",
       "rank": 4
     },
     {
       "date": "2026-12-08",
-      "theme": "航母概念",
-      "representative": "航母概念",
-      "change_pct": 2.89,
-      "constituents": 32,
-      "members": "航母概念 +2.89%",
+      "theme": "黄金概念",
+      "representative": "黄金概念",
+      "change_pct": 2.69,
+      "constituents": 76,
+      "members": "黄金概念 +2.69%",
       "rank": 5
     }
   ],
@@ -73,21 +73,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-04、12-02"
     },
     {
-      "theme": "商业航天",
+      "theme": "轮毂电机",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.93,
+      "avg_change_pct": 3.71,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
     },
     {
-      "theme": "轮毂电机",
+      "theme": "商业航天",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.78,
+      "avg_change_pct": 3.4,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.57,
+      "avg_change_pct": 3.19,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-08"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.39,
+      "avg_change_pct": 2.98,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
     },
     {
-      "theme": "航母概念",
+      "theme": "黄金概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.89,
+      "avg_change_pct": 2.69,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
