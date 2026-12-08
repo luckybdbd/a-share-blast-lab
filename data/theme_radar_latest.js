@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T13:36:25+08:00",
+  "generated_at": "2026-12-08T13:37:25+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 5.55,
+      "change_pct": 5.56,
       "constituents": 9,
-      "members": "轮毂电机 +5.55%",
+      "members": "轮毂电机 +5.56%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
       "theme": "托育服务",
       "representative": "托育服务",
-      "change_pct": 4.95,
+      "change_pct": 5.0,
       "constituents": 6,
-      "members": "托育服务 +4.95%",
+      "members": "托育服务 +5.00%",
       "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "商业航天",
       "representative": "航天航空",
-      "change_pct": 4.68,
+      "change_pct": 4.73,
       "constituents": 409,
-      "members": "航天航空 +4.68% / 空间站概念 +3.75% / 商业航天 +3.52% / 卫星导航 +3.09%",
+      "members": "航天航空 +4.73% / 空间站概念 +3.88% / 商业航天 +3.57% / 卫星导航 +3.12%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "水产概念",
-      "representative": "水产概念",
-      "change_pct": 4.24,
-      "constituents": 18,
-      "members": "水产概念 +4.24%",
-      "rank": 4
     },
     {
       "date": "2026-12-08",
       "theme": "拼多多概念",
       "representative": "拼多多概念",
-      "change_pct": 4.21,
+      "change_pct": 4.28,
       "constituents": 29,
-      "members": "拼多多概念 +4.21%",
+      "members": "拼多多概念 +4.28%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": 4.21,
+      "constituents": 18,
+      "members": "水产概念 +4.21%",
       "rank": 5
     }
   ],
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.55,
+      "avg_change_pct": 5.56,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.95,
+      "avg_change_pct": 5.0,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -97,23 +97,23 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.68,
+      "avg_change_pct": 4.73,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-08"
     },
     {
-      "theme": "水产概念",
+      "theme": "拼多多概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.24,
+      "avg_change_pct": 4.28,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
     },
     {
-      "theme": "拼多多概念",
+      "theme": "水产概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
