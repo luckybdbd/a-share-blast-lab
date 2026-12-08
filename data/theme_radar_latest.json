@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T09:37:37+08:00",
+  "generated_at": "2026-12-08T09:38:22+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,27 +9,27 @@
       "date": "2026-12-08",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.54,
+      "change_pct": 2.67,
       "constituents": 34,
-      "members": "乳业 +2.54%",
+      "members": "乳业 +2.67%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 2.15,
+      "change_pct": 2.17,
       "constituents": 39,
-      "members": "社区团购 +2.15%",
+      "members": "社区团购 +2.17%",
       "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 1.9,
+      "change_pct": 2.07,
       "constituents": 71,
-      "members": "旅游酒店 +1.90% / 旅游概念 +1.05%",
+      "members": "旅游酒店 +2.07% / 旅游概念 +1.14%",
       "rank": 3
     },
     {
@@ -43,11 +43,11 @@
     },
     {
       "date": "2026-12-08",
-      "theme": "人造肉",
-      "representative": "人造肉",
-      "change_pct": 1.49,
-      "constituents": 17,
-      "members": "人造肉 +1.49%",
+      "theme": "草甘膦",
+      "representative": "草甘膦",
+      "change_pct": 1.46,
+      "constituents": 13,
+      "members": "草甘膦 +1.46%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.02,
+      "avg_change_pct": 2.1,
       "avg_rank": 2.5,
       "latest_rank": 3,
       "dates": "12-08、12-07"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.82,
+      "avg_change_pct": 1.83,
       "avg_rank": 3.5,
       "latest_rank": 2,
       "dates": "12-08、12-07"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.54,
+      "avg_change_pct": 2.67,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
@@ -113,11 +113,11 @@
       "dates": "12-08"
     },
     {
-      "theme": "人造肉",
+      "theme": "草甘膦",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.49,
+      "avg_change_pct": 1.46,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
