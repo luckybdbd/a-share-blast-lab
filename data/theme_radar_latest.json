@@ -1,53 +1,53 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T09:35:47+08:00",
+  "generated_at": "2026-12-08T09:36:31+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
   "daily_top": [
     {
       "date": "2026-12-08",
+      "theme": "乳业",
+      "representative": "乳业",
+      "change_pct": 2.92,
+      "constituents": 34,
+      "members": "乳业 +2.92%",
+      "rank": 1
+    },
+    {
+      "date": "2026-12-08",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 2.31,
+      "change_pct": 2.44,
       "constituents": 71,
-      "members": "旅游酒店 +2.31% / 旅游概念 +1.27%",
-      "rank": 1
+      "members": "旅游酒店 +2.44% / 旅游概念 +1.45%",
+      "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 1.98,
+      "change_pct": 2.44,
       "constituents": 39,
-      "members": "社区团购 +1.98%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "乳业",
-      "representative": "乳业",
-      "change_pct": 1.87,
-      "constituents": 34,
-      "members": "乳业 +1.87%",
+      "members": "社区团购 +2.44%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "预制菜概念",
-      "representative": "预制菜概念",
-      "change_pct": 1.43,
-      "constituents": 67,
-      "members": "预制菜概念 +1.43%",
-      "rank": 4
     },
     {
       "date": "2026-12-08",
       "theme": "啤酒概念",
       "representative": "啤酒概念",
-      "change_pct": 1.33,
+      "change_pct": 1.92,
       "constituents": 19,
-      "members": "啤酒概念 +1.33%",
+      "members": "啤酒概念 +1.92%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "预制菜概念",
+      "representative": "预制菜概念",
+      "change_pct": 1.59,
+      "constituents": 67,
+      "members": "预制菜概念 +1.59%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.23,
-      "avg_rank": 1.5,
-      "latest_rank": 1,
+      "avg_change_pct": 2.29,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-08、12-07"
     },
     {
@@ -67,9 +67,9 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.74,
-      "avg_rank": 3.5,
-      "latest_rank": 2,
+      "avg_change_pct": 1.97,
+      "avg_rank": 4.0,
+      "latest_rank": 3,
       "dates": "12-08、12-07"
     },
     {
@@ -97,19 +97,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.87,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-08"
-    },
-    {
-      "theme": "预制菜概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.43,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.92,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-08"
     },
     {
@@ -117,7 +107,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.33,
+      "avg_change_pct": 1.92,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-08"
+    },
+    {
+      "theme": "预制菜概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.59,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
