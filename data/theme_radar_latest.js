@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T10:42:41+08:00",
+  "generated_at": "2026-12-08T10:43:26+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 4.29,
+      "change_pct": 4.37,
       "constituents": 9,
-      "members": "轮毂电机 +4.29%",
+      "members": "轮毂电机 +4.37%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "托育服务",
-      "representative": "托育服务",
-      "change_pct": 3.51,
-      "constituents": 6,
-      "members": "托育服务 +3.51%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "黄金概念",
-      "representative": "黄金概念",
-      "change_pct": 3.4,
-      "constituents": 76,
-      "members": "黄金概念 +3.40%",
-      "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "商业航天",
       "representative": "航天航空",
-      "change_pct": 3.32,
+      "change_pct": 3.24,
       "constituents": 409,
-      "members": "航天航空 +3.32% / 商业航天 +2.03% / 空间站概念 +1.87% / 卫星导航 +1.32%",
+      "members": "航天航空 +3.24% / 商业航天 +1.96% / 空间站概念 +1.82% / 卫星导航 +1.26%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "托育服务",
+      "representative": "托育服务",
+      "change_pct": 3.24,
+      "constituents": 6,
+      "members": "托育服务 +3.24%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "黄金概念",
+      "representative": "黄金概念",
+      "change_pct": 3.22,
+      "constituents": 76,
+      "members": "黄金概念 +3.22%",
       "rank": 4
     },
     {
       "date": "2026-12-08",
       "theme": "CRO",
       "representative": "CRO",
-      "change_pct": 3.15,
+      "change_pct": 3.05,
       "constituents": 53,
-      "members": "CRO +3.15%",
+      "members": "CRO +3.05%",
       "rank": 5
     }
   ],
@@ -77,29 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.29,
+      "avg_change_pct": 4.37,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-08"
-    },
-    {
-      "theme": "托育服务",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.51,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-08"
-    },
-    {
-      "theme": "黄金概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.4,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-08"
     },
     {
@@ -107,7 +87,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.32,
+      "avg_change_pct": 3.24,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-08"
+    },
+    {
+      "theme": "托育服务",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.24,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-08"
+    },
+    {
+      "theme": "黄金概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.22,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.15,
+      "avg_change_pct": 3.05,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
