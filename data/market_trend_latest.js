@@ -1,12 +1,12 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-08",
-  "generatedAt": "2026-12-08 11:34",
-  "reportGeneratedAt": "2026-12-08 11:34",
+  "generatedAt": "2026-12-08 12:55",
+  "reportGeneratedAt": "2026-12-08 12:55",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-08.xlsx",
   "sourcePath": "C:\\Users\\jiach\\Desktop\\今日盘中\\多空趋势\\多空阶段_2026-12-08.xlsx",
-  "sourceBrief": "",
+  "sourceBrief": "assets/多空阶段简报_2026-12-08.pptx",
   "summary": "  AI硬件 · 近 7 个交易日（11-30 ~ 12-08）：空明显变多（+14 只），记得减仓 —— 手上 MA5 刚拐头的先处理｜多 174→76 只、空 1→15 只、空转多 154→0、多转空 1→239",
   "overview": {
     "groups": 23,
