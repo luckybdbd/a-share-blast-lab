@@ -1,53 +1,53 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T09:46:23+08:00",
+  "generated_at": "2026-12-08T09:48:24+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
   "daily_top": [
     {
       "date": "2026-12-08",
-      "theme": "铜缆高速连接",
-      "representative": "铜缆高速连接",
-      "change_pct": 2.65,
-      "constituents": 41,
-      "members": "铜缆高速连接 +2.65%",
-      "rank": 1
-    },
-    {
-      "date": "2026-12-08",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.38,
+      "change_pct": 2.94,
       "constituents": 34,
-      "members": "乳业 +2.38%",
-      "rank": 2
+      "members": "乳业 +2.94%",
+      "rank": 1
     },
     {
       "date": "2026-12-08",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 2.26,
+      "change_pct": 2.85,
       "constituents": 39,
-      "members": "社区团购 +2.26%",
+      "members": "社区团购 +2.85%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": 2.78,
+      "constituents": 18,
+      "members": "水产概念 +2.78%",
       "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "商业航天",
       "representative": "航天航空",
-      "change_pct": 2.26,
+      "change_pct": 2.71,
       "constituents": 409,
-      "members": "航天航空 +2.26% / 空间站概念 +0.94% / 商业航天 +0.86% / 卫星导航 +0.50%",
+      "members": "航天航空 +2.71% / 空间站概念 +0.91% / 商业航天 +0.82% / 卫星导航 +0.44%",
       "rank": 4
     },
     {
       "date": "2026-12-08",
-      "theme": "水产概念",
-      "representative": "水产概念",
-      "change_pct": 1.94,
-      "constituents": 18,
-      "members": "水产概念 +1.94%",
+      "theme": "预制菜概念",
+      "representative": "预制菜概念",
+      "change_pct": 2.45,
+      "constituents": 67,
+      "members": "预制菜概念 +2.45%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.88,
-      "avg_rank": 4.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.17,
+      "avg_rank": 3.5,
+      "latest_rank": 2,
       "dates": "12-08、12-07"
     },
     {
@@ -83,33 +83,13 @@
       "dates": "12-04、12-02"
     },
     {
-      "theme": "铜缆高速连接",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.65,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-08"
-    },
-    {
       "theme": "乳业",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.38,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-08"
-    },
-    {
-      "theme": "商业航天",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.26,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.94,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-08"
     },
     {
@@ -117,7 +97,27 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.94,
+      "avg_change_pct": 2.78,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-08"
+    },
+    {
+      "theme": "商业航天",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.71,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-08"
+    },
+    {
+      "theme": "预制菜概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.45,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
