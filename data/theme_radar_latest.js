@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T09:36:31+08:00",
+  "generated_at": "2026-12-08T09:37:37+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-08午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-08",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.92,
+      "change_pct": 2.54,
       "constituents": 34,
-      "members": "乳业 +2.92%",
+      "members": "乳业 +2.54%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "旅游概念/旅游酒店",
-      "representative": "旅游酒店",
-      "change_pct": 2.44,
-      "constituents": 71,
-      "members": "旅游酒店 +2.44% / 旅游概念 +1.45%",
-      "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 2.44,
+      "change_pct": 2.15,
       "constituents": 39,
-      "members": "社区团购 +2.44%",
+      "members": "社区团购 +2.15%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "旅游概念/旅游酒店",
+      "representative": "旅游酒店",
+      "change_pct": 1.9,
+      "constituents": 71,
+      "members": "旅游酒店 +1.90% / 旅游概念 +1.05%",
       "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "啤酒概念",
       "representative": "啤酒概念",
-      "change_pct": 1.92,
+      "change_pct": 1.72,
       "constituents": 19,
-      "members": "啤酒概念 +1.92%",
+      "members": "啤酒概念 +1.72%",
       "rank": 4
     },
     {
       "date": "2026-12-08",
-      "theme": "预制菜概念",
-      "representative": "预制菜概念",
-      "change_pct": 1.59,
-      "constituents": 67,
-      "members": "预制菜概念 +1.59%",
+      "theme": "人造肉",
+      "representative": "人造肉",
+      "change_pct": 1.49,
+      "constituents": 17,
+      "members": "人造肉 +1.49%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.29,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 2.02,
+      "avg_rank": 2.5,
+      "latest_rank": 3,
       "dates": "12-08、12-07"
     },
     {
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.97,
-      "avg_rank": 4.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.82,
+      "avg_rank": 3.5,
+      "latest_rank": 2,
       "dates": "12-08、12-07"
     },
     {
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.92,
+      "avg_change_pct": 2.54,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.92,
+      "avg_change_pct": 1.72,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
     },
     {
-      "theme": "预制菜概念",
+      "theme": "人造肉",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.59,
+      "avg_change_pct": 1.49,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
