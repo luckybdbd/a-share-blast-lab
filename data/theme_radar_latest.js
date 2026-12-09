@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T13:15:28+08:00",
+  "generated_at": "2026-12-09T13:16:19+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.25,
+      "change_pct": 2.07,
       "constituents": 12,
-      "members": "PLC概念 +2.25%",
+      "members": "PLC概念 +2.07%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.85,
+      "change_pct": 0.56,
       "constituents": 44,
-      "members": "光刻机 +0.85%",
+      "members": "光刻机 +0.56%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-09",
-      "theme": "量子科技",
-      "representative": "量子科技",
-      "change_pct": -0.22,
-      "constituents": 91,
-      "members": "量子科技 -0.22%",
-      "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "智慧灯杆",
       "representative": "智慧灯杆",
-      "change_pct": -0.24,
+      "change_pct": -0.39,
       "constituents": 28,
-      "members": "智慧灯杆 -0.24%",
+      "members": "智慧灯杆 -0.39%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "量子科技",
+      "representative": "量子科技",
+      "change_pct": -0.43,
+      "constituents": 91,
+      "members": "量子科技 -0.43%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
-      "theme": "EDA概念",
-      "representative": "EDA概念",
-      "change_pct": -0.36,
-      "constituents": 13,
-      "members": "EDA概念 -0.36%",
+      "theme": "券商概念",
+      "representative": "券商概念",
+      "change_pct": -0.54,
+      "constituents": 53,
+      "members": "券商概念 -0.54%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.05,
-      "avg_rank": 2.7,
-      "latest_rank": 3,
+      "avg_change_pct": 0.98,
+      "avg_rank": 3.0,
+      "latest_rank": 4,
       "dates": "12-09、12-04、12-03"
     },
     {
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.25,
+      "avg_change_pct": 2.07,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.85,
+      "avg_change_pct": 0.56,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.24,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": -0.39,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-09"
     },
     {
-      "theme": "EDA概念",
+      "theme": "券商概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.36,
+      "avg_change_pct": -0.54,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
