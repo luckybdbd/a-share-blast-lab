@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T13:27:31+08:00",
+  "generated_at": "2026-12-09T13:30:30+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.98,
+      "change_pct": 2.06,
       "constituents": 12,
-      "members": "PLC概念 +1.98%",
+      "members": "PLC概念 +2.06%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.51,
+      "change_pct": 0.61,
       "constituents": 44,
-      "members": "光刻机 +0.51%",
+      "members": "光刻机 +0.61%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": -0.16,
+      "change_pct": 0.26,
       "constituents": 91,
-      "members": "量子科技 -0.16%",
+      "members": "量子科技 +0.26%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "数据要素/安全",
       "representative": "网络安全",
-      "change_pct": -0.59,
+      "change_pct": -0.2,
       "constituents": 308,
-      "members": "网络安全 -0.59% / 数据要素 -1.72% / 数据确权 -1.96%",
+      "members": "网络安全 -0.20% / 数据要素 -1.46% / 数据确权 -1.62%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
-      "theme": "智慧灯杆",
-      "representative": "智慧灯杆",
-      "change_pct": -0.6,
-      "constituents": 28,
-      "members": "智慧灯杆 -0.60%",
+      "theme": "移动支付",
+      "representative": "移动支付",
+      "change_pct": -0.2,
+      "constituents": 72,
+      "members": "移动支付 -0.20%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.07,
+      "avg_change_pct": 1.21,
       "avg_rank": 2.7,
       "latest_rank": 3,
       "dates": "12-09、12-04、12-03"
@@ -67,7 +67,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.44,
+      "avg_change_pct": 1.64,
       "avg_rank": 4.5,
       "latest_rank": 4,
       "dates": "12-09、12-03"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.98,
+      "avg_change_pct": 2.06,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -107,17 +107,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.51,
+      "avg_change_pct": 0.61,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
     },
     {
-      "theme": "智慧灯杆",
+      "theme": "移动支付",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.6,
+      "avg_change_pct": -0.2,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
