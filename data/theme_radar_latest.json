@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T14:53:32+08:00",
+  "generated_at": "2026-12-09T14:55:18+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -18,27 +18,27 @@
       "date": "2026-12-09",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 1.44,
+      "change_pct": 1.47,
       "constituents": 91,
-      "members": "量子科技 +1.44%",
+      "members": "量子科技 +1.47%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 1.33,
+      "change_pct": 1.37,
       "constituents": 44,
-      "members": "光刻机 +1.33%",
+      "members": "光刻机 +1.37%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "数据要素/安全",
       "representative": "网络安全",
-      "change_pct": 0.84,
+      "change_pct": 0.85,
       "constituents": 308,
-      "members": "网络安全 +0.84% / 数据要素 -0.84% / 数据确权 -1.09%",
+      "members": "网络安全 +0.85% / 数据要素 -0.83% / 数据确权 -1.08%",
       "rank": 4
     },
     {
@@ -57,7 +57,7 @@
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.6,
+      "avg_change_pct": 1.61,
       "avg_rank": 2.3,
       "latest_rank": 2,
       "dates": "12-09、12-04、12-03"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.33,
+      "avg_change_pct": 1.37,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-09"
