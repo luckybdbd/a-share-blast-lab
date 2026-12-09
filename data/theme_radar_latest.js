@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T13:25:51+08:00",
+  "generated_at": "2026-12-09T13:26:32+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.89,
+      "change_pct": 1.91,
       "constituents": 12,
-      "members": "PLC概念 +1.89%",
+      "members": "PLC概念 +1.91%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.28,
+      "change_pct": 0.43,
       "constituents": 44,
-      "members": "光刻机 +0.28%",
+      "members": "光刻机 +0.43%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": -0.31,
+      "change_pct": -0.15,
       "constituents": 91,
-      "members": "量子科技 -0.31%",
+      "members": "量子科技 -0.15%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
-      "theme": "移动支付",
-      "representative": "移动支付",
-      "change_pct": -0.64,
-      "constituents": 72,
-      "members": "移动支付 -0.64%",
+      "theme": "数据要素/安全",
+      "representative": "网络安全",
+      "change_pct": -0.63,
+      "constituents": 308,
+      "members": "网络安全 -0.63% / 数据要素 -1.77% / 数据确权 -1.99%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
-      "theme": "券商概念",
-      "representative": "券商概念",
-      "change_pct": -0.66,
-      "constituents": 53,
-      "members": "券商概念 -0.66%",
+      "theme": "低市盈率/低市净率",
+      "representative": "低市盈率",
+      "change_pct": -0.64,
+      "constituents": 352,
+      "members": "低市盈率 -0.64% / 低市净率 -1.22%",
       "rank": 5
     }
   ],
@@ -57,10 +57,20 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.02,
+      "avg_change_pct": 1.07,
       "avg_rank": 2.7,
       "latest_rank": 3,
       "dates": "12-09、12-04、12-03"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 1.42,
+      "avg_rank": 4.5,
+      "latest_rank": 4,
+      "dates": "12-09、12-03"
     },
     {
       "theme": "味蕾经济",
@@ -87,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.89,
+      "avg_change_pct": 1.91,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -97,27 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.28,
+      "avg_change_pct": 0.43,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
     },
     {
-      "theme": "移动支付",
+      "theme": "低市盈率/低市净率",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": -0.64,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-09"
-    },
-    {
-      "theme": "券商概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -0.66,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
@@ -241,16 +241,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.47,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-03"
     },
     {
       "theme": "退税商店",
