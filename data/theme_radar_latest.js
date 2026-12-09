@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T10:11:50+08:00",
+  "generated_at": "2026-12-09T10:12:33+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,65 +9,75 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.49,
+      "change_pct": 2.59,
       "constituents": 12,
-      "members": "PLC概念 +2.49%",
+      "members": "PLC概念 +2.59%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 2.13,
+      "change_pct": 2.32,
       "constituents": 44,
-      "members": "光刻机 +2.13%",
+      "members": "光刻机 +2.32%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-09",
-      "theme": "第四代半导体",
-      "representative": "第四代半导体",
-      "change_pct": 0.41,
-      "constituents": 4,
-      "members": "第四代半导体 +0.41%",
-      "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "光刻胶",
       "representative": "光刻胶",
-      "change_pct": 0.38,
+      "change_pct": 0.37,
       "constituents": 68,
-      "members": "光刻胶 +0.38%",
+      "members": "光刻胶 +0.37%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "数据要素/安全",
+      "representative": "网络安全",
+      "change_pct": 0.35,
+      "constituents": 308,
+      "members": "网络安全 +0.35% / 数据要素 -0.42% / 数据确权 -0.82%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
-      "theme": "AI算力",
-      "representative": "液冷服务器",
-      "change_pct": 0.32,
-      "constituents": 417,
-      "members": "液冷服务器 +0.32% / 算力概念 -0.57%",
+      "theme": "量子科技",
+      "representative": "量子科技",
+      "change_pct": 0.34,
+      "constituents": 91,
+      "members": "量子科技 +0.34%",
       "rank": 5
     }
   ],
   "five_day": [
     {
       "theme": "量子科技",
-      "current_streak": 0,
+      "current_streak": 1,
       "max_streak": 2,
+      "appearances": 3,
+      "avg_change_pct": 1.24,
+      "avg_rank": 3.3,
+      "latest_rank": 5,
+      "dates": "12-09、12-04、12-03"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.74,
-      "avg_rank": 2.5,
-      "latest_rank": 2,
-      "dates": "12-04、12-03"
+      "avg_change_pct": 1.91,
+      "avg_rank": 4.5,
+      "latest_rank": 4,
+      "dates": "12-09、12-03"
     },
     {
       "theme": "味蕾经济",
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 0.17,
+      "avg_change_pct": 0.2,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-07、12-04"
@@ -79,7 +89,7 @@ window.THEME_RADAR_DATA = {
       "appearances": 2,
       "avg_change_pct": -0.04,
       "avg_rank": 3.5,
-      "latest_rank": 4,
+      "latest_rank": 3,
       "dates": "12-07、12-04"
     },
     {
@@ -87,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.49,
+      "avg_change_pct": 2.59,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -97,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.13,
+      "avg_change_pct": 2.32,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-09"
-    },
-    {
-      "theme": "第四代半导体",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.41,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-09"
     },
     {
@@ -117,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.38,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-09"
-    },
-    {
-      "theme": "AI算力",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.32,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 0.37,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-09"
     },
     {
@@ -147,17 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.85,
+      "avg_change_pct": 5.95,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
     },
     {
-      "theme": "转基因",
+      "theme": "华为鲲鹏/华为欧拉",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.93,
+      "avg_change_pct": -1.18,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-04"
@@ -167,7 +157,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.3,
+      "avg_change_pct": 5.29,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -197,27 +187,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.22,
+      "avg_change_pct": 5.28,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-08"
     },
     {
-      "theme": "乳业",
+      "theme": "转基因",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.63,
+      "avg_change_pct": -1.2,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-07"
+      "dates": "12-04"
     },
     {
-      "theme": "可控核聚变",
+      "theme": "航母概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.95,
+      "avg_change_pct": 4.94,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
@@ -227,40 +217,30 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.73,
+      "avg_change_pct": 3.88,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
     },
     {
-      "theme": "华为鲲鹏/华为欧拉",
+      "theme": "乳业",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -1.42,
+      "avg_change_pct": 1.31,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-04"
+      "dates": "12-07"
     },
     {
-      "theme": "航母概念",
+      "theme": "Kimi概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.94,
+      "avg_change_pct": 4.86,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.37,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-03"
     },
     {
       "theme": "退税商店",
