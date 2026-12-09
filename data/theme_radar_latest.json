@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T12:59:17+08:00",
+  "generated_at": "2026-12-09T13:00:19+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -18,9 +18,9 @@
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.41,
+      "change_pct": 0.4,
       "constituents": 44,
-      "members": "光刻机 +0.41%",
+      "members": "光刻机 +0.40%",
       "rank": 2
     },
     {
@@ -36,18 +36,18 @@
       "date": "2026-12-09",
       "theme": "智慧灯杆",
       "representative": "智慧灯杆",
-      "change_pct": -0.63,
+      "change_pct": -0.62,
       "constituents": 28,
-      "members": "智慧灯杆 -0.63%",
+      "members": "智慧灯杆 -0.62%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "低市盈率/低市净率",
       "representative": "低市盈率",
-      "change_pct": -0.79,
+      "change_pct": -0.8,
       "constituents": 352,
-      "members": "低市盈率 -0.79% / 低市净率 -1.47%",
+      "members": "低市盈率 -0.80% / 低市净率 -1.47%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.41,
+      "avg_change_pct": 0.4,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.63,
+      "avg_change_pct": -0.62,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-09"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.79,
+      "avg_change_pct": -0.8,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
