@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T10:43:43+08:00",
+  "generated_at": "2026-12-09T10:45:56+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -18,36 +18,36 @@
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.63,
+      "change_pct": 0.45,
       "constituents": 44,
-      "members": "光刻机 +0.63%",
+      "members": "光刻机 +0.45%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "智慧灯杆",
       "representative": "智慧灯杆",
-      "change_pct": -0.18,
+      "change_pct": -0.33,
       "constituents": 28,
-      "members": "智慧灯杆 -0.18%",
+      "members": "智慧灯杆 -0.33%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "EDA概念",
       "representative": "EDA概念",
-      "change_pct": -0.33,
+      "change_pct": -0.46,
       "constituents": 13,
-      "members": "EDA概念 -0.33%",
+      "members": "EDA概念 -0.46%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "电网概念/特高压",
       "representative": "特高压",
-      "change_pct": -0.42,
+      "change_pct": -0.52,
       "constituents": 237,
-      "members": "特高压 -0.42% / 电网概念 -0.96%",
+      "members": "特高压 -0.52% / 电网概念 -1.09%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.63,
+      "avg_change_pct": 0.45,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.18,
+      "avg_change_pct": -0.33,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-09"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.33,
+      "avg_change_pct": -0.46,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-09"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.42,
+      "avg_change_pct": -0.52,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
