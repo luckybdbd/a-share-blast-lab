@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T13:09:18+08:00",
+  "generated_at": "2026-12-09T13:10:17+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.56,
+      "change_pct": 1.78,
       "constituents": 12,
-      "members": "PLC概念 +1.56%",
+      "members": "PLC概念 +1.78%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.11,
+      "change_pct": 0.45,
       "constituents": 44,
-      "members": "光刻机 +0.11%",
+      "members": "光刻机 +0.45%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-09",
-      "theme": "低市盈率/低市净率",
-      "representative": "低市盈率",
-      "change_pct": -0.8,
-      "constituents": 352,
-      "members": "低市盈率 -0.80% / 低市净率 -1.52%",
-      "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "第四代半导体",
       "representative": "第四代半导体",
-      "change_pct": -0.83,
+      "change_pct": -0.57,
       "constituents": 4,
-      "members": "第四代半导体 -0.83%",
-      "rank": 4
+      "members": "第四代半导体 -0.57%",
+      "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "智慧灯杆",
       "representative": "智慧灯杆",
-      "change_pct": -0.88,
+      "change_pct": -0.62,
       "constituents": 28,
-      "members": "智慧灯杆 -0.88%",
+      "members": "智慧灯杆 -0.62%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "EDA概念",
+      "representative": "EDA概念",
+      "change_pct": -0.66,
+      "constituents": 13,
+      "members": "EDA概念 -0.66%",
       "rank": 5
     }
   ],
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.56,
+      "avg_change_pct": 1.78,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -97,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.11,
+      "avg_change_pct": 0.45,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-09"
-    },
-    {
-      "theme": "低市盈率/低市净率",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -0.8,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-09"
     },
     {
@@ -117,9 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.83,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": -0.57,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-09"
     },
     {
@@ -127,7 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.88,
+      "avg_change_pct": -0.62,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-09"
+    },
+    {
+      "theme": "EDA概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": -0.66,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
