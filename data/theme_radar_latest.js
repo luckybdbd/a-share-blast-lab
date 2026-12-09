@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T13:05:35+08:00",
+  "generated_at": "2026-12-09T13:06:17+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.84,
+      "change_pct": 1.8,
       "constituents": 12,
-      "members": "PLC概念 +1.84%",
+      "members": "PLC概念 +1.80%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.85,
+      "change_pct": 0.72,
       "constituents": 44,
-      "members": "光刻机 +0.85%",
+      "members": "光刻机 +0.72%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "第四代半导体",
       "representative": "第四代半导体",
-      "change_pct": -0.3,
+      "change_pct": -0.38,
       "constituents": 4,
-      "members": "第四代半导体 -0.30%",
+      "members": "第四代半导体 -0.38%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "EDA概念",
       "representative": "EDA概念",
-      "change_pct": -0.49,
+      "change_pct": -0.55,
       "constituents": 13,
-      "members": "EDA概念 -0.49%",
+      "members": "EDA概念 -0.55%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "智慧灯杆",
       "representative": "智慧灯杆",
-      "change_pct": -0.5,
+      "change_pct": -0.58,
       "constituents": 28,
-      "members": "智慧灯杆 -0.50%",
+      "members": "智慧灯杆 -0.58%",
       "rank": 5
     }
   ],
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.84,
+      "avg_change_pct": 1.8,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.85,
+      "avg_change_pct": 0.72,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.3,
+      "avg_change_pct": -0.38,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-09"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.49,
+      "avg_change_pct": -0.55,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-09"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.5,
+      "avg_change_pct": -0.58,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
