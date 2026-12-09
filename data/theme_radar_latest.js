@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T10:07:11+08:00",
+  "generated_at": "2026-12-09T10:08:38+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
   "daily_top": [
     {
       "date": "2026-12-09",
-      "theme": "光刻机",
-      "representative": "光刻机",
-      "change_pct": 3.1,
-      "constituents": 44,
-      "members": "光刻机 +3.10%",
+      "theme": "PLC概念",
+      "representative": "PLC概念",
+      "change_pct": 2.98,
+      "constituents": 12,
+      "members": "PLC概念 +2.98%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
-      "theme": "PLC概念",
-      "representative": "PLC概念",
-      "change_pct": 3.04,
-      "constituents": 12,
-      "members": "PLC概念 +3.04%",
+      "theme": "光刻机",
+      "representative": "光刻机",
+      "change_pct": 2.83,
+      "constituents": 44,
+      "members": "光刻机 +2.83%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "光刻胶",
       "representative": "光刻胶",
-      "change_pct": 0.76,
+      "change_pct": 0.63,
       "constituents": 68,
-      "members": "光刻胶 +0.76%",
+      "members": "光刻胶 +0.63%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 0.7,
+      "change_pct": 0.61,
       "constituents": 91,
-      "members": "量子科技 +0.70%",
+      "members": "量子科技 +0.61%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
-      "theme": "电子后视镜",
-      "representative": "电子后视镜",
-      "change_pct": 0.59,
-      "constituents": 26,
-      "members": "电子后视镜 +0.59%",
+      "theme": "数据要素/安全",
+      "representative": "网络安全",
+      "change_pct": 0.53,
+      "constituents": 308,
+      "members": "网络安全 +0.53% / 数据要素 -0.33% / 数据确权 -0.74%",
       "rank": 5
     }
   ],
@@ -57,10 +57,20 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.36,
+      "avg_change_pct": 1.33,
       "avg_rank": 3.0,
       "latest_rank": 4,
       "dates": "12-09、12-04、12-03"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 2.0,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-09、12-03"
     },
     {
       "theme": "味蕾经济",
@@ -83,21 +93,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-07、12-04"
     },
     {
-      "theme": "光刻机",
+      "theme": "PLC概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.1,
+      "avg_change_pct": 2.98,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
     },
     {
-      "theme": "PLC概念",
+      "theme": "光刻机",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.04,
+      "avg_change_pct": 2.83,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -107,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.76,
+      "avg_change_pct": 0.63,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-09"
-    },
-    {
-      "theme": "电子后视镜",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.59,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-09"
     },
     {
@@ -241,16 +241,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.47,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-03"
     },
     {
       "theme": "退税商店",
