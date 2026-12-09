@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T10:57:05+08:00",
+  "generated_at": "2026-12-09T10:58:36+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,9 +9,9 @@
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.94,
+      "change_pct": 1.99,
       "constituents": 12,
-      "members": "PLC概念 +1.94%",
+      "members": "PLC概念 +1.99%",
       "rank": 1
     },
     {
@@ -34,20 +34,20 @@
     },
     {
       "date": "2026-12-09",
-      "theme": "第四代半导体",
-      "representative": "第四代半导体",
-      "change_pct": -0.08,
-      "constituents": 4,
-      "members": "第四代半导体 -0.08%",
+      "theme": "EDA概念",
+      "representative": "EDA概念",
+      "change_pct": -0.11,
+      "constituents": 13,
+      "members": "EDA概念 -0.11%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
-      "theme": "EDA概念",
-      "representative": "EDA概念",
-      "change_pct": -0.17,
-      "constituents": 13,
-      "members": "EDA概念 -0.17%",
+      "theme": "第四代半导体",
+      "representative": "第四代半导体",
+      "change_pct": -0.14,
+      "constituents": 4,
+      "members": "第四代半导体 -0.14%",
       "rank": 5
     }
   ],
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.94,
+      "avg_change_pct": 1.99,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -113,21 +113,21 @@
       "dates": "12-09"
     },
     {
-      "theme": "第四代半导体",
+      "theme": "EDA概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.08,
+      "avg_change_pct": -0.11,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-09"
     },
     {
-      "theme": "EDA概念",
+      "theme": "第四代半导体",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.17,
+      "avg_change_pct": -0.14,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
