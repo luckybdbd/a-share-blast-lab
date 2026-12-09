@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T14:55:18+08:00",
+  "generated_at": "2026-12-09T14:56:49+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.58,
+      "change_pct": 2.57,
       "constituents": 12,
-      "members": "PLC概念 +2.58%",
+      "members": "PLC概念 +2.57%",
       "rank": 1
     },
     {
@@ -27,27 +27,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 1.37,
+      "change_pct": 1.39,
       "constituents": 44,
-      "members": "光刻机 +1.37%",
+      "members": "光刻机 +1.39%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "数据要素/安全",
       "representative": "网络安全",
-      "change_pct": 0.85,
+      "change_pct": 0.9,
       "constituents": 308,
-      "members": "网络安全 +0.85% / 数据要素 -0.83% / 数据确权 -1.08%",
+      "members": "网络安全 +0.90% / 数据要素 -0.81% / 数据确权 -1.02%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "移动支付",
       "representative": "移动支付",
-      "change_pct": 0.68,
+      "change_pct": 0.71,
       "constituents": 72,
-      "members": "移动支付 +0.68%",
+      "members": "移动支付 +0.71%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.16,
+      "avg_change_pct": 2.19,
       "avg_rank": 4.5,
       "latest_rank": 4,
       "dates": "12-09、12-03"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.58,
+      "avg_change_pct": 2.57,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.37,
+      "avg_change_pct": 1.39,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-09"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.68,
+      "avg_change_pct": 0.71,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
