@@ -1,8 +1,8 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T12:37:21+08:00",
-  "source": "归档 / 当日题材强度",
-  "source_kind": "archive",
+  "generated_at": "2026-12-09T12:56:19+08:00",
+  "source": "今日盘中 / 当日题材强度",
+  "source_kind": "intraday",
   "period_label": "12-09午盘",
   "daily_top": [
     {
