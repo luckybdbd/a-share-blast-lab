@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T09:51:08+08:00",
+  "generated_at": "2026-12-09T09:53:16+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,55 +9,65 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.8,
+      "change_pct": 2.44,
       "constituents": 12,
-      "members": "PLC概念 +1.80%",
+      "members": "PLC概念 +2.44%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 1.22,
+      "change_pct": 1.94,
       "constituents": 44,
-      "members": "光刻机 +1.22%",
+      "members": "光刻机 +1.94%",
       "rank": 2
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "数据要素/安全",
+      "representative": "网络安全",
+      "change_pct": 1.01,
+      "constituents": 308,
+      "members": "网络安全 +1.01% / 数据要素 +0.04% / 数据确权 -0.18%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "EDA概念",
+      "representative": "EDA概念",
+      "change_pct": 0.88,
+      "constituents": 13,
+      "members": "EDA概念 +0.88%",
+      "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "电网概念/特高压",
       "representative": "特高压",
-      "change_pct": 0.7,
+      "change_pct": 0.87,
       "constituents": 237,
-      "members": "特高压 +0.70% / 电网概念 +0.26%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-09",
-      "theme": "柔性直流输电",
-      "representative": "柔性直流输电",
-      "change_pct": 0.53,
-      "constituents": 42,
-      "members": "柔性直流输电 +0.53%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-09",
-      "theme": "高压快充",
-      "representative": "高压快充",
-      "change_pct": 0.43,
-      "constituents": 60,
-      "members": "高压快充 +0.43%",
+      "members": "特高压 +0.87% / 电网概念 +0.61%",
       "rank": 5
     }
   ],
   "five_day": [
     {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 2.19,
+      "avg_rank": 4.0,
+      "latest_rank": 3,
+      "dates": "12-09、12-03"
+    },
+    {
       "theme": "量子科技",
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.69,
+      "avg_change_pct": 1.74,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "12-04、12-03"
@@ -67,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 0.2,
+      "avg_change_pct": 0.17,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-07、12-04"
@@ -79,7 +89,7 @@ window.THEME_RADAR_DATA = {
       "appearances": 2,
       "avg_change_pct": -0.04,
       "avg_rank": 3.5,
-      "latest_rank": 3,
+      "latest_rank": 4,
       "dates": "12-07、12-04"
     },
     {
@@ -87,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.8,
+      "avg_change_pct": 2.44,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -97,9 +107,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.22,
+      "avg_change_pct": 1.94,
       "avg_rank": 2.0,
       "latest_rank": 2,
+      "dates": "12-09"
+    },
+    {
+      "theme": "EDA概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.88,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-09"
     },
     {
@@ -107,27 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.7,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-09"
-    },
-    {
-      "theme": "柔性直流输电",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.53,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-09"
-    },
-    {
-      "theme": "高压快充",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.43,
+      "avg_change_pct": 0.87,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
@@ -147,17 +147,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.95,
+      "avg_change_pct": 5.85,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
     },
     {
-      "theme": "华为鲲鹏/华为欧拉",
+      "theme": "转基因",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -1.18,
+      "avg_change_pct": -0.93,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-04"
@@ -167,7 +167,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.29,
+      "avg_change_pct": 5.3,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -197,27 +197,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.28,
+      "avg_change_pct": 5.22,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-08"
     },
     {
-      "theme": "转基因",
+      "theme": "乳业",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -1.2,
+      "avg_change_pct": 1.63,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-04"
+      "dates": "12-07"
     },
     {
-      "theme": "航母概念",
+      "theme": "可控核聚变",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.94,
+      "avg_change_pct": 4.95,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
@@ -227,40 +227,30 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.88,
+      "avg_change_pct": 3.73,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
     },
     {
-      "theme": "乳业",
+      "theme": "华为鲲鹏/华为欧拉",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.31,
+      "avg_change_pct": -1.42,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-07"
+      "dates": "12-04"
     },
     {
-      "theme": "Kimi概念",
+      "theme": "航母概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.86,
+      "avg_change_pct": 4.94,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.47,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-03"
     },
     {
       "theme": "退税商店",
