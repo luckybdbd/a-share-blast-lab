@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T10:12:33+08:00",
+  "generated_at": "2026-12-09T10:13:58+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.59,
+      "change_pct": 2.77,
       "constituents": 12,
-      "members": "PLC概念 +2.59%",
+      "members": "PLC概念 +2.77%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 2.32,
+      "change_pct": 2.42,
       "constituents": 44,
-      "members": "光刻机 +2.32%",
+      "members": "光刻机 +2.42%",
       "rank": 2
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "AI算力",
+      "representative": "液冷服务器",
+      "change_pct": 0.51,
+      "constituents": 417,
+      "members": "液冷服务器 +0.51% / 算力概念 -0.39%",
+      "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "光刻胶",
       "representative": "光刻胶",
-      "change_pct": 0.37,
+      "change_pct": 0.49,
       "constituents": 68,
-      "members": "光刻胶 +0.37%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-09",
-      "theme": "数据要素/安全",
-      "representative": "网络安全",
-      "change_pct": 0.35,
-      "constituents": 308,
-      "members": "网络安全 +0.35% / 数据要素 -0.42% / 数据确权 -0.82%",
+      "members": "光刻胶 +0.49%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 0.34,
+      "change_pct": 0.41,
       "constituents": 91,
-      "members": "量子科技 +0.34%",
+      "members": "量子科技 +0.41%",
       "rank": 5
     }
   ],
@@ -57,20 +57,10 @@
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.24,
+      "avg_change_pct": 1.26,
       "avg_rank": 3.3,
       "latest_rank": 5,
       "dates": "12-09、12-04、12-03"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 1.91,
-      "avg_rank": 4.5,
-      "latest_rank": 4,
-      "dates": "12-09、12-03"
     },
     {
       "theme": "味蕾经济",
@@ -97,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.59,
+      "avg_change_pct": 2.77,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -107,9 +97,19 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.32,
+      "avg_change_pct": 2.42,
       "avg_rank": 2.0,
       "latest_rank": 2,
+      "dates": "12-09"
+    },
+    {
+      "theme": "AI算力",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.51,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-09"
     },
     {
@@ -117,9 +117,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.37,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 0.49,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-09"
     },
     {
@@ -241,6 +241,16 @@
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.47,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-03"
     },
     {
       "theme": "退税商店",
