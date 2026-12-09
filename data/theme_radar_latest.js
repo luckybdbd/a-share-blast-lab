@@ -1,57 +1,67 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T10:25:03+08:00",
+  "generated_at": "2026-12-09T10:26:56+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
   "daily_top": [
     {
       "date": "2026-12-09",
-      "theme": "PLC概念",
-      "representative": "PLC概念",
-      "change_pct": 2.03,
-      "constituents": 12,
-      "members": "PLC概念 +2.03%",
+      "theme": "光刻机",
+      "representative": "光刻机",
+      "change_pct": 2.08,
+      "constituents": 44,
+      "members": "光刻机 +2.08%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
-      "theme": "光刻机",
-      "representative": "光刻机",
-      "change_pct": 1.82,
-      "constituents": 44,
-      "members": "光刻机 +1.82%",
+      "theme": "PLC概念",
+      "representative": "PLC概念",
+      "change_pct": 2.07,
+      "constituents": 12,
+      "members": "PLC概念 +2.07%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "智慧灯杆",
       "representative": "智慧灯杆",
-      "change_pct": 0.41,
+      "change_pct": 0.71,
       "constituents": 28,
-      "members": "智慧灯杆 +0.41%",
+      "members": "智慧灯杆 +0.71%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-09",
-      "theme": "第四代半导体",
-      "representative": "第四代半导体",
-      "change_pct": 0.22,
-      "constituents": 4,
-      "members": "第四代半导体 +0.22%",
-      "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "EDA概念",
       "representative": "EDA概念",
-      "change_pct": 0.2,
+      "change_pct": 0.38,
       "constituents": 13,
-      "members": "EDA概念 +0.20%",
+      "members": "EDA概念 +0.38%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "数据要素/安全",
+      "representative": "网络安全",
+      "change_pct": 0.34,
+      "constituents": 308,
+      "members": "网络安全 +0.34% / 数据要素 -0.45% / 数据确权 -0.83%",
       "rank": 5
     }
   ],
   "five_day": [
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 1.91,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-09、12-03"
+    },
     {
       "theme": "量子科技",
       "current_streak": 0,
@@ -83,21 +93,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-07、12-04"
     },
     {
-      "theme": "PLC概念",
+      "theme": "光刻机",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.03,
+      "avg_change_pct": 2.08,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
     },
     {
-      "theme": "光刻机",
+      "theme": "PLC概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.82,
+      "avg_change_pct": 2.07,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -107,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.41,
+      "avg_change_pct": 0.71,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-09"
-    },
-    {
-      "theme": "第四代半导体",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.22,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-09"
     },
     {
@@ -127,9 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.2,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 0.38,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-09"
     },
     {
@@ -251,16 +251,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.47,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-03"
     },
     {
       "theme": "退税商店",
