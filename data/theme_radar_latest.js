@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T13:21:43+08:00",
+  "generated_at": "2026-12-09T13:22:44+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.8,
+      "change_pct": 1.67,
       "constituents": 12,
-      "members": "PLC概念 +1.80%",
+      "members": "PLC概念 +1.67%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.33,
+      "change_pct": 0.2,
       "constituents": 44,
-      "members": "光刻机 +0.33%",
+      "members": "光刻机 +0.20%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": -0.55,
+      "change_pct": -0.62,
       "constituents": 91,
-      "members": "量子科技 -0.55%",
+      "members": "量子科技 -0.62%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
-      "theme": "智慧灯杆",
-      "representative": "智慧灯杆",
-      "change_pct": -0.63,
-      "constituents": 28,
-      "members": "智慧灯杆 -0.63%",
+      "theme": "低市盈率/低市净率",
+      "representative": "低市盈率",
+      "change_pct": -0.69,
+      "constituents": 352,
+      "members": "低市盈率 -0.69% / 低市净率 -1.28%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "券商概念",
       "representative": "券商概念",
-      "change_pct": -0.64,
+      "change_pct": -0.7,
       "constituents": 53,
-      "members": "券商概念 -0.64%",
+      "members": "券商概念 -0.70%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 0.94,
+      "avg_change_pct": 0.92,
       "avg_rank": 2.7,
       "latest_rank": 3,
       "dates": "12-09、12-04、12-03"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.8,
+      "avg_change_pct": 1.67,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -97,17 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.33,
+      "avg_change_pct": 0.2,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
     },
     {
-      "theme": "智慧灯杆",
+      "theme": "低市盈率/低市净率",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.63,
+      "avg_change_pct": -0.69,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-09"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.64,
+      "avg_change_pct": -0.7,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
