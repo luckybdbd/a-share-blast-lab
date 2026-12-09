@@ -1,53 +1,53 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T14:59:29+08:00",
-  "source": "今日盘中 / 当日题材强度",
-  "source_kind": "intraday",
-  "period_label": "12-08午盘",
+  "generated_at": "2026-12-08T15:11:59+08:00",
+  "source": "归档 / 当日题材强度",
+  "source_kind": "archive",
+  "period_label": "12-08收盘",
   "daily_top": [
     {
       "date": "2026-12-08",
       "theme": "托育服务",
       "representative": "托育服务",
-      "change_pct": 6.24,
+      "change_pct": 6.32,
       "constituents": 6,
-      "members": "托育服务 +6.24%",
+      "members": "托育服务 +6.32%",
       "rank": 1
     },
     {
       "date": "2026-12-08",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 6.2,
+      "change_pct": 6.26,
       "constituents": 9,
-      "members": "轮毂电机 +6.20%",
+      "members": "轮毂电机 +6.26%",
       "rank": 2
     },
     {
       "date": "2026-12-08",
       "theme": "商业航天",
       "representative": "航天航空",
-      "change_pct": 5.94,
+      "change_pct": 5.95,
       "constituents": 409,
-      "members": "航天航空 +5.94% / 空间站概念 +5.21% / 商业航天 +4.82% / 卫星导航 +4.50%",
+      "members": "航天航空 +5.95% / 空间站概念 +5.25% / 商业航天 +4.86% / 卫星导航 +4.51%",
       "rank": 3
     },
     {
       "date": "2026-12-08",
       "theme": "大飞机",
       "representative": "大飞机",
-      "change_pct": 5.26,
+      "change_pct": 5.29,
       "constituents": 104,
-      "members": "大飞机 +5.26%",
+      "members": "大飞机 +5.29%",
       "rank": 4
     },
     {
       "date": "2026-12-08",
       "theme": "拼多多概念",
       "representative": "拼多多概念",
-      "change_pct": 5.21,
+      "change_pct": 5.28,
       "constituents": 29,
-      "members": "拼多多概念 +5.21%",
+      "members": "拼多多概念 +5.28%",
       "rank": 5
     }
   ],
@@ -77,7 +77,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.24,
+      "avg_change_pct": 6.32,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.2,
+      "avg_change_pct": 6.26,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.94,
+      "avg_change_pct": 5.95,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-08"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.26,
+      "avg_change_pct": 5.29,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.21,
+      "avg_change_pct": 5.28,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
