@@ -1,66 +1,76 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T09:30:24+08:00",
+  "generated_at": "2026-12-09T09:31:58+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
   "daily_top": [
     {
       "date": "2026-12-09",
-      "theme": "乳业",
-      "representative": "乳业",
-      "change_pct": -0.09,
-      "constituents": 34,
-      "members": "乳业 -0.09%",
+      "theme": "PLC概念",
+      "representative": "PLC概念",
+      "change_pct": 0.81,
+      "constituents": 12,
+      "members": "PLC概念 +0.81%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
-      "theme": "户外露营",
-      "representative": "户外露营",
-      "change_pct": -0.15,
-      "constituents": 34,
-      "members": "户外露营 -0.15%",
+      "theme": "汽车整车",
+      "representative": "汽车整车",
+      "change_pct": 0.2,
+      "constituents": 26,
+      "members": "汽车整车 +0.20%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
-      "theme": "PLC概念",
-      "representative": "PLC概念",
-      "change_pct": -0.16,
-      "constituents": 12,
-      "members": "PLC概念 -0.16%",
+      "theme": "数据要素/安全",
+      "representative": "网络安全",
+      "change_pct": 0.18,
+      "constituents": 308,
+      "members": "网络安全 +0.18% / 数据要素 -0.37% / 数据确权 -0.50%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
-      "theme": "食品安全",
-      "representative": "食品安全",
-      "change_pct": -0.19,
-      "constituents": 50,
-      "members": "食品安全 -0.19%",
+      "theme": "冰雪经济",
+      "representative": "冰雪经济",
+      "change_pct": 0.09,
+      "constituents": 42,
+      "members": "冰雪经济 +0.09%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
-      "theme": "自由贸易港",
-      "representative": "自由贸易港",
-      "change_pct": -0.19,
-      "constituents": 27,
-      "members": "自由贸易港 -0.19%",
+      "theme": "华为鲲鹏/华为欧拉",
+      "representative": "华为鲲鹏",
+      "change_pct": 0.01,
+      "constituents": 152,
+      "members": "华为鲲鹏 +0.01% / 华为欧拉 -0.15%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "乳业",
+      "theme": "华为鲲鹏/华为欧拉",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 0.61,
-      "avg_rank": 2.5,
-      "latest_rank": 1,
-      "dates": "12-09、12-07"
+      "avg_change_pct": -0.58,
+      "avg_rank": 3.0,
+      "latest_rank": 5,
+      "dates": "12-09、12-04"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 1.83,
+      "avg_rank": 4.0,
+      "latest_rank": 3,
+      "dates": "12-09、12-03"
     },
     {
       "theme": "量子科技",
@@ -93,43 +103,33 @@ window.THEME_RADAR_DATA = {
       "dates": "12-07、12-04"
     },
     {
-      "theme": "户外露营",
+      "theme": "PLC概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.15,
+      "avg_change_pct": 0.81,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-09"
+    },
+    {
+      "theme": "汽车整车",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.2,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
     },
     {
-      "theme": "PLC概念",
+      "theme": "冰雪经济",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.16,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-09"
-    },
-    {
-      "theme": "食品安全",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -0.19,
+      "avg_change_pct": 0.09,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-09"
-    },
-    {
-      "theme": "自由贸易港",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -0.19,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-09"
     },
     {
@@ -151,16 +151,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
-    },
-    {
-      "theme": "华为鲲鹏/华为欧拉",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -1.18,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-04"
     },
     {
       "theme": "大飞机",
@@ -233,6 +223,16 @@ window.THEME_RADAR_DATA = {
       "dates": "12-03"
     },
     {
+      "theme": "乳业",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.31,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-07"
+    },
+    {
       "theme": "Kimi概念",
       "current_streak": 0,
       "max_streak": 1,
@@ -241,16 +241,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.47,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-03"
     },
     {
       "theme": "退税商店",
