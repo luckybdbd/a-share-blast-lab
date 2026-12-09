@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T10:37:35+08:00",
+  "generated_at": "2026-12-09T10:38:15+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.48,
+      "change_pct": 1.49,
       "constituents": 12,
-      "members": "PLC概念 +1.48%",
+      "members": "PLC概念 +1.49%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.98,
+      "change_pct": 0.95,
       "constituents": 44,
-      "members": "光刻机 +0.98%",
+      "members": "光刻机 +0.95%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "智慧灯杆",
       "representative": "智慧灯杆",
-      "change_pct": -0.05,
+      "change_pct": -0.03,
       "constituents": 28,
-      "members": "智慧灯杆 -0.05%",
+      "members": "智慧灯杆 -0.03%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "EDA概念",
       "representative": "EDA概念",
-      "change_pct": -0.24,
+      "change_pct": -0.17,
       "constituents": 13,
-      "members": "EDA概念 -0.24%",
+      "members": "EDA概念 -0.17%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "电网概念/特高压",
       "representative": "特高压",
-      "change_pct": -0.28,
+      "change_pct": -0.29,
       "constituents": 237,
-      "members": "特高压 -0.28% / 电网概念 -0.81%",
+      "members": "特高压 -0.29% / 电网概念 -0.80%",
       "rank": 5
     }
   ],
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.48,
+      "avg_change_pct": 1.49,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.98,
+      "avg_change_pct": 0.95,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.05,
+      "avg_change_pct": -0.03,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-09"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.24,
+      "avg_change_pct": -0.17,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-09"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.28,
+      "avg_change_pct": -0.29,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
