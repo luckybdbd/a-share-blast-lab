@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T13:16:19+08:00",
+  "generated_at": "2026-12-09T13:18:31+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,18 +9,18 @@
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.07,
+      "change_pct": 2.08,
       "constituents": 12,
-      "members": "PLC概念 +2.07%",
+      "members": "PLC概念 +2.08%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.56,
+      "change_pct": 0.67,
       "constituents": 44,
-      "members": "光刻机 +0.56%",
+      "members": "光刻机 +0.67%",
       "rank": 2
     },
     {
@@ -43,11 +43,11 @@
     },
     {
       "date": "2026-12-09",
-      "theme": "券商概念",
-      "representative": "券商概念",
-      "change_pct": -0.54,
-      "constituents": 53,
-      "members": "券商概念 -0.54%",
+      "theme": "EDA概念",
+      "representative": "EDA概念",
+      "change_pct": -0.48,
+      "constituents": 13,
+      "members": "EDA概念 -0.48%",
       "rank": 5
     }
   ],
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.07,
+      "avg_change_pct": 2.08,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.56,
+      "avg_change_pct": 0.67,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -113,11 +113,11 @@
       "dates": "12-09"
     },
     {
-      "theme": "券商概念",
+      "theme": "EDA概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.54,
+      "avg_change_pct": -0.48,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
