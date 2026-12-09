@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-09",
-  "generatedAt": "2026-12-09 14:23",
-  "reportGeneratedAt": "2026-12-09 14:23",
+  "generatedAt": "2026-12-09 14:24",
+  "reportGeneratedAt": "2026-12-09 14:24",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-09.xlsx",
@@ -14,7 +14,7 @@ window.MARKET_TREND_DATA = {
     "positiveGroups": 0,
     "negativeGroups": 20,
     "positiveTransitions": 8,
-    "negativeTransitions": 175
+    "negativeTransitions": 177
   },
   "phaseLegend": [
     {
@@ -410,6 +410,96 @@ window.MARKET_TREND_DATA = {
       ]
     },
     {
+      "name": "机器人",
+      "date": "2026-12-09",
+      "total": 64,
+      "bull": 12,
+      "turnBull": 4,
+      "turnBear": 44,
+      "bear": 4,
+      "newBull": 0,
+      "confirm": 0,
+      "direct": 0,
+      "positive": 0,
+      "negative": 2,
+      "bullPct": 18.75,
+      "state": "转空扩散",
+      "action": "先处理跌破 MA5 / MA10 的标的",
+      "change": "多 8→12；空转多 0→4；多转空 40→44；空 13→4",
+      "id": "robot",
+      "code": "ROBOTICS",
+      "score": -3.1,
+      "fulfilled": 0,
+      "netBias": 8,
+      "phase": "结构承压",
+      "badge": "等待止跌",
+      "tone": "cyan",
+      "setup": "4",
+      "setupCaption": "空转多候选",
+      "confirmValue": "0",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 12/64，空头 4；空转多候选 4，今日转多确认 0，反向转空 44。多 8→12；空转多 0→4；多转空 40→44；空 13→4，先处理跌破 MA5 / MA10 的标的。",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "bull": 53,
+          "turnBull": 6,
+          "turnBear": 4,
+          "bear": 1,
+          "bullPct": 82.81
+        },
+        {
+          "date": "2026-12-02",
+          "bull": 58,
+          "turnBull": 5,
+          "turnBear": 1,
+          "bear": 0,
+          "bullPct": 90.62
+        },
+        {
+          "date": "2026-12-03",
+          "bull": 59,
+          "turnBull": 3,
+          "turnBear": 2,
+          "bear": 0,
+          "bullPct": 92.19
+        },
+        {
+          "date": "2026-12-04",
+          "bull": 30,
+          "turnBull": 0,
+          "turnBear": 34,
+          "bear": 0,
+          "bullPct": 46.88
+        },
+        {
+          "date": "2026-12-07",
+          "bull": 2,
+          "turnBull": 0,
+          "turnBear": 53,
+          "bear": 9,
+          "bullPct": 3.12
+        },
+        {
+          "date": "2026-12-08",
+          "bull": 8,
+          "turnBull": 1,
+          "turnBear": 42,
+          "bear": 13,
+          "bullPct": 12.5
+        },
+        {
+          "date": "2026-12-09",
+          "total": 64,
+          "bull": 12,
+          "turnBull": 4,
+          "turnBear": 44,
+          "bear": 4,
+          "bullPct": 18.75
+        }
+      ]
+    },
+    {
       "name": "互金证券",
       "date": "2026-12-09",
       "total": 60,
@@ -766,96 +856,6 @@ window.MARKET_TREND_DATA = {
           "turnBear": 28,
           "bear": 2,
           "bullPct": 26.67
-        }
-      ]
-    },
-    {
-      "name": "机器人",
-      "date": "2026-12-09",
-      "total": 64,
-      "bull": 12,
-      "turnBull": 3,
-      "turnBear": 44,
-      "bear": 5,
-      "newBull": 0,
-      "confirm": 0,
-      "direct": 0,
-      "positive": 0,
-      "negative": 3,
-      "bullPct": 18.75,
-      "state": "转空扩散",
-      "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 8→12；空转多 0→3；多转空 40→44；空 13→5",
-      "id": "robot",
-      "code": "ROBOTICS",
-      "score": -4.7,
-      "fulfilled": 0,
-      "netBias": 7,
-      "phase": "结构承压",
-      "badge": "等待止跌",
-      "tone": "cyan",
-      "setup": "3",
-      "setupCaption": "空转多候选",
-      "confirmValue": "0",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 12/64，空头 5；空转多候选 3，今日转多确认 0，反向转空 44。多 8→12；空转多 0→3；多转空 40→44；空 13→5，先处理跌破 MA5 / MA10 的标的。",
-      "history": [
-        {
-          "date": "2026-12-01",
-          "bull": 53,
-          "turnBull": 6,
-          "turnBear": 4,
-          "bear": 1,
-          "bullPct": 82.81
-        },
-        {
-          "date": "2026-12-02",
-          "bull": 58,
-          "turnBull": 5,
-          "turnBear": 1,
-          "bear": 0,
-          "bullPct": 90.62
-        },
-        {
-          "date": "2026-12-03",
-          "bull": 59,
-          "turnBull": 3,
-          "turnBear": 2,
-          "bear": 0,
-          "bullPct": 92.19
-        },
-        {
-          "date": "2026-12-04",
-          "bull": 30,
-          "turnBull": 0,
-          "turnBear": 34,
-          "bear": 0,
-          "bullPct": 46.88
-        },
-        {
-          "date": "2026-12-07",
-          "bull": 2,
-          "turnBull": 0,
-          "turnBear": 53,
-          "bear": 9,
-          "bullPct": 3.12
-        },
-        {
-          "date": "2026-12-08",
-          "bull": 8,
-          "turnBull": 1,
-          "turnBear": 42,
-          "bear": 13,
-          "bullPct": 12.5
-        },
-        {
-          "date": "2026-12-09",
-          "total": 64,
-          "bull": 12,
-          "turnBull": 3,
-          "turnBear": 44,
-          "bear": 5,
-          "bullPct": 18.75
         }
       ]
     },
@@ -1493,24 +1493,24 @@ window.MARKET_TREND_DATA = {
       "name": "药",
       "date": "2026-12-09",
       "total": 86,
-      "bull": 28,
+      "bull": 27,
       "turnBull": 5,
-      "turnBear": 43,
+      "turnBear": 44,
       "bear": 10,
       "newBull": 1,
       "confirm": 1,
       "direct": 0,
       "positive": 2,
-      "negative": 22,
-      "bullPct": 32.56,
+      "negative": 23,
+      "bullPct": 31.4,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 42→28；空转多 8→5；多转空 28→43；空 8→10",
+      "change": "多 42→27；空转多 8→5；多转空 28→44；空 8→10",
       "id": "pharma",
       "code": "PHARMA",
-      "score": -22.1,
+      "score": -23.3,
       "fulfilled": 1,
-      "netBias": 18,
+      "netBias": 17,
       "phase": "转空加速",
       "badge": "风险升高",
       "tone": "red",
@@ -1518,7 +1518,7 @@ window.MARKET_TREND_DATA = {
       "setupCaption": "空转多候选",
       "confirmValue": "1",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 28/86，空头 10；空转多候选 5，今日转多确认 1，反向转空 43。多 42→28；空转多 8→5；多转空 28→43；空 8→10，修复进入确认，观察扩散。",
+      "thesis": "多头 27/86，空头 10；空转多候选 5，今日转多确认 1，反向转空 44。多 42→27；空转多 8→5；多转空 28→44；空 8→10，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-12-01",
@@ -1571,11 +1571,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-09",
           "total": 86,
-          "bull": 28,
+          "bull": 27,
           "turnBull": 5,
-          "turnBear": 43,
+          "turnBear": 44,
           "bear": 10,
-          "bullPct": 32.56
+          "bullPct": 31.4
         }
       ]
     },
@@ -1583,24 +1583,24 @@ window.MARKET_TREND_DATA = {
       "name": "军工",
       "date": "2026-12-09",
       "total": 29,
-      "bull": 7,
+      "bull": 6,
       "turnBull": 0,
-      "turnBear": 18,
+      "turnBear": 19,
       "bear": 4,
       "newBull": 0,
       "confirm": 0,
       "direct": 0,
       "positive": 0,
-      "negative": 7,
-      "bullPct": 24.14,
+      "negative": 8,
+      "bullPct": 20.69,
       "state": "转空扩散",
       "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 12→7；空转多 0→0；多转空 15→18；空 2→4",
+      "change": "多 12→6；空转多 0→0；多转空 15→19；空 2→4",
       "id": "defense",
       "code": "DEFENSE",
-      "score": -24.1,
+      "score": -27.6,
       "fulfilled": 0,
-      "netBias": 3,
+      "netBias": 2,
       "phase": "转空加速",
       "badge": "风险升高",
       "tone": "red",
@@ -1608,7 +1608,7 @@ window.MARKET_TREND_DATA = {
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 7/29，空头 4；空转多候选 0，今日转多确认 0，反向转空 18。多 12→7；空转多 0→0；多转空 15→18；空 2→4，先处理跌破 MA5 / MA10 的标的。",
+      "thesis": "多头 6/29，空头 4；空转多候选 0，今日转多确认 0，反向转空 19。多 12→6；空转多 0→0；多转空 15→19；空 2→4，先处理跌破 MA5 / MA10 的标的。",
       "history": [
         {
           "date": "2026-12-01",
@@ -1661,11 +1661,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-09",
           "total": 29,
-          "bull": 7,
+          "bull": 6,
           "turnBull": 0,
-          "turnBear": 18,
+          "turnBear": 19,
           "bear": 4,
-          "bullPct": 24.14
+          "bullPct": 20.69
         }
       ]
     },
@@ -1673,24 +1673,24 @@ window.MARKET_TREND_DATA = {
       "name": "金属矿业",
       "date": "2026-12-09",
       "total": 39,
-      "bull": 9,
+      "bull": 8,
       "turnBull": 3,
-      "turnBear": 27,
+      "turnBear": 28,
       "bear": 0,
       "newBull": 0,
       "confirm": 0,
       "direct": 0,
       "positive": 0,
-      "negative": 10,
-      "bullPct": 23.08,
+      "negative": 11,
+      "bullPct": 20.51,
       "state": "转空扩散",
       "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 19→9；空转多 0→3；多转空 20→27；空 0→0",
+      "change": "多 19→8；空转多 0→3；多转空 20→28；空 0→0",
       "id": "metal-mining",
       "code": "METAL MINING",
-      "score": -25.6,
+      "score": -28.2,
       "fulfilled": 0,
-      "netBias": 9,
+      "netBias": 8,
       "phase": "转空加速",
       "badge": "风险升高",
       "tone": "red",
@@ -1698,7 +1698,7 @@ window.MARKET_TREND_DATA = {
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 9/39，空头 0；空转多候选 3，今日转多确认 0，反向转空 27。多 19→9；空转多 0→3；多转空 20→27；空 0→0，先处理跌破 MA5 / MA10 的标的。",
+      "thesis": "多头 8/39，空头 0；空转多候选 3，今日转多确认 0，反向转空 28。多 19→8；空转多 0→3；多转空 20→28；空 0→0，先处理跌破 MA5 / MA10 的标的。",
       "history": [
         {
           "date": "2026-12-01",
@@ -1751,11 +1751,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-09",
           "total": 39,
-          "bull": 9,
+          "bull": 8,
           "turnBull": 3,
-          "turnBear": 27,
+          "turnBear": 28,
           "bear": 0,
-          "bullPct": 23.08
+          "bullPct": 20.51
         }
       ]
     },
