@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T10:23:58+08:00",
+  "generated_at": "2026-12-09T10:25:03+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.17,
+      "change_pct": 2.03,
       "constituents": 12,
-      "members": "PLC概念 +2.17%",
+      "members": "PLC概念 +2.03%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 1.75,
+      "change_pct": 1.82,
       "constituents": 44,
-      "members": "光刻机 +1.75%",
+      "members": "光刻机 +1.82%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-09",
-      "theme": "电网概念/特高压",
-      "representative": "特高压",
-      "change_pct": 0.28,
-      "constituents": 237,
-      "members": "特高压 +0.28% / 电网概念 -0.18%",
-      "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "智慧灯杆",
       "representative": "智慧灯杆",
-      "change_pct": 0.28,
+      "change_pct": 0.41,
       "constituents": 28,
-      "members": "智慧灯杆 +0.28%",
-      "rank": 4
+      "members": "智慧灯杆 +0.41%",
+      "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "第四代半导体",
       "representative": "第四代半导体",
-      "change_pct": 0.24,
+      "change_pct": 0.22,
       "constituents": 4,
-      "members": "第四代半导体 +0.24%",
+      "members": "第四代半导体 +0.22%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "EDA概念",
+      "representative": "EDA概念",
+      "change_pct": 0.2,
+      "constituents": 13,
+      "members": "EDA概念 +0.20%",
       "rank": 5
     }
   ],
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.17,
+      "avg_change_pct": 2.03,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -97,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.75,
+      "avg_change_pct": 1.82,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-09"
-    },
-    {
-      "theme": "电网概念/特高压",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.28,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-09"
     },
     {
@@ -117,9 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.28,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 0.41,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-09"
     },
     {
@@ -127,7 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.24,
+      "avg_change_pct": 0.22,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-09"
+    },
+    {
+      "theme": "EDA概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.2,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
