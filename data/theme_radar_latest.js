@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T11:30:18+08:00",
+  "generated_at": "2026-12-09T11:31:17+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -18,36 +18,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.43,
+      "change_pct": 0.41,
       "constituents": 44,
-      "members": "光刻机 +0.43%",
+      "members": "光刻机 +0.41%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "EDA概念",
       "representative": "EDA概念",
-      "change_pct": -0.59,
+      "change_pct": -0.55,
       "constituents": 13,
-      "members": "EDA概念 -0.59%",
+      "members": "EDA概念 -0.55%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "智慧灯杆",
       "representative": "智慧灯杆",
-      "change_pct": -0.61,
+      "change_pct": -0.63,
       "constituents": 28,
-      "members": "智慧灯杆 -0.61%",
+      "members": "智慧灯杆 -0.63%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "低市盈率/低市净率",
       "representative": "低市盈率",
-      "change_pct": -0.78,
+      "change_pct": -0.79,
       "constituents": 352,
-      "members": "低市盈率 -0.78% / 低市净率 -1.44%",
+      "members": "低市盈率 -0.79% / 低市净率 -1.47%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.43,
+      "avg_change_pct": 0.41,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.59,
+      "avg_change_pct": -0.55,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-09"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.61,
+      "avg_change_pct": -0.63,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-09"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.78,
+      "avg_change_pct": -0.79,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
