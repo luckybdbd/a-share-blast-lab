@@ -1,53 +1,53 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T09:58:30+08:00",
+  "generated_at": "2026-12-09T09:59:14+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
   "daily_top": [
     {
       "date": "2026-12-09",
-      "theme": "PLC概念",
-      "representative": "PLC概念",
-      "change_pct": 3.01,
-      "constituents": 12,
-      "members": "PLC概念 +3.01%",
+      "theme": "光刻机",
+      "representative": "光刻机",
+      "change_pct": 3.23,
+      "constituents": 44,
+      "members": "光刻机 +3.23%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
-      "theme": "光刻机",
-      "representative": "光刻机",
-      "change_pct": 2.94,
-      "constituents": 44,
-      "members": "光刻机 +2.94%",
+      "theme": "PLC概念",
+      "representative": "PLC概念",
+      "change_pct": 3.03,
+      "constituents": 12,
+      "members": "PLC概念 +3.03%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 1.07,
+      "change_pct": 1.16,
       "constituents": 91,
-      "members": "量子科技 +1.07%",
+      "members": "量子科技 +1.16%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "EDA概念",
       "representative": "EDA概念",
-      "change_pct": 1.04,
+      "change_pct": 1.05,
       "constituents": 13,
-      "members": "EDA概念 +1.04%",
+      "members": "EDA概念 +1.05%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "数据要素/安全",
       "representative": "网络安全",
-      "change_pct": 0.93,
+      "change_pct": 0.91,
       "constituents": 308,
-      "members": "网络安全 +0.93% / 数据要素 -0.06% / 数据确权 -0.33%",
+      "members": "网络安全 +0.91% / 数据要素 -0.08% / 数据确权 -0.34%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.15,
+      "avg_change_pct": 2.19,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09、12-03"
@@ -77,27 +77,37 @@
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 0.17,
-      "avg_rank": 2.5,
+      "avg_change_pct": 0.2,
+      "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-07、12-04"
     },
     {
-      "theme": "PLC概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.01,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-09"
+      "theme": "啤酒概念",
+      "current_streak": 0,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": -0.04,
+      "avg_rank": 3.5,
+      "latest_rank": 3,
+      "dates": "12-07、12-04"
     },
     {
       "theme": "光刻机",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.94,
+      "avg_change_pct": 3.23,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-09"
+    },
+    {
+      "theme": "PLC概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.03,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -107,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.04,
+      "avg_change_pct": 1.05,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-09"
@@ -127,17 +137,17 @@
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.85,
+      "avg_change_pct": 5.95,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-08"
     },
     {
-      "theme": "转基因",
+      "theme": "华为鲲鹏/华为欧拉",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.93,
+      "avg_change_pct": -1.18,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-04"
@@ -147,7 +157,7 @@
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.3,
+      "avg_change_pct": 5.29,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
@@ -177,37 +187,27 @@
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.22,
+      "avg_change_pct": 5.28,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-08"
     },
     {
-      "theme": "乳业",
+      "theme": "转基因",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.63,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-07"
-    },
-    {
-      "theme": "华为鲲鹏/华为欧拉",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -1.42,
+      "avg_change_pct": -1.2,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
     },
     {
-      "theme": "可控核聚变",
+      "theme": "航母概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.95,
+      "avg_change_pct": 4.94,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
@@ -217,10 +217,30 @@
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.73,
+      "avg_change_pct": 3.88,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-03"
+    },
+    {
+      "theme": "乳业",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.31,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-07"
+    },
+    {
+      "theme": "Kimi概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.86,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-08"
     },
     {
       "theme": "退税商店",
@@ -228,39 +248,9 @@
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 1.19,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-07"
-    },
-    {
-      "theme": "航母概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.94,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-08"
-    },
-    {
-      "theme": "冰雪经济",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.98,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
-    },
-    {
-      "theme": "券商概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -1.87,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-04"
     }
   ]
 }
