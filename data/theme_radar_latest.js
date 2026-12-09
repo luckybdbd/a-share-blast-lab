@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T10:13:58+08:00",
+  "generated_at": "2026-12-09T10:15:11+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,58 +9,58 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.77,
+      "change_pct": 2.8,
       "constituents": 12,
-      "members": "PLC概念 +2.77%",
+      "members": "PLC概念 +2.80%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 2.42,
+      "change_pct": 2.08,
       "constituents": 44,
-      "members": "光刻机 +2.42%",
+      "members": "光刻机 +2.08%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "AI算力",
       "representative": "液冷服务器",
-      "change_pct": 0.51,
+      "change_pct": 0.47,
       "constituents": 417,
-      "members": "液冷服务器 +0.51% / 算力概念 -0.39%",
+      "members": "液冷服务器 +0.47% / 算力概念 -0.41%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
-      "theme": "光刻胶",
-      "representative": "光刻胶",
-      "change_pct": 0.49,
-      "constituents": 68,
-      "members": "光刻胶 +0.49%",
+      "theme": "电网概念/特高压",
+      "representative": "特高压",
+      "change_pct": 0.36,
+      "constituents": 237,
+      "members": "特高压 +0.36% / 电网概念 -0.05%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
-      "theme": "量子科技",
-      "representative": "量子科技",
-      "change_pct": 0.41,
-      "constituents": 91,
-      "members": "量子科技 +0.41%",
+      "theme": "电子后视镜",
+      "representative": "电子后视镜",
+      "change_pct": 0.35,
+      "constituents": 26,
+      "members": "电子后视镜 +0.35%",
       "rank": 5
     }
   ],
   "five_day": [
     {
       "theme": "量子科技",
-      "current_streak": 1,
+      "current_streak": 0,
       "max_streak": 2,
-      "appearances": 3,
-      "avg_change_pct": 1.26,
-      "avg_rank": 3.3,
-      "latest_rank": 5,
-      "dates": "12-09、12-04、12-03"
+      "appearances": 2,
+      "avg_change_pct": 1.69,
+      "avg_rank": 2.5,
+      "latest_rank": 2,
+      "dates": "12-04、12-03"
     },
     {
       "theme": "味蕾经济",
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.77,
+      "avg_change_pct": 2.8,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.42,
+      "avg_change_pct": 2.08,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -107,19 +107,29 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.51,
+      "avg_change_pct": 0.47,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-09"
     },
     {
-      "theme": "光刻胶",
+      "theme": "电网概念/特高压",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.49,
+      "avg_change_pct": 0.36,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-09"
+    },
+    {
+      "theme": "电子后视镜",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.35,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-09"
     },
     {
