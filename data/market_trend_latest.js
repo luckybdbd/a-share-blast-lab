@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-09",
-  "generatedAt": "2026-12-09 14:57",
-  "reportGeneratedAt": "2026-12-09 14:57",
+  "generatedAt": "2026-12-09 14:59",
+  "reportGeneratedAt": "2026-12-09 14:59",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-09.xlsx",
