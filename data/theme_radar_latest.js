@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T13:32:32+08:00",
+  "generated_at": "2026-12-09T13:34:31+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-09午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-09",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.01,
+      "change_pct": 2.56,
       "constituents": 12,
-      "members": "PLC概念 +2.01%",
+      "members": "PLC概念 +2.56%",
       "rank": 1
     },
     {
       "date": "2026-12-09",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 0.61,
+      "change_pct": 1.24,
       "constituents": 44,
-      "members": "光刻机 +0.61%",
+      "members": "光刻机 +1.24%",
       "rank": 2
     },
     {
       "date": "2026-12-09",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 0.23,
+      "change_pct": 0.69,
       "constituents": 91,
-      "members": "量子科技 +0.23%",
+      "members": "量子科技 +0.69%",
       "rank": 3
     },
     {
       "date": "2026-12-09",
       "theme": "数据要素/安全",
       "representative": "网络安全",
-      "change_pct": -0.28,
+      "change_pct": 0.16,
       "constituents": 308,
-      "members": "网络安全 -0.28% / 数据要素 -1.52% / 数据确权 -1.74%",
+      "members": "网络安全 +0.16% / 数据要素 -1.15% / 数据确权 -1.28%",
       "rank": 4
     },
     {
       "date": "2026-12-09",
       "theme": "移动支付",
       "representative": "移动支付",
-      "change_pct": -0.32,
+      "change_pct": -0.0,
       "constituents": 72,
-      "members": "移动支付 -0.32%",
+      "members": "移动支付 -0.00%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 1.2,
+      "avg_change_pct": 1.35,
       "avg_rank": 2.7,
       "latest_rank": 3,
       "dates": "12-09、12-04、12-03"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.6,
+      "avg_change_pct": 1.82,
       "avg_rank": 4.5,
       "latest_rank": 4,
       "dates": "12-09、12-03"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.01,
+      "avg_change_pct": 2.56,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.61,
+      "avg_change_pct": 1.24,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.32,
+      "avg_change_pct": 0.0,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-09"
