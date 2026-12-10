@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:28:34+08:00",
+  "generated_at": "2026-12-10T09:30:25+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "AI算力",
       "representative": "CPO概念",
-      "change_pct": 1.65,
+      "change_pct": 1.73,
       "constituents": 707,
-      "members": "CPO概念 +1.65% / 液冷服务器 +0.92% / 数据中心 +0.67% / 算力概念 +0.67% / AI语料 +0.65%",
+      "members": "CPO概念 +1.73% / 液冷服务器 +1.03% / 算力概念 +0.79% / 数据中心 +0.79% / AI语料 +0.77%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 1.6,
-      "constituents": 28,
-      "members": "高带宽内存 +1.60%",
+      "theme": "芯片概念/汽车电子/消费电子概念",
+      "representative": "存储芯片",
+      "change_pct": 1.63,
+      "constituents": 863,
+      "members": "存储芯片 +1.63% / 消费电子概念 +1.14% / 汽车芯片 +1.11% / 智能穿戴 +1.10% / 汽车电子 +1.09% / 电子烟 +1.09%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "先进封装",
       "representative": "先进封装",
-      "change_pct": 1.56,
+      "change_pct": 1.6,
       "constituents": 118,
-      "members": "先进封装 +1.56%",
+      "members": "先进封装 +1.60%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "高带宽内存",
+      "representative": "高带宽内存",
+      "change_pct": 1.59,
+      "constituents": 28,
+      "members": "高带宽内存 +1.59%",
+      "rank": 4
     },
     {
       "date": "2026-12-10",
       "theme": "被动元件概念",
       "representative": "被动元件概念",
-      "change_pct": 1.54,
+      "change_pct": 1.58,
       "constituents": 30,
-      "members": "被动元件概念 +1.54%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "芯片概念/汽车电子/消费电子概念",
-      "representative": "存储芯片",
-      "change_pct": 1.52,
-      "constituents": 863,
-      "members": "存储芯片 +1.52% / 汽车芯片 +1.03% / 消费电子概念 +1.00% / MCU芯片 +0.99% / 汽车电子 +0.99% / 芯片概念 +0.96%",
+      "members": "被动元件概念 +1.58%",
       "rank": 5
     }
   ],
@@ -97,17 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.65,
+      "avg_change_pct": 1.73,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-10"
     },
     {
-      "theme": "高带宽内存",
+      "theme": "芯片概念/汽车电子/消费电子概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.6,
+      "avg_change_pct": 1.63,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-10"
@@ -117,9 +117,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.56,
+      "avg_change_pct": 1.6,
       "avg_rank": 3.0,
       "latest_rank": 3,
+      "dates": "12-10"
+    },
+    {
+      "theme": "高带宽内存",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.59,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-10"
     },
     {
@@ -127,17 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.54,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-10"
-    },
-    {
-      "theme": "芯片概念/汽车电子/消费电子概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.52,
+      "avg_change_pct": 1.58,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
