@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T11:10:06+08:00",
+  "generated_at": "2026-12-10T11:10:46+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-10",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 7.66,
+      "change_pct": 7.24,
       "constituents": 28,
-      "members": "高带宽内存 +7.66%",
+      "members": "高带宽内存 +7.24%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "中芯概念",
       "representative": "中芯概念",
-      "change_pct": 6.38,
+      "change_pct": 6.0,
       "constituents": 66,
-      "members": "中芯概念 +6.38%",
+      "members": "中芯概念 +6.00%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 5.92,
+      "change_pct": 5.53,
       "constituents": 30,
-      "members": "大基金持股 +5.92%",
+      "members": "大基金持股 +5.53%",
       "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "芯片概念/汽车电子/消费电子概念",
       "representative": "存储芯片",
-      "change_pct": 5.65,
+      "change_pct": 5.31,
       "constituents": 863,
-      "members": "存储芯片 +5.65% / 汽车芯片 +3.63% / 芯片概念 +3.34% / MCU芯片 +3.27% / 消费电子概念 +3.07% / 智能穿戴 +2.91%",
+      "members": "存储芯片 +5.31% / 汽车芯片 +3.36% / 芯片概念 +3.09% / MCU芯片 +2.98% / 消费电子概念 +2.82% / 智能穿戴 +2.66%",
       "rank": 4
     },
     {
       "date": "2026-12-10",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 5.62,
+      "change_pct": 5.2,
       "constituents": 43,
-      "members": "光刻机 +5.62%",
+      "members": "光刻机 +5.20%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 7.66,
+      "avg_change_pct": 7.24,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-10"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.38,
+      "avg_change_pct": 6.0,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-10"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.92,
+      "avg_change_pct": 5.53,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-10"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.65,
+      "avg_change_pct": 5.31,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-10"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.62,
+      "avg_change_pct": 5.2,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
