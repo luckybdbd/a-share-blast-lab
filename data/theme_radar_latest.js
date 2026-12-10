@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T13:49:15+08:00",
+  "generated_at": "2026-12-10T13:50:34+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -11,16 +11,16 @@ window.THEME_RADAR_DATA = {
       "representative": "旅游酒店",
       "change_pct": 5.64,
       "constituents": 72,
-      "members": "旅游酒店 +5.64% / 旅游概念 +4.02%",
+      "members": "旅游酒店 +5.64% / 旅游概念 +4.04%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "冰雪经济",
       "representative": "冰雪经济",
-      "change_pct": 3.59,
+      "change_pct": 3.63,
       "constituents": 42,
-      "members": "冰雪经济 +3.59%",
+      "members": "冰雪经济 +3.63%",
       "rank": 2
     },
     {
@@ -43,11 +43,11 @@ window.THEME_RADAR_DATA = {
     },
     {
       "date": "2026-12-10",
-      "theme": "免税概念",
-      "representative": "免税概念",
-      "change_pct": 3.18,
-      "constituents": 19,
-      "members": "免税概念 +3.18%",
+      "theme": "社区团购",
+      "representative": "社区团购",
+      "change_pct": 3.21,
+      "constituents": 39,
+      "members": "社区团购 +3.21%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.59,
+      "avg_change_pct": 3.63,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-10"
@@ -123,11 +123,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-10"
     },
     {
-      "theme": "免税概念",
+      "theme": "社区团购",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.18,
+      "avg_change_pct": 3.21,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
