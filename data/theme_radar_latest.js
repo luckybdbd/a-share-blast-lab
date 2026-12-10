@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T13:10:00+08:00",
+  "generated_at": "2026-12-10T13:10:57+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 5.39,
+      "change_pct": 5.47,
       "constituents": 72,
-      "members": "旅游酒店 +5.39% / 旅游概念 +4.03%",
+      "members": "旅游酒店 +5.47% / 旅游概念 +4.09%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 4.24,
+      "change_pct": 4.02,
       "constituents": 28,
-      "members": "高带宽内存 +4.24%",
+      "members": "高带宽内存 +4.02%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "中芯概念",
-      "representative": "中芯概念",
-      "change_pct": 3.75,
-      "constituents": 66,
-      "members": "中芯概念 +3.75%",
-      "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 3.73,
+      "change_pct": 3.84,
       "constituents": 56,
-      "members": "酿酒概念 +3.73% / 白酒 +3.52%",
-      "rank": 4
+      "members": "酿酒概念 +3.84% / 白酒 +3.59%",
+      "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "冰雪经济",
       "representative": "冰雪经济",
-      "change_pct": 3.67,
+      "change_pct": 3.69,
       "constituents": 42,
-      "members": "冰雪经济 +3.67%",
+      "members": "冰雪经济 +3.69%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "乳业",
+      "representative": "乳业",
+      "change_pct": 3.67,
+      "constituents": 34,
+      "members": "乳业 +3.67%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.75,
-      "avg_rank": 2.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.78,
+      "avg_rank": 1.7,
+      "latest_rank": 3,
       "dates": "12-10、12-07、12-04"
     },
     {
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.76,
+      "avg_change_pct": 3.8,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-10、12-07"
@@ -107,23 +107,23 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.24,
+      "avg_change_pct": 4.02,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-10"
     },
     {
-      "theme": "中芯概念",
+      "theme": "冰雪经济",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.75,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 3.69,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-10"
     },
     {
-      "theme": "冰雪经济",
+      "theme": "乳业",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
