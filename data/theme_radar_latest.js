@@ -1,123 +1,83 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:47:52+08:00",
+  "generated_at": "2026-12-10T09:50:05+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
   "daily_top": [
     {
       "date": "2026-12-10",
-      "theme": "白酒/酿酒概念",
-      "representative": "酿酒概念",
-      "change_pct": 2.86,
-      "constituents": 56,
-      "members": "酿酒概念 +2.86% / 白酒 +2.25%",
+      "theme": "旅游概念/旅游酒店",
+      "representative": "旅游酒店",
+      "change_pct": 3.29,
+      "constituents": 72,
+      "members": "旅游酒店 +3.29% / 旅游概念 +2.22%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
-      "theme": "旅游概念/旅游酒店",
-      "representative": "旅游酒店",
-      "change_pct": 2.71,
-      "constituents": 72,
-      "members": "旅游酒店 +2.71% / 旅游概念 +1.73%",
+      "theme": "白酒/酿酒概念",
+      "representative": "酿酒概念",
+      "change_pct": 2.63,
+      "constituents": 56,
+      "members": "酿酒概念 +2.63%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "退税商店",
       "representative": "退税商店",
-      "change_pct": 1.65,
+      "change_pct": 1.87,
       "constituents": 21,
-      "members": "退税商店 +1.65%",
+      "members": "退税商店 +1.87%",
       "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 1.57,
+      "change_pct": 1.66,
       "constituents": 39,
-      "members": "社区团购 +1.57%",
+      "members": "社区团购 +1.66%",
       "rank": 4
     },
     {
       "date": "2026-12-10",
-      "theme": "味蕾经济",
-      "representative": "味蕾经济",
-      "change_pct": 1.42,
-      "constituents": 90,
-      "members": "味蕾经济 +1.42%",
+      "theme": "预制菜概念",
+      "representative": "预制菜概念",
+      "change_pct": 1.5,
+      "constituents": 67,
+      "members": "预制菜概念 +1.50%",
       "rank": 5
     }
   ],
   "five_day": [
     {
+      "theme": "旅游概念/旅游酒店",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 3,
+      "avg_change_pct": 2.22,
+      "avg_rank": 3.0,
+      "latest_rank": 1,
+      "dates": "12-10、12-09、12-07"
+    },
+    {
       "theme": "白酒/酿酒概念",
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.46,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-10、12-07、12-04"
-    },
-    {
-      "theme": "旅游概念/旅游酒店",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 2.42,
-      "avg_rank": 2.5,
+      "avg_change_pct": 2.33,
+      "avg_rank": 1.3,
       "latest_rank": 2,
-      "dates": "12-10、12-07"
-    },
-    {
-      "theme": "味蕾经济",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 1.65,
-      "avg_rank": 4.5,
-      "latest_rank": 5,
-      "dates": "12-10、12-07"
-    },
-    {
-      "theme": "轮毂电机",
-      "current_streak": 0,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 3.88,
-      "avg_rank": 3.5,
-      "latest_rank": 5,
-      "dates": "12-09、12-08"
-    },
-    {
-      "theme": "电子身份证",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 0.44,
-      "avg_rank": 3.5,
-      "latest_rank": 3,
-      "dates": "12-09、12-04"
-    },
-    {
-      "theme": "机器人",
-      "current_streak": 0,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 3.4,
-      "avg_rank": 4.5,
-      "latest_rank": 4,
-      "dates": "12-09、12-08"
+      "dates": "12-10、12-07、12-04"
     },
     {
       "theme": "退税商店",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.65,
+      "avg_change_pct": 1.87,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-10"
@@ -127,9 +87,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.57,
+      "avg_change_pct": 1.66,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-10"
+    },
+    {
+      "theme": "预制菜概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.5,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-10"
     },
     {
@@ -147,40 +117,10 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.62,
+      "avg_change_pct": 2.26,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
-    },
-    {
-      "theme": "VPN",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.32,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-09"
-    },
-    {
-      "theme": "调味品概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.2,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-07"
-    },
-    {
-      "theme": "移动支付/跨境支付",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -0.3,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-04"
     },
     {
       "theme": "纳米银",
@@ -188,18 +128,38 @@ window.THEME_RADAR_DATA = {
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 6.09,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-08"
     },
     {
-      "theme": "券商金股",
+      "theme": "调味品概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.5,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.22,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-07"
+    },
+    {
+      "theme": "电子身份证",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.0,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-09"
+    },
+    {
+      "theme": "移动支付/跨境支付",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": -0.39,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-04"
     },
     {
@@ -207,9 +167,79 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.95,
+      "avg_change_pct": 5.85,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-08"
+    },
+    {
+      "theme": "IPv6",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.48,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-09"
+    },
+    {
+      "theme": "券商金股",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": -0.83,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-04"
+    },
+    {
+      "theme": "机器人",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.27,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-08"
+    },
+    {
+      "theme": "味蕾经济",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.86,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-07"
+    },
+    {
+      "theme": "量子科技",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.43,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-09"
+    },
+    {
+      "theme": "转基因",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": -0.93,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-04"
+    },
+    {
+      "theme": "铜缆高速连接",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.97,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-08"
     },
     {
@@ -227,7 +257,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -1.15,
+      "avg_change_pct": -1.11,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
