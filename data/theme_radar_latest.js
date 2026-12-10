@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:39:24+08:00",
+  "generated_at": "2026-12-10T09:40:38+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
   "daily_top": [
     {
       "date": "2026-12-10",
-      "theme": "智谱AI概念",
-      "representative": "智谱AI概念",
-      "change_pct": 1.91,
-      "constituents": 35,
-      "members": "智谱AI概念 +1.91%",
-      "rank": 1
-    },
-    {
-      "date": "2026-12-10",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 1.8,
+      "change_pct": 2.21,
       "constituents": 72,
-      "members": "旅游酒店 +1.80% / 旅游概念 +1.30%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "F5G概念",
-      "representative": "F5G概念",
-      "change_pct": 1.78,
-      "constituents": 26,
-      "members": "F5G概念 +1.78%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "AI算力",
-      "representative": "CPO概念",
-      "change_pct": 1.61,
-      "constituents": 707,
-      "members": "CPO概念 +1.61% / 数据中心 +1.02% / 液冷服务器 +0.95% / 算力概念 +0.91% / AI语料 +0.69%",
-      "rank": 4
+      "members": "旅游酒店 +2.21% / 旅游概念 +1.47%",
+      "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 1.56,
+      "change_pct": 2.1,
       "constituents": 56,
-      "members": "酿酒概念 +1.56% / 白酒 +1.27%",
+      "members": "酿酒概念 +2.10% / 白酒 +1.62%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "智谱AI概念",
+      "representative": "智谱AI概念",
+      "change_pct": 1.81,
+      "constituents": 35,
+      "members": "智谱AI概念 +1.81%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "F5G概念",
+      "representative": "F5G概念",
+      "change_pct": 1.72,
+      "constituents": 26,
+      "members": "F5G概念 +1.72%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "AI算力",
+      "representative": "CPO概念",
+      "change_pct": 1.41,
+      "constituents": 707,
+      "members": "CPO概念 +1.41% / 数据中心 +0.93% / 算力概念 +0.80% / 液冷服务器 +0.77% / AI语料 +0.51%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.02,
-      "avg_rank": 2.3,
-      "latest_rank": 5,
+      "avg_change_pct": 2.2,
+      "avg_rank": 1.3,
+      "latest_rank": 2,
       "dates": "12-10、12-07、12-04"
     },
     {
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.97,
-      "avg_rank": 2.5,
-      "latest_rank": 2,
+      "avg_change_pct": 2.17,
+      "avg_rank": 2.0,
+      "latest_rank": 1,
       "dates": "12-10、12-07"
     },
     {
@@ -107,9 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.91,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
+      "avg_change_pct": 1.81,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-10"
     },
     {
@@ -117,9 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.78,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.72,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-10"
     },
     {
@@ -127,9 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.61,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 1.41,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-10"
     },
     {
