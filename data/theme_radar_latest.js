@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T11:29:37+08:00",
+  "generated_at": "2026-12-10T11:30:55+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 5.99,
+      "change_pct": 6.28,
       "constituents": 28,
-      "members": "高带宽内存 +5.99%",
+      "members": "高带宽内存 +6.28%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "中芯概念",
-      "representative": "中芯概念",
-      "change_pct": 4.95,
-      "constituents": 66,
-      "members": "中芯概念 +4.95%",
-      "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 4.91,
+      "change_pct": 5.25,
       "constituents": 72,
-      "members": "旅游酒店 +4.91% / 旅游概念 +3.92%",
+      "members": "旅游酒店 +5.25% / 旅游概念 +4.00%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "中芯概念",
+      "representative": "中芯概念",
+      "change_pct": 5.07,
+      "constituents": 66,
+      "members": "中芯概念 +5.07%",
       "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 4.59,
+      "change_pct": 4.74,
       "constituents": 30,
-      "members": "大基金持股 +4.59%",
+      "members": "大基金持股 +4.74%",
       "rank": 4
     },
     {
       "date": "2026-12-10",
       "theme": "芯片概念/汽车电子/消费电子概念",
       "representative": "存储芯片",
-      "change_pct": 4.56,
+      "change_pct": 4.72,
       "constituents": 863,
-      "members": "存储芯片 +4.56% / 汽车芯片 +2.99% / MCU芯片 +2.88% / 芯片概念 +2.82% / 消费电子概念 +2.67% / 智能穿戴 +2.50%",
+      "members": "存储芯片 +4.72% / 汽车芯片 +3.17% / MCU芯片 +3.06% / 芯片概念 +2.99% / 消费电子概念 +2.83% / 智能穿戴 +2.63%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.45,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 3.7,
+      "avg_rank": 2.5,
+      "latest_rank": 2,
       "dates": "12-10、12-07"
     },
     {
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.19,
+      "avg_change_pct": 2.25,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-07、12-04"
@@ -78,7 +78,27 @@ window.THEME_RADAR_DATA = {
       "max_streak": 2,
       "appearances": 2,
       "avg_change_pct": 3.88,
-      "avg_rank": 3.0,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
+      "dates": "12-09、12-08"
+    },
+    {
+      "theme": "电子身份证",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 0.44,
+      "avg_rank": 3.5,
+      "latest_rank": 3,
+      "dates": "12-09、12-04"
+    },
+    {
+      "theme": "机器人",
+      "current_streak": 0,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 3.4,
+      "avg_rank": 4.5,
       "latest_rank": 4,
       "dates": "12-09、12-08"
     },
@@ -87,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.99,
+      "avg_change_pct": 6.28,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-10"
@@ -97,9 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.95,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 5.07,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-10"
     },
     {
@@ -107,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.59,
+      "avg_change_pct": 4.74,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-10"
@@ -117,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.56,
+      "avg_change_pct": 4.72,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
@@ -133,21 +153,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-08"
     },
     {
-      "theme": "VPN",
+      "theme": "PLC概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.32,
+      "avg_change_pct": 2.62,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
     },
     {
-      "theme": "PLC概念",
+      "theme": "VPN",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.26,
+      "avg_change_pct": 2.32,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -157,7 +177,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.22,
+      "avg_change_pct": 2.2,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-07"
@@ -167,7 +187,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.39,
+      "avg_change_pct": -0.3,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-04"
@@ -183,21 +203,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-08"
     },
     {
-      "theme": "电子身份证",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.0,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-09"
-    },
-    {
       "theme": "券商金股",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.83,
+      "avg_change_pct": -0.5,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-04"
@@ -207,7 +217,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.85,
+      "avg_change_pct": 5.95,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
@@ -217,30 +227,10 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.86,
+      "avg_change_pct": 1.87,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
-    },
-    {
-      "theme": "转基因",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": -0.93,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-04"
-    },
-    {
-      "theme": "机器人",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.27,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-08"
     },
     {
       "theme": "毛发医疗",
@@ -253,21 +243,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-07"
     },
     {
-      "theme": "IPv6",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.48,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-09"
-    },
-    {
       "theme": "大盘价值",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -1.11,
+      "avg_change_pct": -1.15,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-04"
