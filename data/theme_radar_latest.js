@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:35:24+08:00",
+  "generated_at": "2026-12-10T09:36:51+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
   "daily_top": [
     {
       "date": "2026-12-10",
-      "theme": "智谱AI概念",
-      "representative": "智谱AI概念",
-      "change_pct": 1.71,
-      "constituents": 35,
-      "members": "智谱AI概念 +1.71%",
+      "theme": "旅游概念/旅游酒店",
+      "representative": "旅游酒店",
+      "change_pct": 2.0,
+      "constituents": 72,
+      "members": "旅游酒店 +2.00% / 旅游概念 +1.39%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
-      "theme": "旅游概念/旅游酒店",
-      "representative": "旅游酒店",
-      "change_pct": 1.69,
-      "constituents": 72,
-      "members": "旅游酒店 +1.69% / 旅游概念 +1.22%",
+      "theme": "智谱AI概念",
+      "representative": "智谱AI概念",
+      "change_pct": 1.77,
+      "constituents": 35,
+      "members": "智谱AI概念 +1.77%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "F5G概念",
       "representative": "F5G概念",
-      "change_pct": 1.62,
+      "change_pct": 1.52,
       "constituents": 26,
-      "members": "F5G概念 +1.62%",
+      "members": "F5G概念 +1.52%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "数据要素/安全",
+      "representative": "时空大数据",
+      "change_pct": 1.36,
+      "constituents": 340,
+      "members": "时空大数据 +1.36% / 数字水印 +1.17% / 数据安全 +1.11% / 网络安全 +1.03% / 数据要素 +0.92%",
+      "rank": 4
     },
     {
       "date": "2026-12-10",
       "theme": "AI算力",
       "representative": "CPO概念",
-      "change_pct": 1.49,
+      "change_pct": 1.33,
       "constituents": 707,
-      "members": "CPO概念 +1.49% / 数据中心 +0.99% / 算力概念 +0.91% / 液冷服务器 +0.80% / AI语料 +0.78%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "屏下摄像/3D摄像头",
-      "representative": "屏下摄像",
-      "change_pct": 1.38,
-      "constituents": 16,
-      "members": "屏下摄像 +1.38% / 3D摄像头 +0.92%",
+      "members": "CPO概念 +1.33% / 数据中心 +0.92% / 算力概念 +0.84% / 液冷服务器 +0.78% / AI语料 +0.65%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.92,
-      "avg_rank": 2.5,
-      "latest_rank": 2,
+      "avg_change_pct": 2.07,
+      "avg_rank": 2.0,
+      "latest_rank": 1,
       "dates": "12-10、12-07"
     },
     {
@@ -107,9 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.71,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
+      "avg_change_pct": 1.77,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-10"
     },
     {
@@ -117,9 +117,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.62,
+      "avg_change_pct": 1.52,
       "avg_rank": 3.0,
       "latest_rank": 3,
+      "dates": "12-10"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.36,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-10"
     },
     {
@@ -127,17 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.49,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-10"
-    },
-    {
-      "theme": "屏下摄像/3D摄像头",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.38,
+      "avg_change_pct": 1.33,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
