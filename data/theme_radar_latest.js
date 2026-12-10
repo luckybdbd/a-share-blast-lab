@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:59:20+08:00",
+  "generated_at": "2026-12-10T10:00:37+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 3.79,
+      "change_pct": 3.43,
       "constituents": 72,
-      "members": "旅游酒店 +3.79% / 旅游概念 +2.56%",
+      "members": "旅游酒店 +3.43% / 旅游概念 +2.39%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.35,
+      "change_pct": 2.22,
       "constituents": 56,
-      "members": "酿酒概念 +2.35% / 白酒 +2.08%",
+      "members": "酿酒概念 +2.22% / 白酒 +2.03%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
-      "theme": "社区团购",
-      "representative": "社区团购",
-      "change_pct": 1.92,
-      "constituents": 39,
-      "members": "社区团购 +1.92%",
+      "theme": "密集调研",
+      "representative": "密集调研",
+      "change_pct": 1.85,
+      "constituents": 30,
+      "members": "密集调研 +1.85%",
       "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "冰雪经济",
       "representative": "冰雪经济",
-      "change_pct": 1.88,
+      "change_pct": 1.82,
       "constituents": 42,
-      "members": "冰雪经济 +1.88%",
+      "members": "冰雪经济 +1.82%",
       "rank": 4
     },
     {
       "date": "2026-12-10",
-      "theme": "退税商店",
-      "representative": "退税商店",
-      "change_pct": 1.71,
-      "constituents": 21,
-      "members": "退税商店 +1.71%",
+      "theme": "社区团购",
+      "representative": "社区团购",
+      "change_pct": 1.77,
+      "constituents": 39,
+      "members": "社区团购 +1.77%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.29,
+      "avg_change_pct": 2.24,
       "avg_rank": 1.3,
       "latest_rank": 2,
       "dates": "12-10、12-07、12-04"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.96,
+      "avg_change_pct": 2.79,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-10、12-07"
@@ -103,11 +103,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-09、12-08"
     },
     {
-      "theme": "社区团购",
+      "theme": "密集调研",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.92,
+      "avg_change_pct": 1.85,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-10"
@@ -117,17 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.88,
+      "avg_change_pct": 1.82,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-10"
     },
     {
-      "theme": "退税商店",
+      "theme": "社区团购",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.71,
+      "avg_change_pct": 1.77,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
