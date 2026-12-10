@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T11:17:46+08:00",
+  "generated_at": "2026-12-10T11:19:07+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 5.97,
+      "change_pct": 6.16,
       "constituents": 28,
-      "members": "高带宽内存 +5.97%",
+      "members": "高带宽内存 +6.16%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 5.36,
+      "change_pct": 5.26,
       "constituents": 72,
-      "members": "旅游酒店 +5.36% / 旅游概念 +4.03%",
+      "members": "旅游酒店 +5.26% / 旅游概念 +4.02%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "中芯概念",
       "representative": "中芯概念",
-      "change_pct": 4.89,
+      "change_pct": 5.05,
       "constituents": 66,
-      "members": "中芯概念 +4.89%",
+      "members": "中芯概念 +5.05%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "芯片概念/汽车电子/消费电子概念",
-      "representative": "存储芯片",
-      "change_pct": 4.37,
-      "constituents": 863,
-      "members": "存储芯片 +4.37% / 汽车芯片 +2.62% / 芯片概念 +2.55% / 消费电子概念 +2.37% / 智能穿戴 +2.26% / MCU芯片 +2.23%",
-      "rank": 4
     },
     {
       "date": "2026-12-10",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 4.36,
+      "change_pct": 4.61,
       "constituents": 30,
-      "members": "大基金持股 +4.36%",
+      "members": "大基金持股 +4.61%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "芯片概念/汽车电子/消费电子概念",
+      "representative": "存储芯片",
+      "change_pct": 4.54,
+      "constituents": 863,
+      "members": "存储芯片 +4.54% / 汽车芯片 +2.83% / 芯片概念 +2.71% / 消费电子概念 +2.56% / 智能穿戴 +2.45% / MCU芯片 +2.40%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.75,
+      "avg_change_pct": 3.7,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "12-10、12-07"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.97,
+      "avg_change_pct": 6.16,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-10"
@@ -117,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.89,
+      "avg_change_pct": 5.05,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-10"
-    },
-    {
-      "theme": "芯片概念/汽车电子/消费电子概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.37,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-10"
     },
     {
@@ -137,7 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.36,
+      "avg_change_pct": 4.61,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-10"
+    },
+    {
+      "theme": "芯片概念/汽车电子/消费电子概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.54,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
