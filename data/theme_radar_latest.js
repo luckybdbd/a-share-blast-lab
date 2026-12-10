@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T11:12:09+08:00",
+  "generated_at": "2026-12-10T11:13:49+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 6.48,
+      "change_pct": 5.76,
       "constituents": 28,
-      "members": "高带宽内存 +6.48%",
+      "members": "高带宽内存 +5.76%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "中芯概念",
-      "representative": "中芯概念",
-      "change_pct": 5.36,
-      "constituents": 66,
-      "members": "中芯概念 +5.36%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "大基金持股",
-      "representative": "大基金持股",
-      "change_pct": 4.93,
-      "constituents": 30,
-      "members": "大基金持股 +4.93%",
-      "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 4.84,
+      "change_pct": 5.01,
       "constituents": 72,
-      "members": "旅游酒店 +4.84% / 旅游概念 +3.65%",
-      "rank": 4
+      "members": "旅游酒店 +5.01% / 旅游概念 +3.74%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "中芯概念",
+      "representative": "中芯概念",
+      "change_pct": 4.72,
+      "constituents": 66,
+      "members": "中芯概念 +4.72%",
+      "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "芯片概念/汽车电子/消费电子概念",
       "representative": "存储芯片",
-      "change_pct": 4.77,
+      "change_pct": 4.23,
       "constituents": 863,
-      "members": "存储芯片 +4.77% / 汽车芯片 +2.91% / 芯片概念 +2.74% / 消费电子概念 +2.54% / MCU芯片 +2.52% / 智能穿戴 +2.38%",
+      "members": "存储芯片 +4.23% / 汽车芯片 +2.46% / 芯片概念 +2.42% / 消费电子概念 +2.27% / 智能穿戴 +2.15% / MCU芯片 +2.09%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "大基金持股",
+      "representative": "大基金持股",
+      "change_pct": 4.23,
+      "constituents": 30,
+      "members": "大基金持股 +4.23%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.49,
-      "avg_rank": 3.5,
-      "latest_rank": 4,
+      "avg_change_pct": 3.58,
+      "avg_rank": 2.5,
+      "latest_rank": 2,
       "dates": "12-10、12-07"
     },
     {
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.48,
+      "avg_change_pct": 5.76,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-10"
@@ -117,17 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.36,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-10"
-    },
-    {
-      "theme": "大基金持股",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.93,
+      "avg_change_pct": 4.72,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-10"
@@ -137,7 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.77,
+      "avg_change_pct": 4.23,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-10"
+    },
+    {
+      "theme": "大基金持股",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 4.23,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
