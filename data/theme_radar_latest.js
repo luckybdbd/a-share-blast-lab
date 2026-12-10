@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T10:08:47+08:00",
+  "generated_at": "2026-12-10T10:10:26+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 5.04,
+      "change_pct": 5.26,
       "constituents": 72,
-      "members": "旅游酒店 +5.04% / 旅游概念 +3.57%",
+      "members": "旅游酒店 +5.26% / 旅游概念 +3.65%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "冰雪经济",
-      "representative": "冰雪经济",
-      "change_pct": 2.84,
-      "constituents": 42,
-      "members": "冰雪经济 +2.84%",
-      "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.79,
+      "change_pct": 3.4,
       "constituents": 56,
-      "members": "酿酒概念 +2.79% / 白酒 +2.65%",
-      "rank": 3
+      "members": "酿酒概念 +3.40% / 白酒 +3.10%",
+      "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 2.51,
+      "change_pct": 2.87,
       "constituents": 39,
-      "members": "社区团购 +2.51%",
+      "members": "社区团购 +2.87%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "冰雪经济",
+      "representative": "冰雪经济",
+      "change_pct": 2.83,
+      "constituents": 42,
+      "members": "冰雪经济 +2.83%",
       "rank": 4
     },
     {
       "date": "2026-12-10",
-      "theme": "预制菜概念",
-      "representative": "预制菜概念",
-      "change_pct": 2.3,
-      "constituents": 67,
-      "members": "预制菜概念 +2.30%",
+      "theme": "退税商店",
+      "representative": "退税商店",
+      "change_pct": 2.76,
+      "constituents": 21,
+      "members": "退税商店 +2.76%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.43,
-      "avg_rank": 1.7,
-      "latest_rank": 3,
+      "avg_change_pct": 2.64,
+      "avg_rank": 1.3,
+      "latest_rank": 2,
       "dates": "12-10、12-07、12-04"
     },
     {
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.59,
+      "avg_change_pct": 3.7,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-10、12-07"
@@ -103,31 +103,31 @@ window.THEME_RADAR_DATA = {
       "dates": "12-09、12-08"
     },
     {
-      "theme": "冰雪经济",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.84,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-10"
-    },
-    {
       "theme": "社区团购",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.51,
+      "avg_change_pct": 2.87,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-10"
+    },
+    {
+      "theme": "冰雪经济",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.83,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-10"
     },
     {
-      "theme": "预制菜概念",
+      "theme": "退税商店",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.3,
+      "avg_change_pct": 2.76,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
