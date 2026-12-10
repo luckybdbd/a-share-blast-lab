@@ -1,57 +1,67 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:33:24+08:00",
+  "generated_at": "2026-12-10T09:35:24+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
   "daily_top": [
     {
       "date": "2026-12-10",
-      "theme": "芯片概念/汽车电子/消费电子概念",
-      "representative": "存储芯片",
-      "change_pct": 1.79,
-      "constituents": 863,
-      "members": "存储芯片 +1.79% / 芯片概念 +1.21% / 汽车芯片 +1.18% / 消费电子概念 +1.16% / 汽车电子 +1.06% / MCU芯片 +1.03%",
+      "theme": "智谱AI概念",
+      "representative": "智谱AI概念",
+      "change_pct": 1.71,
+      "constituents": 35,
+      "members": "智谱AI概念 +1.71%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
-      "theme": "智谱AI概念",
-      "representative": "智谱AI概念",
-      "change_pct": 1.76,
-      "constituents": 35,
-      "members": "智谱AI概念 +1.76%",
+      "theme": "旅游概念/旅游酒店",
+      "representative": "旅游酒店",
+      "change_pct": 1.69,
+      "constituents": 72,
+      "members": "旅游酒店 +1.69% / 旅游概念 +1.22%",
       "rank": 2
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "F5G概念",
+      "representative": "F5G概念",
+      "change_pct": 1.62,
+      "constituents": 26,
+      "members": "F5G概念 +1.62%",
+      "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "AI算力",
       "representative": "CPO概念",
-      "change_pct": 1.74,
+      "change_pct": 1.49,
       "constituents": 707,
-      "members": "CPO概念 +1.74% / 数据中心 +1.13% / 液冷服务器 +1.09% / 算力概念 +1.06% / AI语料 +0.86%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "数据要素/安全",
-      "representative": "时空大数据",
-      "change_pct": 1.72,
-      "constituents": 340,
-      "members": "时空大数据 +1.72% / 数据安全 +1.17% / 数字水印 +1.16% / 网络安全 +1.13% / 数据要素 +1.11%",
+      "members": "CPO概念 +1.49% / 数据中心 +0.99% / 算力概念 +0.91% / 液冷服务器 +0.80% / AI语料 +0.78%",
       "rank": 4
     },
     {
       "date": "2026-12-10",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 1.63,
-      "constituents": 28,
-      "members": "高带宽内存 +1.63%",
+      "theme": "屏下摄像/3D摄像头",
+      "representative": "屏下摄像",
+      "change_pct": 1.38,
+      "constituents": 16,
+      "members": "屏下摄像 +1.38% / 3D摄像头 +0.92%",
       "rank": 5
     }
   ],
   "five_day": [
+    {
+      "theme": "旅游概念/旅游酒店",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 1.92,
+      "avg_rank": 2.5,
+      "latest_rank": 2,
+      "dates": "12-10、12-07"
+    },
     {
       "theme": "白酒/酿酒概念",
       "current_streak": 0,
@@ -93,23 +103,23 @@
       "dates": "12-09、12-08"
     },
     {
-      "theme": "芯片概念/汽车电子/消费电子概念",
+      "theme": "智谱AI概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.79,
+      "avg_change_pct": 1.71,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-10"
     },
     {
-      "theme": "智谱AI概念",
+      "theme": "F5G概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.76,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 1.62,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-10"
     },
     {
@@ -117,27 +127,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.74,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-10"
-    },
-    {
-      "theme": "数据要素/安全",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.72,
+      "avg_change_pct": 1.49,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-10"
     },
     {
-      "theme": "高带宽内存",
+      "theme": "屏下摄像/3D摄像头",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.63,
+      "avg_change_pct": 1.38,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
@@ -201,16 +201,6 @@
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-08"
-    },
-    {
-      "theme": "旅游概念/旅游酒店",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.14,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-07"
     },
     {
       "theme": "券商金股",
