@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-10",
   "generatedAt": "2026-12-10 15:00",
-  "reportGeneratedAt": "2026-12-10 15:08",
+  "reportGeneratedAt": "2026-12-10 22:27",
   "isIntraday": false,
   "session": "postmarket",
   "sourceReport": "多空阶段_2026-12-10.xlsx",
@@ -1583,24 +1583,24 @@ window.MARKET_TREND_DATA = {
       "name": "算力",
       "date": "2026-12-10",
       "total": 65,
-      "bull": 18,
+      "bull": 19,
       "turnBull": 0,
-      "turnBear": 42,
+      "turnBear": 41,
       "bear": 5,
       "newBull": 0,
       "confirm": 0,
       "direct": 0,
       "positive": 0,
       "negative": 3,
-      "bullPct": 27.69,
+      "bullPct": 29.23,
       "state": "转空扩散",
       "action": "先处理跌破 MA5 / MA10 的标的",
-      "change": "多 15→18；空转多 0→0；多转空 47→42；空 3→5",
+      "change": "多 15→19；空转多 0→0；多转空 47→41；空 3→5",
       "id": "compute",
       "code": "COMPUTE",
       "score": -4.6,
       "fulfilled": 0,
-      "netBias": 13,
+      "netBias": 14,
       "phase": "结构承压",
       "badge": "等待止跌",
       "tone": "cyan",
@@ -1608,7 +1608,7 @@ window.MARKET_TREND_DATA = {
       "setupCaption": "空转多候选",
       "confirmValue": "0",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 18/65，空头 5；空转多候选 0，今日转多确认 0，反向转空 42。多 15→18；空转多 0→0；多转空 47→42；空 3→5，先处理跌破 MA5 / MA10 的标的。",
+      "thesis": "多头 19/65，空头 5；空转多候选 0，今日转多确认 0，反向转空 41。多 15→19；空转多 0→0；多转空 47→41；空 3→5，先处理跌破 MA5 / MA10 的标的。",
       "history": [
         {
           "date": "2026-12-02",
@@ -1628,11 +1628,11 @@ window.MARKET_TREND_DATA = {
         },
         {
           "date": "2026-12-04",
-          "bull": 48,
+          "bull": 49,
           "turnBull": 0,
-          "turnBear": 17,
+          "turnBear": 16,
           "bear": 0,
-          "bullPct": 73.85
+          "bullPct": 75.38
         },
         {
           "date": "2026-12-07",
@@ -1644,11 +1644,11 @@ window.MARKET_TREND_DATA = {
         },
         {
           "date": "2026-12-08",
-          "bull": 41,
+          "bull": 42,
           "turnBull": 0,
-          "turnBear": 23,
+          "turnBear": 22,
           "bear": 1,
-          "bullPct": 63.08
+          "bullPct": 64.62
         },
         {
           "date": "2026-12-09",
@@ -1661,11 +1661,11 @@ window.MARKET_TREND_DATA = {
         {
           "date": "2026-12-10",
           "total": 65,
-          "bull": 18,
+          "bull": 19,
           "turnBull": 0,
-          "turnBear": 42,
+          "turnBear": 41,
           "bear": 5,
-          "bullPct": 27.69
+          "bullPct": 29.23
         }
       ]
     },
