@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T10:03:26+08:00",
+  "generated_at": "2026-12-10T10:04:49+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 3.95,
+      "change_pct": 3.94,
       "constituents": 72,
-      "members": "旅游酒店 +3.95% / 旅游概念 +2.91%",
+      "members": "旅游酒店 +3.94% / 旅游概念 +2.86%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.49,
+      "change_pct": 2.47,
       "constituents": 56,
-      "members": "酿酒概念 +2.49% / 白酒 +2.34%",
+      "members": "酿酒概念 +2.47% / 白酒 +2.30%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "冰雪经济",
       "representative": "冰雪经济",
-      "change_pct": 2.35,
+      "change_pct": 2.3,
       "constituents": 42,
-      "members": "冰雪经济 +2.35%",
+      "members": "冰雪经济 +2.30%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "密集调研",
-      "representative": "密集调研",
-      "change_pct": 2.29,
-      "constituents": 30,
-      "members": "密集调研 +2.29%",
-      "rank": 4
     },
     {
       "date": "2026-12-10",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 2.29,
+      "change_pct": 2.26,
       "constituents": 39,
-      "members": "社区团购 +2.29%",
+      "members": "社区团购 +2.26%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "密集调研",
+      "representative": "密集调研",
+      "change_pct": 2.12,
+      "constituents": 30,
+      "members": "密集调研 +2.12%",
       "rank": 5
     }
   ],
@@ -107,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.35,
+      "avg_change_pct": 2.3,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-10"
-    },
-    {
-      "theme": "密集调研",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.29,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-10"
     },
     {
@@ -127,7 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.29,
+      "avg_change_pct": 2.26,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-10"
+    },
+    {
+      "theme": "密集调研",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.12,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
