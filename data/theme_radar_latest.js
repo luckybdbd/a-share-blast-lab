@@ -1,67 +1,57 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:31:20+08:00",
+  "generated_at": "2026-12-10T09:33:24+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
   "daily_top": [
     {
       "date": "2026-12-10",
-      "theme": "机器人",
-      "representative": "机器人执行器",
-      "change_pct": 1.8,
-      "constituents": 147,
-      "members": "机器人执行器 +1.80% / 机器视觉 +1.27%",
+      "theme": "芯片概念/汽车电子/消费电子概念",
+      "representative": "存储芯片",
+      "change_pct": 1.79,
+      "constituents": 863,
+      "members": "存储芯片 +1.79% / 芯片概念 +1.21% / 汽车芯片 +1.18% / 消费电子概念 +1.16% / 汽车电子 +1.06% / MCU芯片 +1.03%",
       "rank": 1
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "智谱AI概念",
+      "representative": "智谱AI概念",
+      "change_pct": 1.76,
+      "constituents": 35,
+      "members": "智谱AI概念 +1.76%",
+      "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "AI算力",
       "representative": "CPO概念",
-      "change_pct": 1.43,
+      "change_pct": 1.74,
       "constituents": 707,
-      "members": "CPO概念 +1.43% / 液冷服务器 +0.88% / AI语料 +0.85% / 数据中心 +0.74% / 算力概念 +0.74%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "工业母机",
-      "representative": "工业母机",
-      "change_pct": 1.41,
-      "constituents": 91,
-      "members": "工业母机 +1.41%",
+      "members": "CPO概念 +1.74% / 数据中心 +1.13% / 液冷服务器 +1.09% / 算力概念 +1.06% / AI语料 +0.86%",
       "rank": 3
     },
     {
       "date": "2026-12-10",
-      "theme": "通信技术/5G概念/光通信模块",
-      "representative": "光通信模块",
-      "change_pct": 1.36,
-      "constituents": 445,
-      "members": "光通信模块 +1.36% / 通信技术 +1.00% / 5G概念 +0.93%",
+      "theme": "数据要素/安全",
+      "representative": "时空大数据",
+      "change_pct": 1.72,
+      "constituents": 340,
+      "members": "时空大数据 +1.72% / 数据安全 +1.17% / 数字水印 +1.16% / 网络安全 +1.13% / 数据要素 +1.11%",
       "rank": 4
     },
     {
       "date": "2026-12-10",
-      "theme": "芯片概念/汽车电子/消费电子概念",
-      "representative": "存储芯片",
-      "change_pct": 1.33,
-      "constituents": 863,
-      "members": "存储芯片 +1.33% / 汽车电子 +0.97% / 消费电子概念 +0.95% / 智能穿戴 +0.92% / 芯片概念 +0.88% / 汽车芯片 +0.85%",
+      "theme": "高带宽内存",
+      "representative": "高带宽内存",
+      "change_pct": 1.63,
+      "constituents": 28,
+      "members": "高带宽内存 +1.63%",
       "rank": 5
     }
   ],
   "five_day": [
-    {
-      "theme": "机器人",
-      "current_streak": 3,
-      "max_streak": 3,
-      "appearances": 3,
-      "avg_change_pct": 2.87,
-      "avg_rank": 3.3,
-      "latest_rank": 1,
-      "dates": "12-10、12-09、12-08"
-    },
     {
       "theme": "白酒/酿酒概念",
       "current_streak": 0,
@@ -93,41 +83,61 @@ window.THEME_RADAR_DATA = {
       "dates": "12-09、12-04"
     },
     {
-      "theme": "AI算力",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.43,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-10"
-    },
-    {
-      "theme": "工业母机",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.41,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-10"
-    },
-    {
-      "theme": "通信技术/5G概念/光通信模块",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.36,
-      "avg_rank": 4.0,
+      "theme": "机器人",
+      "current_streak": 0,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 3.4,
+      "avg_rank": 4.5,
       "latest_rank": 4,
-      "dates": "12-10"
+      "dates": "12-09、12-08"
     },
     {
       "theme": "芯片概念/汽车电子/消费电子概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.33,
+      "avg_change_pct": 1.79,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-10"
+    },
+    {
+      "theme": "智谱AI概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.76,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-10"
+    },
+    {
+      "theme": "AI算力",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.74,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-10"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.72,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-10"
+    },
+    {
+      "theme": "高带宽内存",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.63,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
