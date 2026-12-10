@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T11:10:46+08:00",
+  "generated_at": "2026-12-10T11:12:09+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,49 +9,59 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 7.24,
+      "change_pct": 6.48,
       "constituents": 28,
-      "members": "高带宽内存 +7.24%",
+      "members": "高带宽内存 +6.48%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "中芯概念",
       "representative": "中芯概念",
-      "change_pct": 6.0,
+      "change_pct": 5.36,
       "constituents": 66,
-      "members": "中芯概念 +6.00%",
+      "members": "中芯概念 +5.36%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 5.53,
+      "change_pct": 4.93,
       "constituents": 30,
-      "members": "大基金持股 +5.53%",
+      "members": "大基金持股 +4.93%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "旅游概念/旅游酒店",
+      "representative": "旅游酒店",
+      "change_pct": 4.84,
+      "constituents": 72,
+      "members": "旅游酒店 +4.84% / 旅游概念 +3.65%",
+      "rank": 4
     },
     {
       "date": "2026-12-10",
       "theme": "芯片概念/汽车电子/消费电子概念",
       "representative": "存储芯片",
-      "change_pct": 5.31,
+      "change_pct": 4.77,
       "constituents": 863,
-      "members": "存储芯片 +5.31% / 汽车芯片 +3.36% / 芯片概念 +3.09% / MCU芯片 +2.98% / 消费电子概念 +2.82% / 智能穿戴 +2.66%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "光刻机",
-      "representative": "光刻机",
-      "change_pct": 5.2,
-      "constituents": 43,
-      "members": "光刻机 +5.20%",
+      "members": "存储芯片 +4.77% / 汽车芯片 +2.91% / 芯片概念 +2.74% / 消费电子概念 +2.54% / MCU芯片 +2.52% / 智能穿戴 +2.38%",
       "rank": 5
     }
   ],
   "five_day": [
+    {
+      "theme": "旅游概念/旅游酒店",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 3.49,
+      "avg_rank": 3.5,
+      "latest_rank": 4,
+      "dates": "12-10、12-07"
+    },
     {
       "theme": "白酒/酿酒概念",
       "current_streak": 0,
@@ -97,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 7.24,
+      "avg_change_pct": 6.48,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-10"
@@ -107,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.0,
+      "avg_change_pct": 5.36,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-10"
@@ -117,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.53,
+      "avg_change_pct": 4.93,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-10"
@@ -127,17 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.31,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-10"
-    },
-    {
-      "theme": "光刻机",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.2,
+      "avg_change_pct": 4.77,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
@@ -201,16 +201,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-08"
-    },
-    {
-      "theme": "旅游概念/旅游酒店",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.14,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-07"
     },
     {
       "theme": "券商金股",
