@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:40:38+08:00",
+  "generated_at": "2026-12-10T09:42:14+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
   "daily_top": [
     {
       "date": "2026-12-10",
-      "theme": "旅游概念/旅游酒店",
-      "representative": "旅游酒店",
-      "change_pct": 2.21,
-      "constituents": 72,
-      "members": "旅游酒店 +2.21% / 旅游概念 +1.47%",
+      "theme": "白酒/酿酒概念",
+      "representative": "酿酒概念",
+      "change_pct": 2.19,
+      "constituents": 56,
+      "members": "酿酒概念 +2.19% / 白酒 +1.75%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
-      "theme": "白酒/酿酒概念",
-      "representative": "酿酒概念",
-      "change_pct": 2.1,
-      "constituents": 56,
-      "members": "酿酒概念 +2.10% / 白酒 +1.62%",
+      "theme": "旅游概念/旅游酒店",
+      "representative": "旅游酒店",
+      "change_pct": 2.16,
+      "constituents": 72,
+      "members": "旅游酒店 +2.16% / 旅游概念 +1.35%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "智谱AI概念",
       "representative": "智谱AI概念",
-      "change_pct": 1.81,
+      "change_pct": 1.59,
       "constituents": 35,
-      "members": "智谱AI概念 +1.81%",
+      "members": "智谱AI概念 +1.59%",
       "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "F5G概念",
       "representative": "F5G概念",
-      "change_pct": 1.72,
+      "change_pct": 1.46,
       "constituents": 26,
-      "members": "F5G概念 +1.72%",
+      "members": "F5G概念 +1.46%",
       "rank": 4
     },
     {
       "date": "2026-12-10",
-      "theme": "AI算力",
-      "representative": "CPO概念",
-      "change_pct": 1.41,
-      "constituents": 707,
-      "members": "CPO概念 +1.41% / 数据中心 +0.93% / 算力概念 +0.80% / 液冷服务器 +0.77% / AI语料 +0.51%",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为昇腾",
+      "change_pct": 1.18,
+      "constituents": 189,
+      "members": "华为昇腾 +1.18% / 华为欧拉 +1.02% / 华为鲲鹏 +0.82%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.2,
-      "avg_rank": 1.3,
-      "latest_rank": 2,
+      "avg_change_pct": 2.23,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-10、12-07、12-04"
     },
     {
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.17,
-      "avg_rank": 2.0,
-      "latest_rank": 1,
+      "avg_change_pct": 2.15,
+      "avg_rank": 2.5,
+      "latest_rank": 2,
       "dates": "12-10、12-07"
     },
     {
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.81,
+      "avg_change_pct": 1.59,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-10"
@@ -117,17 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.72,
+      "avg_change_pct": 1.46,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-10"
     },
     {
-      "theme": "AI算力",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.41,
+      "avg_change_pct": 1.18,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
