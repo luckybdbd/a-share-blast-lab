@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:52:32+08:00",
+  "generated_at": "2026-12-10T09:54:22+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 3.79,
+      "change_pct": 3.72,
       "constituents": 72,
-      "members": "旅游酒店 +3.79% / 旅游概念 +2.34%",
+      "members": "旅游酒店 +3.72% / 旅游概念 +2.36%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 2.96,
+      "change_pct": 2.61,
       "constituents": 56,
-      "members": "酿酒概念 +2.96% / 白酒 +2.34%",
+      "members": "酿酒概念 +2.61% / 白酒 +2.25%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 1.66,
+      "change_pct": 1.89,
       "constituents": 39,
-      "members": "社区团购 +1.66%",
+      "members": "社区团购 +1.89%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "预制菜概念",
+      "representative": "预制菜概念",
+      "change_pct": 1.7,
+      "constituents": 67,
+      "members": "预制菜概念 +1.70%",
+      "rank": 4
     },
     {
       "date": "2026-12-10",
       "theme": "退税商店",
       "representative": "退税商店",
-      "change_pct": 1.59,
+      "change_pct": 1.68,
       "constituents": 21,
-      "members": "退税商店 +1.59%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "味蕾经济",
-      "representative": "味蕾经济",
-      "change_pct": 1.52,
-      "constituents": 90,
-      "members": "味蕾经济 +1.52%",
+      "members": "退税商店 +1.68%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.49,
+      "avg_change_pct": 2.37,
       "avg_rank": 1.3,
       "latest_rank": 2,
       "dates": "12-10、12-07、12-04"
@@ -67,19 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.96,
+      "avg_change_pct": 2.93,
       "avg_rank": 2.0,
       "latest_rank": 1,
-      "dates": "12-10、12-07"
-    },
-    {
-      "theme": "味蕾经济",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 1.7,
-      "avg_rank": 4.5,
-      "latest_rank": 5,
       "dates": "12-10、12-07"
     },
     {
@@ -117,9 +107,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.66,
+      "avg_change_pct": 1.89,
       "avg_rank": 3.0,
       "latest_rank": 3,
+      "dates": "12-10"
+    },
+    {
+      "theme": "预制菜概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.7,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-10"
     },
     {
@@ -127,9 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.59,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 1.68,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-10"
     },
     {
@@ -211,6 +211,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
+    },
+    {
+      "theme": "味蕾经济",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.87,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-07"
     },
     {
       "theme": "毛发医疗",
