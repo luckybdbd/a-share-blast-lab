@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T14:09:25+08:00",
+  "generated_at": "2026-12-10T14:11:32+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 5.67,
+      "change_pct": 5.61,
       "constituents": 72,
-      "members": "旅游酒店 +5.67% / 旅游概念 +4.09%",
+      "members": "旅游酒店 +5.61% / 旅游概念 +4.03%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "冰雪经济",
       "representative": "冰雪经济",
-      "change_pct": 3.7,
+      "change_pct": 3.63,
       "constituents": 42,
-      "members": "冰雪经济 +3.70%",
+      "members": "冰雪经济 +3.63%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 3.54,
+      "change_pct": 3.5,
       "constituents": 34,
-      "members": "乳业 +3.54%",
+      "members": "乳业 +3.50%",
       "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 3.45,
+      "change_pct": 3.4,
       "constituents": 56,
-      "members": "酿酒概念 +3.45% / 白酒 +3.22%",
+      "members": "酿酒概念 +3.40% / 白酒 +3.16%",
       "rank": 4
     },
     {
       "date": "2026-12-10",
-      "theme": "社区团购",
-      "representative": "社区团购",
-      "change_pct": 3.39,
-      "constituents": 39,
-      "members": "社区团购 +3.39%",
+      "theme": "免税概念",
+      "representative": "免税概念",
+      "change_pct": 3.3,
+      "constituents": 19,
+      "members": "免税概念 +3.30%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.65,
+      "avg_change_pct": 2.64,
       "avg_rank": 2.0,
       "latest_rank": 4,
       "dates": "12-10、12-07、12-04"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.91,
+      "avg_change_pct": 3.88,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-10、12-07"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.7,
+      "avg_change_pct": 3.63,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-10"
@@ -117,17 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.54,
+      "avg_change_pct": 3.5,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-10"
     },
     {
-      "theme": "社区团购",
+      "theme": "免税概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.39,
+      "avg_change_pct": 3.3,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
