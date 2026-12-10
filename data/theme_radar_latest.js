@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T11:08:47+08:00",
+  "generated_at": "2026-12-10T11:10:06+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 7.22,
+      "change_pct": 7.66,
       "constituents": 28,
-      "members": "高带宽内存 +7.22%",
+      "members": "高带宽内存 +7.66%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "中芯概念",
       "representative": "中芯概念",
-      "change_pct": 5.96,
+      "change_pct": 6.38,
       "constituents": 66,
-      "members": "中芯概念 +5.96%",
+      "members": "中芯概念 +6.38%",
       "rank": 2
     },
     {
       "date": "2026-12-10",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 5.57,
+      "change_pct": 5.92,
       "constituents": 30,
-      "members": "大基金持股 +5.57%",
+      "members": "大基金持股 +5.92%",
       "rank": 3
     },
     {
       "date": "2026-12-10",
       "theme": "芯片概念/汽车电子/消费电子概念",
       "representative": "存储芯片",
-      "change_pct": 5.29,
+      "change_pct": 5.65,
       "constituents": 863,
-      "members": "存储芯片 +5.29% / 汽车芯片 +3.34% / 芯片概念 +3.08% / MCU芯片 +2.98% / 消费电子概念 +2.83% / 智能穿戴 +2.68%",
+      "members": "存储芯片 +5.65% / 汽车芯片 +3.63% / 芯片概念 +3.34% / MCU芯片 +3.27% / 消费电子概念 +3.07% / 智能穿戴 +2.91%",
       "rank": 4
     },
     {
       "date": "2026-12-10",
       "theme": "光刻机",
       "representative": "光刻机",
-      "change_pct": 5.15,
+      "change_pct": 5.62,
       "constituents": 43,
-      "members": "光刻机 +5.15%",
+      "members": "光刻机 +5.62%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 7.22,
+      "avg_change_pct": 7.66,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-10"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.96,
+      "avg_change_pct": 6.38,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-10"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.57,
+      "avg_change_pct": 5.92,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-10"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.29,
+      "avg_change_pct": 5.65,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-10"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.15,
+      "avg_change_pct": 5.62,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
