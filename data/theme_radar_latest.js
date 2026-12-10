@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T10:38:31+08:00",
+  "generated_at": "2026-12-10T10:39:35+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-10午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-10",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 5.28,
+      "change_pct": 5.32,
       "constituents": 72,
-      "members": "旅游酒店 +5.28% / 旅游概念 +3.81%",
+      "members": "旅游酒店 +5.32% / 旅游概念 +3.76%",
       "rank": 1
     },
     {
       "date": "2026-12-10",
       "theme": "白酒/酿酒概念",
       "representative": "酿酒概念",
-      "change_pct": 3.57,
+      "change_pct": 3.75,
       "constituents": 56,
-      "members": "酿酒概念 +3.57% / 白酒 +3.27%",
+      "members": "酿酒概念 +3.75% / 白酒 +3.32%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "冰雪经济",
-      "representative": "冰雪经济",
-      "change_pct": 3.37,
-      "constituents": 42,
-      "members": "冰雪经济 +3.37%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 3.3,
-      "constituents": 28,
-      "members": "高带宽内存 +3.30%",
-      "rank": 4
     },
     {
       "date": "2026-12-10",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 3.27,
+      "change_pct": 3.41,
       "constituents": 39,
-      "members": "社区团购 +3.27%",
+      "members": "社区团购 +3.41%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "冰雪经济",
+      "representative": "冰雪经济",
+      "change_pct": 3.28,
+      "constituents": 42,
+      "members": "冰雪经济 +3.28%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "高带宽内存",
+      "representative": "高带宽内存",
+      "change_pct": 3.27,
+      "constituents": 28,
+      "members": "高带宽内存 +3.27%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.69,
+      "avg_change_pct": 2.75,
       "avg_rank": 1.3,
       "latest_rank": 2,
       "dates": "12-10、12-07、12-04"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.71,
+      "avg_change_pct": 3.73,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-10、12-07"
@@ -103,27 +103,27 @@ window.THEME_RADAR_DATA = {
       "dates": "12-09、12-08"
     },
     {
-      "theme": "冰雪经济",
+      "theme": "社区团购",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.37,
+      "avg_change_pct": 3.41,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-10"
     },
     {
-      "theme": "高带宽内存",
+      "theme": "冰雪经济",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.3,
+      "avg_change_pct": 3.28,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-10"
     },
     {
-      "theme": "社区团购",
+      "theme": "高带宽内存",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
