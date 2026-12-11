@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T09:57:53+08:00",
+  "generated_at": "2026-12-11T09:58:54+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "托育服务",
       "representative": "托育服务",
-      "change_pct": 1.68,
+      "change_pct": 1.96,
       "constituents": 6,
-      "members": "托育服务 +1.68%",
+      "members": "托育服务 +1.96%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 1.06,
+      "change_pct": 1.38,
       "constituents": 34,
-      "members": "乳业 +1.06%",
+      "members": "乳业 +1.38%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 1.03,
+      "change_pct": 1.37,
       "constituents": 18,
-      "members": "水产概念 +1.03%",
+      "members": "水产概念 +1.37%",
       "rank": 3
     },
     {
       "date": "2026-12-11",
       "theme": "粮食概念",
       "representative": "粮食概念",
-      "change_pct": 1.03,
+      "change_pct": 1.34,
       "constituents": 37,
-      "members": "粮食概念 +1.03%",
+      "members": "粮食概念 +1.34%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "户外露营",
-      "representative": "户外露营",
-      "change_pct": 0.85,
-      "constituents": 34,
-      "members": "户外露营 +0.85%",
+      "theme": "农业种植/生态农业",
+      "representative": "生态农业",
+      "change_pct": 0.96,
+      "constituents": 119,
+      "members": "生态农业 +0.96% / 农业种植 +0.76%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.34,
+      "avg_change_pct": 2.5,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "12-11、12-10"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.0,
+      "avg_change_pct": 4.14,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-11、12-08"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.03,
+      "avg_change_pct": 1.37,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-11"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.03,
+      "avg_change_pct": 1.34,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-11"
     },
     {
-      "theme": "户外露营",
+      "theme": "农业种植/生态农业",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.85,
+      "avg_change_pct": 0.96,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-11"
