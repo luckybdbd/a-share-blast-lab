@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T10:58:20+08:00",
+  "generated_at": "2026-12-11T11:00:09+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.34,
+      "change_pct": 2.19,
       "constituents": 34,
-      "members": "乳业 +2.34%",
+      "members": "乳业 +2.19%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 1.68,
+      "change_pct": 1.4,
       "constituents": 73,
-      "members": "旅游酒店 +1.68% / 旅游概念 +0.45%",
+      "members": "旅游酒店 +1.40% / 旅游概念 +0.29%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.46,
+      "change_pct": 1.39,
       "constituents": 33,
-      "members": "调味品概念 +1.46%",
+      "members": "调味品概念 +1.39%",
       "rank": 3
     },
     {
       "date": "2026-12-11",
       "theme": "预制菜概念",
       "representative": "预制菜概念",
-      "change_pct": 1.33,
+      "change_pct": 1.25,
       "constituents": 67,
-      "members": "预制菜概念 +1.33%",
+      "members": "预制菜概念 +1.25%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "社区团购",
-      "representative": "社区团购",
-      "change_pct": 1.19,
-      "constituents": 39,
-      "members": "社区团购 +1.19%",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": 1.18,
+      "constituents": 18,
+      "members": "水产概念 +1.18%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.22,
+      "avg_change_pct": 3.13,
       "avg_rank": 1.7,
       "latest_rank": 2,
       "dates": "12-11、12-10、12-07"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.98,
+      "avg_change_pct": 2.91,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-11、12-10"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.38,
+      "avg_change_pct": 2.33,
       "avg_rank": 4.5,
       "latest_rank": 4,
       "dates": "12-11、12-10"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.83,
+      "avg_change_pct": 1.79,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-11、12-07"
@@ -103,11 +103,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-10、12-07"
     },
     {
-      "theme": "社区团购",
+      "theme": "水产概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.19,
+      "avg_change_pct": 1.18,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-11"
