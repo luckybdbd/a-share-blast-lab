@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T10:39:39+08:00",
+  "generated_at": "2026-12-11T10:40:15+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.43,
+      "change_pct": 2.63,
       "constituents": 34,
-      "members": "乳业 +2.43%",
+      "members": "乳业 +2.63%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "退税商店",
       "representative": "退税商店",
-      "change_pct": 1.44,
+      "change_pct": 1.54,
       "constituents": 21,
-      "members": "退税商店 +1.44%",
+      "members": "退税商店 +1.54%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 1.36,
+      "change_pct": 1.44,
       "constituents": 39,
-      "members": "社区团购 +1.36%",
+      "members": "社区团购 +1.44%",
       "rank": 3
     },
     {
       "date": "2026-12-11",
-      "theme": "水产概念",
-      "representative": "水产概念",
-      "change_pct": 1.28,
-      "constituents": 18,
-      "members": "水产概念 +1.28%",
+      "theme": "啤酒概念",
+      "representative": "啤酒概念",
+      "change_pct": 1.35,
+      "constituents": 19,
+      "members": "啤酒概念 +1.35%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "调味品概念",
-      "representative": "调味品概念",
-      "change_pct": 1.27,
-      "constituents": 33,
-      "members": "调味品概念 +1.27%",
+      "theme": "预制菜概念",
+      "representative": "预制菜概念",
+      "change_pct": 1.3,
+      "constituents": 67,
+      "members": "预制菜概念 +1.30%",
       "rank": 5
     }
   ],
@@ -57,20 +57,20 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 3.03,
+      "avg_change_pct": 3.13,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-11、12-10"
     },
     {
-      "theme": "调味品概念",
-      "current_streak": 1,
-      "max_streak": 1,
+      "theme": "预制菜概念",
+      "current_streak": 2,
+      "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.74,
-      "avg_rank": 4.0,
+      "avg_change_pct": 2.36,
+      "avg_rank": 5.0,
       "latest_rank": 5,
-      "dates": "12-11、12-07"
+      "dates": "12-11、12-10"
     },
     {
       "theme": "旅游概念/旅游酒店",
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.44,
+      "avg_change_pct": 1.54,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-11"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.36,
+      "avg_change_pct": 1.44,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-11"
     },
     {
-      "theme": "水产概念",
+      "theme": "啤酒概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.28,
+      "avg_change_pct": 1.35,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-11"
@@ -193,6 +193,16 @@ window.THEME_RADAR_DATA = {
       "dates": "12-09"
     },
     {
+      "theme": "调味品概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.2,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-07"
+    },
+    {
       "theme": "第四代半导体",
       "current_streak": 0,
       "max_streak": 1,
@@ -231,16 +241,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
-    },
-    {
-      "theme": "预制菜概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.42,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-10"
     },
     {
       "theme": "毛发医疗",
