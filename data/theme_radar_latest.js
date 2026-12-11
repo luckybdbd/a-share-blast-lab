@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T13:35:33+08:00",
+  "generated_at": "2026-12-11T13:37:32+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,27 +9,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "户外露营",
       "representative": "户外露营",
-      "change_pct": 2.47,
+      "change_pct": 2.45,
       "constituents": 34,
-      "members": "户外露营 +2.47%",
+      "members": "户外露营 +2.45%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 1.86,
+      "change_pct": 1.89,
       "constituents": 34,
-      "members": "乳业 +1.86%",
+      "members": "乳业 +1.89%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "地摊经济",
       "representative": "地摊经济",
-      "change_pct": 1.79,
+      "change_pct": 1.82,
       "constituents": 30,
-      "members": "地摊经济 +1.79%",
+      "members": "地摊经济 +1.82%",
       "rank": 3
     },
     {
@@ -38,16 +38,16 @@ window.THEME_RADAR_DATA = {
       "representative": "旅游酒店",
       "change_pct": 1.78,
       "constituents": 73,
-      "members": "旅游酒店 +1.78% / 旅游概念 +0.91%",
+      "members": "旅游酒店 +1.78% / 旅游概念 +0.98%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "净水概念",
-      "representative": "净水概念",
-      "change_pct": 1.65,
-      "constituents": 21,
-      "members": "净水概念 +1.65%",
+      "theme": "轮毂电机",
+      "representative": "轮毂电机",
+      "change_pct": 1.72,
+      "constituents": 9,
+      "members": "轮毂电机 +1.72%",
       "rank": 5
     }
   ],
@@ -67,10 +67,20 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.75,
+      "avg_change_pct": 2.76,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "12-11、12-10"
+    },
+    {
+      "theme": "轮毂电机",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 3.99,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
+      "dates": "12-11、12-08"
     },
     {
       "theme": "白酒/酿酒概念",
@@ -87,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.47,
+      "avg_change_pct": 2.45,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-11"
@@ -97,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.79,
+      "avg_change_pct": 1.82,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-11"
-    },
-    {
-      "theme": "净水概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.65,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-11"
     },
     {
@@ -131,16 +131,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
-    },
-    {
-      "theme": "轮毂电机",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 6.26,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-08"
     },
     {
       "theme": "冰雪经济",
