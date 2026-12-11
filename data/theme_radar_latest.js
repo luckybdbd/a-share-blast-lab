@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T13:57:24+08:00",
+  "generated_at": "2026-12-11T13:59:30+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "户外露营",
       "representative": "户外露营",
-      "change_pct": 2.6,
+      "change_pct": 2.51,
       "constituents": 34,
-      "members": "户外露营 +2.60%",
+      "members": "户外露营 +2.51%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "退税商店",
       "representative": "退税商店",
-      "change_pct": 2.28,
+      "change_pct": 2.47,
       "constituents": 21,
-      "members": "退税商店 +2.28%",
+      "members": "退税商店 +2.47%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-11",
-      "theme": "乳业",
-      "representative": "乳业",
-      "change_pct": 2.28,
-      "constituents": 34,
-      "members": "乳业 +2.28%",
-      "rank": 3
     },
     {
       "date": "2026-12-11",
       "theme": "预制菜概念",
       "representative": "预制菜概念",
-      "change_pct": 2.27,
+      "change_pct": 2.37,
       "constituents": 67,
-      "members": "预制菜概念 +2.27%",
+      "members": "预制菜概念 +2.37%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-11",
+      "theme": "社区团购",
+      "representative": "社区团购",
+      "change_pct": 2.35,
+      "constituents": 39,
+      "members": "社区团购 +2.35%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "地摊经济",
-      "representative": "地摊经济",
-      "change_pct": 2.19,
-      "constituents": 30,
-      "members": "地摊经济 +2.19%",
+      "theme": "乳业",
+      "representative": "乳业",
+      "change_pct": 2.32,
+      "constituents": 34,
+      "members": "乳业 +2.32%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.96,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.97,
+      "avg_rank": 4.0,
+      "latest_rank": 5,
       "dates": "12-11、12-10"
     },
     {
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.84,
-      "avg_rank": 4.5,
-      "latest_rank": 4,
+      "avg_change_pct": 2.9,
+      "avg_rank": 4.0,
+      "latest_rank": 3,
       "dates": "12-11、12-10"
     },
     {
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.6,
+      "avg_change_pct": 2.51,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-11"
@@ -107,19 +107,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.28,
+      "avg_change_pct": 2.47,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-11"
     },
     {
-      "theme": "地摊经济",
+      "theme": "社区团购",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.19,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 2.35,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-11"
     },
     {
