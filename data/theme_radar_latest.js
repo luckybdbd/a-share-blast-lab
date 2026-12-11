@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T13:42:51+08:00",
+  "generated_at": "2026-12-11T13:44:48+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "户外露营",
       "representative": "户外露营",
-      "change_pct": 2.54,
+      "change_pct": 2.37,
       "constituents": 34,
-      "members": "户外露营 +2.54%",
+      "members": "户外露营 +2.37%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.11,
+      "change_pct": 2.04,
       "constituents": 34,
-      "members": "乳业 +2.11%",
+      "members": "乳业 +2.04%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "地摊经济",
       "representative": "地摊经济",
-      "change_pct": 1.96,
+      "change_pct": 1.85,
       "constituents": 30,
-      "members": "地摊经济 +1.96%",
+      "members": "地摊经济 +1.85%",
       "rank": 3
     },
     {
       "date": "2026-12-11",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.84,
+      "change_pct": 1.77,
       "constituents": 33,
-      "members": "调味品概念 +1.84%",
+      "members": "调味品概念 +1.77%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "冰雪经济",
-      "representative": "冰雪经济",
-      "change_pct": 1.72,
-      "constituents": 42,
-      "members": "冰雪经济 +1.72%",
+      "theme": "预制菜概念",
+      "representative": "预制菜概念",
+      "change_pct": 1.69,
+      "constituents": 67,
+      "members": "预制菜概念 +1.69%",
       "rank": 5
     }
   ],
@@ -57,18 +57,18 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.87,
+      "avg_change_pct": 2.83,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "12-11、12-10"
     },
     {
-      "theme": "冰雪经济",
+      "theme": "预制菜概念",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.73,
-      "avg_rank": 3.5,
+      "avg_change_pct": 2.55,
+      "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-11、12-10"
     },
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.02,
+      "avg_change_pct": 1.99,
       "avg_rank": 3.5,
       "latest_rank": 4,
       "dates": "12-11、12-07"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.54,
+      "avg_change_pct": 2.37,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-11"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.96,
+      "avg_change_pct": 1.85,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-11"
@@ -151,6 +151,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
+    },
+    {
+      "theme": "冰雪经济",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.73,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-10"
     },
     {
       "theme": "PLC概念",
@@ -221,16 +231,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
-    },
-    {
-      "theme": "预制菜概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.42,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-10"
     },
     {
       "theme": "毛发医疗",
