@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T13:10:51+08:00",
+  "generated_at": "2026-12-11T13:11:50+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.04,
+      "change_pct": 2.07,
       "constituents": 34,
-      "members": "乳业 +2.04%",
+      "members": "乳业 +2.07%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "户外露营",
       "representative": "户外露营",
-      "change_pct": 1.58,
+      "change_pct": 1.6,
       "constituents": 34,
-      "members": "户外露营 +1.58%",
+      "members": "户外露营 +1.60%",
       "rank": 2
     },
     {
@@ -36,38 +36,28 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "啤酒概念",
       "representative": "啤酒概念",
-      "change_pct": 1.38,
+      "change_pct": 1.42,
       "constituents": 19,
-      "members": "啤酒概念 +1.38%",
+      "members": "啤酒概念 +1.42%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "旅游概念/旅游酒店",
-      "representative": "旅游酒店",
-      "change_pct": 1.26,
-      "constituents": 73,
-      "members": "旅游酒店 +1.26% / 旅游概念 +0.23%",
+      "theme": "地摊经济",
+      "representative": "地摊经济",
+      "change_pct": 1.28,
+      "constituents": 30,
+      "members": "地摊经济 +1.28%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "旅游概念/旅游酒店",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 3,
-      "avg_change_pct": 3.08,
-      "avg_rank": 2.7,
-      "latest_rank": 5,
-      "dates": "12-11、12-10、12-07"
-    },
-    {
       "theme": "乳业",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.83,
+      "avg_change_pct": 2.85,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-11、12-10"
@@ -81,6 +71,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-11、12-07"
+    },
+    {
+      "theme": "旅游概念/旅游酒店",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 3.99,
+      "avg_rank": 1.5,
+      "latest_rank": 1,
+      "dates": "12-10、12-07"
     },
     {
       "theme": "白酒/酿酒概念",
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.58,
+      "avg_change_pct": 1.6,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-11"
@@ -107,9 +107,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.38,
+      "avg_change_pct": 1.42,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-11"
+    },
+    {
+      "theme": "地摊经济",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.28,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-11"
     },
     {
