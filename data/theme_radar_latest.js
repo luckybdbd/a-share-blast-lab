@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T09:42:49+08:00",
+  "generated_at": "2026-12-11T09:44:12+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 1.66,
+      "change_pct": 1.4,
       "constituents": 73,
-      "members": "旅游酒店 +1.66% / 旅游概念 +0.60%",
+      "members": "旅游酒店 +1.40% / 旅游概念 +0.42%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 1.3,
+      "change_pct": 1.23,
       "constituents": 34,
-      "members": "乳业 +1.30%",
+      "members": "乳业 +1.23%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "粮食概念",
       "representative": "粮食概念",
-      "change_pct": 1.24,
+      "change_pct": 1.2,
       "constituents": 37,
-      "members": "粮食概念 +1.24%",
+      "members": "粮食概念 +1.20%",
       "rank": 3
     },
     {
       "date": "2026-12-11",
       "theme": "冰雪经济",
       "representative": "冰雪经济",
-      "change_pct": 1.16,
+      "change_pct": 1.0,
       "constituents": 42,
-      "members": "冰雪经济 +1.16%",
+      "members": "冰雪经济 +1.00%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "托育服务",
-      "representative": "托育服务",
+      "theme": "转基因",
+      "representative": "转基因",
       "change_pct": 0.94,
-      "constituents": 6,
-      "members": "托育服务 +0.94%",
+      "constituents": 20,
+      "members": "转基因 +0.94%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.21,
+      "avg_change_pct": 3.13,
       "avg_rank": 1.3,
       "latest_rank": 1,
       "dates": "12-11、12-10、12-07"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.46,
+      "avg_change_pct": 2.43,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "12-11、12-10"
@@ -77,20 +77,10 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.44,
+      "avg_change_pct": 2.37,
       "avg_rank": 3.0,
       "latest_rank": 4,
       "dates": "12-11、12-10"
-    },
-    {
-      "theme": "托育服务",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 3.63,
-      "avg_rank": 3.0,
-      "latest_rank": 5,
-      "dates": "12-11、12-08"
     },
     {
       "theme": "白酒/酿酒概念",
@@ -107,10 +97,30 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.24,
+      "avg_change_pct": 1.2,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-11"
+    },
+    {
+      "theme": "转基因",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.94,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-11"
+    },
+    {
+      "theme": "托育服务",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 6.32,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-08"
     },
     {
       "theme": "同步磁阻电机",
