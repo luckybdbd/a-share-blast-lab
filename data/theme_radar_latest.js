@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T13:52:10+08:00",
+  "generated_at": "2026-12-11T13:53:26+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "户外露营",
       "representative": "户外露营",
-      "change_pct": 2.47,
+      "change_pct": 2.58,
       "constituents": 34,
-      "members": "户外露营 +2.47%",
+      "members": "户外露营 +2.58%",
       "rank": 1
     },
     {
@@ -25,29 +25,29 @@ window.THEME_RADAR_DATA = {
     },
     {
       "date": "2026-12-11",
-      "theme": "水产概念",
-      "representative": "水产概念",
-      "change_pct": 2.1,
-      "constituents": 18,
-      "members": "水产概念 +2.10%",
+      "theme": "地摊经济",
+      "representative": "地摊经济",
+      "change_pct": 2.17,
+      "constituents": 30,
+      "members": "地摊经济 +2.17%",
       "rank": 3
     },
     {
       "date": "2026-12-11",
       "theme": "预制菜概念",
       "representative": "预制菜概念",
-      "change_pct": 2.08,
+      "change_pct": 2.07,
       "constituents": 67,
-      "members": "预制菜概念 +2.08%",
+      "members": "预制菜概念 +2.07%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "地摊经济",
-      "representative": "地摊经济",
-      "change_pct": 2.07,
-      "constituents": 30,
-      "members": "地摊经济 +2.07%",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": 2.05,
+      "constituents": 18,
+      "members": "水产概念 +2.05%",
       "rank": 5
     }
   ],
@@ -97,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.47,
+      "avg_change_pct": 2.58,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-11"
-    },
-    {
-      "theme": "水产概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.1,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-11"
     },
     {
@@ -117,7 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.07,
+      "avg_change_pct": 2.17,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-11"
+    },
+    {
+      "theme": "水产概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.05,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-11"
