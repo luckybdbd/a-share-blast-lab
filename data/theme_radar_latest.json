@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T11:27:21+08:00",
+  "generated_at": "2026-12-11T11:28:45+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.31,
+      "change_pct": 2.4,
       "constituents": 34,
-      "members": "乳业 +2.31%",
+      "members": "乳业 +2.40%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.52,
+      "change_pct": 1.57,
       "constituents": 33,
-      "members": "调味品概念 +1.52%",
+      "members": "调味品概念 +1.57%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "预制菜概念",
       "representative": "预制菜概念",
-      "change_pct": 1.47,
+      "change_pct": 1.46,
       "constituents": 67,
-      "members": "预制菜概念 +1.47%",
+      "members": "预制菜概念 +1.46%",
       "rank": 3
     },
     {
       "date": "2026-12-11",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 1.46,
+      "change_pct": 1.45,
       "constituents": 73,
-      "members": "旅游酒店 +1.46% / 旅游概念 +0.39%",
+      "members": "旅游酒店 +1.45% / 旅游概念 +0.36%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
       "theme": "啤酒概念",
       "representative": "啤酒概念",
-      "change_pct": 1.33,
+      "change_pct": 1.4,
       "constituents": 19,
-      "members": "啤酒概念 +1.33%",
+      "members": "啤酒概念 +1.40%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.15,
+      "avg_change_pct": 3.14,
       "avg_rank": 2.3,
       "latest_rank": 4,
       "dates": "12-11、12-10、12-07"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.97,
+      "avg_change_pct": 3.01,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-11、12-10"
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.86,
+      "avg_change_pct": 1.89,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "12-11、12-07"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.33,
+      "avg_change_pct": 1.4,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-11"
