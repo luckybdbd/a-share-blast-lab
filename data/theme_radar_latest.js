@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T09:33:51+08:00",
+  "generated_at": "2026-12-11T09:34:57+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
   "daily_top": [
     {
       "date": "2026-12-11",
-      "theme": "粮食概念",
-      "representative": "粮食概念",
-      "change_pct": 0.74,
-      "constituents": 37,
-      "members": "粮食概念 +0.74%",
+      "theme": "转基因",
+      "representative": "转基因",
+      "change_pct": 0.64,
+      "constituents": 20,
+      "members": "转基因 +0.64%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
-      "theme": "转基因",
-      "representative": "转基因",
+      "theme": "乳业",
+      "representative": "乳业",
       "change_pct": 0.57,
-      "constituents": 20,
-      "members": "转基因 +0.57%",
+      "constituents": 34,
+      "members": "乳业 +0.57%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 0.44,
+      "change_pct": 0.52,
       "constituents": 73,
-      "members": "旅游酒店 +0.44% / 旅游概念 -0.32%",
+      "members": "旅游酒店 +0.52% / 旅游概念 -0.19%",
       "rank": 3
     },
     {
       "date": "2026-12-11",
-      "theme": "乳业",
-      "representative": "乳业",
-      "change_pct": 0.43,
-      "constituents": 34,
-      "members": "乳业 +0.43%",
+      "theme": "冰雪经济",
+      "representative": "冰雪经济",
+      "change_pct": 0.48,
+      "constituents": 42,
+      "members": "冰雪经济 +0.48%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 0.27,
+      "change_pct": 0.39,
       "constituents": 39,
-      "members": "社区团购 +0.27%",
+      "members": "社区团购 +0.39%",
       "rank": 5
     }
   ],
@@ -57,8 +57,8 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.81,
-      "avg_rank": 2.0,
+      "avg_change_pct": 2.7,
+      "avg_rank": 2.3,
       "latest_rank": 3,
       "dates": "12-11、12-10、12-07"
     },
@@ -67,49 +67,49 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.03,
+      "avg_change_pct": 2.31,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-11、12-10"
+    },
+    {
+      "theme": "冰雪经济",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 2.1,
       "avg_rank": 3.5,
       "latest_rank": 4,
       "dates": "12-11、12-10"
     },
     {
-      "theme": "白酒/酿酒概念",
-      "current_streak": 0,
-      "max_streak": 1,
+      "theme": "社区团购",
+      "current_streak": 2,
+      "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 3.62,
-      "avg_rank": 2.5,
-      "latest_rank": 4,
-      "dates": "12-10、12-07"
+      "avg_change_pct": 1.9,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-11、12-10"
     },
     {
-      "theme": "粮食概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.74,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-11"
+      "theme": "轮毂电机",
+      "current_streak": 0,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 3.88,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
+      "dates": "12-09、12-08"
     },
     {
       "theme": "转基因",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.57,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-11"
-    },
-    {
-      "theme": "社区团购",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.27,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 0.64,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-11"
     },
     {
@@ -123,6 +123,16 @@ window.THEME_RADAR_DATA = {
       "dates": "12-08"
     },
     {
+      "theme": "白酒/酿酒概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.6,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-07"
+    },
+    {
       "theme": "同步磁阻电机",
       "current_streak": 0,
       "max_streak": 1,
@@ -133,34 +143,24 @@ window.THEME_RADAR_DATA = {
       "dates": "12-09"
     },
     {
-      "theme": "轮毂电机",
+      "theme": "VPN",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.26,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-08"
-    },
-    {
-      "theme": "冰雪经济",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.73,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-10"
-    },
-    {
-      "theme": "PLC概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.62,
+      "avg_change_pct": 2.32,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
+    },
+    {
+      "theme": "调味品概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.22,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-07"
     },
     {
       "theme": "纳米银",
@@ -173,34 +173,34 @@ window.THEME_RADAR_DATA = {
       "dates": "12-08"
     },
     {
-      "theme": "VPN",
+      "theme": "PLC概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.32,
+      "avg_change_pct": 2.26,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-09"
     },
     {
-      "theme": "调味品概念",
+      "theme": "商业航天",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.2,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-07"
-    },
-    {
-      "theme": "第四代半导体",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 6.02,
+      "avg_change_pct": 5.85,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
+    },
+    {
+      "theme": "预制菜概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.49,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-10"
     },
     {
       "theme": "电子身份证",
@@ -217,30 +217,20 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.87,
+      "avg_change_pct": 1.86,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-07"
     },
     {
-      "theme": "商业航天",
+      "theme": "大飞机",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.95,
+      "avg_change_pct": 5.3,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
-    },
-    {
-      "theme": "预制菜概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.42,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-10"
     },
     {
       "theme": "毛发医疗",
@@ -251,16 +241,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
-    },
-    {
-      "theme": "机器人",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.51,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-09"
     }
   ]
 };
