@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T10:12:18+08:00",
+  "generated_at": "2026-12-11T10:13:21+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,18 +9,18 @@
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 1.79,
+      "change_pct": 1.59,
       "constituents": 34,
-      "members": "乳业 +1.79%",
+      "members": "乳业 +1.59%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "托育服务",
       "representative": "托育服务",
-      "change_pct": 1.26,
+      "change_pct": 1.29,
       "constituents": 6,
-      "members": "托育服务 +1.26%",
+      "members": "托育服务 +1.29%",
       "rank": 2
     },
     {
@@ -34,63 +34,63 @@
     },
     {
       "date": "2026-12-11",
-      "theme": "粮食概念",
-      "representative": "粮食概念",
+      "theme": "旅游概念/旅游酒店",
+      "representative": "旅游酒店",
       "change_pct": 1.03,
-      "constituents": 37,
-      "members": "粮食概念 +1.03%",
+      "constituents": 73,
+      "members": "旅游酒店 +1.03% / 旅游概念 +0.14%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "旅游概念/旅游酒店",
-      "representative": "旅游酒店",
-      "change_pct": 0.99,
-      "constituents": 73,
-      "members": "旅游酒店 +0.99% / 旅游概念 +0.21%",
+      "theme": "粮食概念",
+      "representative": "粮食概念",
+      "change_pct": 0.94,
+      "constituents": 37,
+      "members": "粮食概念 +0.94%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "乳业",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 3,
-      "avg_change_pct": 2.49,
-      "avg_rank": 2.3,
-      "latest_rank": 1,
-      "dates": "12-11、12-10、12-07"
-    },
-    {
       "theme": "旅游概念/旅游酒店",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.86,
-      "avg_rank": 2.7,
-      "latest_rank": 5,
+      "avg_change_pct": 3.0,
+      "avg_rank": 2.3,
+      "latest_rank": 4,
       "dates": "12-11、12-10、12-07"
+    },
+    {
+      "theme": "乳业",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 2.61,
+      "avg_rank": 2.0,
+      "latest_rank": 1,
+      "dates": "12-11、12-10"
     },
     {
       "theme": "托育服务",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.79,
+      "avg_change_pct": 3.81,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-11、12-08"
     },
     {
-      "theme": "轮毂电机",
+      "theme": "白酒/酿酒概念",
       "current_streak": 0,
-      "max_streak": 2,
+      "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.88,
-      "avg_rank": 3.5,
-      "latest_rank": 5,
-      "dates": "12-09、12-08"
+      "avg_change_pct": 3.62,
+      "avg_rank": 2.5,
+      "latest_rank": 4,
+      "dates": "12-10、12-07"
     },
     {
       "theme": "水产概念",
@@ -107,20 +107,10 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.03,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 0.94,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-11"
-    },
-    {
-      "theme": "白酒/酿酒概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.6,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-07"
     },
     {
       "theme": "同步磁阻电机",
@@ -133,11 +123,31 @@
       "dates": "12-09"
     },
     {
-      "theme": "VPN",
+      "theme": "轮毂电机",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.32,
+      "avg_change_pct": 6.26,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-08"
+    },
+    {
+      "theme": "冰雪经济",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.73,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-10"
+    },
+    {
+      "theme": "PLC概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.62,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-09"
@@ -153,54 +163,34 @@
       "dates": "12-08"
     },
     {
-      "theme": "冰雪经济",
+      "theme": "VPN",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.73,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-10"
-    },
-    {
-      "theme": "PLC概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.26,
+      "avg_change_pct": 2.32,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-09"
     },
     {
-      "theme": "味蕾经济",
+      "theme": "调味品概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.86,
+      "avg_change_pct": 2.2,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-07"
     },
     {
-      "theme": "商业航天",
+      "theme": "第四代半导体",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.85,
+      "avg_change_pct": 6.02,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-08"
-    },
-    {
-      "theme": "预制菜概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.49,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-10"
     },
     {
       "theme": "电子身份证",
@@ -213,34 +203,54 @@
       "dates": "12-09"
     },
     {
-      "theme": "大飞机",
+      "theme": "味蕾经济",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.3,
+      "avg_change_pct": 1.87,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-07"
+    },
+    {
+      "theme": "商业航天",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 5.95,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-08"
     },
     {
-      "theme": "社区团购",
+      "theme": "预制菜概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.41,
+      "avg_change_pct": 3.42,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
     },
     {
-      "theme": "新零售/零售概念",
+      "theme": "毛发医疗",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.53,
+      "avg_change_pct": 1.68,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-07"
+    },
+    {
+      "theme": "机器人",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.51,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-09"
     }
   ]
 }
