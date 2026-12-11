@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T13:39:31+08:00",
+  "generated_at": "2026-12-11T13:41:31+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,78 +9,78 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "户外露营",
       "representative": "户外露营",
-      "change_pct": 2.6,
+      "change_pct": 2.56,
       "constituents": 34,
-      "members": "户外露营 +2.60%",
+      "members": "户外露营 +2.56%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
-      "theme": "轮毂电机",
-      "representative": "轮毂电机",
-      "change_pct": 1.96,
-      "constituents": 9,
-      "members": "轮毂电机 +1.96%",
+      "theme": "乳业",
+      "representative": "乳业",
+      "change_pct": 2.06,
+      "constituents": 34,
+      "members": "乳业 +2.06%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "地摊经济",
       "representative": "地摊经济",
-      "change_pct": 1.93,
+      "change_pct": 1.88,
       "constituents": 30,
-      "members": "地摊经济 +1.93%",
+      "members": "地摊经济 +1.88%",
       "rank": 3
     },
     {
       "date": "2026-12-11",
-      "theme": "乳业",
-      "representative": "乳业",
-      "change_pct": 1.9,
-      "constituents": 34,
-      "members": "乳业 +1.90%",
+      "theme": "旅游概念/旅游酒店",
+      "representative": "旅游酒店",
+      "change_pct": 1.72,
+      "constituents": 73,
+      "members": "旅游酒店 +1.72% / 旅游概念 +0.98%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "净水概念",
-      "representative": "净水概念",
-      "change_pct": 1.8,
-      "constituents": 21,
-      "members": "净水概念 +1.80%",
+      "theme": "调味品概念",
+      "representative": "调味品概念",
+      "change_pct": 1.72,
+      "constituents": 33,
+      "members": "调味品概念 +1.72%",
       "rank": 5
     }
   ],
   "five_day": [
     {
+      "theme": "旅游概念/旅游酒店",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 3,
+      "avg_change_pct": 3.23,
+      "avg_rank": 2.3,
+      "latest_rank": 4,
+      "dates": "12-11、12-10、12-07"
+    },
+    {
       "theme": "乳业",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.76,
-      "avg_rank": 3.5,
-      "latest_rank": 4,
+      "avg_change_pct": 2.84,
+      "avg_rank": 2.5,
+      "latest_rank": 2,
       "dates": "12-11、12-10"
     },
     {
-      "theme": "轮毂电机",
+      "theme": "调味品概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.11,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-11、12-08"
-    },
-    {
-      "theme": "旅游概念/旅游酒店",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 3.99,
-      "avg_rank": 1.5,
-      "latest_rank": 1,
-      "dates": "12-10、12-07"
+      "avg_change_pct": 1.96,
+      "avg_rank": 4.0,
+      "latest_rank": 5,
+      "dates": "12-11、12-07"
     },
     {
       "theme": "白酒/酿酒概念",
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.6,
+      "avg_change_pct": 2.56,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-11"
@@ -107,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.93,
+      "avg_change_pct": 1.88,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-11"
-    },
-    {
-      "theme": "净水概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.8,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-11"
     },
     {
@@ -141,6 +131,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-09"
+    },
+    {
+      "theme": "轮毂电机",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 6.26,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-08"
     },
     {
       "theme": "冰雪经济",
@@ -181,16 +181,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-09"
-    },
-    {
-      "theme": "调味品概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.2,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-07"
     },
     {
       "theme": "第四代半导体",
