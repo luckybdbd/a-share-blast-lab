@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T10:03:54+08:00",
+  "generated_at": "2026-12-11T10:05:54+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.1,
+      "change_pct": 2.02,
       "constituents": 34,
-      "members": "乳业 +2.10%",
+      "members": "乳业 +2.02%",
       "rank": 1
+    },
+    {
+      "date": "2026-12-11",
+      "theme": "旅游概念/旅游酒店",
+      "representative": "旅游酒店",
+      "change_pct": 1.37,
+      "constituents": 73,
+      "members": "旅游酒店 +1.37% / 旅游概念 +0.27%",
+      "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 1.57,
+      "change_pct": 1.19,
       "constituents": 18,
-      "members": "水产概念 +1.57%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-11",
-      "theme": "托育服务",
-      "representative": "托育服务",
-      "change_pct": 1.5,
-      "constituents": 6,
-      "members": "托育服务 +1.50%",
+      "members": "水产概念 +1.19%",
       "rank": 3
     },
     {
       "date": "2026-12-11",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 1.46,
+      "change_pct": 1.1,
       "constituents": 39,
-      "members": "社区团购 +1.46%",
+      "members": "社区团购 +1.10%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
-      "theme": "旅游概念/旅游酒店",
-      "representative": "旅游酒店",
-      "change_pct": 1.38,
-      "constituents": 73,
-      "members": "旅游酒店 +1.38% / 旅游概念 +0.42%",
+      "theme": "托育服务",
+      "representative": "托育服务",
+      "change_pct": 0.94,
+      "constituents": 6,
+      "members": "托育服务 +0.94%",
       "rank": 5
     }
   ],
@@ -58,8 +58,8 @@
       "max_streak": 2,
       "appearances": 3,
       "avg_change_pct": 3.12,
-      "avg_rank": 2.7,
-      "latest_rank": 5,
+      "avg_rank": 1.7,
+      "latest_rank": 2,
       "dates": "12-11、12-10、12-07"
     },
     {
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.87,
+      "avg_change_pct": 2.83,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-11、12-10"
@@ -77,9 +77,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.91,
-      "avg_rank": 2.0,
-      "latest_rank": 3,
+      "avg_change_pct": 3.63,
+      "avg_rank": 3.0,
+      "latest_rank": 5,
       "dates": "12-11、12-08"
     },
     {
@@ -97,9 +97,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.57,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 1.19,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-11"
     },
     {
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.46,
+      "avg_change_pct": 1.1,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-11"
