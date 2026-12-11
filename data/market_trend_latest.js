@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-10",
   "generatedAt": "2026-12-10 15:00",
-  "reportGeneratedAt": "2026-12-11 12:26",
+  "reportGeneratedAt": "2026-12-11 12:43",
   "isIntraday": false,
   "session": "postmarket",
   "sourceReport": "多空阶段_2026-12-10.xlsx",
@@ -10,7 +10,7 @@ window.MARKET_TREND_DATA = {
   "summary": "  AI硬件 · 近 7 个交易日（12-02 ~ 12-10）：空明显变多（+15 只），记得减仓 —— 手上 MA5 刚拐头的先处理｜多 312→30 只、空 1→16 只、空转多 16→16、多转空 0→268",
   "overview": {
     "groups": 23,
-    "uniqueStocks": 978,
+    "uniqueStocks": 979,
     "positiveGroups": 2,
     "negativeGroups": 14,
     "positiveTransitions": 7,
@@ -142,8 +142,8 @@ window.MARKET_TREND_DATA = {
     {
       "name": "机器人",
       "date": "2026-12-10",
-      "total": 64,
-      "bull": 10,
+      "total": 65,
+      "bull": 11,
       "turnBull": 14,
       "turnBear": 38,
       "bear": 2,
@@ -152,15 +152,15 @@ window.MARKET_TREND_DATA = {
       "direct": 0,
       "positive": 1,
       "negative": 1,
-      "bullPct": 15.62,
+      "bullPct": 16.92,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 12→10；空转多 3→14；多转空 43→38；空 6→2",
+      "change": "多 12→11；空转多 3→14；多转空 43→38；空 6→2",
       "id": "robot",
       "code": "ROBOTICS",
-      "score": 1.6,
+      "score": 1.5,
       "fulfilled": 1,
-      "netBias": 8,
+      "netBias": 9,
       "phase": "温和修复",
       "badge": "边际改善",
       "tone": "amber",
@@ -168,64 +168,64 @@ window.MARKET_TREND_DATA = {
       "setupCaption": "空转多候选",
       "confirmValue": "1",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 10/64，空头 2；空转多候选 14，今日转多确认 1，反向转空 38。多 12→10；空转多 3→14；多转空 43→38；空 6→2，修复进入确认，观察扩散。",
+      "thesis": "多头 11/65，空头 2；空转多候选 14，今日转多确认 1，反向转空 38。多 12→11；空转多 3→14；多转空 43→38；空 6→2，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-12-02",
-          "bull": 58,
+          "bull": 59,
           "turnBull": 5,
           "turnBear": 1,
           "bear": 0,
-          "bullPct": 90.62
+          "bullPct": 90.77
         },
         {
           "date": "2026-12-03",
-          "bull": 59,
+          "bull": 60,
           "turnBull": 3,
           "turnBear": 2,
           "bear": 0,
-          "bullPct": 92.19
+          "bullPct": 92.31
         },
         {
           "date": "2026-12-04",
           "bull": 30,
           "turnBull": 0,
-          "turnBear": 34,
+          "turnBear": 35,
           "bear": 0,
-          "bullPct": 46.88
+          "bullPct": 46.15
         },
         {
           "date": "2026-12-07",
           "bull": 2,
           "turnBull": 0,
-          "turnBear": 53,
+          "turnBear": 54,
           "bear": 9,
-          "bullPct": 3.12
+          "bullPct": 3.08
         },
         {
           "date": "2026-12-08",
-          "bull": 8,
+          "bull": 9,
           "turnBull": 1,
           "turnBear": 42,
           "bear": 13,
-          "bullPct": 12.5
+          "bullPct": 13.85
         },
         {
           "date": "2026-12-09",
-          "bull": 12,
+          "bull": 13,
           "turnBull": 3,
           "turnBear": 43,
           "bear": 6,
-          "bullPct": 18.75
+          "bullPct": 20.0
         },
         {
           "date": "2026-12-10",
-          "total": 64,
-          "bull": 10,
+          "total": 65,
+          "bull": 11,
           "turnBull": 14,
           "turnBear": 38,
           "bear": 2,
-          "bullPct": 15.62
+          "bullPct": 16.92
         }
       ]
     },

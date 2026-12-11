@@ -1,7 +1,7 @@
 window.GROUP_FUND_DATA = {
   "source": "新浪财经 MoneyFlow.ssl_qsfx_zjlrqs；当日缺失时用东方财富 f62 补齐",
   "definition": "主力净流入；历史 r0_net，当日 f62",
-  "retrieved_at": "2026-12-11T12:27:12+08:00",
+  "retrieved_at": "2026-12-11T12:44:38+08:00",
   "date": "2026-12-10",
   "dates": [
     "2026-12-03",
@@ -1274,15 +1274,15 @@ window.GROUP_FUND_DATA = {
     },
     "机器人": {
       "group": "机器人",
-      "constituents": 64,
-      "covered": 64,
+      "constituents": 65,
+      "covered": 65,
       "missing": [],
       "coverage_pct": 100.0,
       "date": "2026-12-10",
-      "main_net_yi": -2.13,
-      "main_net_change_yi": -28.36,
-      "five_day_main_net_yi": 51.28,
-      "positive_stock_count": 22,
+      "main_net_yi": -2.03,
+      "main_net_change_yi": -28.65,
+      "five_day_main_net_yi": 51.77,
+      "positive_stock_count": 23,
       "negative_stock_count": 42,
       "top_positive": [
         {
@@ -1341,39 +1341,39 @@ window.GROUP_FUND_DATA = {
       "daily": [
         {
           "date": "2026-12-03",
-          "main_net_yi": -13.06,
-          "total_net_yi": -41.19,
-          "covered": 64
+          "main_net_yi": -13.08,
+          "total_net_yi": -41.17,
+          "covered": 65
         },
         {
           "date": "2026-12-04",
           "main_net_yi": 1.34,
-          "total_net_yi": -27.31,
-          "covered": 64
+          "total_net_yi": -27.55,
+          "covered": 65
         },
         {
           "date": "2026-12-07",
-          "main_net_yi": -0.84,
-          "total_net_yi": -19.79,
-          "covered": 64
+          "main_net_yi": -0.83,
+          "total_net_yi": -19.82,
+          "covered": 65
         },
         {
           "date": "2026-12-08",
-          "main_net_yi": 26.67,
-          "total_net_yi": 41.62,
-          "covered": 64
+          "main_net_yi": 26.68,
+          "total_net_yi": 41.81,
+          "covered": 65
         },
         {
           "date": "2026-12-09",
-          "main_net_yi": 26.23,
-          "total_net_yi": 24.7,
-          "covered": 64
+          "main_net_yi": 26.61,
+          "total_net_yi": 25.67,
+          "covered": 65
         },
         {
           "date": "2026-12-10",
-          "main_net_yi": -2.13,
-          "total_net_yi": -14.65,
-          "covered": 64
+          "main_net_yi": -2.03,
+          "total_net_yi": -14.38,
+          "covered": 65
         }
       ]
     },
@@ -2442,7 +2442,7 @@ window.GROUP_FUND_DATA = {
     "算力": 68,
     "AI应用": 59,
     "网络安全": 39,
-    "机器人": 64,
+    "机器人": 65,
     "药": 86,
     "互金证券": 60,
     "固态锂电": 55,
