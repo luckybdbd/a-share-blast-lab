@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T13:14:52+08:00",
+  "generated_at": "2026-12-11T13:17:05+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.04,
+      "change_pct": 1.96,
       "constituents": 34,
-      "members": "乳业 +2.04%",
+      "members": "乳业 +1.96%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "户外露营",
       "representative": "户外露营",
-      "change_pct": 1.72,
+      "change_pct": 1.94,
       "constituents": 34,
-      "members": "户外露营 +1.72%",
+      "members": "户外露营 +1.94%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.45,
+      "change_pct": 1.51,
       "constituents": 33,
-      "members": "调味品概念 +1.45%",
+      "members": "调味品概念 +1.51%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-11",
-      "theme": "啤酒概念",
-      "representative": "啤酒概念",
-      "change_pct": 1.45,
-      "constituents": 19,
-      "members": "啤酒概念 +1.45%",
-      "rank": 4
     },
     {
       "date": "2026-12-11",
       "theme": "地摊经济",
       "representative": "地摊经济",
-      "change_pct": 1.36,
+      "change_pct": 1.43,
       "constituents": 30,
-      "members": "地摊经济 +1.36%",
+      "members": "地摊经济 +1.43%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-11",
+      "theme": "啤酒概念",
+      "representative": "啤酒概念",
+      "change_pct": 1.42,
+      "constituents": 19,
+      "members": "啤酒概念 +1.42%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.83,
+      "avg_change_pct": 2.79,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-11、12-10"
@@ -67,7 +67,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.83,
+      "avg_change_pct": 1.85,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-11、12-07"
@@ -97,19 +97,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.72,
+      "avg_change_pct": 1.94,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-11"
-    },
-    {
-      "theme": "啤酒概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.45,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-11"
     },
     {
@@ -117,7 +107,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.36,
+      "avg_change_pct": 1.43,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-11"
+    },
+    {
+      "theme": "啤酒概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.42,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-11"
