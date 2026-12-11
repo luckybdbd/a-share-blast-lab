@@ -1,7 +1,7 @@
 {
   "dataDate": "2026-12-11",
-  "generatedAt": "2026-12-11 09:25",
-  "reportGeneratedAt": "2026-12-11 09:25",
+  "generatedAt": "2026-12-11 09:27",
+  "reportGeneratedAt": "2026-12-11 09:27",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-11.xlsx",
@@ -14,7 +14,7 @@
     "positiveGroups": 0,
     "negativeGroups": 21,
     "positiveTransitions": 29,
-    "negativeTransitions": 368
+    "negativeTransitions": 367
   },
   "phaseLegend": [
     {
@@ -234,31 +234,31 @@
       "date": "2026-12-11",
       "total": 86,
       "bull": 24,
-      "turnBull": 40,
+      "turnBull": 41,
       "turnBear": 4,
-      "bear": 18,
+      "bear": 17,
       "newBull": 3,
       "confirm": 6,
       "direct": 0,
       "positive": 9,
-      "negative": 17,
+      "negative": 16,
       "bullPct": 27.91,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 21→24；空转多 20→40；多转空 39→4；空 6→18",
+      "change": "多 21→24；空转多 20→41；多转空 39→4；空 6→17",
       "id": "pharma",
       "code": "PHARMA",
-      "score": -2.3,
+      "score": -1.2,
       "fulfilled": 6,
-      "netBias": 6,
+      "netBias": 7,
       "phase": "结构承压",
       "badge": "等待止跌",
       "tone": "cyan",
-      "setup": "40",
+      "setup": "41",
       "setupCaption": "空转多候选",
       "confirmValue": "6",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 24/86，空头 18；空转多候选 40，今日转多确认 6，反向转空 4。多 21→24；空转多 20→40；多转空 39→4；空 6→18，修复进入确认，观察扩散。",
+      "thesis": "多头 24/86，空头 17；空转多候选 41，今日转多确认 6，反向转空 4。多 21→24；空转多 20→41；多转空 39→4；空 6→17，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-12-03",
@@ -312,9 +312,9 @@
           "date": "2026-12-11",
           "total": 86,
           "bull": 24,
-          "turnBull": 40,
+          "turnBull": 41,
           "turnBear": 4,
-          "bear": 18,
+          "bear": 17,
           "bullPct": 27.91
         }
       ]
@@ -2135,11 +2135,11 @@
         "name": "药",
         "group_id": "pharma",
         "color": "#bf2f45",
-        "delta": 35,
+        "delta": 36,
         "values": [
           5,
           20,
-          40
+          41
         ]
       },
       {
