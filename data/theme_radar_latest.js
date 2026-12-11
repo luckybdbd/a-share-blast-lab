@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T13:41:31+08:00",
+  "generated_at": "2026-12-11T13:42:51+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,67 +9,67 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "户外露营",
       "representative": "户外露营",
-      "change_pct": 2.56,
+      "change_pct": 2.54,
       "constituents": 34,
-      "members": "户外露营 +2.56%",
+      "members": "户外露营 +2.54%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.06,
+      "change_pct": 2.11,
       "constituents": 34,
-      "members": "乳业 +2.06%",
+      "members": "乳业 +2.11%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "地摊经济",
       "representative": "地摊经济",
-      "change_pct": 1.88,
+      "change_pct": 1.96,
       "constituents": 30,
-      "members": "地摊经济 +1.88%",
+      "members": "地摊经济 +1.96%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-11",
-      "theme": "旅游概念/旅游酒店",
-      "representative": "旅游酒店",
-      "change_pct": 1.72,
-      "constituents": 73,
-      "members": "旅游酒店 +1.72% / 旅游概念 +0.98%",
-      "rank": 4
     },
     {
       "date": "2026-12-11",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 1.72,
+      "change_pct": 1.84,
       "constituents": 33,
-      "members": "调味品概念 +1.72%",
+      "members": "调味品概念 +1.84%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-11",
+      "theme": "冰雪经济",
+      "representative": "冰雪经济",
+      "change_pct": 1.72,
+      "constituents": 42,
+      "members": "冰雪经济 +1.72%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "旅游概念/旅游酒店",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 3,
-      "avg_change_pct": 3.23,
-      "avg_rank": 2.3,
-      "latest_rank": 4,
-      "dates": "12-11、12-10、12-07"
-    },
-    {
       "theme": "乳业",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.84,
+      "avg_change_pct": 2.87,
       "avg_rank": 2.5,
       "latest_rank": 2,
+      "dates": "12-11、12-10"
+    },
+    {
+      "theme": "冰雪经济",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 2.73,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
       "dates": "12-11、12-10"
     },
     {
@@ -77,10 +77,20 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.96,
-      "avg_rank": 4.0,
-      "latest_rank": 5,
+      "avg_change_pct": 2.02,
+      "avg_rank": 3.5,
+      "latest_rank": 4,
       "dates": "12-11、12-07"
+    },
+    {
+      "theme": "旅游概念/旅游酒店",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 3.99,
+      "avg_rank": 1.5,
+      "latest_rank": 1,
+      "dates": "12-10、12-07"
     },
     {
       "theme": "白酒/酿酒概念",
@@ -97,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.56,
+      "avg_change_pct": 2.54,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-11"
@@ -107,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.88,
+      "avg_change_pct": 1.96,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-11"
@@ -141,16 +151,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-08"
-    },
-    {
-      "theme": "冰雪经济",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.73,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-10"
     },
     {
       "theme": "PLC概念",
