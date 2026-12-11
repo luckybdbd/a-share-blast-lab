@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T13:13:54+08:00",
+  "generated_at": "2026-12-11T13:14:52+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,18 +9,18 @@
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.07,
+      "change_pct": 2.04,
       "constituents": 34,
-      "members": "乳业 +2.07%",
+      "members": "乳业 +2.04%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "户外露营",
       "representative": "户外露营",
-      "change_pct": 1.67,
+      "change_pct": 1.72,
       "constituents": 34,
-      "members": "户外露营 +1.67%",
+      "members": "户外露营 +1.72%",
       "rank": 2
     },
     {
@@ -36,9 +36,9 @@
       "date": "2026-12-11",
       "theme": "啤酒概念",
       "representative": "啤酒概念",
-      "change_pct": 1.41,
+      "change_pct": 1.45,
       "constituents": 19,
-      "members": "啤酒概念 +1.41%",
+      "members": "啤酒概念 +1.45%",
       "rank": 4
     },
     {
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.85,
+      "avg_change_pct": 2.83,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-11、12-10"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.67,
+      "avg_change_pct": 1.72,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-11"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.41,
+      "avg_change_pct": 1.45,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-11"
