@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T10:16:09+08:00",
+  "generated_at": "2026-12-11T10:17:24+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-11午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-11",
       "theme": "乳业",
       "representative": "乳业",
-      "change_pct": 2.03,
+      "change_pct": 1.97,
       "constituents": 34,
-      "members": "乳业 +2.03%",
+      "members": "乳业 +1.97%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "托育服务",
       "representative": "托育服务",
-      "change_pct": 1.21,
+      "change_pct": 1.27,
       "constituents": 6,
-      "members": "托育服务 +1.21%",
+      "members": "托育服务 +1.27%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-11",
-      "theme": "粮食概念",
-      "representative": "粮食概念",
-      "change_pct": 1.18,
-      "constituents": 37,
-      "members": "粮食概念 +1.18%",
-      "rank": 3
     },
     {
       "date": "2026-12-11",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 1.13,
+      "change_pct": 1.22,
       "constituents": 18,
-      "members": "水产概念 +1.13%",
+      "members": "水产概念 +1.22%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-11",
+      "theme": "粮食概念",
+      "representative": "粮食概念",
+      "change_pct": 1.15,
+      "constituents": 37,
+      "members": "粮食概念 +1.15%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 1.08,
+      "change_pct": 1.05,
       "constituents": 39,
-      "members": "社区团购 +1.08%",
+      "members": "社区团购 +1.05%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.83,
+      "avg_change_pct": 2.8,
       "avg_rank": 2.0,
       "latest_rank": 1,
       "dates": "12-11、12-10"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.77,
+      "avg_change_pct": 3.79,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-11、12-08"
@@ -93,21 +93,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-10、12-07"
     },
     {
-      "theme": "粮食概念",
+      "theme": "水产概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.18,
+      "avg_change_pct": 1.22,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-11"
     },
     {
-      "theme": "水产概念",
+      "theme": "粮食概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.13,
+      "avg_change_pct": 1.15,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-11"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.08,
+      "avg_change_pct": 1.05,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-11"
