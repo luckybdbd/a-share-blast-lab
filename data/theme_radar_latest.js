@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T14:59:47+08:00",
-  "source": "今日盘中 / 当日题材强度",
-  "source_kind": "intraday",
-  "period_label": "12-11午盘",
+  "generated_at": "2026-12-11T15:13:38+08:00",
+  "source": "归档 / 当日题材强度",
+  "source_kind": "archive",
+  "period_label": "12-11收盘",
   "daily_top": [
     {
       "date": "2026-12-11",
       "theme": "户外露营",
       "representative": "户外露营",
-      "change_pct": 2.8,
+      "change_pct": 2.74,
       "constituents": 34,
-      "members": "户外露营 +2.80%",
+      "members": "户外露营 +2.74%",
       "rank": 1
     },
     {
       "date": "2026-12-11",
       "theme": "社区团购",
       "representative": "社区团购",
-      "change_pct": 2.7,
+      "change_pct": 2.66,
       "constituents": 39,
-      "members": "社区团购 +2.70%",
+      "members": "社区团购 +2.66%",
       "rank": 2
     },
     {
       "date": "2026-12-11",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 2.56,
+      "change_pct": 2.58,
       "constituents": 73,
-      "members": "旅游酒店 +2.56% / 旅游概念 +1.66%",
+      "members": "旅游酒店 +2.58% / 旅游概念 +1.72%",
       "rank": 3
     },
     {
       "date": "2026-12-11",
       "theme": "调味品概念",
       "representative": "调味品概念",
-      "change_pct": 2.54,
+      "change_pct": 2.51,
       "constituents": 33,
-      "members": "调味品概念 +2.54%",
+      "members": "调味品概念 +2.51%",
       "rank": 4
     },
     {
       "date": "2026-12-11",
       "theme": "地摊经济",
       "representative": "地摊经济",
-      "change_pct": 2.51,
+      "change_pct": 2.49,
       "constituents": 30,
-      "members": "地摊经济 +2.51%",
+      "members": "地摊经济 +2.49%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.51,
+      "avg_change_pct": 3.52,
       "avg_rank": 2.0,
       "latest_rank": 3,
       "dates": "12-11、12-10、12-07"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.37,
+      "avg_change_pct": 2.35,
       "avg_rank": 3.5,
       "latest_rank": 4,
       "dates": "12-11、12-07"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.8,
+      "avg_change_pct": 2.74,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-11"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.7,
+      "avg_change_pct": 2.66,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-11"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.51,
+      "avg_change_pct": 2.49,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-11"
