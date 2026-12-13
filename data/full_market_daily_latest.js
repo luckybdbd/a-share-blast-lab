@@ -1,6 +1,6 @@
 window.FULL_MARKET_DATA = {
   "date": "2026-12-11",
-  "captured_at": "2026-12-13T19:17:08+08:00",
+  "captured_at": "2026-12-13T19:30:36+08:00",
   "source": "东方财富 clist f62 / 主力净流入",
   "source_hosts": [
     "https://push2test.eastmoney.com"
