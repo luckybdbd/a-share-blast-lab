@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:16:43+08:00",
+  "generated_at": "2026-12-14T10:18:55+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.6,
+      "change_pct": 3.99,
       "constituents": 26,
-      "members": "汽车整车 +3.60%",
+      "members": "汽车整车 +3.99%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 3.29,
+      "change_pct": 3.3,
       "constituents": 9,
-      "members": "地热能 +3.29%",
+      "members": "地热能 +3.30%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 2.31,
+      "change_pct": 2.66,
       "constituents": 9,
-      "members": "轮毂电机 +2.31%",
+      "members": "轮毂电机 +2.66%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
-      "theme": "铜缆高速连接",
-      "representative": "铜缆高速连接",
-      "change_pct": 2.16,
-      "constituents": 41,
-      "members": "铜缆高速连接 +2.16%",
+      "theme": "共享经济",
+      "representative": "共享经济",
+      "change_pct": 2.37,
+      "constituents": 21,
+      "members": "共享经济 +2.37%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "虚拟电厂",
       "representative": "虚拟电厂",
-      "change_pct": 2.16,
+      "change_pct": 2.31,
       "constituents": 79,
-      "members": "虚拟电厂 +2.16%",
+      "members": "虚拟电厂 +2.31%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.35,
+      "avg_change_pct": 3.47,
       "avg_rank": 2.7,
       "latest_rank": 3,
       "dates": "12-14、12-09、12-08"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.6,
+      "avg_change_pct": 3.99,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,17 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.29,
+      "avg_change_pct": 3.3,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
     },
     {
-      "theme": "铜缆高速连接",
+      "theme": "共享经济",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.16,
+      "avg_change_pct": 2.37,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.16,
+      "avg_change_pct": 2.31,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
