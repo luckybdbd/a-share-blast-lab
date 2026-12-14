@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T09:57:11+08:00",
+  "generated_at": "2026-12-14T09:59:10+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -18,36 +18,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 2.92,
+      "change_pct": 3.24,
       "constituents": 9,
-      "members": "地热能 +2.92%",
+      "members": "地热能 +3.24%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "猪肉概念",
-      "representative": "猪肉概念",
-      "change_pct": 2.86,
-      "constituents": 39,
-      "members": "猪肉概念 +2.86%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "鸡肉概念",
-      "representative": "鸡肉概念",
-      "change_pct": 2.62,
-      "constituents": 20,
-      "members": "鸡肉概念 +2.62%",
-      "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "铜缆高速连接",
       "representative": "铜缆高速连接",
-      "change_pct": 2.55,
+      "change_pct": 2.78,
       "constituents": 41,
-      "members": "铜缆高速连接 +2.55%",
+      "members": "铜缆高速连接 +2.78%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "猪肉概念",
+      "representative": "猪肉概念",
+      "change_pct": 2.58,
+      "constituents": 39,
+      "members": "猪肉概念 +2.58%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "无线充电",
+      "representative": "无线充电",
+      "change_pct": 2.44,
+      "constituents": 42,
+      "members": "无线充电 +2.44%",
       "rank": 5
     }
   ],
@@ -117,29 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.92,
+      "avg_change_pct": 3.24,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-14"
-    },
-    {
-      "theme": "猪肉概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.86,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-14"
-    },
-    {
-      "theme": "鸡肉概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.62,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-14"
     },
     {
@@ -147,7 +127,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.55,
+      "avg_change_pct": 2.78,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-14"
+    },
+    {
+      "theme": "猪肉概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.58,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-14"
+    },
+    {
+      "theme": "无线充电",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.44,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
