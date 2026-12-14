@@ -1,27 +1,18 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T09:44:00+08:00",
+  "generated_at": "2026-12-14T09:45:17+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
   "daily_top": [
     {
       "date": "2026-12-14",
-      "theme": "游戏概念/短剧互动游戏",
-      "representative": "游戏概念",
-      "change_pct": 2.92,
-      "constituents": 109,
-      "members": "游戏概念 +2.92% / 短剧互动游戏 +2.52%",
-      "rank": 1
-    },
-    {
-      "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 2.92,
+      "change_pct": 2.95,
       "constituents": 26,
-      "members": "汽车整车 +2.92%",
-      "rank": 2
+      "members": "汽车整车 +2.95%",
+      "rank": 1
     },
     {
       "date": "2026-12-14",
@@ -30,24 +21,33 @@ window.THEME_RADAR_DATA = {
       "change_pct": 2.84,
       "constituents": 35,
       "members": "智谱AI概念 +2.84%",
-      "rank": 3
+      "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "鸡肉概念",
       "representative": "鸡肉概念",
-      "change_pct": 2.78,
+      "change_pct": 2.84,
       "constituents": 20,
-      "members": "鸡肉概念 +2.78%",
+      "members": "鸡肉概念 +2.84%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "猪肉概念",
+      "representative": "猪肉概念",
+      "change_pct": 2.75,
+      "constituents": 39,
+      "members": "猪肉概念 +2.75%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 2.73,
+      "change_pct": 2.62,
       "constituents": 483,
-      "members": "机器人执行器 +2.73% / 减速器 +2.21% / 人形机器人 +2.10% / 机器视觉 +0.96%",
+      "members": "机器人执行器 +2.62% / 减速器 +2.14% / 人形机器人 +2.09% / 机器视觉 +1.00%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.18,
+      "avg_change_pct": 3.14,
       "avg_rank": 3.7,
       "latest_rank": 5,
       "dates": "12-14、12-09、12-08"
@@ -103,27 +103,27 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-08"
     },
     {
-      "theme": "游戏概念/短剧互动游戏",
+      "theme": "汽车整车",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.92,
+      "avg_change_pct": 2.95,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
     },
     {
-      "theme": "汽车整车",
+      "theme": "智谱AI概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.92,
+      "avg_change_pct": 2.84,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
     },
     {
-      "theme": "智谱AI概念",
+      "theme": "鸡肉概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
@@ -133,11 +133,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-14"
     },
     {
-      "theme": "鸡肉概念",
+      "theme": "猪肉概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.78,
+      "avg_change_pct": 2.75,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
