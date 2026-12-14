@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T13:22:04+08:00",
+  "generated_at": "2026-12-14T13:23:16+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -18,36 +18,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 2.86,
+      "change_pct": 2.83,
       "constituents": 9,
-      "members": "地热能 +2.86%",
+      "members": "地热能 +2.83%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "轮毂电机",
-      "representative": "轮毂电机",
-      "change_pct": 2.08,
-      "constituents": 9,
-      "members": "轮毂电机 +2.08%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "虚拟电厂",
-      "representative": "虚拟电厂",
-      "change_pct": 2.05,
-      "constituents": 79,
-      "members": "虚拟电厂 +2.05%",
-      "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "猪肉概念",
       "representative": "猪肉概念",
-      "change_pct": 2.0,
+      "change_pct": 2.06,
       "constituents": 39,
-      "members": "猪肉概念 +2.00%",
+      "members": "猪肉概念 +2.06%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "轮毂电机",
+      "representative": "轮毂电机",
+      "change_pct": 2.03,
+      "constituents": 9,
+      "members": "轮毂电机 +2.03%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "虚拟电厂",
+      "representative": "虚拟电厂",
+      "change_pct": 2.01,
+      "constituents": 79,
+      "members": "虚拟电厂 +2.01%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.28,
-      "avg_rank": 2.7,
-      "latest_rank": 3,
+      "avg_change_pct": 3.26,
+      "avg_rank": 3.0,
+      "latest_rank": 4,
       "dates": "12-14、12-09、12-08"
     },
     {
@@ -117,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.86,
+      "avg_change_pct": 2.83,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-14"
-    },
-    {
-      "theme": "虚拟电厂",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.05,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-14"
     },
     {
@@ -137,7 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.0,
+      "avg_change_pct": 2.06,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-14"
+    },
+    {
+      "theme": "虚拟电厂",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.01,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
