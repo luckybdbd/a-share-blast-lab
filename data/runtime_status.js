@@ -1,8 +1,8 @@
 window.SITE_RUNTIME_STATUS = {
-  "published_at": "2026-12-14T09:38:18+08:00",
-  "published_at_display": "2026-12-14 09:38:18",
-  "last_collector_capture_at": "2026-12-14T09:38:01+08:00",
-  "capture_count": 9,
+  "published_at": "2026-12-14T09:39:23+08:00",
+  "published_at_display": "2026-12-14 09:39:23",
+  "last_collector_capture_at": "2026-12-14T09:39:01+08:00",
+  "capture_count": 10,
   "market_waiting_for_today": false,
   "publish_interval_seconds": 60,
   "schedule": "盘中每60秒"
