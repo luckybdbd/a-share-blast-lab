@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:34:36+08:00",
+  "generated_at": "2026-12-14T10:36:38+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.86,
+      "change_pct": 3.81,
       "constituents": 26,
-      "members": "汽车整车 +3.86%",
+      "members": "汽车整车 +3.81%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 3.45,
+      "change_pct": 3.53,
       "constituents": 9,
-      "members": "地热能 +3.45%",
+      "members": "地热能 +3.53%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 3.15,
+      "change_pct": 3.38,
       "constituents": 483,
-      "members": "机器人执行器 +3.15% / 减速器 +3.13% / 人形机器人 +2.46% / 机器视觉 +1.01%",
+      "members": "机器人执行器 +3.38% / 减速器 +3.37% / 人形机器人 +2.62% / 机器视觉 +1.17%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 2.89,
+      "change_pct": 3.0,
       "constituents": 9,
-      "members": "轮毂电机 +2.89%",
+      "members": "轮毂电机 +3.00%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "第四代半导体",
       "representative": "第四代半导体",
-      "change_pct": 2.69,
+      "change_pct": 2.68,
       "constituents": 5,
-      "members": "第四代半导体 +2.69%",
+      "members": "第四代半导体 +2.68%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.55,
+      "avg_change_pct": 3.58,
       "avg_rank": 3.0,
       "latest_rank": 4,
       "dates": "12-14、12-09、12-08"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.32,
+      "avg_change_pct": 3.39,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14、12-09、12-08"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.86,
+      "avg_change_pct": 3.81,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.45,
+      "avg_change_pct": 3.53,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
