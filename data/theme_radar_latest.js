@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:39:38+08:00",
+  "generated_at": "2026-12-14T10:40:36+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.71,
+      "change_pct": 3.77,
       "constituents": 26,
-      "members": "汽车整车 +3.71%",
+      "members": "汽车整车 +3.77%",
       "rank": 1
     },
     {
@@ -27,27 +27,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "机器人",
       "representative": "减速器",
-      "change_pct": 3.35,
+      "change_pct": 3.05,
       "constituents": 483,
-      "members": "减速器 +3.35% / 机器人执行器 +3.22% / 人形机器人 +2.62% / 机器视觉 +1.14%",
+      "members": "减速器 +3.05% / 机器人执行器 +2.95% / 人形机器人 +2.45% / 机器视觉 +1.01%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 3.07,
+      "change_pct": 2.94,
       "constituents": 9,
-      "members": "轮毂电机 +3.07%",
+      "members": "轮毂电机 +2.94%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
-      "theme": "无线充电",
-      "representative": "无线充电",
-      "change_pct": 2.59,
-      "constituents": 42,
-      "members": "无线充电 +2.59%",
+      "theme": "共享经济",
+      "representative": "共享经济",
+      "change_pct": 2.64,
+      "constituents": 21,
+      "members": "共享经济 +2.64%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.61,
+      "avg_change_pct": 3.56,
       "avg_rank": 3.0,
       "latest_rank": 4,
       "dates": "12-14、12-09、12-08"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.38,
+      "avg_change_pct": 3.28,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14、12-09、12-08"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.71,
+      "avg_change_pct": 3.77,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -123,11 +123,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-14"
     },
     {
-      "theme": "无线充电",
+      "theme": "共享经济",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.59,
+      "avg_change_pct": 2.64,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
