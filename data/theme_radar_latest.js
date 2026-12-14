@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T13:03:07+08:00",
+  "generated_at": "2026-12-14T13:03:51+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
   "daily_top": [
     {
       "date": "2026-12-14",
-      "theme": "地热能",
-      "representative": "地热能",
-      "change_pct": 2.91,
-      "constituents": 9,
-      "members": "地热能 +2.91%",
+      "theme": "汽车整车",
+      "representative": "汽车整车",
+      "change_pct": 2.88,
+      "constituents": 26,
+      "members": "汽车整车 +2.88%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
-      "theme": "汽车整车",
-      "representative": "汽车整车",
-      "change_pct": 2.89,
-      "constituents": 26,
-      "members": "汽车整车 +2.89%",
+      "theme": "地热能",
+      "representative": "地热能",
+      "change_pct": 2.87,
+      "constituents": 9,
+      "members": "地热能 +2.87%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 2.31,
+      "change_pct": 2.2,
       "constituents": 9,
-      "members": "轮毂电机 +2.31%",
+      "members": "轮毂电机 +2.20%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "机器人",
       "representative": "减速器",
-      "change_pct": 1.94,
+      "change_pct": 1.85,
       "constituents": 483,
-      "members": "减速器 +1.94% / 机器人执行器 +1.72% / 人形机器人 +1.19% / 机器视觉 -0.21%",
+      "members": "减速器 +1.85% / 机器人执行器 +1.62% / 人形机器人 +1.08% / 机器视觉 -0.34%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "共享经济",
       "representative": "共享经济",
-      "change_pct": 1.88,
+      "change_pct": 1.78,
       "constituents": 21,
-      "members": "共享经济 +1.88%",
+      "members": "共享经济 +1.78%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.35,
+      "avg_change_pct": 3.32,
       "avg_rank": 2.7,
       "latest_rank": 3,
       "dates": "12-14、12-09、12-08"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 2.91,
+      "avg_change_pct": 2.88,
       "avg_rank": 3.3,
       "latest_rank": 4,
       "dates": "12-14、12-09、12-08"
@@ -103,21 +103,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-08"
     },
     {
-      "theme": "地热能",
+      "theme": "汽车整车",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.91,
+      "avg_change_pct": 2.88,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
     },
     {
-      "theme": "汽车整车",
+      "theme": "地热能",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.89,
+      "avg_change_pct": 2.87,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.88,
+      "avg_change_pct": 1.78,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
