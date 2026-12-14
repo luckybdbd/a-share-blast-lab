@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T11:11:50+08:00",
+  "generated_at": "2026-12-14T11:12:52+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.48,
+      "change_pct": 3.4,
       "constituents": 26,
-      "members": "汽车整车 +3.48%",
+      "members": "汽车整车 +3.40%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 3.4,
+      "change_pct": 3.37,
       "constituents": 9,
-      "members": "地热能 +3.40%",
+      "members": "地热能 +3.37%",
       "rank": 2
     },
     {
@@ -36,18 +36,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "共享经济",
       "representative": "共享经济",
-      "change_pct": 2.36,
+      "change_pct": 2.31,
       "constituents": 21,
-      "members": "共享经济 +2.36%",
+      "members": "共享经济 +2.31%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
-      "theme": "猪肉概念",
-      "representative": "猪肉概念",
-      "change_pct": 2.18,
-      "constituents": 39,
-      "members": "猪肉概念 +2.18%",
+      "theme": "虚拟电厂",
+      "representative": "虚拟电厂",
+      "change_pct": 2.23,
+      "constituents": 79,
+      "members": "虚拟电厂 +2.23%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.48,
+      "avg_change_pct": 3.4,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.4,
+      "avg_change_pct": 3.37,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,17 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.36,
+      "avg_change_pct": 2.31,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
     },
     {
-      "theme": "猪肉概念",
+      "theme": "虚拟电厂",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.18,
+      "avg_change_pct": 2.23,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
