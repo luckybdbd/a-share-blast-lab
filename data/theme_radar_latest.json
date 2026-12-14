@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:33:58+08:00",
+  "generated_at": "2026-12-14T10:34:36+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.88,
+      "change_pct": 3.86,
       "constituents": 26,
-      "members": "汽车整车 +3.88%",
+      "members": "汽车整车 +3.86%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 3.43,
+      "change_pct": 3.45,
       "constituents": 9,
-      "members": "地热能 +3.43%",
+      "members": "地热能 +3.45%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 3.42,
+      "change_pct": 3.15,
       "constituents": 483,
-      "members": "机器人执行器 +3.42% / 减速器 +3.39% / 人形机器人 +2.65% / 机器视觉 +1.16%",
+      "members": "机器人执行器 +3.15% / 减速器 +3.13% / 人形机器人 +2.46% / 机器视觉 +1.01%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 3.21,
+      "change_pct": 2.89,
       "constituents": 9,
-      "members": "轮毂电机 +3.21%",
+      "members": "轮毂电机 +2.89%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
-      "theme": "汽车电子/消费电子概念/小米汽车",
-      "representative": "华为汽车",
-      "change_pct": 2.59,
-      "constituents": 692,
-      "members": "华为汽车 +2.59% / 小米汽车 +2.44% / 汽车热管理 +1.97% / 电子烟 +1.83% / 汽车电子 +1.59% / 消费电子概念 +1.47%",
+      "theme": "第四代半导体",
+      "representative": "第四代半导体",
+      "change_pct": 2.69,
+      "constituents": 5,
+      "members": "第四代半导体 +2.69%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.65,
+      "avg_change_pct": 3.55,
       "avg_rank": 3.0,
       "latest_rank": 4,
       "dates": "12-14、12-09、12-08"
@@ -67,10 +67,20 @@
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.41,
+      "avg_change_pct": 3.32,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14、12-09、12-08"
+    },
+    {
+      "theme": "第四代半导体",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 4.35,
+      "avg_rank": 4.0,
+      "latest_rank": 5,
+      "dates": "12-14、12-08"
     },
     {
       "theme": "社区团购",
@@ -107,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.88,
+      "avg_change_pct": 3.86,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,19 +127,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.43,
+      "avg_change_pct": 3.45,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-14"
-    },
-    {
-      "theme": "汽车电子/消费电子概念/小米汽车",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.59,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-14"
     },
     {
@@ -161,16 +161,6 @@
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-11"
-    },
-    {
-      "theme": "第四代半导体",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 6.02,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-08"
     },
     {
       "theme": "白酒",
