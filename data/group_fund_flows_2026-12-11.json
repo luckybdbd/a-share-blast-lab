@@ -1,7 +1,7 @@
 {
   "source": "新浪财经 MoneyFlow.ssl_qsfx_zjlrqs；当日缺失时用东方财富 f62 补齐",
   "definition": "主力净流入；历史 r0_net，当日 f62",
-  "retrieved_at": "2026-12-13T19:31:05+08:00",
+  "retrieved_at": "2026-12-14T12:37:10+08:00",
   "date": "2026-12-11",
   "dates": [
     "2026-12-04",
@@ -1694,16 +1694,16 @@
     },
     "电力": {
       "group": "电力",
-      "constituents": 33,
-      "covered": 33,
+      "constituents": 30,
+      "covered": 30,
       "missing": [],
       "coverage_pct": 100.0,
       "date": "2026-12-11",
-      "main_net_yi": 5.64,
-      "main_net_change_yi": 2.97,
-      "five_day_main_net_yi": 14.25,
-      "positive_stock_count": 16,
-      "negative_stock_count": 15,
+      "main_net_yi": 6.9,
+      "main_net_change_yi": 4.63,
+      "five_day_main_net_yi": 10.63,
+      "positive_stock_count": 18,
+      "negative_stock_count": 11,
       "top_positive": [
         {
           "code": "601991",
@@ -1721,14 +1721,14 @@
           "main_net_yi": 0.9416
         },
         {
-          "code": "600744",
-          "name": "华银电力",
-          "main_net_yi": 0.3651
+          "code": "605011",
+          "name": "杭州热电",
+          "main_net_yi": 0.4867
         },
         {
-          "code": "601016",
-          "name": "节能风电",
-          "main_net_yi": 0.3096
+          "code": "000533",
+          "name": "顺钠股份",
+          "main_net_yi": 0.4681
         }
       ],
       "top_negative": [
@@ -1736,16 +1736,6 @@
           "code": "600011",
           "name": "华能国际",
           "main_net_yi": -0.2823
-        },
-        {
-          "code": "002531",
-          "name": "天顺风能",
-          "main_net_yi": -0.1755
-        },
-        {
-          "code": "688122",
-          "name": "西部超导",
-          "main_net_yi": -0.1742
         },
         {
           "code": "601615",
@@ -1756,58 +1746,68 @@
           "code": "001896",
           "name": "豫能控股",
           "main_net_yi": -0.093
+        },
+        {
+          "code": "002366",
+          "name": "融发核电",
+          "main_net_yi": -0.0776
+        },
+        {
+          "code": "000969",
+          "name": "安泰科技",
+          "main_net_yi": -0.0763
         }
       ],
       "daily": [
         {
           "date": "2026-12-04",
-          "main_net_yi": -2.87,
-          "total_net_yi": -10.84,
-          "covered": 33
+          "main_net_yi": -2.09,
+          "total_net_yi": -8.76,
+          "covered": 30
         },
         {
           "date": "2026-12-07",
-          "main_net_yi": -1.85,
-          "total_net_yi": -4.94,
-          "covered": 33
+          "main_net_yi": -0.37,
+          "total_net_yi": -2.02,
+          "covered": 30
         },
         {
           "date": "2026-12-08",
-          "main_net_yi": 11.83,
-          "total_net_yi": 17.69,
-          "covered": 33
+          "main_net_yi": 5.82,
+          "total_net_yi": 10.76,
+          "covered": 30
         },
         {
           "date": "2026-12-09",
-          "main_net_yi": -4.05,
-          "total_net_yi": -8.59,
-          "covered": 33
+          "main_net_yi": -3.98,
+          "total_net_yi": -8.09,
+          "covered": 30
         },
         {
           "date": "2026-12-10",
-          "main_net_yi": 2.68,
-          "total_net_yi": 1.47,
-          "covered": 33
+          "main_net_yi": 2.27,
+          "total_net_yi": 0.61,
+          "covered": 30
         },
         {
           "date": "2026-12-11",
-          "main_net_yi": 5.64,
-          "total_net_yi": 12.89,
-          "covered": 33
+          "main_net_yi": 6.9,
+          "total_net_yi": 14.77,
+          "covered": 30
         }
       ]
     },
     "电网设备": {
       "group": "电网设备",
-      "constituents": 45,
-      "covered": 45,
+      "constituents": 46,
+      "covered": 46,
       "missing": [],
       "coverage_pct": 100.0,
       "date": "2026-12-11",
-      "main_net_yi": 6.59,
-      "main_net_change_yi": -2.56,
-      "five_day_main_net_yi": 15.34,
-      "positive_stock_count": 29,
+      "main_net_yi": 7.32,
+      "main_net_change_yi": -2.25,
+      "five_day_main_net_yi": 16.49,
+      "positive_stock_count": 30,
       "negative_stock_count": 12,
       "top_positive": [
         {
@@ -1826,14 +1826,14 @@
           "main_net_yi": 0.7543
         },
         {
+          "code": "603191",
+          "name": "望变电气",
+          "main_net_yi": 0.7305
+        },
+        {
           "code": "600312",
           "name": "平高电气",
           "main_net_yi": 0.6954
-        },
-        {
-          "code": "600406",
-          "name": "国电南瑞",
-          "main_net_yi": 0.6892
         }
       ],
       "top_negative": [
@@ -1866,59 +1866,64 @@
       "daily": [
         {
           "date": "2026-12-04",
-          "main_net_yi": 0.54,
-          "total_net_yi": -6.53,
-          "covered": 45
+          "main_net_yi": 0.58,
+          "total_net_yi": -6.64,
+          "covered": 46
         },
         {
           "date": "2026-12-07",
           "main_net_yi": 0.35,
-          "total_net_yi": -0.19,
-          "covered": 45
+          "total_net_yi": -0.22,
+          "covered": 46
         },
         {
           "date": "2026-12-08",
-          "main_net_yi": -3.27,
-          "total_net_yi": -2.46,
-          "covered": 45
+          "main_net_yi": -3.28,
+          "total_net_yi": -2.4,
+          "covered": 46
         },
         {
           "date": "2026-12-09",
-          "main_net_yi": 2.51,
-          "total_net_yi": -0.07,
-          "covered": 45
+          "main_net_yi": 2.52,
+          "total_net_yi": -0.1,
+          "covered": 46
         },
         {
           "date": "2026-12-10",
-          "main_net_yi": 9.15,
-          "total_net_yi": 8.26,
-          "covered": 45
+          "main_net_yi": 9.57,
+          "total_net_yi": 9.05,
+          "covered": 46
         },
         {
           "date": "2026-12-11",
-          "main_net_yi": 6.59,
-          "total_net_yi": 7.84,
-          "covered": 45
+          "main_net_yi": 7.32,
+          "total_net_yi": 9.39,
+          "covered": 46
         }
       ]
     },
     "储能": {
       "group": "储能",
-      "constituents": 9,
-      "covered": 9,
+      "constituents": 15,
+      "covered": 15,
       "missing": [],
       "coverage_pct": 100.0,
       "date": "2026-12-11",
-      "main_net_yi": -0.49,
-      "main_net_change_yi": -3.02,
-      "five_day_main_net_yi": -0.73,
-      "positive_stock_count": 4,
-      "negative_stock_count": 4,
+      "main_net_yi": -0.45,
+      "main_net_change_yi": -3.12,
+      "five_day_main_net_yi": 3.18,
+      "positive_stock_count": 6,
+      "negative_stock_count": 7,
       "top_positive": [
         {
           "code": "605117",
           "name": "德业股份",
           "main_net_yi": 0.4467
+        },
+        {
+          "code": "601016",
+          "name": "节能风电",
+          "main_net_yi": 0.3096
         },
         {
           "code": "300827",
@@ -1931,14 +1936,9 @@
           "main_net_yi": 0.0398
         },
         {
-          "code": "688390",
-          "name": "固德威",
-          "main_net_yi": 0.0018
-        },
-        {
-          "code": "688063",
-          "name": "派能科技",
-          "main_net_yi": 0.0
+          "code": "300850",
+          "name": "新强联",
+          "main_net_yi": 0.0179
         }
       ],
       "top_negative": [
@@ -1948,62 +1948,62 @@
           "main_net_yi": -0.968
         },
         {
+          "code": "002531",
+          "name": "天顺风能",
+          "main_net_yi": -0.1755
+        },
+        {
           "code": "688411",
           "name": "海博思创",
           "main_net_yi": -0.0972
         },
         {
-          "code": "002150",
-          "name": "正泰电源",
-          "main_net_yi": -0.0029
+          "code": "002202",
+          "name": "金风科技",
+          "main_net_yi": -0.0894
         },
         {
-          "code": "688472",
-          "name": "阿特斯",
-          "main_net_yi": -0.0027
-        },
-        {
-          "code": "688063",
-          "name": "派能科技",
-          "main_net_yi": 0.0
+          "code": "002487",
+          "name": "大金重工",
+          "main_net_yi": -0.0216
         }
       ],
       "daily": [
         {
           "date": "2026-12-04",
-          "main_net_yi": -3.65,
-          "total_net_yi": -7.5,
-          "covered": 9
+          "main_net_yi": -5.1,
+          "total_net_yi": -11.3,
+          "covered": 15
         },
         {
           "date": "2026-12-07",
-          "main_net_yi": 0.34,
-          "total_net_yi": 0.18,
-          "covered": 9
+          "main_net_yi": -0.63,
+          "total_net_yi": -1.77,
+          "covered": 15
         },
         {
           "date": "2026-12-08",
-          "main_net_yi": -3.34,
-          "total_net_yi": -3.27,
-          "covered": 9
+          "main_net_yi": 1.45,
+          "total_net_yi": 2.57,
+          "covered": 15
         },
         {
           "date": "2026-12-09",
-          "main_net_yi": 0.23,
-          "total_net_yi": -0.46,
-          "covered": 9
+          "main_net_yi": 0.13,
+          "total_net_yi": -1.41,
+          "covered": 15
         },
         {
           "date": "2026-12-10",
-          "main_net_yi": 2.53,
-          "total_net_yi": 2.53,
-          "covered": 9
+          "main_net_yi": 2.67,
+          "total_net_yi": 2.82,
+          "covered": 15
         },
         {
           "date": "2026-12-11",
-          "main_net_yi": -0.49,
-          "total_net_yi": -0.46,
-          "covered": 9
+          "main_net_yi": -0.45,
+          "total_net_yi": 0.56,
+          "covered": 15
         }
       ]
     },
@@ -2446,9 +2446,9 @@
     "药": 86,
     "互金证券": 60,
     "固态锂电": 55,
-    "电力": 33,
-    "电网设备": 45,
-    "储能": 9,
+    "电力": 30,
+    "电网设备": 46,
+    "储能": 15,
     "商业航天": 44,
     "黄金白银": 22,
     "金属矿业": 39,
