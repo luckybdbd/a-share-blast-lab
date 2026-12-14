@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:14:18+08:00",
+  "generated_at": "2026-12-14T10:15:23+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.61,
+      "change_pct": 3.55,
       "constituents": 26,
-      "members": "汽车整车 +3.61%",
+      "members": "汽车整车 +3.55%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 3.23,
+      "change_pct": 3.24,
       "constituents": 9,
-      "members": "地热能 +3.23%",
+      "members": "地热能 +3.24%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "猪肉概念",
       "representative": "猪肉概念",
-      "change_pct": 2.19,
+      "change_pct": 2.12,
       "constituents": 39,
-      "members": "猪肉概念 +2.19%",
+      "members": "猪肉概念 +2.12%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "虚拟电厂",
+      "representative": "虚拟电厂",
+      "change_pct": 2.08,
+      "constituents": 79,
+      "members": "虚拟电厂 +2.08%",
+      "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 2.14,
+      "change_pct": 2.07,
       "constituents": 18,
-      "members": "水产概念 +2.14%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "共享经济",
-      "representative": "共享经济",
-      "change_pct": 2.12,
-      "constituents": 21,
-      "members": "共享经济 +2.12%",
+      "members": "水产概念 +2.07%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.61,
+      "avg_change_pct": 3.55,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.23,
+      "avg_change_pct": 3.24,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,9 +127,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.19,
+      "avg_change_pct": 2.12,
       "avg_rank": 3.0,
       "latest_rank": 3,
+      "dates": "12-14"
+    },
+    {
+      "theme": "虚拟电厂",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.08,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-14"
     },
     {
@@ -137,17 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.14,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-14"
-    },
-    {
-      "theme": "共享经济",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.12,
+      "avg_change_pct": 2.07,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
