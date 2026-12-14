@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T09:48:12+08:00",
+  "generated_at": "2026-12-14T09:49:23+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 2.94,
+      "change_pct": 2.93,
       "constituents": 26,
-      "members": "汽车整车 +2.94%",
+      "members": "汽车整车 +2.93%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 2.75,
+      "change_pct": 2.81,
       "constituents": 9,
-      "members": "地热能 +2.75%",
+      "members": "地热能 +2.81%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "猪肉概念",
       "representative": "猪肉概念",
-      "change_pct": 2.42,
+      "change_pct": 2.36,
       "constituents": 39,
-      "members": "猪肉概念 +2.42%",
+      "members": "猪肉概念 +2.36%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "鸡肉概念",
       "representative": "鸡肉概念",
-      "change_pct": 2.37,
+      "change_pct": 2.25,
       "constituents": 20,
-      "members": "鸡肉概念 +2.37%",
+      "members": "鸡肉概念 +2.25%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
-      "theme": "无线充电",
-      "representative": "无线充电",
-      "change_pct": 2.27,
-      "constituents": 42,
-      "members": "无线充电 +2.27%",
+      "theme": "游戏概念/短剧互动游戏",
+      "representative": "游戏概念",
+      "change_pct": 2.17,
+      "constituents": 109,
+      "members": "游戏概念 +2.17% / 短剧互动游戏 +1.65%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.94,
+      "avg_change_pct": 2.93,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.75,
+      "avg_change_pct": 2.81,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.42,
+      "avg_change_pct": 2.36,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14"
@@ -137,17 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.37,
+      "avg_change_pct": 2.25,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
     },
     {
-      "theme": "无线充电",
+      "theme": "游戏概念/短剧互动游戏",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.27,
+      "avg_change_pct": 2.17,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
