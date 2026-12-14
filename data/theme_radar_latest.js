@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T14:08:15+08:00",
+  "generated_at": "2026-12-14T14:09:20+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -18,18 +18,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 2.54,
+      "change_pct": 2.51,
       "constituents": 9,
-      "members": "地热能 +2.54%",
+      "members": "地热能 +2.51%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 2.36,
+      "change_pct": 2.33,
       "constituents": 9,
-      "members": "轮毂电机 +2.36%",
+      "members": "轮毂电机 +2.33%",
       "rank": 3
     },
     {
@@ -43,11 +43,11 @@ window.THEME_RADAR_DATA = {
     },
     {
       "date": "2026-12-14",
-      "theme": "绿色电力",
-      "representative": "绿色电力",
-      "change_pct": 1.99,
-      "constituents": 181,
-      "members": "绿色电力 +1.99%",
+      "theme": "鸡肉概念",
+      "representative": "鸡肉概念",
+      "change_pct": 1.97,
+      "constituents": 20,
+      "members": "鸡肉概念 +1.97%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.37,
+      "avg_change_pct": 3.36,
       "avg_rank": 2.7,
       "latest_rank": 3,
       "dates": "12-14、12-09、12-08"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.54,
+      "avg_change_pct": 2.51,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -133,11 +133,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-14"
     },
     {
-      "theme": "绿色电力",
+      "theme": "鸡肉概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.99,
+      "avg_change_pct": 1.97,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
