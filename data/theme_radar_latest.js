@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:01:25+08:00",
+  "generated_at": "2026-12-14T10:02:44+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.92,
+      "change_pct": 3.77,
       "constituents": 26,
-      "members": "汽车整车 +3.92%",
+      "members": "汽车整车 +3.77%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 3.34,
+      "change_pct": 3.26,
       "constituents": 9,
-      "members": "地热能 +3.34%",
+      "members": "地热能 +3.26%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "铜缆高速连接",
       "representative": "铜缆高速连接",
-      "change_pct": 2.56,
+      "change_pct": 2.39,
       "constituents": 41,
-      "members": "铜缆高速连接 +2.56%",
+      "members": "铜缆高速连接 +2.39%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "猪肉概念",
       "representative": "猪肉概念",
-      "change_pct": 2.37,
+      "change_pct": 2.33,
       "constituents": 39,
-      "members": "猪肉概念 +2.37%",
+      "members": "猪肉概念 +2.33%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
-      "theme": "共享经济",
-      "representative": "共享经济",
-      "change_pct": 2.27,
-      "constituents": 21,
-      "members": "共享经济 +2.27%",
+      "theme": "水产概念",
+      "representative": "水产概念",
+      "change_pct": 2.21,
+      "constituents": 18,
+      "members": "水产概念 +2.21%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.92,
+      "avg_change_pct": 3.77,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.34,
+      "avg_change_pct": 3.26,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.56,
+      "avg_change_pct": 2.39,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14"
@@ -137,17 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.37,
+      "avg_change_pct": 2.33,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
     },
     {
-      "theme": "共享经济",
+      "theme": "水产概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.27,
+      "avg_change_pct": 2.21,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
