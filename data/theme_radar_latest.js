@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T13:28:03+08:00",
+  "generated_at": "2026-12-14T13:29:04+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 2.98,
+      "change_pct": 2.97,
       "constituents": 26,
-      "members": "汽车整车 +2.98%",
+      "members": "汽车整车 +2.97%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 2.81,
+      "change_pct": 2.86,
       "constituents": 9,
-      "members": "地热能 +2.81%",
+      "members": "地热能 +2.86%",
       "rank": 2
     },
     {
@@ -34,20 +34,20 @@ window.THEME_RADAR_DATA = {
     },
     {
       "date": "2026-12-14",
-      "theme": "猪肉概念",
-      "representative": "猪肉概念",
-      "change_pct": 2.0,
-      "constituents": 39,
-      "members": "猪肉概念 +2.00%",
+      "theme": "虚拟电厂",
+      "representative": "虚拟电厂",
+      "change_pct": 2.04,
+      "constituents": 79,
+      "members": "虚拟电厂 +2.04%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
-      "theme": "虚拟电厂",
-      "representative": "虚拟电厂",
-      "change_pct": 1.99,
-      "constituents": 79,
-      "members": "虚拟电厂 +1.99%",
+      "theme": "绿色电力",
+      "representative": "绿色电力",
+      "change_pct": 2.01,
+      "constituents": 181,
+      "members": "绿色电力 +2.01%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.98,
+      "avg_change_pct": 2.97,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.81,
+      "avg_change_pct": 2.86,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-14"
-    },
-    {
-      "theme": "猪肉概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.0,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-14"
     },
     {
@@ -137,7 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.99,
+      "avg_change_pct": 2.04,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-14"
+    },
+    {
+      "theme": "绿色电力",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.01,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
