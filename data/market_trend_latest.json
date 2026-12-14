@@ -1,7 +1,7 @@
 {
   "dataDate": "2026-12-14",
-  "generatedAt": "2026-12-14 12:27",
-  "reportGeneratedAt": "2026-12-14 12:27",
+  "generatedAt": "2026-12-14 12:55",
+  "reportGeneratedAt": "2026-12-14 12:55",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-14.xlsx",
@@ -53,8 +53,8 @@
       "name": "电力",
       "date": "2026-12-14",
       "total": 30,
-      "bull": 24,
-      "turnBull": 3,
+      "bull": 25,
+      "turnBull": 2,
       "turnBear": 3,
       "bear": 0,
       "newBull": 0,
@@ -62,80 +62,80 @@
       "direct": 0,
       "positive": 12,
       "negative": 0,
-      "bullPct": 80.0,
+      "bullPct": 83.33,
       "state": "转多确认",
       "action": "修复进入确认，观察扩散",
-      "change": "多 8→24；空转多 20→3；多转空 3→3；空 2→0",
+      "change": "多 8→25；空转多 20→2；多转空 3→3；空 2→0",
       "id": "power",
       "code": "POWER",
       "score": 80.0,
       "fulfilled": 12,
-      "netBias": 24,
+      "netBias": 25,
       "phase": "转多兑现",
       "badge": "扩散确认",
       "tone": "lime",
-      "setup": "3",
+      "setup": "2",
       "setupCaption": "空转多候选",
       "confirmValue": "12",
       "confirmCaption": "今日转多确认",
-      "thesis": "多头 24/30，空头 0；空转多候选 3，今日转多确认 12，反向转空 3。多 8→24；空转多 20→3；多转空 3→3；空 2→0，修复进入确认，观察扩散。",
+      "thesis": "多头 25/30，空头 0；空转多候选 2，今日转多确认 12，反向转空 3。多 8→25；空转多 20→2；多转空 3→3；空 2→0，修复进入确认，观察扩散。",
       "history": [
         {
           "date": "2026-12-04",
           "bull": 6,
           "turnBull": 1,
-          "turnBear": 20,
+          "turnBear": 21,
           "bear": 2,
-          "bullPct": 20.69
+          "bullPct": 20.0
         },
         {
           "date": "2026-12-07",
           "bull": 3,
           "turnBull": 2,
-          "turnBear": 24,
+          "turnBear": 25,
           "bear": 0,
-          "bullPct": 10.34
+          "bullPct": 10.0
         },
         {
           "date": "2026-12-08",
           "bull": 12,
           "turnBull": 1,
-          "turnBear": 14,
+          "turnBear": 15,
           "bear": 2,
-          "bullPct": 41.38
+          "bullPct": 40.0
         },
         {
           "date": "2026-12-09",
           "bull": 8,
           "turnBull": 0,
-          "turnBear": 20,
+          "turnBear": 21,
           "bear": 1,
-          "bullPct": 27.59
+          "bullPct": 26.67
         },
         {
           "date": "2026-12-10",
           "bull": 6,
           "turnBull": 3,
-          "turnBear": 19,
+          "turnBear": 20,
           "bear": 1,
-          "bullPct": 20.69
+          "bullPct": 20.0
         },
         {
           "date": "2026-12-11",
           "bull": 10,
-          "turnBull": 15,
+          "turnBull": 16,
           "turnBear": 2,
           "bear": 2,
-          "bullPct": 34.48
+          "bullPct": 33.33
         },
         {
           "date": "2026-12-14",
           "total": 30,
-          "bull": 24,
-          "turnBull": 3,
+          "bull": 25,
+          "turnBull": 2,
           "turnBear": 3,
           "bear": 0,
-          "bullPct": 80.0
+          "bullPct": 83.33
         }
       ]
     },
@@ -174,49 +174,49 @@
           "date": "2026-12-04",
           "bull": 27,
           "turnBull": 0,
-          "turnBear": 16,
+          "turnBear": 17,
           "bear": 2,
-          "bullPct": 60.0
+          "bullPct": 58.7
         },
         {
           "date": "2026-12-07",
           "bull": 5,
           "turnBull": 1,
-          "turnBear": 37,
+          "turnBear": 38,
           "bear": 2,
-          "bullPct": 11.11
+          "bullPct": 10.87
         },
         {
           "date": "2026-12-08",
           "bull": 14,
           "turnBull": 1,
-          "turnBear": 25,
+          "turnBear": 26,
           "bear": 5,
-          "bullPct": 31.11
+          "bullPct": 30.43
         },
         {
           "date": "2026-12-09",
           "bull": 9,
           "turnBull": 2,
-          "turnBear": 31,
+          "turnBear": 32,
           "bear": 3,
-          "bullPct": 20.0
+          "bullPct": 19.57
         },
         {
           "date": "2026-12-10",
           "bull": 11,
-          "turnBull": 8,
+          "turnBull": 9,
           "turnBear": 26,
           "bear": 0,
-          "bullPct": 24.44
+          "bullPct": 23.91
         },
         {
           "date": "2026-12-11",
-          "bull": 17,
+          "bull": 18,
           "turnBull": 19,
           "turnBear": 4,
           "bear": 5,
-          "bullPct": 37.78
+          "bullPct": 39.13
         },
         {
           "date": "2026-12-14",
@@ -2143,16 +2143,16 @@
         ]
       },
       {
-        "id": "repair:solid-state-battery",
-        "kind": "repair",
-        "name": "固态锂电",
-        "group_id": "solid-state-battery",
-        "color": "#bf2f45",
-        "delta": 40,
+        "id": "pressure:power",
+        "kind": "pressure",
+        "name": "电力",
+        "group_id": "power",
+        "color": "#187348",
+        "delta": -1,
         "values": [
-          1,
-          43,
-          41
+          3,
+          16,
+          2
         ]
       }
     ]
