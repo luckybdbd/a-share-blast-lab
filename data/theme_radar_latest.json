@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T13:52:05+08:00",
+  "generated_at": "2026-12-14T13:54:07+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 2.64,
+      "change_pct": 2.77,
       "constituents": 26,
-      "members": "汽车整车 +2.64%",
+      "members": "汽车整车 +2.77%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 2.31,
+      "change_pct": 2.42,
       "constituents": 9,
-      "members": "地热能 +2.31%",
+      "members": "地热能 +2.42%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 2.18,
+      "change_pct": 2.37,
       "constituents": 9,
-      "members": "轮毂电机 +2.18%",
+      "members": "轮毂电机 +2.37%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "猪肉概念",
       "representative": "猪肉概念",
-      "change_pct": 1.66,
+      "change_pct": 1.81,
       "constituents": 39,
-      "members": "猪肉概念 +1.66%",
+      "members": "猪肉概念 +1.81%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "绿色电力",
       "representative": "绿色电力",
-      "change_pct": 1.64,
+      "change_pct": 1.72,
       "constituents": 181,
-      "members": "绿色电力 +1.64%",
+      "members": "绿色电力 +1.72%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.31,
+      "avg_change_pct": 3.37,
       "avg_rank": 2.7,
       "latest_rank": 3,
       "dates": "12-14、12-09、12-08"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.64,
+      "avg_change_pct": 2.77,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.31,
+      "avg_change_pct": 2.42,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.66,
+      "avg_change_pct": 1.81,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.64,
+      "avg_change_pct": 1.72,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
