@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T13:27:05+08:00",
+  "generated_at": "2026-12-14T13:28:03+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,36 +9,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 2.95,
+      "change_pct": 2.98,
       "constituents": 26,
-      "members": "汽车整车 +2.95%",
+      "members": "汽车整车 +2.98%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 2.78,
+      "change_pct": 2.81,
       "constituents": 9,
-      "members": "地热能 +2.78%",
+      "members": "地热能 +2.81%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 2.18,
+      "change_pct": 2.17,
       "constituents": 9,
-      "members": "轮毂电机 +2.18%",
+      "members": "轮毂电机 +2.17%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "猪肉概念",
       "representative": "猪肉概念",
-      "change_pct": 2.05,
+      "change_pct": 2.0,
       "constituents": 39,
-      "members": "猪肉概念 +2.05%",
+      "members": "猪肉概念 +2.00%",
       "rank": 4
     },
     {
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.95,
+      "avg_change_pct": 2.98,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.78,
+      "avg_change_pct": 2.81,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.05,
+      "avg_change_pct": 2.0,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
