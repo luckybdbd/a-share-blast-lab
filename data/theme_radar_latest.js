@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:49:08+08:00",
+  "generated_at": "2026-12-14T10:49:42+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.76,
+      "change_pct": 3.79,
       "constituents": 26,
-      "members": "汽车整车 +3.76%",
+      "members": "汽车整车 +3.79%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 3.51,
+      "change_pct": 3.62,
       "constituents": 9,
-      "members": "地热能 +3.51%",
+      "members": "地热能 +3.62%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 2.82,
+      "change_pct": 3.08,
       "constituents": 9,
-      "members": "轮毂电机 +2.82%",
+      "members": "轮毂电机 +3.08%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "机器人",
       "representative": "减速器",
-      "change_pct": 2.73,
+      "change_pct": 2.94,
       "constituents": 483,
-      "members": "减速器 +2.73% / 机器人执行器 +2.53% / 人形机器人 +2.10% / 机器视觉 +0.71%",
+      "members": "减速器 +2.94% / 机器人执行器 +2.76% / 人形机器人 +2.29% / 机器视觉 +0.86%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "共享经济",
       "representative": "共享经济",
-      "change_pct": 2.52,
+      "change_pct": 2.61,
       "constituents": 21,
-      "members": "共享经济 +2.52%",
+      "members": "共享经济 +2.61%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.52,
+      "avg_change_pct": 3.61,
       "avg_rank": 2.7,
       "latest_rank": 3,
       "dates": "12-14、12-09、12-08"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.18,
+      "avg_change_pct": 3.25,
       "avg_rank": 3.3,
       "latest_rank": 4,
       "dates": "12-14、12-09、12-08"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.76,
+      "avg_change_pct": 3.79,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.51,
+      "avg_change_pct": 3.62,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.52,
+      "avg_change_pct": 2.61,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
