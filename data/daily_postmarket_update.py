@@ -350,9 +350,25 @@ def main() -> int:
     parser.add_argument("--date", help="指定交易日；默认使用最新报告")
     parser.add_argument("--wait-minutes", type=int, default=15)
     parser.add_argument("--skip-publish", action="store_true")
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="允许在交易日 15:00 前强制运行；正常盘后任务无需使用",
+    )
     args = parser.parse_args()
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
+    current = datetime.now(CHINA_TZ)
+    if (
+        current.weekday() < 5
+        and current.time() < clock_time(15, 0)
+        and not args.force
+    ):
+        log(
+            "[SKIP] 盘后更新禁止在 15:00 前运行，"
+            "避免把盘中页面覆盖成旧交易日数据"
+        )
+        return 0
     if LOCK_PATH.exists():
         try:
             old_pid = int(LOCK_PATH.read_text(encoding="ascii").strip())
