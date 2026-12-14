@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T09:43:09+08:00",
+  "generated_at": "2026-12-14T09:44:00+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,28 +9,19 @@
       "date": "2026-12-14",
       "theme": "游戏概念/短剧互动游戏",
       "representative": "游戏概念",
-      "change_pct": 3.12,
+      "change_pct": 2.92,
       "constituents": 109,
-      "members": "游戏概念 +3.12% / 短剧互动游戏 +2.66%",
+      "members": "游戏概念 +2.92% / 短剧互动游戏 +2.52%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.06,
+      "change_pct": 2.92,
       "constituents": 26,
-      "members": "汽车整车 +3.06%",
+      "members": "汽车整车 +2.92%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "鸡肉概念",
-      "representative": "鸡肉概念",
-      "change_pct": 2.85,
-      "constituents": 20,
-      "members": "鸡肉概念 +2.85%",
-      "rank": 3
     },
     {
       "date": "2026-12-14",
@@ -39,19 +30,38 @@
       "change_pct": 2.84,
       "constituents": 35,
       "members": "智谱AI概念 +2.84%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "鸡肉概念",
+      "representative": "鸡肉概念",
+      "change_pct": 2.78,
+      "constituents": 20,
+      "members": "鸡肉概念 +2.78%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
-      "theme": "电子竞技",
-      "representative": "电子竞技",
-      "change_pct": 2.79,
-      "constituents": 35,
-      "members": "电子竞技 +2.79%",
+      "theme": "机器人",
+      "representative": "机器人执行器",
+      "change_pct": 2.73,
+      "constituents": 483,
+      "members": "机器人执行器 +2.73% / 减速器 +2.21% / 人形机器人 +2.10% / 机器视觉 +0.96%",
       "rank": 5
     }
   ],
   "five_day": [
+    {
+      "theme": "机器人",
+      "current_streak": 1,
+      "max_streak": 2,
+      "appearances": 3,
+      "avg_change_pct": 3.18,
+      "avg_rank": 3.7,
+      "latest_rank": 5,
+      "dates": "12-14、12-09、12-08"
+    },
     {
       "theme": "社区团购",
       "current_streak": 0,
@@ -83,16 +93,6 @@
       "dates": "12-11、12-10"
     },
     {
-      "theme": "机器人",
-      "current_streak": 0,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 3.4,
-      "avg_rank": 3.0,
-      "latest_rank": 2,
-      "dates": "12-09、12-08"
-    },
-    {
       "theme": "托育服务",
       "current_streak": 0,
       "max_streak": 1,
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.12,
+      "avg_change_pct": 2.92,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,19 +117,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.06,
+      "avg_change_pct": 2.92,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-14"
-    },
-    {
-      "theme": "鸡肉概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.85,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-14"
     },
     {
@@ -138,18 +128,18 @@
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 2.84,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-14"
     },
     {
-      "theme": "电子竞技",
+      "theme": "鸡肉概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.79,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 2.78,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-14"
     },
     {
