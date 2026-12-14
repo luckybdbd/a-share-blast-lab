@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:19:39+08:00",
+  "generated_at": "2026-12-14T10:20:37+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.9,
+      "change_pct": 3.84,
       "constituents": 26,
-      "members": "汽车整车 +3.90%",
+      "members": "汽车整车 +3.84%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 3.35,
+      "change_pct": 3.26,
       "constituents": 9,
-      "members": "地热能 +3.35%",
+      "members": "地热能 +3.26%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 2.63,
+      "change_pct": 2.5,
       "constituents": 9,
-      "members": "轮毂电机 +2.63%",
+      "members": "轮毂电机 +2.50%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "锂矿概念",
+      "representative": "锂矿概念",
+      "change_pct": 2.34,
+      "constituents": 39,
+      "members": "锂矿概念 +2.34%",
+      "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "共享经济",
       "representative": "共享经济",
-      "change_pct": 2.34,
+      "change_pct": 2.29,
       "constituents": 21,
-      "members": "共享经济 +2.34%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "无线充电",
-      "representative": "无线充电",
-      "change_pct": 2.33,
-      "constituents": 42,
-      "members": "无线充电 +2.33%",
+      "members": "共享经济 +2.29%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.46,
+      "avg_change_pct": 3.42,
       "avg_rank": 2.7,
       "latest_rank": 3,
       "dates": "12-14、12-09、12-08"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.9,
+      "avg_change_pct": 3.84,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,13 +117,13 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.35,
+      "avg_change_pct": 3.26,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
     },
     {
-      "theme": "共享经济",
+      "theme": "锂矿概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
@@ -133,11 +133,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-14"
     },
     {
-      "theme": "无线充电",
+      "theme": "共享经济",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.33,
+      "avg_change_pct": 2.29,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
