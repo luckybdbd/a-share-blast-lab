@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:12:46+08:00",
+  "generated_at": "2026-12-14T10:13:18+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.39,
+      "change_pct": 3.45,
       "constituents": 26,
-      "members": "汽车整车 +3.39%",
+      "members": "汽车整车 +3.45%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 3.02,
+      "change_pct": 3.13,
       "constituents": 9,
-      "members": "地热能 +3.02%",
+      "members": "地热能 +3.13%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "猪肉概念",
       "representative": "猪肉概念",
-      "change_pct": 2.44,
+      "change_pct": 2.2,
       "constituents": 39,
-      "members": "猪肉概念 +2.44%",
+      "members": "猪肉概念 +2.20%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "鸡肉概念",
-      "representative": "鸡肉概念",
-      "change_pct": 2.35,
-      "constituents": 20,
-      "members": "鸡肉概念 +2.35%",
-      "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "水产概念",
       "representative": "水产概念",
-      "change_pct": 2.25,
+      "change_pct": 2.2,
       "constituents": 18,
-      "members": "水产概念 +2.25%",
+      "members": "水产概念 +2.20%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "鸡肉概念",
+      "representative": "鸡肉概念",
+      "change_pct": 2.01,
+      "constituents": 20,
+      "members": "鸡肉概念 +2.01%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.39,
+      "avg_change_pct": 3.45,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.02,
+      "avg_change_pct": 3.13,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,19 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.44,
+      "avg_change_pct": 2.2,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-14"
-    },
-    {
-      "theme": "鸡肉概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.35,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-14"
     },
     {
@@ -147,7 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.25,
+      "avg_change_pct": 2.2,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-14"
+    },
+    {
+      "theme": "鸡肉概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.01,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
