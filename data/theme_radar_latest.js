@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T09:33:27+08:00",
+  "generated_at": "2026-12-14T09:34:58+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
   "daily_top": [
     {
       "date": "2026-12-14",
+      "theme": "游戏概念/短剧互动游戏",
+      "representative": "游戏概念",
+      "change_pct": 3.19,
+      "constituents": 109,
+      "members": "游戏概念 +3.19% / 短剧互动游戏 +2.91%",
+      "rank": 1
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "AI视频",
+      "representative": "AI视频",
+      "change_pct": 3.08,
+      "constituents": 33,
+      "members": "AI视频 +3.08%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-14",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 3.05,
+      "change_pct": 2.84,
       "constituents": 483,
-      "members": "机器人执行器 +3.05% / 减速器 +2.65% / 人形机器人 +2.32% / 机器视觉 +1.59%",
-      "rank": 1
+      "members": "机器人执行器 +2.84% / 减速器 +2.29% / 人形机器人 +2.10% / 机器视觉 +1.11%",
+      "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "智谱AI概念",
       "representative": "智谱AI概念",
-      "change_pct": 2.67,
+      "change_pct": 2.83,
       "constituents": 35,
-      "members": "智谱AI概念 +2.67%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为昇腾",
-      "change_pct": 2.63,
-      "constituents": 188,
-      "members": "华为昇腾 +2.63% / 华为欧拉 +2.47% / 华为鲲鹏 +1.88%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-14",
-      "theme": "Kimi概念",
-      "representative": "Kimi概念",
-      "change_pct": 2.56,
-      "constituents": 17,
-      "members": "Kimi概念 +2.56%",
+      "members": "智谱AI概念 +2.83%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
-      "theme": "物理AI",
-      "representative": "物理AI",
-      "change_pct": 2.39,
-      "constituents": 89,
-      "members": "物理AI +2.39%",
+      "theme": "电子竞技",
+      "representative": "电子竞技",
+      "change_pct": 2.78,
+      "constituents": 35,
+      "members": "电子竞技 +2.78%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.28,
-      "avg_rank": 2.3,
-      "latest_rank": 1,
+      "avg_change_pct": 3.21,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-14、12-09、12-08"
     },
     {
@@ -103,41 +103,41 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-08"
     },
     {
-      "theme": "智谱AI概念",
+      "theme": "游戏概念/短剧互动游戏",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.67,
+      "avg_change_pct": 3.19,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-14"
+    },
+    {
+      "theme": "AI视频",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.08,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
     },
     {
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "theme": "智谱AI概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.63,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-14"
-    },
-    {
-      "theme": "Kimi概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.56,
+      "avg_change_pct": 2.83,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
     },
     {
-      "theme": "物理AI",
+      "theme": "电子竞技",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.39,
+      "avg_change_pct": 2.78,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
