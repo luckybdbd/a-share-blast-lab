@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T09:54:12+08:00",
+  "generated_at": "2026-12-14T09:55:13+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.66,
+      "change_pct": 3.78,
       "constituents": 26,
-      "members": "汽车整车 +3.66%",
+      "members": "汽车整车 +3.78%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 2.95,
+      "change_pct": 3.22,
       "constituents": 9,
-      "members": "地热能 +2.95%",
+      "members": "地热能 +3.22%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "铜缆高速连接",
       "representative": "铜缆高速连接",
-      "change_pct": 2.7,
+      "change_pct": 3.1,
       "constituents": 41,
-      "members": "铜缆高速连接 +2.70%",
+      "members": "铜缆高速连接 +3.10%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "无线充电",
       "representative": "无线充电",
-      "change_pct": 2.59,
+      "change_pct": 2.83,
       "constituents": 42,
-      "members": "无线充电 +2.59%",
+      "members": "无线充电 +2.83%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
-      "theme": "智谱AI概念",
-      "representative": "智谱AI概念",
-      "change_pct": 2.5,
-      "constituents": 35,
-      "members": "智谱AI概念 +2.50%",
+      "theme": "3D玻璃",
+      "representative": "3D玻璃",
+      "change_pct": 2.78,
+      "constituents": 14,
+      "members": "3D玻璃 +2.78%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.66,
+      "avg_change_pct": 3.78,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.95,
+      "avg_change_pct": 3.22,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.7,
+      "avg_change_pct": 3.1,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14"
@@ -137,17 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.59,
+      "avg_change_pct": 2.83,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
     },
     {
-      "theme": "智谱AI概念",
+      "theme": "3D玻璃",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.5,
+      "avg_change_pct": 2.78,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
