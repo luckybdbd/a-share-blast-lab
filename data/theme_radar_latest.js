@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:32:34+08:00",
+  "generated_at": "2026-12-14T10:33:58+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.95,
+      "change_pct": 3.88,
       "constituents": 26,
-      "members": "汽车整车 +3.95%",
+      "members": "汽车整车 +3.88%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 3.64,
+      "change_pct": 3.43,
       "constituents": 9,
-      "members": "地热能 +3.64%",
+      "members": "地热能 +3.43%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 3.57,
+      "change_pct": 3.42,
       "constituents": 483,
-      "members": "机器人执行器 +3.57% / 减速器 +3.50% / 人形机器人 +2.83% / 机器视觉 +1.35%",
+      "members": "机器人执行器 +3.42% / 减速器 +3.39% / 人形机器人 +2.65% / 机器视觉 +1.16%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
       "theme": "轮毂电机",
       "representative": "轮毂电机",
-      "change_pct": 3.26,
+      "change_pct": 3.21,
       "constituents": 9,
-      "members": "轮毂电机 +3.26%",
+      "members": "轮毂电机 +3.21%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
-      "theme": "无线充电",
-      "representative": "无线充电",
-      "change_pct": 2.77,
-      "constituents": 42,
-      "members": "无线充电 +2.77%",
+      "theme": "汽车电子/消费电子概念/小米汽车",
+      "representative": "华为汽车",
+      "change_pct": 2.59,
+      "constituents": 692,
+      "members": "华为汽车 +2.59% / 小米汽车 +2.44% / 汽车热管理 +1.97% / 电子烟 +1.83% / 汽车电子 +1.59% / 消费电子概念 +1.47%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.67,
+      "avg_change_pct": 3.65,
       "avg_rank": 3.0,
       "latest_rank": 4,
       "dates": "12-14、12-09、12-08"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 2,
       "appearances": 3,
-      "avg_change_pct": 3.46,
+      "avg_change_pct": 3.41,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14、12-09、12-08"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.95,
+      "avg_change_pct": 3.88,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,17 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.64,
+      "avg_change_pct": 3.43,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
     },
     {
-      "theme": "无线充电",
+      "theme": "汽车电子/消费电子概念/小米汽车",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.77,
+      "avg_change_pct": 2.59,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
