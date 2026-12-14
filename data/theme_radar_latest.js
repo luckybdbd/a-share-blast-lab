@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:06:17+08:00",
+  "generated_at": "2026-12-14T10:07:17+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 3.7,
+      "change_pct": 3.71,
       "constituents": 26,
-      "members": "汽车整车 +3.70%",
+      "members": "汽车整车 +3.71%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 3.18,
+      "change_pct": 3.25,
       "constituents": 9,
-      "members": "地热能 +3.18%",
+      "members": "地热能 +3.25%",
       "rank": 2
     },
     {
       "date": "2026-12-14",
       "theme": "猪肉概念",
       "representative": "猪肉概念",
-      "change_pct": 2.3,
+      "change_pct": 2.37,
       "constituents": 39,
-      "members": "猪肉概念 +2.30%",
+      "members": "猪肉概念 +2.37%",
       "rank": 3
     },
     {
       "date": "2026-12-14",
-      "theme": "水产概念",
-      "representative": "水产概念",
-      "change_pct": 2.16,
-      "constituents": 18,
-      "members": "水产概念 +2.16%",
+      "theme": "熔盐储能",
+      "representative": "熔盐储能",
+      "change_pct": 2.22,
+      "constituents": 12,
+      "members": "熔盐储能 +2.22%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
       "theme": "鸡肉概念",
       "representative": "鸡肉概念",
-      "change_pct": 2.15,
+      "change_pct": 2.2,
       "constituents": 20,
-      "members": "鸡肉概念 +2.15%",
+      "members": "鸡肉概念 +2.20%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.7,
+      "avg_change_pct": 3.71,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.18,
+      "avg_change_pct": 3.25,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,17 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.3,
+      "avg_change_pct": 2.37,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14"
     },
     {
-      "theme": "水产概念",
+      "theme": "熔盐储能",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.16,
+      "avg_change_pct": 2.22,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
@@ -147,7 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.15,
+      "avg_change_pct": 2.2,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
