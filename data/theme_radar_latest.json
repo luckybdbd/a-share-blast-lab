@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T14:23:04+08:00",
+  "generated_at": "2026-12-14T14:25:18+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-14午盘",
@@ -9,18 +9,18 @@
       "date": "2026-12-14",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 2.93,
+      "change_pct": 2.86,
       "constituents": 26,
-      "members": "汽车整车 +2.93%",
+      "members": "汽车整车 +2.86%",
       "rank": 1
     },
     {
       "date": "2026-12-14",
       "theme": "地热能",
       "representative": "地热能",
-      "change_pct": 2.85,
+      "change_pct": 2.83,
       "constituents": 9,
-      "members": "地热能 +2.85%",
+      "members": "地热能 +2.83%",
       "rank": 2
     },
     {
@@ -36,18 +36,18 @@
       "date": "2026-12-14",
       "theme": "猪肉概念",
       "representative": "猪肉概念",
-      "change_pct": 2.06,
+      "change_pct": 2.04,
       "constituents": 39,
-      "members": "猪肉概念 +2.06%",
+      "members": "猪肉概念 +2.04%",
       "rank": 4
     },
     {
       "date": "2026-12-14",
-      "theme": "绿色电力",
-      "representative": "绿色电力",
-      "change_pct": 2.03,
-      "constituents": 181,
-      "members": "绿色电力 +2.03%",
+      "theme": "鸡肉概念",
+      "representative": "鸡肉概念",
+      "change_pct": 2.01,
+      "constituents": 20,
+      "members": "鸡肉概念 +2.01%",
       "rank": 5
     }
   ],
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.93,
+      "avg_change_pct": 2.86,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.85,
+      "avg_change_pct": 2.83,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
@@ -127,17 +127,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.06,
+      "avg_change_pct": 2.04,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
     },
     {
-      "theme": "绿色电力",
+      "theme": "鸡肉概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.03,
+      "avg_change_pct": 2.01,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
