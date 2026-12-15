@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T11:30:18+08:00",
+  "generated_at": "2026-12-15T11:32:18+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.7,
+      "change_pct": 1.71,
       "constituents": 477,
-      "members": "机器人执行器 +1.70% / 减速器 +1.17% / 人形机器人 +0.70% / 机器视觉 -0.41%",
+      "members": "机器人执行器 +1.71% / 减速器 +1.18% / 人形机器人 +0.70% / 机器视觉 -0.42%",
       "rank": 1
     },
     {
@@ -36,9 +36,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "青蒿素",
       "representative": "青蒿素",
-      "change_pct": 0.78,
+      "change_pct": 0.79,
       "constituents": 11,
-      "members": "青蒿素 +0.78%",
+      "members": "青蒿素 +0.79%",
       "rank": 4
     },
     {
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.6,
+      "avg_change_pct": 1.61,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.78,
+      "avg_change_pct": 0.79,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15"
