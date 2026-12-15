@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T11:28:21+08:00",
+  "generated_at": "2026-12-15T11:29:40+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.76,
+      "change_pct": 1.62,
       "constituents": 477,
-      "members": "机器人执行器 +1.76% / 减速器 +1.26% / 人形机器人 +0.80% / 机器视觉 -0.33%",
+      "members": "机器人执行器 +1.62% / 减速器 +1.10% / 人形机器人 +0.65% / 机器视觉 -0.46%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "同步磁阻电机",
       "representative": "同步磁阻电机",
-      "change_pct": 1.46,
+      "change_pct": 1.35,
       "constituents": 7,
-      "members": "同步磁阻电机 +1.46%",
+      "members": "同步磁阻电机 +1.35%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.1,
+      "change_pct": 0.98,
       "constituents": 12,
-      "members": "PLC概念 +1.10%",
+      "members": "PLC概念 +0.98%",
       "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "青蒿素",
       "representative": "青蒿素",
-      "change_pct": 0.82,
+      "change_pct": 0.78,
       "constituents": 11,
-      "members": "青蒿素 +0.82%",
+      "members": "青蒿素 +0.78%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
       "theme": "科创板做市股",
       "representative": "科创板做市股",
-      "change_pct": 0.76,
+      "change_pct": 0.67,
       "constituents": 45,
-      "members": "科创板做市股 +0.76%",
+      "members": "科创板做市股 +0.67%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.07,
+      "avg_change_pct": 2.02,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.86,
+      "avg_change_pct": 1.8,
       "avg_rank": 2.5,
       "latest_rank": 3,
       "dates": "12-15、12-09"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.64,
+      "avg_change_pct": 1.56,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.82,
+      "avg_change_pct": 0.78,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.76,
+      "avg_change_pct": 0.67,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
