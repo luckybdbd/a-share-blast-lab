@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T09:43:21+08:00",
+  "generated_at": "2026-12-15T09:44:49+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "退税商店",
       "representative": "退税商店",
-      "change_pct": 1.85,
+      "change_pct": 1.7,
       "constituents": 21,
-      "members": "退税商店 +1.85%",
+      "members": "退税商店 +1.70%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 0.49,
+      "change_pct": 0.39,
       "constituents": 26,
-      "members": "汽车整车 +0.49%",
+      "members": "汽车整车 +0.39%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "共享经济",
-      "representative": "共享经济",
-      "change_pct": 0.29,
-      "constituents": 21,
-      "members": "共享经济 +0.29%",
-      "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 0.28,
+      "change_pct": 0.29,
       "constituents": 19,
-      "members": "免税概念 +0.28%",
+      "members": "免税概念 +0.29%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "农村电商",
+      "representative": "农村电商",
+      "change_pct": 0.28,
+      "constituents": 9,
+      "members": "农村电商 +0.28%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "青蒿素",
-      "representative": "青蒿素",
-      "change_pct": 0.27,
-      "constituents": 11,
-      "members": "青蒿素 +0.27%",
+      "theme": "共享经济",
+      "representative": "共享经济",
+      "change_pct": 0.25,
+      "constituents": 21,
+      "members": "共享经济 +0.25%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.67,
+      "avg_change_pct": 1.61,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-14"
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.18,
-      "avg_rank": 3.5,
-      "latest_rank": 3,
+      "avg_change_pct": 1.16,
+      "avg_rank": 4.5,
+      "latest_rank": 5,
       "dates": "12-15、12-14"
     },
     {
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.85,
+      "avg_change_pct": 1.7,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-15"
@@ -107,19 +107,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.28,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 0.29,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-15"
     },
     {
-      "theme": "青蒿素",
+      "theme": "农村电商",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.27,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 0.28,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-15"
     },
     {
