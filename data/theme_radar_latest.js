@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:39:01+08:00",
+  "generated_at": "2026-12-15T10:40:00+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.09,
+      "change_pct": 1.22,
       "constituents": 477,
-      "members": "机器人执行器 +1.09% / 减速器 +0.80% / 人形机器人 +0.31% / 机器视觉 -0.64%",
+      "members": "机器人执行器 +1.22% / 减速器 +0.86% / 人形机器人 +0.38% / 机器视觉 -0.60%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "共享经济",
       "representative": "共享经济",
-      "change_pct": 0.8,
+      "change_pct": 0.79,
       "constituents": 21,
-      "members": "共享经济 +0.80%",
+      "members": "共享经济 +0.79%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 0.71,
+      "change_pct": 0.75,
       "constituents": 26,
-      "members": "汽车整车 +0.71%",
+      "members": "汽车整车 +0.75%",
       "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "青蒿素",
       "representative": "青蒿素",
-      "change_pct": 0.7,
+      "change_pct": 0.71,
       "constituents": 11,
-      "members": "青蒿素 +0.70%",
+      "members": "青蒿素 +0.71%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "噪声防治",
-      "representative": "噪声防治",
-      "change_pct": 0.57,
-      "constituents": 9,
-      "members": "噪声防治 +0.57%",
+      "theme": "PLC概念",
+      "representative": "PLC概念",
+      "change_pct": 0.63,
+      "constituents": 12,
+      "members": "PLC概念 +0.63%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.77,
+      "avg_change_pct": 1.79,
       "avg_rank": 2.0,
       "latest_rank": 3,
       "dates": "12-15、12-14"
@@ -77,9 +77,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.3,
+      "avg_change_pct": 1.36,
       "avg_rank": 3.0,
       "latest_rank": 1,
+      "dates": "12-15、12-09"
+    },
+    {
+      "theme": "PLC概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 1.62,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
       "dates": "12-15、12-09"
     },
     {
@@ -107,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.7,
+      "avg_change_pct": 0.71,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-15"
-    },
-    {
-      "theme": "噪声防治",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.57,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-15"
     },
     {
@@ -130,16 +130,6 @@ window.THEME_RADAR_DATA = {
       "avg_change_pct": 2.68,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-09"
-    },
-    {
-      "theme": "PLC概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.62,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
       "dates": "12-09"
     },
     {
