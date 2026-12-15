@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T14:29:25+08:00",
+  "generated_at": "2026-12-15T14:30:55+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 2.87,
+      "change_pct": 2.81,
       "constituents": 28,
-      "members": "高带宽内存 +2.87%",
+      "members": "高带宽内存 +2.81%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 2.33,
+      "change_pct": 2.24,
       "constituents": 477,
-      "members": "机器人执行器 +2.33% / 减速器 +2.08% / 人形机器人 +1.76% / 机器视觉 +0.61%",
+      "members": "机器人执行器 +2.24% / 减速器 +2.03% / 人形机器人 +1.69% / 机器视觉 +0.56%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "中芯概念",
       "representative": "中芯概念",
-      "change_pct": 1.89,
+      "change_pct": 1.86,
       "constituents": 66,
-      "members": "中芯概念 +1.89%",
+      "members": "中芯概念 +1.86%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "第四代半导体",
-      "representative": "第四代半导体",
-      "change_pct": 1.89,
-      "constituents": 5,
-      "members": "第四代半导体 +1.89%",
-      "rank": 4
     },
     {
       "date": "2026-12-15",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 1.84,
+      "change_pct": 1.82,
       "constituents": 19,
-      "members": "智能音箱 +1.84%",
+      "members": "智能音箱 +1.82%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "第四代半导体",
+      "representative": "第四代半导体",
+      "change_pct": 1.82,
+      "constituents": 5,
+      "members": "第四代半导体 +1.82%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.92,
+      "avg_change_pct": 1.88,
       "avg_rank": 3.5,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.87,
+      "avg_change_pct": 2.81,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-15"
@@ -97,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.89,
+      "avg_change_pct": 1.86,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-15"
-    },
-    {
-      "theme": "第四代半导体",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.89,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-15"
     },
     {
@@ -117,7 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.84,
+      "avg_change_pct": 1.82,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-15"
+    },
+    {
+      "theme": "第四代半导体",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.82,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
