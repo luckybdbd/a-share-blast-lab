@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T09:54:34+08:00",
+  "generated_at": "2026-12-15T09:55:47+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 0.92,
+      "change_pct": 0.81,
       "constituents": 26,
-      "members": "汽车整车 +0.92%",
+      "members": "汽车整车 +0.81%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "退税商店",
       "representative": "退税商店",
-      "change_pct": 0.36,
+      "change_pct": 0.41,
       "constituents": 21,
-      "members": "退税商店 +0.36%",
+      "members": "退税商店 +0.41%",
       "rank": 2
     },
     {
@@ -34,20 +34,20 @@ window.THEME_RADAR_DATA = {
     },
     {
       "date": "2026-12-15",
-      "theme": "青蒿素",
-      "representative": "青蒿素",
-      "change_pct": 0.05,
-      "constituents": 11,
-      "members": "青蒿素 +0.05%",
+      "theme": "券商金股",
+      "representative": "券商金股",
+      "change_pct": 0.03,
+      "constituents": 28,
+      "members": "券商金股 +0.03%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "券商金股",
-      "representative": "券商金股",
-      "change_pct": -0.05,
-      "constituents": 28,
-      "members": "券商金股 -0.05%",
+      "theme": "青蒿素",
+      "representative": "青蒿素",
+      "change_pct": 0.01,
+      "constituents": 11,
+      "members": "青蒿素 +0.01%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.88,
+      "avg_change_pct": 1.82,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-15、12-14"
@@ -97,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.36,
+      "avg_change_pct": 0.41,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-15"
-    },
-    {
-      "theme": "青蒿素",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.05,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-15"
     },
     {
@@ -117,7 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.05,
+      "avg_change_pct": 0.03,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-15"
+    },
+    {
+      "theme": "青蒿素",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.01,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
