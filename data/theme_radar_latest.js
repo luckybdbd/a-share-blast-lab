@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T13:03:48+08:00",
+  "generated_at": "2026-12-15T13:04:33+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.8,
+      "change_pct": 1.85,
       "constituents": 477,
-      "members": "机器人执行器 +1.80% / 减速器 +1.46% / 人形机器人 +0.93% / 机器视觉 -0.33%",
+      "members": "机器人执行器 +1.85% / 减速器 +1.49% / 人形机器人 +0.99% / 机器视觉 -0.24%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "同步磁阻电机",
       "representative": "同步磁阻电机",
-      "change_pct": 1.48,
+      "change_pct": 1.59,
       "constituents": 7,
-      "members": "同步磁阻电机 +1.48%",
+      "members": "同步磁阻电机 +1.59%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "第四代半导体",
-      "representative": "第四代半导体",
-      "change_pct": 1.16,
-      "constituents": 5,
-      "members": "第四代半导体 +1.16%",
-      "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.08,
+      "change_pct": 1.19,
       "constituents": 12,
-      "members": "PLC概念 +1.08%",
+      "members": "PLC概念 +1.19%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "第四代半导体",
+      "representative": "第四代半导体",
+      "change_pct": 1.18,
+      "constituents": 5,
+      "members": "第四代半导体 +1.18%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "科创板做市股",
-      "representative": "科创板做市股",
-      "change_pct": 0.72,
-      "constituents": 45,
-      "members": "科创板做市股 +0.72%",
+      "theme": "青蒿素",
+      "representative": "青蒿素",
+      "change_pct": 0.76,
+      "constituents": 11,
+      "members": "青蒿素 +0.76%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.08,
+      "avg_change_pct": 2.14,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.85,
-      "avg_rank": 3.0,
-      "latest_rank": 4,
+      "avg_change_pct": 1.91,
+      "avg_rank": 2.5,
+      "latest_rank": 3,
       "dates": "12-15、12-09"
     },
     {
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.66,
+      "avg_change_pct": 1.68,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.16,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.18,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-15"
     },
     {
-      "theme": "科创板做市股",
+      "theme": "青蒿素",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.72,
+      "avg_change_pct": 0.76,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
