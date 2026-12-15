@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T11:18:27+08:00",
+  "generated_at": "2026-12-15T11:19:14+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.85,
+      "change_pct": 1.91,
       "constituents": 477,
-      "members": "机器人执行器 +1.85% / 减速器 +1.45% / 人形机器人 +1.13% / 机器视觉 -0.00%",
+      "members": "机器人执行器 +1.91% / 减速器 +1.50% / 人形机器人 +1.17% / 机器视觉 +0.07%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "同步磁阻电机",
       "representative": "同步磁阻电机",
-      "change_pct": 1.85,
+      "change_pct": 1.78,
       "constituents": 7,
-      "members": "同步磁阻电机 +1.85%",
+      "members": "同步磁阻电机 +1.78%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.56,
+      "change_pct": 1.52,
       "constituents": 12,
-      "members": "PLC概念 +1.56%",
+      "members": "PLC概念 +1.52%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "高带宽内存",
+      "representative": "高带宽内存",
+      "change_pct": 1.3,
+      "constituents": 28,
+      "members": "高带宽内存 +1.30%",
+      "rank": 4
     },
     {
       "date": "2026-12-15",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 1.15,
+      "change_pct": 1.2,
       "constituents": 15,
-      "members": "PVDF概念 +1.15%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "科创板做市股",
-      "representative": "科创板做市股",
-      "change_pct": 1.12,
-      "constituents": 45,
-      "members": "科创板做市股 +1.12%",
+      "members": "PVDF概念 +1.20%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.27,
+      "avg_change_pct": 2.23,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.09,
+      "avg_change_pct": 2.07,
       "avg_rank": 2.5,
       "latest_rank": 3,
       "dates": "12-15、12-09"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.68,
+      "avg_change_pct": 1.71,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -103,21 +103,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-10"
     },
     {
-      "theme": "PVDF概念",
+      "theme": "高带宽内存",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.15,
+      "avg_change_pct": 1.3,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15"
     },
     {
-      "theme": "科创板做市股",
+      "theme": "PVDF概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.12,
+      "avg_change_pct": 1.2,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
