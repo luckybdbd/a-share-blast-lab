@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:52:10+08:00",
+  "generated_at": "2026-12-15T10:52:59+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.62,
+      "change_pct": 1.6,
       "constituents": 477,
-      "members": "机器人执行器 +1.62% / 减速器 +1.26% / 人形机器人 +0.89% / 机器视觉 -0.16%",
+      "members": "机器人执行器 +1.60% / 减速器 +1.27% / 人形机器人 +0.96% / 机器视觉 -0.06%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "共享经济",
       "representative": "共享经济",
-      "change_pct": 0.99,
+      "change_pct": 1.05,
       "constituents": 21,
-      "members": "共享经济 +0.99%",
+      "members": "共享经济 +1.05%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "科创板做市股",
-      "representative": "科创板做市股",
-      "change_pct": 0.9,
-      "constituents": 45,
-      "members": "科创板做市股 +0.90%",
-      "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 0.89,
+      "change_pct": 0.97,
       "constituents": 12,
-      "members": "PLC概念 +0.89%",
+      "members": "PLC概念 +0.97%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "大基金持股",
+      "representative": "大基金持股",
+      "change_pct": 0.96,
+      "constituents": 30,
+      "members": "大基金持股 +0.96%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "青蒿素",
-      "representative": "青蒿素",
-      "change_pct": 0.89,
-      "constituents": 11,
-      "members": "青蒿素 +0.89%",
+      "theme": "物理AI",
+      "representative": "物理AI",
+      "change_pct": 0.95,
+      "constituents": 89,
+      "members": "物理AI +0.95%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.52,
+      "avg_change_pct": 1.56,
       "avg_rank": 3.0,
       "latest_rank": 2,
       "dates": "12-15、12-14"
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.76,
-      "avg_rank": 3.0,
-      "latest_rank": 4,
+      "avg_change_pct": 1.79,
+      "avg_rank": 2.5,
+      "latest_rank": 3,
       "dates": "12-15、12-09"
     },
     {
@@ -103,21 +103,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-10"
     },
     {
-      "theme": "科创板做市股",
+      "theme": "大基金持股",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.9,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 0.96,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-15"
     },
     {
-      "theme": "青蒿素",
+      "theme": "物理AI",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.89,
+      "avg_change_pct": 0.95,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
