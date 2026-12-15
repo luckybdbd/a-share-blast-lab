@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:50:08+08:00",
+  "generated_at": "2026-12-15T10:51:04+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.85,
+      "change_pct": 1.92,
       "constituents": 477,
-      "members": "机器人执行器 +1.85% / 减速器 +1.45% / 人形机器人 +1.10% / 机器视觉 +0.03%",
+      "members": "机器人执行器 +1.92% / 减速器 +1.50% / 人形机器人 +1.07% / 机器视觉 -0.00%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.11,
+      "change_pct": 1.13,
       "constituents": 12,
-      "members": "PLC概念 +1.11%",
+      "members": "PLC概念 +1.13%",
       "rank": 2
     },
     {
@@ -36,18 +36,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "物理AI",
       "representative": "物理AI",
-      "change_pct": 1.09,
+      "change_pct": 1.06,
       "constituents": 89,
-      "members": "物理AI +1.09%",
+      "members": "物理AI +1.06%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "噪声防治",
-      "representative": "噪声防治",
-      "change_pct": 1.07,
-      "constituents": 9,
-      "members": "噪声防治 +1.07%",
+      "theme": "科创板做市股",
+      "representative": "科创板做市股",
+      "change_pct": 1.02,
+      "constituents": 45,
+      "members": "科创板做市股 +1.02%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.87,
+      "avg_change_pct": 1.88,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.68,
+      "avg_change_pct": 1.71,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.09,
+      "avg_change_pct": 1.06,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15"
     },
     {
-      "theme": "噪声防治",
+      "theme": "科创板做市股",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.07,
+      "avg_change_pct": 1.02,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
