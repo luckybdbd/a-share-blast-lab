@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:55:57+08:00",
+  "generated_at": "2026-12-15T10:56:56+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,55 +9,85 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.84,
+      "change_pct": 1.74,
       "constituents": 477,
-      "members": "机器人执行器 +1.84% / 减速器 +1.47% / 人形机器人 +1.19% / 机器视觉 +0.28%",
+      "members": "机器人执行器 +1.74% / 减速器 +1.37% / 人形机器人 +0.99% / 机器视觉 -0.00%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 1.59,
-      "constituents": 28,
-      "members": "高带宽内存 +1.59%",
+      "theme": "PLC概念",
+      "representative": "PLC概念",
+      "change_pct": 1.14,
+      "constituents": 12,
+      "members": "PLC概念 +1.14%",
       "rank": 2
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "同步磁阻电机",
+      "representative": "同步磁阻电机",
+      "change_pct": 1.1,
+      "constituents": 7,
+      "members": "同步磁阻电机 +1.10%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "共享经济",
+      "representative": "共享经济",
+      "change_pct": 1.07,
+      "constituents": 21,
+      "members": "共享经济 +1.07%",
+      "rank": 4
     },
     {
       "date": "2026-12-15",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 1.43,
+      "change_pct": 1.04,
       "constituents": 30,
-      "members": "大基金持股 +1.43%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "中芯概念",
-      "representative": "中芯概念",
-      "change_pct": 1.25,
-      "constituents": 66,
-      "members": "中芯概念 +1.25%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "科创板做市股",
-      "representative": "科创板做市股",
-      "change_pct": 1.18,
-      "constituents": 45,
-      "members": "科创板做市股 +1.18%",
+      "members": "大基金持股 +1.04%",
       "rank": 5
     }
   ],
   "five_day": [
     {
+      "theme": "共享经济",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 1.56,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-15、12-14"
+    },
+    {
+      "theme": "同步磁阻电机",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 1.89,
+      "avg_rank": 2.0,
+      "latest_rank": 3,
+      "dates": "12-15、12-09"
+    },
+    {
+      "theme": "PLC概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 1.88,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-15、12-09"
+    },
+    {
       "theme": "机器人",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.68,
+      "avg_change_pct": 1.62,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -83,41 +113,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-10"
     },
     {
-      "theme": "高带宽内存",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.59,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-15"
-    },
-    {
       "theme": "大基金持股",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.43,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-15"
-    },
-    {
-      "theme": "中芯概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.25,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-15"
-    },
-    {
-      "theme": "科创板做市股",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.18,
+      "avg_change_pct": 1.04,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
@@ -131,26 +131,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
-    },
-    {
-      "theme": "同步磁阻电机",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.68,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-09"
-    },
-    {
-      "theme": "PLC概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.62,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-09"
     },
     {
       "theme": "调味品概念",
@@ -231,16 +211,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-11"
-    },
-    {
-      "theme": "共享经济",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.06,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-14"
     },
     {
       "theme": "电子身份证",
