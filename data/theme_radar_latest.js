@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T11:23:13+08:00",
+  "generated_at": "2026-12-15T11:24:14+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.63,
+      "change_pct": 1.94,
       "constituents": 477,
-      "members": "机器人执行器 +1.63% / 减速器 +1.27% / 人形机器人 +0.89% / 机器视觉 -0.14%",
+      "members": "机器人执行器 +1.94% / 减速器 +1.51% / 人形机器人 +1.10% / 机器视觉 +0.04%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "同步磁阻电机",
       "representative": "同步磁阻电机",
-      "change_pct": 1.52,
+      "change_pct": 1.68,
       "constituents": 7,
-      "members": "同步磁阻电机 +1.52%",
+      "members": "同步磁阻电机 +1.68%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.23,
+      "change_pct": 1.42,
       "constituents": 12,
-      "members": "PLC概念 +1.23%",
+      "members": "PLC概念 +1.42%",
       "rank": 3
     },
     {
       "date": "2026-12-15",
-      "theme": "PVDF概念",
-      "representative": "PVDF概念",
-      "change_pct": 1.03,
-      "constituents": 15,
-      "members": "PVDF概念 +1.03%",
+      "theme": "第四代半导体",
+      "representative": "第四代半导体",
+      "change_pct": 1.28,
+      "constituents": 5,
+      "members": "第四代半导体 +1.28%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "青蒿素",
-      "representative": "青蒿素",
-      "change_pct": 1.01,
-      "constituents": 11,
-      "members": "青蒿素 +1.01%",
+      "theme": "高带宽内存",
+      "representative": "高带宽内存",
+      "change_pct": 1.11,
+      "constituents": 28,
+      "members": "高带宽内存 +1.11%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.1,
+      "avg_change_pct": 2.18,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.93,
+      "avg_change_pct": 2.02,
       "avg_rank": 2.5,
       "latest_rank": 3,
       "dates": "12-15、12-09"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.57,
+      "avg_change_pct": 1.73,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -103,21 +103,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-10"
     },
     {
-      "theme": "PVDF概念",
+      "theme": "第四代半导体",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.03,
+      "avg_change_pct": 1.28,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15"
     },
     {
-      "theme": "青蒿素",
+      "theme": "高带宽内存",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.01,
+      "avg_change_pct": 1.11,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
