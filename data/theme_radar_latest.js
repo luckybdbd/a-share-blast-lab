@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:16:51+08:00",
+  "generated_at": "2026-12-15T10:18:04+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "青蒿素",
       "representative": "青蒿素",
-      "change_pct": 0.97,
+      "change_pct": 1.03,
       "constituents": 11,
-      "members": "青蒿素 +0.97%",
+      "members": "青蒿素 +1.03%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 0.46,
+      "change_pct": 0.58,
       "constituents": 26,
-      "members": "汽车整车 +0.46%",
+      "members": "汽车整车 +0.58%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "PVDF概念",
-      "representative": "PVDF概念",
-      "change_pct": 0.29,
-      "constituents": 15,
-      "members": "PVDF概念 +0.29%",
-      "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "共享经济",
       "representative": "共享经济",
-      "change_pct": 0.26,
+      "change_pct": 0.38,
       "constituents": 21,
-      "members": "共享经济 +0.26%",
+      "members": "共享经济 +0.38%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "PVDF概念",
+      "representative": "PVDF概念",
+      "change_pct": 0.25,
+      "constituents": 15,
+      "members": "PVDF概念 +0.25%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
       "theme": "券商金股",
       "representative": "券商金股",
-      "change_pct": 0.14,
+      "change_pct": 0.2,
       "constituents": 28,
-      "members": "券商金股 +0.14%",
+      "members": "券商金股 +0.20%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.65,
+      "avg_change_pct": 1.71,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-14"
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.16,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 1.22,
+      "avg_rank": 3.5,
+      "latest_rank": 3,
       "dates": "12-15、12-14"
     },
     {
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.97,
+      "avg_change_pct": 1.03,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-15"
@@ -107,9 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.29,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 0.25,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-15"
     },
     {
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.14,
+      "avg_change_pct": 0.2,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
