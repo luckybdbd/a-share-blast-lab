@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T13:02:32+08:00",
+  "generated_at": "2026-12-15T13:03:48+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.86,
+      "change_pct": 1.8,
       "constituents": 477,
-      "members": "机器人执行器 +1.86% / 减速器 +1.47% / 人形机器人 +0.95% / 机器视觉 -0.30%",
+      "members": "机器人执行器 +1.80% / 减速器 +1.46% / 人形机器人 +0.93% / 机器视觉 -0.33%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "同步磁阻电机",
       "representative": "同步磁阻电机",
-      "change_pct": 1.53,
+      "change_pct": 1.48,
       "constituents": 7,
-      "members": "同步磁阻电机 +1.53%",
+      "members": "同步磁阻电机 +1.48%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "第四代半导体",
       "representative": "第四代半导体",
-      "change_pct": 1.29,
+      "change_pct": 1.16,
       "constituents": 5,
-      "members": "第四代半导体 +1.29%",
+      "members": "第四代半导体 +1.16%",
       "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.15,
+      "change_pct": 1.08,
       "constituents": 12,
-      "members": "PLC概念 +1.15%",
+      "members": "PLC概念 +1.08%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
       "theme": "科创板做市股",
       "representative": "科创板做市股",
-      "change_pct": 0.79,
+      "change_pct": 0.72,
       "constituents": 45,
-      "members": "科创板做市股 +0.79%",
+      "members": "科创板做市股 +0.72%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.1,
+      "avg_change_pct": 2.08,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -67,7 +67,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.89,
+      "avg_change_pct": 1.85,
       "avg_rank": 3.0,
       "latest_rank": 4,
       "dates": "12-15、12-09"
@@ -77,7 +77,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.69,
+      "avg_change_pct": 1.66,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.29,
+      "avg_change_pct": 1.16,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-15"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.79,
+      "avg_change_pct": 0.72,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
