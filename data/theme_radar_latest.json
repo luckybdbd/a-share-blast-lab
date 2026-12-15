@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T09:57:33+08:00",
+  "generated_at": "2026-12-15T09:59:39+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-15",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 0.9,
+      "change_pct": 0.89,
       "constituents": 26,
-      "members": "汽车整车 +0.90%",
+      "members": "汽车整车 +0.89%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "退税商店",
-      "representative": "退税商店",
-      "change_pct": 0.47,
-      "constituents": 21,
-      "members": "退税商店 +0.47%",
-      "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "共享经济",
       "representative": "共享经济",
-      "change_pct": 0.47,
+      "change_pct": 0.53,
       "constituents": 21,
-      "members": "共享经济 +0.47%",
-      "rank": 3
+      "members": "共享经济 +0.53%",
+      "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "青蒿素",
       "representative": "青蒿素",
-      "change_pct": 0.36,
+      "change_pct": 0.53,
       "constituents": 11,
-      "members": "青蒿素 +0.36%",
+      "members": "青蒿素 +0.53%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "退税商店",
+      "representative": "退税商店",
+      "change_pct": 0.51,
+      "constituents": 21,
+      "members": "退税商店 +0.51%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
       "theme": "券商金股",
       "representative": "券商金股",
-      "change_pct": 0.21,
+      "change_pct": 0.19,
       "constituents": 28,
-      "members": "券商金股 +0.21%",
+      "members": "券商金股 +0.19%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.87,
+      "avg_change_pct": 1.86,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-15、12-14"
@@ -67,9 +67,9 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.27,
-      "avg_rank": 3.5,
-      "latest_rank": 3,
+      "avg_change_pct": 1.29,
+      "avg_rank": 3.0,
+      "latest_rank": 2,
       "dates": "12-15、12-14"
     },
     {
@@ -93,21 +93,21 @@
       "dates": "12-11、12-10"
     },
     {
-      "theme": "退税商店",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.47,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-15"
-    },
-    {
       "theme": "青蒿素",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.36,
+      "avg_change_pct": 0.53,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-15"
+    },
+    {
+      "theme": "退税商店",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.51,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.21,
+      "avg_change_pct": 0.19,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
