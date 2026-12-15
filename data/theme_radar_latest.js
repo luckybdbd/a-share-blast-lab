@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T13:13:30+08:00",
+  "generated_at": "2026-12-15T13:14:30+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 2.88,
+      "change_pct": 2.8,
       "constituents": 477,
-      "members": "机器人执行器 +2.88% / 减速器 +2.65% / 人形机器人 +2.03% / 机器视觉 +0.66%",
+      "members": "机器人执行器 +2.80% / 减速器 +2.54% / 人形机器人 +1.91% / 机器视觉 +0.53%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "同步磁阻电机",
       "representative": "同步磁阻电机",
-      "change_pct": 2.42,
+      "change_pct": 2.33,
       "constituents": 7,
-      "members": "同步磁阻电机 +2.42%",
+      "members": "同步磁阻电机 +2.33%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "第四代半导体",
       "representative": "第四代半导体",
-      "change_pct": 1.98,
+      "change_pct": 2.12,
       "constituents": 5,
-      "members": "第四代半导体 +1.98%",
+      "members": "第四代半导体 +2.12%",
       "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.91,
+      "change_pct": 1.75,
       "constituents": 12,
-      "members": "PLC概念 +1.91%",
+      "members": "PLC概念 +1.75%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "智能音箱",
-      "representative": "智能音箱",
-      "change_pct": 1.7,
-      "constituents": 19,
-      "members": "智能音箱 +1.70%",
+      "theme": "物理AI",
+      "representative": "物理AI",
+      "change_pct": 1.5,
+      "constituents": 89,
+      "members": "物理AI +1.50%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.55,
+      "avg_change_pct": 2.5,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.27,
+      "avg_change_pct": 2.19,
       "avg_rank": 3.0,
       "latest_rank": 4,
       "dates": "12-15、12-09"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.19,
+      "avg_change_pct": 2.15,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.98,
+      "avg_change_pct": 2.12,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-15"
     },
     {
-      "theme": "智能音箱",
+      "theme": "物理AI",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.7,
+      "avg_change_pct": 1.5,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
