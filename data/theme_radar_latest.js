@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T11:24:14+08:00",
+  "generated_at": "2026-12-15T11:25:47+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.94,
+      "change_pct": 1.93,
       "constituents": 477,
-      "members": "机器人执行器 +1.94% / 减速器 +1.51% / 人形机器人 +1.10% / 机器视觉 +0.04%",
+      "members": "机器人执行器 +1.93% / 减速器 +1.48% / 人形机器人 +1.05% / 机器视觉 -0.02%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "同步磁阻电机",
       "representative": "同步磁阻电机",
-      "change_pct": 1.68,
+      "change_pct": 1.6,
       "constituents": 7,
-      "members": "同步磁阻电机 +1.68%",
+      "members": "同步磁阻电机 +1.60%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.42,
+      "change_pct": 1.34,
       "constituents": 12,
-      "members": "PLC概念 +1.42%",
+      "members": "PLC概念 +1.34%",
       "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "第四代半导体",
       "representative": "第四代半导体",
-      "change_pct": 1.28,
+      "change_pct": 1.18,
       "constituents": 5,
-      "members": "第四代半导体 +1.28%",
+      "members": "第四代半导体 +1.18%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 1.11,
-      "constituents": 28,
-      "members": "高带宽内存 +1.11%",
+      "theme": "科创板做市股",
+      "representative": "科创板做市股",
+      "change_pct": 1.0,
+      "constituents": 45,
+      "members": "科创板做市股 +1.00%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.18,
+      "avg_change_pct": 2.14,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.02,
+      "avg_change_pct": 1.98,
       "avg_rank": 2.5,
       "latest_rank": 3,
       "dates": "12-15、12-09"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.73,
+      "avg_change_pct": 1.72,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.28,
+      "avg_change_pct": 1.18,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15"
     },
     {
-      "theme": "高带宽内存",
+      "theme": "科创板做市股",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.11,
+      "avg_change_pct": 1.0,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
