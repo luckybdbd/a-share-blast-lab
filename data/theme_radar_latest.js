@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:11:50+08:00",
+  "generated_at": "2026-12-15T10:13:16+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "青蒿素",
       "representative": "青蒿素",
-      "change_pct": 1.07,
+      "change_pct": 0.99,
       "constituents": 11,
-      "members": "青蒿素 +1.07%",
+      "members": "青蒿素 +0.99%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 0.78,
+      "change_pct": 0.71,
       "constituents": 26,
-      "members": "汽车整车 +0.78%",
+      "members": "汽车整车 +0.71%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 0.54,
+      "change_pct": 0.55,
       "constituents": 15,
-      "members": "PVDF概念 +0.54%",
+      "members": "PVDF概念 +0.55%",
       "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "共享经济",
       "representative": "共享经济",
-      "change_pct": 0.5,
+      "change_pct": 0.46,
       "constituents": 21,
-      "members": "共享经济 +0.50%",
+      "members": "共享经济 +0.46%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "噪声防治",
-      "representative": "噪声防治",
-      "change_pct": 0.25,
-      "constituents": 9,
-      "members": "噪声防治 +0.25%",
+      "theme": "券商金股",
+      "representative": "券商金股",
+      "change_pct": 0.17,
+      "constituents": 28,
+      "members": "券商金股 +0.17%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.81,
+      "avg_change_pct": 1.77,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-14"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.28,
+      "avg_change_pct": 1.26,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15、12-14"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.07,
+      "avg_change_pct": 0.99,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-15"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.54,
+      "avg_change_pct": 0.55,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-15"
     },
     {
-      "theme": "噪声防治",
+      "theme": "券商金股",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.25,
+      "avg_change_pct": 0.17,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
