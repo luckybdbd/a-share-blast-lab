@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T14:47:25+08:00",
+  "generated_at": "2026-12-15T14:48:26+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,65 +9,55 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 2.54,
+      "change_pct": 2.48,
       "constituents": 28,
-      "members": "高带宽内存 +2.54%",
+      "members": "高带宽内存 +2.48%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.96,
+      "change_pct": 1.89,
       "constituents": 477,
-      "members": "机器人执行器 +1.96% / 减速器 +1.76% / 人形机器人 +1.48% / 机器视觉 +0.37%",
+      "members": "机器人执行器 +1.89% / 减速器 +1.62% / 人形机器人 +1.43% / 机器视觉 +0.32%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 1.73,
+      "change_pct": 1.68,
       "constituents": 19,
-      "members": "智能音箱 +1.73%",
+      "members": "智能音箱 +1.68%",
       "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "中芯概念",
       "representative": "中芯概念",
-      "change_pct": 1.72,
+      "change_pct": 1.64,
       "constituents": 66,
-      "members": "中芯概念 +1.72%",
+      "members": "中芯概念 +1.64%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "同步磁阻电机",
-      "representative": "同步磁阻电机",
-      "change_pct": 1.54,
-      "constituents": 7,
-      "members": "同步磁阻电机 +1.54%",
+      "theme": "第四代半导体",
+      "representative": "第四代半导体",
+      "change_pct": 1.58,
+      "constituents": 5,
+      "members": "第四代半导体 +1.58%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "同步磁阻电机",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 2.11,
-      "avg_rank": 3.0,
-      "latest_rank": 5,
-      "dates": "12-15、12-09"
-    },
-    {
       "theme": "机器人",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.73,
+      "avg_change_pct": 1.7,
       "avg_rank": 3.5,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -97,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.54,
+      "avg_change_pct": 2.48,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-15"
@@ -107,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.73,
+      "avg_change_pct": 1.68,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-15"
@@ -117,9 +107,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.72,
+      "avg_change_pct": 1.64,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-15"
+    },
+    {
+      "theme": "第四代半导体",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.58,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-15"
     },
     {
@@ -131,6 +131,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-14"
+    },
+    {
+      "theme": "同步磁阻电机",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.68,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-09"
     },
     {
       "theme": "PLC概念",
