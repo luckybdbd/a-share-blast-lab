@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T14:54:41+08:00",
+  "generated_at": "2026-12-15T14:55:37+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -18,36 +18,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.72,
+      "change_pct": 1.7,
       "constituents": 477,
-      "members": "机器人执行器 +1.72% / 减速器 +1.50% / 人形机器人 +1.31% / 机器视觉 +0.24%",
+      "members": "机器人执行器 +1.70% / 减速器 +1.52% / 人形机器人 +1.31% / 机器视觉 +0.24%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "中芯概念",
       "representative": "中芯概念",
-      "change_pct": 1.64,
+      "change_pct": 1.66,
       "constituents": 66,
-      "members": "中芯概念 +1.64%",
+      "members": "中芯概念 +1.66%",
       "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 1.53,
+      "change_pct": 1.51,
       "constituents": 19,
-      "members": "智能音箱 +1.53%",
+      "members": "智能音箱 +1.51%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
       "theme": "同步磁阻电机",
       "representative": "同步磁阻电机",
-      "change_pct": 1.49,
+      "change_pct": 1.48,
       "constituents": 7,
-      "members": "同步磁阻电机 +1.49%",
+      "members": "同步磁阻电机 +1.48%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.61,
+      "avg_change_pct": 1.6,
       "avg_rank": 3.5,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.64,
+      "avg_change_pct": 1.66,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-15"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.53,
+      "avg_change_pct": 1.51,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15"
