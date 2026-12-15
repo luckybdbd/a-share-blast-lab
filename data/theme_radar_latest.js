@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:55:00+08:00",
+  "generated_at": "2026-12-15T10:55:57+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,65 +9,55 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.59,
+      "change_pct": 1.84,
       "constituents": 477,
-      "members": "机器人执行器 +1.59% / 减速器 +1.23% / 人形机器人 +0.98% / 机器视觉 +0.03%",
+      "members": "机器人执行器 +1.84% / 减速器 +1.47% / 人形机器人 +1.19% / 机器视觉 +0.28%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 1.3,
+      "change_pct": 1.59,
       "constituents": 28,
-      "members": "高带宽内存 +1.30%",
+      "members": "高带宽内存 +1.59%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 1.22,
+      "change_pct": 1.43,
       "constituents": 30,
-      "members": "大基金持股 +1.22%",
+      "members": "大基金持股 +1.43%",
       "rank": 3
     },
     {
       "date": "2026-12-15",
-      "theme": "PVDF概念",
-      "representative": "PVDF概念",
-      "change_pct": 1.02,
-      "constituents": 15,
-      "members": "PVDF概念 +1.02%",
+      "theme": "中芯概念",
+      "representative": "中芯概念",
+      "change_pct": 1.25,
+      "constituents": 66,
+      "members": "中芯概念 +1.25%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "共享经济",
-      "representative": "共享经济",
-      "change_pct": 1.0,
-      "constituents": 21,
-      "members": "共享经济 +1.00%",
+      "theme": "科创板做市股",
+      "representative": "科创板做市股",
+      "change_pct": 1.18,
+      "constituents": 45,
+      "members": "科创板做市股 +1.18%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "共享经济",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 1.53,
-      "avg_rank": 4.5,
-      "latest_rank": 5,
-      "dates": "12-15、12-14"
-    },
-    {
       "theme": "机器人",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.55,
+      "avg_change_pct": 1.68,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -97,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.3,
+      "avg_change_pct": 1.59,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-15"
@@ -107,19 +97,29 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.22,
+      "avg_change_pct": 1.43,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-15"
     },
     {
-      "theme": "PVDF概念",
+      "theme": "中芯概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.02,
+      "avg_change_pct": 1.25,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-15"
+    },
+    {
+      "theme": "科创板做市股",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.18,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-15"
     },
     {
@@ -231,6 +231,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-11"
+    },
+    {
+      "theme": "共享经济",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.06,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-14"
     },
     {
       "theme": "电子身份证",
