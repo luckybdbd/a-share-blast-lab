@@ -1,66 +1,86 @@
 window.THEME_RADAR_DATA = {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T16:42:53+08:00",
-  "source": "归档 / 当日题材强度",
-  "source_kind": "archive",
-  "period_label": "12-14收盘",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T09:25:31+08:00",
+  "source": "今日盘中 / 当日题材强度",
+  "source_kind": "intraday",
+  "period_label": "12-15午盘",
   "daily_top": [
     {
-      "date": "2026-12-14",
-      "theme": "地热能",
-      "representative": "地热能",
-      "change_pct": 3.07,
-      "constituents": 9,
-      "members": "地热能 +3.07%",
+      "date": "2026-12-15",
+      "theme": "培育钻石",
+      "representative": "培育钻石",
+      "change_pct": 1.59,
+      "constituents": 20,
+      "members": "培育钻石 +1.59%",
       "rank": 1
     },
     {
-      "date": "2026-12-14",
-      "theme": "汽车整车",
-      "representative": "汽车整车",
-      "change_pct": 2.84,
-      "constituents": 26,
-      "members": "汽车整车 +2.84%",
+      "date": "2026-12-15",
+      "theme": "退税商店",
+      "representative": "退税商店",
+      "change_pct": 0.68,
+      "constituents": 21,
+      "members": "退税商店 +0.68%",
       "rank": 2
     },
     {
-      "date": "2026-12-14",
-      "theme": "轮毂电机",
-      "representative": "轮毂电机",
-      "change_pct": 2.66,
-      "constituents": 9,
-      "members": "轮毂电机 +2.66%",
+      "date": "2026-12-15",
+      "theme": "地摊经济",
+      "representative": "地摊经济",
+      "change_pct": 0.39,
+      "constituents": 30,
+      "members": "地摊经济 +0.39%",
       "rank": 3
     },
     {
-      "date": "2026-12-14",
-      "theme": "虚拟电厂",
-      "representative": "虚拟电厂",
-      "change_pct": 2.19,
-      "constituents": 79,
-      "members": "虚拟电厂 +2.19%",
+      "date": "2026-12-15",
+      "theme": "汽车整车",
+      "representative": "汽车整车",
+      "change_pct": 0.38,
+      "constituents": 26,
+      "members": "汽车整车 +0.38%",
       "rank": 4
     },
     {
-      "date": "2026-12-14",
-      "theme": "共享经济",
-      "representative": "共享经济",
-      "change_pct": 2.06,
-      "constituents": 21,
-      "members": "共享经济 +2.06%",
+      "date": "2026-12-15",
+      "theme": "地热能",
+      "representative": "地热能",
+      "change_pct": 0.29,
+      "constituents": 9,
+      "members": "地热能 +0.29%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "轮毂电机",
-      "current_streak": 1,
+      "theme": "地热能",
+      "current_streak": 2,
       "max_streak": 2,
-      "appearances": 3,
-      "avg_change_pct": 3.47,
-      "avg_rank": 2.7,
+      "appearances": 2,
+      "avg_change_pct": 1.68,
+      "avg_rank": 3.0,
+      "latest_rank": 5,
+      "dates": "12-15、12-14"
+    },
+    {
+      "theme": "汽车整车",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 1.61,
+      "avg_rank": 3.0,
+      "latest_rank": 4,
+      "dates": "12-15、12-14"
+    },
+    {
+      "theme": "地摊经济",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 1.44,
+      "avg_rank": 2.5,
       "latest_rank": 3,
-      "dates": "12-14、12-09、12-08"
+      "dates": "12-15、12-11"
     },
     {
       "theme": "社区团购",
@@ -83,64 +103,34 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-10"
     },
     {
-      "theme": "机器人",
-      "current_streak": 0,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 3.4,
-      "avg_rank": 3.0,
-      "latest_rank": 2,
-      "dates": "12-09、12-08"
-    },
-    {
-      "theme": "托育服务",
+      "theme": "轮毂电机",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.27,
+      "avg_change_pct": 2.08,
       "avg_rank": 3.0,
-      "latest_rank": 5,
-      "dates": "12-11、12-08"
+      "latest_rank": 3,
+      "dates": "12-14、12-09"
     },
     {
-      "theme": "地热能",
+      "theme": "培育钻石",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.07,
+      "avg_change_pct": 1.59,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-14"
+      "dates": "12-15"
     },
     {
-      "theme": "汽车整车",
+      "theme": "退税商店",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.84,
+      "avg_change_pct": 0.68,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-14"
-    },
-    {
-      "theme": "虚拟电厂",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.19,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-14"
-    },
-    {
-      "theme": "共享经济",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.06,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-14"
+      "dates": "12-15"
     },
     {
       "theme": "旅游概念",
@@ -163,24 +153,14 @@ window.THEME_RADAR_DATA = {
       "dates": "12-09"
     },
     {
-      "theme": "地摊经济",
+      "theme": "机器人",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.49,
+      "avg_change_pct": 1.51,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-11"
-    },
-    {
-      "theme": "第四代半导体",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 6.02,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-08"
+      "dates": "12-09"
     },
     {
       "theme": "白酒",
@@ -203,6 +183,16 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11"
     },
     {
+      "theme": "虚拟电厂",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.19,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-14"
+    },
+    {
       "theme": "IPv6",
       "current_streak": 0,
       "max_streak": 1,
@@ -213,16 +203,6 @@ window.THEME_RADAR_DATA = {
       "dates": "12-09"
     },
     {
-      "theme": "拼多多概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 5.28,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-08"
-    },
-    {
       "theme": "零售概念",
       "current_streak": 0,
       "max_streak": 1,
@@ -231,6 +211,26 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
+    },
+    {
+      "theme": "托育服务",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.22,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-11"
+    },
+    {
+      "theme": "共享经济",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.06,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-14"
     },
     {
       "theme": "数字货币",
