@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T13:47:30+08:00",
+  "generated_at": "2026-12-15T13:48:04+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,10 +9,19 @@
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 2.03,
+      "change_pct": 2.06,
       "constituents": 477,
-      "members": "机器人执行器 +2.03% / 减速器 +1.83% / 人形机器人 +1.40% / 机器视觉 +0.17%",
+      "members": "机器人执行器 +2.06% / 减速器 +1.86% / 人形机器人 +1.44% / 机器视觉 +0.23%",
       "rank": 1
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "第四代半导体",
+      "representative": "第四代半导体",
+      "change_pct": 1.64,
+      "constituents": 5,
+      "members": "第四代半导体 +1.64%",
+      "rank": 2
     },
     {
       "date": "2026-12-15",
@@ -21,15 +30,6 @@
       "change_pct": 1.55,
       "constituents": 7,
       "members": "同步磁阻电机 +1.55%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "第四代半导体",
-      "representative": "第四代半导体",
-      "change_pct": 1.45,
-      "constituents": 5,
-      "members": "第四代半导体 +1.45%",
       "rank": 3
     },
     {
@@ -45,9 +45,9 @@
       "date": "2026-12-15",
       "theme": "高带宽内存",
       "representative": "高带宽内存",
-      "change_pct": 1.33,
+      "change_pct": 1.44,
       "constituents": 28,
-      "members": "高带宽内存 +1.33%",
+      "members": "高带宽内存 +1.44%",
       "rank": 5
     }
   ],
@@ -58,8 +58,8 @@
       "max_streak": 1,
       "appearances": 2,
       "avg_change_pct": 2.12,
-      "avg_rank": 1.5,
-      "latest_rank": 2,
+      "avg_rank": 2.0,
+      "latest_rank": 3,
       "dates": "12-15、12-09"
     },
     {
@@ -67,7 +67,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.77,
+      "avg_change_pct": 1.79,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -97,9 +97,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.45,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.64,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-15"
     },
     {
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.33,
+      "avg_change_pct": 1.44,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
