@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:22:50+08:00",
+  "generated_at": "2026-12-15T10:24:04+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "青蒿素",
       "representative": "青蒿素",
-      "change_pct": 1.15,
+      "change_pct": 1.16,
       "constituents": 11,
-      "members": "青蒿素 +1.15%",
+      "members": "青蒿素 +1.16%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "共享经济",
-      "representative": "共享经济",
-      "change_pct": 0.54,
-      "constituents": 21,
-      "members": "共享经济 +0.54%",
-      "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 0.5,
+      "change_pct": 0.52,
       "constituents": 26,
-      "members": "汽车整车 +0.50%",
+      "members": "汽车整车 +0.52%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "共享经济",
+      "representative": "共享经济",
+      "change_pct": 0.46,
+      "constituents": 21,
+      "members": "共享经济 +0.46%",
       "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "券商金股",
       "representative": "券商金股",
-      "change_pct": 0.41,
+      "change_pct": 0.4,
       "constituents": 28,
-      "members": "券商金股 +0.41%",
+      "members": "券商金股 +0.40%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "PVDF概念",
-      "representative": "PVDF概念",
-      "change_pct": 0.36,
-      "constituents": 15,
-      "members": "PVDF概念 +0.36%",
+      "theme": "科创板做市股",
+      "representative": "科创板做市股",
+      "change_pct": 0.35,
+      "constituents": 45,
+      "members": "科创板做市股 +0.35%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.67,
-      "avg_rank": 2.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.68,
+      "avg_rank": 1.5,
+      "latest_rank": 2,
       "dates": "12-15、12-14"
     },
     {
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.3,
-      "avg_rank": 3.0,
-      "latest_rank": 2,
+      "avg_change_pct": 1.26,
+      "avg_rank": 3.5,
+      "latest_rank": 3,
       "dates": "12-15、12-14"
     },
     {
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.15,
+      "avg_change_pct": 1.16,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-15"
@@ -107,17 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.41,
+      "avg_change_pct": 0.4,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15"
     },
     {
-      "theme": "PVDF概念",
+      "theme": "科创板做市股",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.36,
+      "avg_change_pct": 0.35,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
