@@ -1,15 +1,15 @@
 window.GROUP_FUND_DATA = {
   "source": "新浪财经 MoneyFlow.ssl_qsfx_zjlrqs；当日缺失时用东方财富 f62 补齐",
   "definition": "主力净流入；历史 r0_net，当日 f62",
-  "retrieved_at": "2026-12-14T16:44:16+08:00",
-  "date": "2026-12-14",
+  "retrieved_at": "2026-12-15T15:09:47+08:00",
+  "date": "2026-12-15",
   "dates": [
-    "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "groups": {
     "PCB": {
@@ -18,73 +18,67 @@ window.GROUP_FUND_DATA = {
       "covered": 67,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": -15.46,
-      "main_net_change_yi": -17.26,
-      "five_day_main_net_yi": 18.68,
-      "positive_stock_count": 31,
-      "negative_stock_count": 35,
+      "date": "2026-12-15",
+      "main_net_yi": 8.2,
+      "main_net_change_yi": 23.66,
+      "five_day_main_net_yi": 12.58,
+      "positive_stock_count": 43,
+      "negative_stock_count": 24,
       "top_positive": [
         {
-          "code": "001232",
-          "name": "嘉立创",
-          "main_net_yi": 3.8708
+          "code": "301377",
+          "name": "鼎泰高科",
+          "main_net_yi": 1.9452
         },
         {
-          "code": "000823",
-          "name": "超声电子",
-          "main_net_yi": 1.3069
+          "code": "300903",
+          "name": "科翔股份",
+          "main_net_yi": 1.8177
         },
         {
-          "code": "002938",
-          "name": "鹏鼎控股",
-          "main_net_yi": 0.7377
+          "code": "603186",
+          "name": "华正新材",
+          "main_net_yi": 1.5006
         },
         {
-          "code": "603920",
-          "name": "世运电路",
-          "main_net_yi": 0.4811
+          "code": "688630",
+          "name": "芯碁微装",
+          "main_net_yi": 1.3669
         },
         {
-          "code": "301251",
-          "name": "威尔高",
-          "main_net_yi": 0.4488
+          "code": "002008",
+          "name": "大族激光",
+          "main_net_yi": 1.2553
         }
       ],
       "top_negative": [
         {
-          "code": "301526",
-          "name": "国际复材",
-          "main_net_yi": -4.2039
+          "code": "300179",
+          "name": "四方达",
+          "main_net_yi": -1.5582
+        },
+        {
+          "code": "002436",
+          "name": "兴森科技",
+          "main_net_yi": -0.9557
+        },
+        {
+          "code": "002579",
+          "name": "中京电子",
+          "main_net_yi": -0.8367
+        },
+        {
+          "code": "000823",
+          "name": "超声电子",
+          "main_net_yi": -0.719
         },
         {
           "code": "600176",
           "name": "中国巨石",
-          "main_net_yi": -3.8519
-        },
-        {
-          "code": "600183",
-          "name": "生益科技",
-          "main_net_yi": -1.9154
-        },
-        {
-          "code": "002463",
-          "name": "沪电股份",
-          "main_net_yi": -1.7886
-        },
-        {
-          "code": "301511",
-          "name": "德福科技",
-          "main_net_yi": -1.6478
+          "main_net_yi": -0.6424
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 4.37,
-          "total_net_yi": -21.82,
-          "covered": 67
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 14.3,
@@ -114,6 +108,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": -15.46,
           "total_net_yi": -31.29,
           "covered": 67
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 8.2,
+          "total_net_yi": 0.0,
+          "covered": 67
         }
       ]
     },
@@ -123,73 +123,67 @@ window.GROUP_FUND_DATA = {
       "covered": 45,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 11.91,
-      "main_net_change_yi": 3.39,
-      "five_day_main_net_yi": 47.55,
-      "positive_stock_count": 22,
-      "negative_stock_count": 23,
+      "date": "2026-12-15",
+      "main_net_yi": 24.99,
+      "main_net_change_yi": 13.08,
+      "five_day_main_net_yi": 47.63,
+      "positive_stock_count": 33,
+      "negative_stock_count": 11,
       "top_positive": [
-        {
-          "code": "300394",
-          "name": "天孚通信",
-          "main_net_yi": 9.5892
-        },
-        {
-          "code": "300570",
-          "name": "太辰光",
-          "main_net_yi": 3.648
-        },
-        {
-          "code": "688808",
-          "name": "联讯仪器",
-          "main_net_yi": 1.888
-        },
-        {
-          "code": "603083",
-          "name": "剑桥科技",
-          "main_net_yi": 1.5311
-        },
-        {
-          "code": "300757",
-          "name": "罗博特科",
-          "main_net_yi": 1.4886
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "600487",
-          "name": "亨通光电",
-          "main_net_yi": -1.8424
-        },
-        {
-          "code": "601869",
-          "name": "长飞光纤",
-          "main_net_yi": -1.6186
-        },
         {
           "code": "002281",
           "name": "光迅科技",
-          "main_net_yi": -1.4702
+          "main_net_yi": 10.3154
         },
         {
-          "code": "000988",
-          "name": "华工科技",
-          "main_net_yi": -1.2367
+          "code": "300502",
+          "name": "新易盛",
+          "main_net_yi": 7.748
         },
         {
           "code": "300308",
           "name": "中际旭创",
-          "main_net_yi": -0.865
+          "main_net_yi": 1.6895
+        },
+        {
+          "code": "688808",
+          "name": "联讯仪器",
+          "main_net_yi": 1.3185
+        },
+        {
+          "code": "688498",
+          "name": "源杰科技",
+          "main_net_yi": 1.2763
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "300570",
+          "name": "太辰光",
+          "main_net_yi": -5.7569
+        },
+        {
+          "code": "600498",
+          "name": "烽火通信",
+          "main_net_yi": -1.3321
+        },
+        {
+          "code": "600601",
+          "name": "方正科技",
+          "main_net_yi": -0.329
+        },
+        {
+          "code": "002491",
+          "name": "通鼎互联",
+          "main_net_yi": -0.2168
+        },
+        {
+          "code": "603618",
+          "name": "杭电股份",
+          "main_net_yi": -0.1407
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": -26.94,
-          "total_net_yi": -44.8,
-          "covered": 45
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 24.91,
@@ -219,6 +213,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 11.91,
           "total_net_yi": 0.73,
           "covered": 45
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 24.99,
+          "total_net_yi": 0.0,
+          "covered": 45
         }
       ]
     },
@@ -228,73 +228,67 @@ window.GROUP_FUND_DATA = {
       "covered": 23,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 7.83,
-      "main_net_change_yi": 9.83,
-      "five_day_main_net_yi": 17.27,
-      "positive_stock_count": 14,
-      "negative_stock_count": 8,
+      "date": "2026-12-15",
+      "main_net_yi": 4.07,
+      "main_net_change_yi": -3.76,
+      "five_day_main_net_yi": 18.95,
+      "positive_stock_count": 16,
+      "negative_stock_count": 7,
       "top_positive": [
         {
-          "code": "000725",
-          "name": "京东方Ａ",
-          "main_net_yi": 3.2302
+          "code": "300489",
+          "name": "光智科技",
+          "main_net_yi": 1.6031
         },
         {
-          "code": "603773",
-          "name": "沃格光电",
-          "main_net_yi": 2.5974
+          "code": "603738",
+          "name": "泰晶科技",
+          "main_net_yi": 0.8595
         },
         {
           "code": "300620",
           "name": "光库科技",
-          "main_net_yi": 0.6361
-        },
-        {
-          "code": "002222",
-          "name": "福晶科技",
-          "main_net_yi": 0.3865
-        },
-        {
-          "code": "300489",
-          "name": "光智科技",
-          "main_net_yi": 0.3467
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "002428",
-          "name": "云南锗业",
-          "main_net_yi": -0.1427
-        },
-        {
-          "code": "603031",
-          "name": "安孚科技",
-          "main_net_yi": -0.1286
-        },
-        {
-          "code": "603938",
-          "name": "三孚股份",
-          "main_net_yi": -0.0634
-        },
-        {
-          "code": "003031",
-          "name": "中瓷电子",
-          "main_net_yi": -0.0543
+          "main_net_yi": 0.6871
         },
         {
           "code": "002975",
           "name": "博杰股份",
-          "main_net_yi": -0.0471
+          "main_net_yi": 0.655
+        },
+        {
+          "code": "002222",
+          "name": "福晶科技",
+          "main_net_yi": 0.3375
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "000725",
+          "name": "京东方Ａ",
+          "main_net_yi": -0.8124
+        },
+        {
+          "code": "600330",
+          "name": "天通股份",
+          "main_net_yi": -0.2955
+        },
+        {
+          "code": "600707",
+          "name": "彩虹股份",
+          "main_net_yi": -0.0605
+        },
+        {
+          "code": "003031",
+          "name": "中瓷电子",
+          "main_net_yi": -0.0359
+        },
+        {
+          "code": "301188",
+          "name": "力诺药包",
+          "main_net_yi": -0.0106
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 2.65,
-          "total_net_yi": -3.42,
-          "covered": 23
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 2.4,
@@ -324,6 +318,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 7.83,
           "total_net_yi": 5.21,
           "covered": 23
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 4.07,
+          "total_net_yi": 0.0,
+          "covered": 23
         }
       ]
     },
@@ -333,73 +333,67 @@ window.GROUP_FUND_DATA = {
       "covered": 44,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": -29.24,
-      "main_net_change_yi": -7.19,
-      "five_day_main_net_yi": -1.63,
-      "positive_stock_count": 12,
-      "negative_stock_count": 30,
+      "date": "2026-12-15",
+      "main_net_yi": 17.69,
+      "main_net_change_yi": 46.94,
+      "five_day_main_net_yi": -3.0,
+      "positive_stock_count": 31,
+      "negative_stock_count": 13,
       "top_positive": [
-        {
-          "code": "688981",
-          "name": "中芯国际",
-          "main_net_yi": 3.6949
-        },
-        {
-          "code": "688536",
-          "name": "思瑞浦",
-          "main_net_yi": 0.3659
-        },
-        {
-          "code": "301660",
-          "name": "粤芯半导体-U",
-          "main_net_yi": 0.3495
-        },
-        {
-          "code": "300613",
-          "name": "富瀚微",
-          "main_net_yi": 0.2389
-        },
-        {
-          "code": "688508",
-          "name": "芯朋微",
-          "main_net_yi": 0.1524
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "688795",
-          "name": "摩尔线程-U",
-          "main_net_yi": -6.0016
-        },
-        {
-          "code": "688347",
-          "name": "华虹宏力",
-          "main_net_yi": -5.0779
-        },
         {
           "code": "688256",
           "name": "寒武纪",
-          "main_net_yi": -5.0517
+          "main_net_yi": 5.865
         },
         {
-          "code": "688041",
-          "name": "海光信息",
-          "main_net_yi": -5.0176
+          "code": "603893",
+          "name": "瑞芯微",
+          "main_net_yi": 2.8678
+        },
+        {
+          "code": "688981",
+          "name": "中芯国际",
+          "main_net_yi": 2.8145
         },
         {
           "code": "688008",
           "name": "澜起科技",
-          "main_net_yi": -4.0896
+          "main_net_yi": 2.624
+        },
+        {
+          "code": "688795",
+          "name": "摩尔线程-U",
+          "main_net_yi": 2.3841
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "688041",
+          "name": "海光信息",
+          "main_net_yi": -3.4331
+        },
+        {
+          "code": "000066",
+          "name": "中国长城",
+          "main_net_yi": -2.6466
+        },
+        {
+          "code": "688702",
+          "name": "盛科通信-U",
+          "main_net_yi": -0.4188
+        },
+        {
+          "code": "300613",
+          "name": "富瀚微",
+          "main_net_yi": -0.3501
+        },
+        {
+          "code": "603501",
+          "name": "豪威集团",
+          "main_net_yi": -0.2584
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 55.94,
-          "total_net_yi": 45.39,
-          "covered": 44
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 19.05,
@@ -429,111 +423,119 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": -29.24,
           "total_net_yi": -40.55,
           "covered": 44
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 17.69,
+          "total_net_yi": 0.0,
+          "covered": 44
         }
       ]
     },
     "半导体设备": {
       "group": "半导体设备",
       "constituents": 48,
-      "covered": 48,
-      "missing": [],
-      "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": -7.27,
-      "main_net_change_yi": 2.5,
-      "five_day_main_net_yi": 73.2,
-      "positive_stock_count": 20,
-      "negative_stock_count": 26,
+      "covered": 47,
+      "missing": [
+        "301611"
+      ],
+      "coverage_pct": 97.92,
+      "date": "2026-12-15",
+      "main_net_yi": 60.19,
+      "main_net_change_yi": 67.46,
+      "five_day_main_net_yi": 116.95,
+      "positive_stock_count": 42,
+      "negative_stock_count": 5,
       "top_positive": [
         {
-          "code": "688012",
-          "name": "中微公司",
-          "main_net_yi": 2.5698
-        },
-        {
-          "code": "688361",
-          "name": "中科飞测",
-          "main_net_yi": 1.0652
-        },
-        {
-          "code": "688652",
-          "name": "京仪装备",
-          "main_net_yi": 1.0103
-        },
-        {
-          "code": "688082",
-          "name": "盛美上海",
-          "main_net_yi": 0.9965
-        },
-        {
-          "code": "688200",
-          "name": "华峰测控",
-          "main_net_yi": 0.9172
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "600584",
-          "name": "长电科技",
-          "main_net_yi": -2.377
-        },
-        {
-          "code": "002156",
-          "name": "通富微电",
-          "main_net_yi": -2.0235
+          "code": "002371",
+          "name": "北方华创",
+          "main_net_yi": 17.2427
         },
         {
           "code": "600641",
           "name": "先导基电",
-          "main_net_yi": -1.854
+          "main_net_yi": 10.7423
         },
         {
-          "code": "002185",
-          "name": "华天科技",
-          "main_net_yi": -1.4177
+          "code": "688012",
+          "name": "中微公司",
+          "main_net_yi": 5.8695
         },
         {
-          "code": "301583",
-          "name": "托伦斯",
-          "main_net_yi": -1.2869
+          "code": "688072",
+          "name": "拓荆科技",
+          "main_net_yi": 5.4985
+        },
+        {
+          "code": "300567",
+          "name": "精测电子",
+          "main_net_yi": 2.735
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "688797",
+          "name": "臻宝科技",
+          "main_net_yi": -0.7622
+        },
+        {
+          "code": "688729",
+          "name": "屹唐股份",
+          "main_net_yi": -0.4985
+        },
+        {
+          "code": "688403",
+          "name": "汇成股份",
+          "main_net_yi": -0.0151
+        },
+        {
+          "code": "688383",
+          "name": "新益昌",
+          "main_net_yi": -0.0106
+        },
+        {
+          "code": "688419",
+          "name": "耐科装备",
+          "main_net_yi": -0.0024
         }
       ],
       "daily": [
         {
-          "date": "2026-12-07",
-          "main_net_yi": 12.07,
-          "total_net_yi": -0.97,
-          "covered": 48
-        },
-        {
           "date": "2026-12-08",
-          "main_net_yi": 14.68,
-          "total_net_yi": 16.73,
-          "covered": 48
+          "main_net_yi": 14.44,
+          "total_net_yi": 16.78,
+          "covered": 47
         },
         {
           "date": "2026-12-09",
-          "main_net_yi": 14.87,
-          "total_net_yi": 9.47,
-          "covered": 48
+          "main_net_yi": 13.65,
+          "total_net_yi": 8.22,
+          "covered": 47
         },
         {
           "date": "2026-12-10",
-          "main_net_yi": 60.7,
-          "total_net_yi": 62.69,
-          "covered": 48
+          "main_net_yi": 60.16,
+          "total_net_yi": 62.3,
+          "covered": 47
         },
         {
           "date": "2026-12-11",
           "main_net_yi": -9.77,
           "total_net_yi": -9.81,
-          "covered": 48
+          "covered": 47
         },
         {
           "date": "2026-12-14",
           "main_net_yi": -7.27,
           "total_net_yi": -15.1,
-          "covered": 48
+          "covered": 47
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 60.19,
+          "total_net_yi": 0.0,
+          "covered": 47
         }
       ]
     },
@@ -543,73 +545,67 @@ window.GROUP_FUND_DATA = {
       "covered": 48,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": -8.65,
-      "main_net_change_yi": -1.38,
-      "five_day_main_net_yi": 42.86,
-      "positive_stock_count": 11,
-      "negative_stock_count": 37,
+      "date": "2026-12-15",
+      "main_net_yi": 13.97,
+      "main_net_change_yi": 22.63,
+      "five_day_main_net_yi": 34.96,
+      "positive_stock_count": 35,
+      "negative_stock_count": 12,
       "top_positive": [
         {
-          "code": "688126",
-          "name": "沪硅产业",
-          "main_net_yi": 1.185
+          "code": "600206",
+          "name": "有研新材",
+          "main_net_yi": 2.1439
         },
-        {
-          "code": "603991",
-          "name": "领先股份",
-          "main_net_yi": 0.7936
-        },
-        {
-          "code": "688432",
-          "name": "有研硅",
-          "main_net_yi": 0.7219
-        },
-        {
-          "code": "600378",
-          "name": "昊华科技",
-          "main_net_yi": 0.2632
-        },
-        {
-          "code": "002971",
-          "name": "和远气体",
-          "main_net_yi": 0.2298
-        }
-      ],
-      "top_negative": [
         {
           "code": "300666",
           "name": "江丰电子",
-          "main_net_yi": -3.2
-        },
-        {
-          "code": "300054",
-          "name": "鼎龙股份",
-          "main_net_yi": -0.9226
-        },
-        {
-          "code": "688783",
-          "name": "西安奕材-U",
-          "main_net_yi": -0.9067
-        },
-        {
-          "code": "688535",
-          "name": "华海诚科",
-          "main_net_yi": -0.9024
+          "main_net_yi": 1.6788
         },
         {
           "code": "002409",
           "name": "雅克科技",
-          "main_net_yi": -0.8067
+          "main_net_yi": 1.6421
+        },
+        {
+          "code": "688019",
+          "name": "安集科技",
+          "main_net_yi": 1.3959
+        },
+        {
+          "code": "300054",
+          "name": "鼎龙股份",
+          "main_net_yi": 0.9643
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "688432",
+          "name": "有研硅",
+          "main_net_yi": -0.2752
+        },
+        {
+          "code": "002549",
+          "name": "凯美特气",
+          "main_net_yi": -0.1398
+        },
+        {
+          "code": "002584",
+          "name": "西陇科学",
+          "main_net_yi": -0.1043
+        },
+        {
+          "code": "002842",
+          "name": "翔鹭钨业",
+          "main_net_yi": -0.1012
+        },
+        {
+          "code": "300821",
+          "name": "东岳硅材",
+          "main_net_yi": -0.082
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 4.47,
-          "total_net_yi": -13.77,
-          "covered": 48
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 21.86,
@@ -639,6 +635,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": -8.65,
           "total_net_yi": -18.73,
           "covered": 48
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 13.97,
+          "total_net_yi": 0.0,
+          "covered": 48
         }
       ]
     },
@@ -648,73 +650,67 @@ window.GROUP_FUND_DATA = {
       "covered": 13,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": -1.21,
-      "main_net_change_yi": 2.33,
-      "five_day_main_net_yi": -4.36,
-      "positive_stock_count": 5,
-      "negative_stock_count": 8,
+      "date": "2026-12-15",
+      "main_net_yi": 2.95,
+      "main_net_change_yi": 4.16,
+      "five_day_main_net_yi": -1.32,
+      "positive_stock_count": 9,
+      "negative_stock_count": 4,
       "top_positive": [
         {
           "code": "300408",
           "name": "三环集团",
-          "main_net_yi": 0.1109
-        },
-        {
-          "code": "000636",
-          "name": "风华高科",
-          "main_net_yi": 0.0805
-        },
-        {
-          "code": "301013",
-          "name": "利和兴",
-          "main_net_yi": 0.0506
-        },
-        {
-          "code": "603678",
-          "name": "火炬电子",
-          "main_net_yi": 0.0266
-        },
-        {
-          "code": "688260",
-          "name": "昀冢科技",
-          "main_net_yi": 0.016
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "300285",
-          "name": "国瓷材料",
-          "main_net_yi": -0.7067
+          "main_net_yi": 1.6104
         },
         {
           "code": "300806",
           "name": "斯迪克",
-          "main_net_yi": -0.3636
+          "main_net_yi": 0.7033
         },
         {
           "code": "605376",
           "name": "博迁新材",
-          "main_net_yi": -0.1804
+          "main_net_yi": 0.291
+        },
+        {
+          "code": "000636",
+          "name": "风华高科",
+          "main_net_yi": 0.235
+        },
+        {
+          "code": "688260",
+          "name": "昀冢科技",
+          "main_net_yi": 0.1498
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "002859",
+          "name": "洁美科技",
+          "main_net_yi": -0.147
         },
         {
           "code": "300726",
           "name": "宏达电子",
-          "main_net_yi": -0.0914
+          "main_net_yi": -0.0939
         },
         {
           "code": "002585",
           "name": "双星新材",
-          "main_net_yi": -0.0806
+          "main_net_yi": -0.0903
+        },
+        {
+          "code": "603267",
+          "name": "鸿远电子",
+          "main_net_yi": -0.0047
+        },
+        {
+          "code": "301013",
+          "name": "利和兴",
+          "main_net_yi": 0.0435
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": -0.5,
-          "total_net_yi": -5.93,
-          "covered": 13
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": -0.1,
@@ -744,6 +740,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": -1.21,
           "total_net_yi": -3.57,
           "covered": 13
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 2.95,
+          "total_net_yi": 0.0,
+          "covered": 13
         }
       ]
     },
@@ -753,73 +755,67 @@ window.GROUP_FUND_DATA = {
       "covered": 11,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": -22.51,
-      "main_net_change_yi": -10.58,
-      "five_day_main_net_yi": -0.01,
-      "positive_stock_count": 1,
-      "negative_stock_count": 10,
+      "date": "2026-12-15",
+      "main_net_yi": 5.3,
+      "main_net_change_yi": 27.81,
+      "five_day_main_net_yi": -6.86,
+      "positive_stock_count": 8,
+      "negative_stock_count": 3,
       "top_positive": [
+        {
+          "code": "603986",
+          "name": "兆易创新",
+          "main_net_yi": 6.0712
+        },
+        {
+          "code": "688525",
+          "name": "佰维存储",
+          "main_net_yi": 0.8624
+        },
         {
           "code": "688766",
           "name": "普冉股份",
-          "main_net_yi": 0.2373
-        },
-        {
-          "code": "301563",
-          "name": "云汉芯城",
-          "main_net_yi": -0.006
-        },
-        {
-          "code": "300302",
-          "name": "同有科技",
-          "main_net_yi": -0.2413
-        },
-        {
-          "code": "300223",
-          "name": "君正股份",
-          "main_net_yi": -1.288
+          "main_net_yi": 0.7749
         },
         {
           "code": "301308",
           "name": "江波龙",
-          "main_net_yi": -1.3026
+          "main_net_yi": 0.6217
+        },
+        {
+          "code": "001309",
+          "name": "德明利",
+          "main_net_yi": 0.5871
         }
       ],
       "top_negative": [
         {
           "code": "688825",
           "name": "长鑫科技",
-          "main_net_yi": -4.549
+          "main_net_yi": -2.7814
+        },
+        {
+          "code": "300223",
+          "name": "君正股份",
+          "main_net_yi": -0.82
+        },
+        {
+          "code": "300302",
+          "name": "同有科技",
+          "main_net_yi": -0.2209
         },
         {
           "code": "301666",
           "name": "大普微-UW",
-          "main_net_yi": -4.3716
+          "main_net_yi": 0.0107
         },
         {
-          "code": "603986",
-          "name": "兆易创新",
-          "main_net_yi": -4.0337
-        },
-        {
-          "code": "300475",
-          "name": "香农芯创",
-          "main_net_yi": -3.1422
-        },
-        {
-          "code": "688525",
-          "name": "佰维存储",
-          "main_net_yi": -2.2063
+          "code": "301563",
+          "name": "云汉芯城",
+          "main_net_yi": 0.0252
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": -4.12,
-          "total_net_yi": -10.51,
-          "covered": 11
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 12.15,
@@ -849,6 +845,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": -22.51,
           "total_net_yi": -28.61,
           "covered": 11
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 5.3,
+          "total_net_yi": 0.0,
+          "covered": 11
         }
       ]
     },
@@ -858,73 +860,67 @@ window.GROUP_FUND_DATA = {
       "covered": 31,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 4.46,
-      "main_net_change_yi": 7.48,
-      "five_day_main_net_yi": 12.57,
-      "positive_stock_count": 19,
-      "negative_stock_count": 11,
+      "date": "2026-12-15",
+      "main_net_yi": -0.86,
+      "main_net_change_yi": -5.32,
+      "five_day_main_net_yi": 3.23,
+      "positive_stock_count": 16,
+      "negative_stock_count": 14,
       "top_positive": [
         {
-          "code": "000338",
-          "name": "潍柴动力",
-          "main_net_yi": 3.5877
+          "code": "300684",
+          "name": "中石科技",
+          "main_net_yi": 0.3925
         },
         {
-          "code": "600875",
-          "name": "东方电气",
-          "main_net_yi": 0.3666
+          "code": "601138",
+          "name": "工业富联",
+          "main_net_yi": 0.3594
         },
         {
           "code": "300814",
           "name": "中富电路",
-          "main_net_yi": 0.3608
+          "main_net_yi": 0.3438
         },
         {
-          "code": "301018",
-          "name": "申菱环境",
-          "main_net_yi": 0.2846
+          "code": "002353",
+          "name": "杰瑞股份",
+          "main_net_yi": 0.3232
         },
         {
-          "code": "002518",
-          "name": "科士达",
-          "main_net_yi": 0.1976
+          "code": "002484",
+          "name": "江海股份",
+          "main_net_yi": 0.1766
         }
       ],
       "top_negative": [
         {
-          "code": "002837",
-          "name": "英维克",
-          "main_net_yi": -0.4761
-        },
-        {
-          "code": "002335",
-          "name": "科华数据",
-          "main_net_yi": -0.3397
-        },
-        {
-          "code": "002851",
-          "name": "麦格米特",
-          "main_net_yi": -0.2258
-        },
-        {
           "code": "002364",
           "name": "中恒电气",
-          "main_net_yi": -0.1595
+          "main_net_yi": -0.9995
         },
         {
-          "code": "300990",
-          "name": "同飞股份",
-          "main_net_yi": -0.1238
+          "code": "600875",
+          "name": "东方电气",
+          "main_net_yi": -0.4242
+        },
+        {
+          "code": "000338",
+          "name": "潍柴动力",
+          "main_net_yi": -0.3975
+        },
+        {
+          "code": "301018",
+          "name": "申菱环境",
+          "main_net_yi": -0.2372
+        },
+        {
+          "code": "002418",
+          "name": "康盛股份",
+          "main_net_yi": -0.2237
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 1.69,
-          "total_net_yi": -0.77,
-          "covered": 31
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 8.48,
@@ -954,6 +950,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 4.46,
           "total_net_yi": 1.26,
           "covered": 31
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": -0.86,
+          "total_net_yi": 0.0,
+          "covered": 31
         }
       ]
     },
@@ -963,73 +965,67 @@ window.GROUP_FUND_DATA = {
       "covered": 68,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": -25.37,
-      "main_net_change_yi": 37.45,
-      "five_day_main_net_yi": -32.91,
-      "positive_stock_count": 27,
-      "negative_stock_count": 40,
+      "date": "2026-12-15",
+      "main_net_yi": -20.6,
+      "main_net_change_yi": 4.77,
+      "five_day_main_net_yi": -76.99,
+      "positive_stock_count": 25,
+      "negative_stock_count": 41,
       "top_positive": [
         {
-          "code": "000034",
-          "name": "神州数码",
-          "main_net_yi": 7.6793
+          "code": "600797",
+          "name": "浙大网新",
+          "main_net_yi": 16.583
         },
         {
-          "code": "002123",
-          "name": "梦网科技",
-          "main_net_yi": 5.0055
-        },
-        {
-          "code": "688629",
-          "name": "华丰科技",
-          "main_net_yi": 2.276
-        },
-        {
-          "code": "603496",
-          "name": "恒为科技",
-          "main_net_yi": 1.1791
-        },
-        {
-          "code": "301236",
-          "name": "软通动力",
-          "main_net_yi": 0.6303
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "002642",
-          "name": "荣联科技",
-          "main_net_yi": -11.6787
-        },
-        {
-          "code": "600410",
-          "name": "华胜天成",
-          "main_net_yi": -6.4652
-        },
-        {
-          "code": "600839",
-          "name": "四川长虹",
-          "main_net_yi": -5.1198
+          "code": "300017",
+          "name": "网宿科技",
+          "main_net_yi": 1.2324
         },
         {
           "code": "301316",
           "name": "慧博云通",
-          "main_net_yi": -4.4422
+          "main_net_yi": 0.7717
         },
         {
-          "code": "002197",
-          "name": "证通电子",
-          "main_net_yi": -2.5324
+          "code": "603296",
+          "name": "华勤技术",
+          "main_net_yi": 0.6042
+        },
+        {
+          "code": "301165",
+          "name": "锐捷网络",
+          "main_net_yi": 0.5014
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "000158",
+          "name": "常山北明",
+          "main_net_yi": -19.2228
+        },
+        {
+          "code": "002642",
+          "name": "荣联科技",
+          "main_net_yi": -4.4906
+        },
+        {
+          "code": "600410",
+          "name": "华胜天成",
+          "main_net_yi": -3.9971
+        },
+        {
+          "code": "002261",
+          "name": "拓维信息",
+          "main_net_yi": -2.8755
+        },
+        {
+          "code": "600839",
+          "name": "四川长虹",
+          "main_net_yi": -1.9911
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 33.5,
-          "total_net_yi": 29.69,
-          "covered": 68
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 23.48,
@@ -1059,6 +1055,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": -25.37,
           "total_net_yi": -37.69,
           "covered": 68
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": -20.6,
+          "total_net_yi": 0.0,
+          "covered": 68
         }
       ]
     },
@@ -1068,73 +1070,67 @@ window.GROUP_FUND_DATA = {
       "covered": 59,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 5.98,
-      "main_net_change_yi": 9.79,
-      "five_day_main_net_yi": 46.39,
-      "positive_stock_count": 29,
-      "negative_stock_count": 28,
+      "date": "2026-12-15",
+      "main_net_yi": -3.09,
+      "main_net_change_yi": -9.07,
+      "five_day_main_net_yi": 20.84,
+      "positive_stock_count": 25,
+      "negative_stock_count": 31,
       "top_positive": [
         {
-          "code": "002123",
-          "name": "梦网科技",
-          "main_net_yi": 5.0055
+          "code": "300413",
+          "name": "芒果超媒",
+          "main_net_yi": 1.1546
         },
         {
-          "code": "600633",
-          "name": "浙数文化",
-          "main_net_yi": 1.3983
+          "code": "301171",
+          "name": "易点天下",
+          "main_net_yi": 0.6816
         },
         {
           "code": "603103",
           "name": "横店影视",
-          "main_net_yi": 1.2001
+          "main_net_yi": 0.648
         },
         {
-          "code": "003032",
-          "name": "传智教育",
-          "main_net_yi": 1.1453
-        },
-        {
-          "code": "002555",
-          "name": "三七互娱",
-          "main_net_yi": 0.9617
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "002354",
-          "name": "天娱数科",
-          "main_net_yi": -1.3766
-        },
-        {
-          "code": "002558",
-          "name": "巨人网络",
-          "main_net_yi": -0.9288
-        },
-        {
-          "code": "300418",
-          "name": "昆仑万维",
-          "main_net_yi": -0.5543
-        },
-        {
-          "code": "002131",
-          "name": "利欧股份",
-          "main_net_yi": -0.5468
+          "code": "300528",
+          "name": "幸福蓝海",
+          "main_net_yi": 0.5532
         },
         {
           "code": "301218",
           "name": "华是科技",
-          "main_net_yi": -0.4696
+          "main_net_yi": 0.2596
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "002123",
+          "name": "梦网科技",
+          "main_net_yi": -1.2419
+        },
+        {
+          "code": "605577",
+          "name": "龙版传媒",
+          "main_net_yi": -1.0108
+        },
+        {
+          "code": "002558",
+          "name": "巨人网络",
+          "main_net_yi": -0.8823
+        },
+        {
+          "code": "002555",
+          "name": "三七互娱",
+          "main_net_yi": -0.6035
+        },
+        {
+          "code": "002195",
+          "name": "岩山科技",
+          "main_net_yi": -0.521
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": -1.89,
-          "total_net_yi": -5.79,
-          "covered": 59
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 22.45,
@@ -1164,6 +1160,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 5.98,
           "total_net_yi": -2.16,
           "covered": 59
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": -3.09,
+          "total_net_yi": 0.0,
+          "covered": 59
         }
       ]
     },
@@ -1173,73 +1175,67 @@ window.GROUP_FUND_DATA = {
       "covered": 39,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": -7.66,
-      "main_net_change_yi": -15.1,
-      "five_day_main_net_yi": 39.67,
-      "positive_stock_count": 8,
-      "negative_stock_count": 28,
+      "date": "2026-12-15",
+      "main_net_yi": -7.47,
+      "main_net_change_yi": 0.2,
+      "five_day_main_net_yi": 48.78,
+      "positive_stock_count": 14,
+      "negative_stock_count": 22,
       "top_positive": [
         {
-          "code": "002268",
-          "name": "电科网安",
-          "main_net_yi": 2.9195
+          "code": "300077",
+          "name": "国民技术",
+          "main_net_yi": 0.9351
         },
         {
-          "code": "002065",
-          "name": "东华软件",
-          "main_net_yi": 0.0924
+          "code": "300454",
+          "name": "深信服",
+          "main_net_yi": 0.5551
         },
         {
-          "code": "688561",
-          "name": "奇安信-U",
-          "main_net_yi": 0.0496
+          "code": "300520",
+          "name": "科大国创",
+          "main_net_yi": 0.2359
         },
         {
-          "code": "688152",
-          "name": "麒麟信安",
-          "main_net_yi": 0.0286
+          "code": "300579",
+          "name": "数字认证",
+          "main_net_yi": 0.0454
         },
         {
           "code": "002819",
           "name": "东方中科",
-          "main_net_yi": 0.0144
+          "main_net_yi": 0.0326
         }
       ],
       "top_negative": [
         {
-          "code": "003029",
-          "name": "吉大正元",
-          "main_net_yi": -1.5625
-        },
-        {
-          "code": "300369",
-          "name": "绿盟科技",
-          "main_net_yi": -1.2982
+          "code": "000555",
+          "name": "神州信息",
+          "main_net_yi": -1.9138
         },
         {
           "code": "002017",
           "name": "东信和平",
-          "main_net_yi": -1.2635
+          "main_net_yi": -1.8211
+        },
+        {
+          "code": "002065",
+          "name": "东华软件",
+          "main_net_yi": -0.863
         },
         {
           "code": "601360",
           "name": "三六零",
-          "main_net_yi": -1.1456
+          "main_net_yi": -0.7626
         },
         {
-          "code": "000555",
-          "name": "神州信息",
-          "main_net_yi": -0.954
+          "code": "002104",
+          "name": "恒宝股份",
+          "main_net_yi": -0.714
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 23.58,
-          "total_net_yi": 25.86,
-          "covered": 39
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": -16.58,
@@ -1269,6 +1265,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": -7.66,
           "total_net_yi": -18.07,
           "covered": 39
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": -7.47,
+          "total_net_yi": 0.0,
+          "covered": 39
         }
       ]
     },
@@ -1278,73 +1280,67 @@ window.GROUP_FUND_DATA = {
       "covered": 68,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 29.21,
-      "main_net_change_yi": 11.66,
-      "five_day_main_net_yi": 103.2,
-      "positive_stock_count": 46,
-      "negative_stock_count": 22,
+      "date": "2026-12-15",
+      "main_net_yi": 58.56,
+      "main_net_change_yi": 29.35,
+      "five_day_main_net_yi": 131.25,
+      "positive_stock_count": 60,
+      "negative_stock_count": 8,
       "top_positive": [
         {
-          "code": "603667",
-          "name": "五洲新春",
-          "main_net_yi": 13.1054
+          "code": "605488",
+          "name": "福莱新材",
+          "main_net_yi": 5.0851
         },
         {
           "code": "603119",
           "name": "浙江荣泰",
-          "main_net_yi": 5.1154
+          "main_net_yi": 5.083
         },
         {
-          "code": "002920",
-          "name": "德赛西威",
-          "main_net_yi": 4.7789
+          "code": "603667",
+          "name": "五洲新春",
+          "main_net_yi": 5.0639
         },
         {
-          "code": "603915",
-          "name": "国茂股份",
-          "main_net_yi": 3.3326
+          "code": "000559",
+          "name": "万向钱潮",
+          "main_net_yi": 3.9739
         },
         {
-          "code": "300258",
-          "name": "精锻科技",
-          "main_net_yi": 2.2122
+          "code": "003021",
+          "name": "兆威机电",
+          "main_net_yi": 3.7133
         }
       ],
       "top_negative": [
         {
-          "code": "688836",
-          "name": "宇树科技-W",
-          "main_net_yi": -1.7481
+          "code": "688507",
+          "name": "索辰科技",
+          "main_net_yi": -1.1368
         },
         {
-          "code": "603662",
-          "name": "柯力传感",
-          "main_net_yi": -1.359
+          "code": "301252",
+          "name": "同星科技",
+          "main_net_yi": -0.3467
         },
         {
-          "code": "002708",
-          "name": "光洋股份",
-          "main_net_yi": -1.3566
+          "code": "603466",
+          "name": "风语筑",
+          "main_net_yi": -0.3093
         },
         {
-          "code": "688017",
-          "name": "绿的谐波",
-          "main_net_yi": -1.1431
+          "code": "300508",
+          "name": "维宏股份",
+          "main_net_yi": -0.1625
         },
         {
-          "code": "600580",
-          "name": "卧龙电驱",
-          "main_net_yi": -1.1174
+          "code": "301596",
+          "name": "瑞迪智驱",
+          "main_net_yi": -0.1262
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 0.71,
-          "total_net_yi": -19.17,
-          "covered": 68
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 30.51,
@@ -1374,6 +1370,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 29.21,
           "total_net_yi": 26.34,
           "covered": 68
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 58.56,
+          "total_net_yi": 0.0,
+          "covered": 68
         }
       ]
     },
@@ -1383,73 +1385,67 @@ window.GROUP_FUND_DATA = {
       "covered": 86,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 7.14,
-      "main_net_change_yi": 2.69,
-      "five_day_main_net_yi": 32.36,
-      "positive_stock_count": 54,
-      "negative_stock_count": 25,
+      "date": "2026-12-15",
+      "main_net_yi": -9.2,
+      "main_net_change_yi": -16.34,
+      "five_day_main_net_yi": -1.2,
+      "positive_stock_count": 29,
+      "negative_stock_count": 46,
       "top_positive": [
         {
-          "code": "600276",
-          "name": "恒瑞医药",
-          "main_net_yi": 1.8153
+          "code": "601607",
+          "name": "上海医药",
+          "main_net_yi": 0.5463
         },
         {
-          "code": "600664",
-          "name": "哈药股份",
-          "main_net_yi": 1.1675
+          "code": "301234",
+          "name": "五洲医疗",
+          "main_net_yi": 0.3592
         },
         {
-          "code": "002432",
-          "name": "九安医疗",
-          "main_net_yi": 1.1187
+          "code": "000538",
+          "name": "云南白药",
+          "main_net_yi": 0.2605
         },
         {
-          "code": "002317",
-          "name": "众生药业",
-          "main_net_yi": 0.6971
+          "code": "300759",
+          "name": "康龙化成",
+          "main_net_yi": 0.1512
         },
         {
-          "code": "603087",
-          "name": "甘李药业",
-          "main_net_yi": 0.4366
+          "code": "300723",
+          "name": "一品红",
+          "main_net_yi": 0.1439
         }
       ],
       "top_negative": [
         {
-          "code": "002773",
-          "name": "康弘药业",
-          "main_net_yi": -0.6489
+          "code": "002432",
+          "name": "九安医疗",
+          "main_net_yi": -4.2566
         },
         {
-          "code": "603259",
-          "name": "药明康德",
-          "main_net_yi": -0.4366
+          "code": "600276",
+          "name": "恒瑞医药",
+          "main_net_yi": -2.405
         },
         {
-          "code": "300049",
-          "name": "福瑞医科",
-          "main_net_yi": -0.3543
+          "code": "600664",
+          "name": "哈药股份",
+          "main_net_yi": -1.1672
         },
         {
-          "code": "300765",
-          "name": "石药创新",
-          "main_net_yi": -0.3369
+          "code": "002172",
+          "name": "澳洋健康",
+          "main_net_yi": -0.5491
         },
         {
-          "code": "688235",
-          "name": "百济神州",
-          "main_net_yi": -0.2636
+          "code": "300363",
+          "name": "博腾股份",
+          "main_net_yi": -0.4353
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 6.66,
-          "total_net_yi": 4.52,
-          "covered": 86
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 24.36,
@@ -1479,6 +1475,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 7.14,
           "total_net_yi": 5.25,
           "covered": 86
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": -9.2,
+          "total_net_yi": 0.0,
+          "covered": 86
         }
       ]
     },
@@ -1488,73 +1490,67 @@ window.GROUP_FUND_DATA = {
       "covered": 60,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 3.88,
-      "main_net_change_yi": 13.21,
-      "five_day_main_net_yi": 19.69,
-      "positive_stock_count": 34,
-      "negative_stock_count": 24,
+      "date": "2026-12-15",
+      "main_net_yi": -8.79,
+      "main_net_change_yi": -12.67,
+      "five_day_main_net_yi": 0.15,
+      "positive_stock_count": 25,
+      "negative_stock_count": 32,
       "top_positive": [
         {
-          "code": "600030",
-          "name": "中信证券",
-          "main_net_yi": 1.201
+          "code": "002500",
+          "name": "山西证券",
+          "main_net_yi": 0.1373
         },
         {
-          "code": "300033",
-          "name": "同花顺",
-          "main_net_yi": 0.9448
+          "code": "688318",
+          "name": "财富趋势",
+          "main_net_yi": 0.1229
         },
         {
-          "code": "000776",
-          "name": "广发证券",
-          "main_net_yi": 0.8348
+          "code": "000166",
+          "name": "申万宏源",
+          "main_net_yi": 0.1218
         },
         {
-          "code": "601878",
-          "name": "浙商证券",
-          "main_net_yi": 0.5531
+          "code": "300085",
+          "name": "银之杰",
+          "main_net_yi": 0.0978
         },
         {
-          "code": "300059",
-          "name": "东方财富",
-          "main_net_yi": 0.5185
+          "code": "600109",
+          "name": "国金证券",
+          "main_net_yi": 0.095
         }
       ],
       "top_negative": [
         {
+          "code": "300059",
+          "name": "东方财富",
+          "main_net_yi": -1.7139
+        },
+        {
+          "code": "600030",
+          "name": "中信证券",
+          "main_net_yi": -1.5776
+        },
+        {
+          "code": "601688",
+          "name": "华泰证券",
+          "main_net_yi": -1.136
+        },
+        {
           "code": "601211",
           "name": "国泰海通",
-          "main_net_yi": -0.8421
-        },
-        {
-          "code": "601881",
-          "name": "中国银河",
-          "main_net_yi": -0.3642
-        },
-        {
-          "code": "601990",
-          "name": "南京证券",
-          "main_net_yi": -0.2753
+          "main_net_yi": -0.8709
         },
         {
           "code": "600999",
           "name": "招商证券",
-          "main_net_yi": -0.177
-        },
-        {
-          "code": "601995",
-          "name": "中金公司",
-          "main_net_yi": -0.1532
+          "main_net_yi": -0.7249
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": -0.16,
-          "total_net_yi": -1.52,
-          "covered": 60
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 10.76,
@@ -1584,6 +1580,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 3.88,
           "total_net_yi": -7.09,
           "covered": 60
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": -8.79,
+          "total_net_yi": 0.0,
+          "covered": 60
         }
       ]
     },
@@ -1593,73 +1595,67 @@ window.GROUP_FUND_DATA = {
       "covered": 55,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 7.74,
-      "main_net_change_yi": -5.5,
-      "five_day_main_net_yi": 31.74,
-      "positive_stock_count": 38,
+      "date": "2026-12-15",
+      "main_net_yi": 4.27,
+      "main_net_change_yi": -3.47,
+      "five_day_main_net_yi": 39.9,
+      "positive_stock_count": 40,
       "negative_stock_count": 13,
       "top_positive": [
         {
+          "code": "603200",
+          "name": "上海洗霸",
+          "main_net_yi": 2.2361
+        },
+        {
           "code": "300450",
           "name": "先导智能",
-          "main_net_yi": 1.302
+          "main_net_yi": 0.762
         },
         {
-          "code": "300037",
-          "name": "新宙邦",
-          "main_net_yi": 1.2174
+          "code": "603659",
+          "name": "璞泰来",
+          "main_net_yi": 0.5423
         },
         {
-          "code": "300014",
-          "name": "亿纬锂能",
-          "main_net_yi": 1.1279
+          "code": "300490",
+          "name": "华自科技",
+          "main_net_yi": 0.3982
         },
         {
-          "code": "002466",
-          "name": "天齐锂业",
-          "main_net_yi": 1.021
-        },
-        {
-          "code": "002709",
-          "name": "天赐材料",
-          "main_net_yi": 0.8167
+          "code": "600884",
+          "name": "杉杉股份",
+          "main_net_yi": 0.3788
         }
       ],
       "top_negative": [
         {
           "code": "300750",
           "name": "宁德时代",
-          "main_net_yi": -2.261
+          "main_net_yi": -2.1721
         },
         {
-          "code": "300568",
-          "name": "星源材质",
-          "main_net_yi": -0.7017
+          "code": "002466",
+          "name": "天齐锂业",
+          "main_net_yi": -0.3032
         },
         {
-          "code": "688116",
-          "name": "天奈科技",
-          "main_net_yi": -0.0858
+          "code": "300014",
+          "name": "亿纬锂能",
+          "main_net_yi": -0.2855
         },
         {
-          "code": "300769",
-          "name": "德方纳米",
-          "main_net_yi": -0.0718
+          "code": "002460",
+          "name": "赣锋锂业",
+          "main_net_yi": -0.1359
         },
         {
-          "code": "000973",
-          "name": "佛塑科技",
-          "main_net_yi": -0.058
+          "code": "300438",
+          "name": "鹏辉能源",
+          "main_net_yi": -0.1014
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 5.36,
-          "total_net_yi": 1.83,
-          "covered": 55
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": -3.89,
@@ -1689,6 +1685,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 7.74,
           "total_net_yi": -0.14,
           "covered": 55
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 4.27,
+          "total_net_yi": 0.0,
+          "covered": 55
         }
       ]
     },
@@ -1698,73 +1700,67 @@ window.GROUP_FUND_DATA = {
       "covered": 30,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 17.08,
-      "main_net_change_yi": 10.18,
-      "five_day_main_net_yi": 28.08,
-      "positive_stock_count": 27,
-      "negative_stock_count": 2,
+      "date": "2026-12-15",
+      "main_net_yi": 3.2,
+      "main_net_change_yi": -13.87,
+      "five_day_main_net_yi": 25.46,
+      "positive_stock_count": 12,
+      "negative_stock_count": 16,
       "top_positive": [
         {
-          "code": "601991",
-          "name": "大唐发电",
-          "main_net_yi": 3.3999
-        },
-        {
-          "code": "000533",
-          "name": "顺钠股份",
-          "main_net_yi": 2.9707
+          "code": "601985",
+          "name": "中国核电",
+          "main_net_yi": 3.0609
         },
         {
           "code": "600396",
           "name": "华电辽能",
-          "main_net_yi": 1.8867
+          "main_net_yi": 1.3204
         },
         {
-          "code": "600726",
-          "name": "华电能源",
-          "main_net_yi": 1.8519
+          "code": "605011",
+          "name": "杭州热电",
+          "main_net_yi": 1.2697
         },
         {
           "code": "600821",
           "name": "金开新能",
-          "main_net_yi": 1.4655
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "601985",
-          "name": "中国核电",
-          "main_net_yi": -0.161
-        },
-        {
-          "code": "000777",
-          "name": "中核科技",
-          "main_net_yi": -0.0103
-        },
-        {
-          "code": "002438",
-          "name": "江苏神通",
-          "main_net_yi": 0.0
+          "main_net_yi": 0.8631
         },
         {
           "code": "600011",
           "name": "华能国际",
-          "main_net_yi": 0.0087
+          "main_net_yi": 0.6576
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "601991",
+          "name": "大唐发电",
+          "main_net_yi": -1.59
         },
         {
-          "code": "000539",
-          "name": "粤电力Ａ",
-          "main_net_yi": 0.0253
+          "code": "600744",
+          "name": "华银电力",
+          "main_net_yi": -0.6787
+        },
+        {
+          "code": "001896",
+          "name": "豫能控股",
+          "main_net_yi": -0.562
+        },
+        {
+          "code": "000533",
+          "name": "顺钠股份",
+          "main_net_yi": -0.5243
+        },
+        {
+          "code": "601727",
+          "name": "上海电气",
+          "main_net_yi": -0.4393
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": -0.37,
-          "total_net_yi": -2.02,
-          "covered": 30
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 5.82,
@@ -1794,6 +1790,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 17.08,
           "total_net_yi": 27.58,
           "covered": 30
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 3.2,
+          "total_net_yi": 0.0,
+          "covered": 30
         }
       ]
     },
@@ -1803,73 +1805,67 @@ window.GROUP_FUND_DATA = {
       "covered": 46,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 16.13,
-      "main_net_change_yi": 8.8,
-      "five_day_main_net_yi": 32.27,
-      "positive_stock_count": 32,
-      "negative_stock_count": 12,
+      "date": "2026-12-15",
+      "main_net_yi": -3.12,
+      "main_net_change_yi": -19.25,
+      "five_day_main_net_yi": 32.42,
+      "positive_stock_count": 13,
+      "negative_stock_count": 29,
       "top_positive": [
         {
-          "code": "600089",
-          "name": "特变电工",
-          "main_net_yi": 2.9742
-        },
-        {
-          "code": "601126",
-          "name": "四方股份",
-          "main_net_yi": 2.2165
-        },
-        {
-          "code": "002922",
-          "name": "伊戈尔",
-          "main_net_yi": 2.1754
-        },
-        {
-          "code": "301120",
-          "name": "新特电气",
-          "main_net_yi": 1.9175
+          "code": "603191",
+          "name": "望变电气",
+          "main_net_yi": 2.5799
         },
         {
           "code": "002028",
           "name": "思源电气",
-          "main_net_yi": 1.8902
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "002706",
-          "name": "良信股份",
-          "main_net_yi": -0.4223
+          "main_net_yi": 0.3073
         },
         {
-          "code": "301638",
-          "name": "南网数字",
-          "main_net_yi": -0.2259
+          "code": "002606",
+          "name": "大连电瓷",
+          "main_net_yi": 0.2174
         },
         {
-          "code": "300617",
-          "name": "安靠智电",
-          "main_net_yi": -0.0843
-        },
-        {
-          "code": "300001",
-          "name": "特锐德",
-          "main_net_yi": -0.0829
+          "code": "002452",
+          "name": "长高电气",
+          "main_net_yi": 0.1323
         },
         {
           "code": "603530",
           "name": "神马电力",
-          "main_net_yi": -0.0516
+          "main_net_yi": 0.0856
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "600089",
+          "name": "特变电工",
+          "main_net_yi": -1.5359
+        },
+        {
+          "code": "601179",
+          "name": "中国西电",
+          "main_net_yi": -1.3687
+        },
+        {
+          "code": "300444",
+          "name": "双杰电气",
+          "main_net_yi": -0.7142
+        },
+        {
+          "code": "301120",
+          "name": "新特电气",
+          "main_net_yi": -0.6667
+        },
+        {
+          "code": "300617",
+          "name": "安靠智电",
+          "main_net_yi": -0.4755
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 0.35,
-          "total_net_yi": -0.22,
-          "covered": 46
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": -3.28,
@@ -1899,6 +1895,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 16.13,
           "total_net_yi": 22.85,
           "covered": 46
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": -3.12,
+          "total_net_yi": 0.0,
+          "covered": 46
         }
       ]
     },
@@ -1908,73 +1910,67 @@ window.GROUP_FUND_DATA = {
       "covered": 15,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 1.43,
-      "main_net_change_yi": 1.87,
-      "five_day_main_net_yi": 5.23,
-      "positive_stock_count": 11,
-      "negative_stock_count": 4,
+      "date": "2026-12-15",
+      "main_net_yi": -2.44,
+      "main_net_change_yi": -3.87,
+      "five_day_main_net_yi": 1.34,
+      "positive_stock_count": 7,
+      "negative_stock_count": 8,
       "top_positive": [
         {
-          "code": "300274",
-          "name": "阳光电源",
-          "main_net_yi": 2.4789
-        },
-        {
-          "code": "601016",
-          "name": "节能风电",
-          "main_net_yi": 0.2351
+          "code": "605117",
+          "name": "德业股份",
+          "main_net_yi": 0.5672
         },
         {
           "code": "002487",
           "name": "大金重工",
-          "main_net_yi": 0.2067
-        },
-        {
-          "code": "300827",
-          "name": "上能电气",
-          "main_net_yi": 0.1774
-        },
-        {
-          "code": "688390",
-          "name": "固德威",
-          "main_net_yi": 0.0972
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "605117",
-          "name": "德业股份",
-          "main_net_yi": -1.3935
+          "main_net_yi": 0.1174
         },
         {
           "code": "688411",
           "name": "海博思创",
-          "main_net_yi": -0.4113
+          "main_net_yi": 0.0859
         },
         {
-          "code": "002531",
-          "name": "天顺风能",
-          "main_net_yi": -0.1421
+          "code": "688063",
+          "name": "派能科技",
+          "main_net_yi": 0.0468
         },
         {
           "code": "300850",
           "name": "新强联",
-          "main_net_yi": -0.0141
+          "main_net_yi": 0.0454
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "300274",
+          "name": "阳光电源",
+          "main_net_yi": -2.5659
         },
         {
-          "code": "002150",
-          "name": "正泰电源",
-          "main_net_yi": 0.0125
+          "code": "002531",
+          "name": "天顺风能",
+          "main_net_yi": -0.2918
+        },
+        {
+          "code": "688472",
+          "name": "阿特斯",
+          "main_net_yi": -0.1949
+        },
+        {
+          "code": "601016",
+          "name": "节能风电",
+          "main_net_yi": -0.1915
+        },
+        {
+          "code": "300827",
+          "name": "上能电气",
+          "main_net_yi": -0.0237
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": -0.63,
-          "total_net_yi": -1.77,
-          "covered": 15
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 1.45,
@@ -2004,6 +2000,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 1.43,
           "total_net_yi": 1.44,
           "covered": 15
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": -2.44,
+          "total_net_yi": 0.0,
+          "covered": 15
         }
       ]
     },
@@ -2013,73 +2015,67 @@ window.GROUP_FUND_DATA = {
       "covered": 44,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": -1.34,
-      "main_net_change_yi": 0.19,
-      "five_day_main_net_yi": 21.45,
-      "positive_stock_count": 22,
-      "negative_stock_count": 21,
+      "date": "2026-12-15",
+      "main_net_yi": -0.81,
+      "main_net_change_yi": 0.53,
+      "five_day_main_net_yi": -1.94,
+      "positive_stock_count": 19,
+      "negative_stock_count": 20,
       "top_positive": [
         {
           "code": "688333",
           "name": "铂力特",
-          "main_net_yi": 0.6255
+          "main_net_yi": 0.1575
         },
         {
-          "code": "002149",
-          "name": "西部材料",
-          "main_net_yi": 0.515
+          "code": "001400",
+          "name": "江顺科技",
+          "main_net_yi": 0.1008
         },
         {
-          "code": "002297",
-          "name": "博云新材",
-          "main_net_yi": 0.27
+          "code": "001270",
+          "name": "铖昌科技",
+          "main_net_yi": 0.0824
         },
         {
-          "code": "002465",
-          "name": "海格通信",
-          "main_net_yi": 0.2148
+          "code": "000738",
+          "name": "航发控制",
+          "main_net_yi": 0.0756
         },
         {
-          "code": "300416",
-          "name": "苏试试验",
-          "main_net_yi": 0.1418
+          "code": "688818",
+          "name": "电科蓝天",
+          "main_net_yi": 0.0752
         }
       ],
       "top_negative": [
         {
-          "code": "300136",
-          "name": "信维通信",
-          "main_net_yi": -1.2812
-        },
-        {
           "code": "600879",
           "name": "航天电子",
-          "main_net_yi": -0.6586
+          "main_net_yi": -0.2445
         },
         {
-          "code": "600118",
-          "name": "中国卫星",
-          "main_net_yi": -0.3193
+          "code": "002297",
+          "name": "博云新材",
+          "main_net_yi": -0.2238
         },
         {
-          "code": "300102",
-          "name": "乾照光电",
-          "main_net_yi": -0.2476
+          "code": "002465",
+          "name": "海格通信",
+          "main_net_yi": -0.1777
         },
         {
-          "code": "603601",
-          "name": "再升科技",
-          "main_net_yi": -0.1995
+          "code": "600776",
+          "name": "东方通信",
+          "main_net_yi": -0.1279
+        },
+        {
+          "code": "300136",
+          "name": "信维通信",
+          "main_net_yi": -0.1212
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": -5.99,
-          "total_net_yi": -17.27,
-          "covered": 44
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 22.58,
@@ -2109,6 +2105,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": -1.34,
           "total_net_yi": -5.95,
           "covered": 44
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": -0.81,
+          "total_net_yi": 0.0,
+          "covered": 44
         }
       ]
     },
@@ -2118,73 +2120,67 @@ window.GROUP_FUND_DATA = {
       "covered": 22,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 10.16,
-      "main_net_change_yi": 18.04,
-      "five_day_main_net_yi": 38.11,
-      "positive_stock_count": 17,
-      "negative_stock_count": 5,
+      "date": "2026-12-15",
+      "main_net_yi": 3.63,
+      "main_net_change_yi": -6.53,
+      "five_day_main_net_yi": 6.62,
+      "positive_stock_count": 16,
+      "negative_stock_count": 6,
       "top_positive": [
         {
-          "code": "000426",
-          "name": "兴业银锡",
-          "main_net_yi": 2.3661
-        },
-        {
-          "code": "600547",
-          "name": "山东黄金",
-          "main_net_yi": 2.1532
-        },
-        {
-          "code": "601899",
-          "name": "紫金矿业",
-          "main_net_yi": 1.7245
+          "code": "600988",
+          "name": "赤峰黄金",
+          "main_net_yi": 0.996
         },
         {
           "code": "002155",
           "name": "湖南黄金",
-          "main_net_yi": 1.173
+          "main_net_yi": 0.8846
+        },
+        {
+          "code": "601899",
+          "name": "紫金矿业",
+          "main_net_yi": 0.7578
+        },
+        {
+          "code": "000426",
+          "name": "兴业银锡",
+          "main_net_yi": 0.6417
         },
         {
           "code": "600489",
           "name": "中金黄金",
-          "main_net_yi": 0.8658
+          "main_net_yi": 0.5274
         }
       ],
       "top_negative": [
         {
-          "code": "600988",
-          "name": "赤峰黄金",
-          "main_net_yi": -0.5072
-        },
-        {
           "code": "603993",
           "name": "洛阳钼业",
-          "main_net_yi": -0.2018
+          "main_net_yi": -1.5146
+        },
+        {
+          "code": "600547",
+          "name": "山东黄金",
+          "main_net_yi": -0.3518
         },
         {
           "code": "002721",
           "name": "金一文化",
-          "main_net_yi": -0.0529
-        },
-        {
-          "code": "601069",
-          "name": "西部黄金",
-          "main_net_yi": -0.0524
+          "main_net_yi": -0.1469
         },
         {
           "code": "002345",
           "name": "潮宏基",
-          "main_net_yi": -0.0359
+          "main_net_yi": -0.0833
+        },
+        {
+          "code": "600916",
+          "name": "中国黄金",
+          "main_net_yi": -0.0554
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 0.36,
-          "total_net_yi": -0.01,
-          "covered": 22
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 35.12,
@@ -2214,6 +2210,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 10.16,
           "total_net_yi": 4.6,
           "covered": 22
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": 3.63,
+          "total_net_yi": 0.0,
+          "covered": 22
         }
       ]
     },
@@ -2223,73 +2225,67 @@ window.GROUP_FUND_DATA = {
       "covered": 39,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 11.58,
-      "main_net_change_yi": 22.1,
-      "five_day_main_net_yi": 42.45,
-      "positive_stock_count": 30,
-      "negative_stock_count": 9,
+      "date": "2026-12-15",
+      "main_net_yi": -0.74,
+      "main_net_change_yi": -12.31,
+      "five_day_main_net_yi": 11.42,
+      "positive_stock_count": 19,
+      "negative_stock_count": 20,
       "top_positive": [
         {
-          "code": "601600",
-          "name": "中国铝业",
-          "main_net_yi": 1.3838
+          "code": "600259",
+          "name": "中稀有色",
+          "main_net_yi": 1.2875
         },
         {
-          "code": "002532",
-          "name": "天山铝业",
-          "main_net_yi": 1.077
+          "code": "000603",
+          "name": "盛达资源",
+          "main_net_yi": 1.1648
         },
         {
-          "code": "603799",
-          "name": "华友钴业",
-          "main_net_yi": 1.065
-        },
-        {
-          "code": "600219",
-          "name": "南山铝业",
-          "main_net_yi": 0.898
-        },
-        {
-          "code": "000807",
-          "name": "云铝股份",
-          "main_net_yi": 0.8126
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "002578",
-          "name": "闽发铝业",
-          "main_net_yi": -0.1915
-        },
-        {
-          "code": "002601",
-          "name": "龙佰集团",
-          "main_net_yi": -0.1884
+          "code": "001280",
+          "name": "中国铀业",
+          "main_net_yi": 0.9578
         },
         {
           "code": "000831",
           "name": "中国稀土",
-          "main_net_yi": -0.1541
+          "main_net_yi": 0.7467
         },
         {
-          "code": "600392",
-          "name": "盛和资源",
-          "main_net_yi": -0.1192
+          "code": "601609",
+          "name": "金田股份",
+          "main_net_yi": 0.3978
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "601168",
+          "name": "西部矿业",
+          "main_net_yi": -1.6311
         },
         {
-          "code": "601958",
-          "name": "金钼股份",
-          "main_net_yi": -0.0962
+          "code": "601600",
+          "name": "中国铝业",
+          "main_net_yi": -1.5118
+        },
+        {
+          "code": "000792",
+          "name": "盐湖股份",
+          "main_net_yi": -0.5336
+        },
+        {
+          "code": "000408",
+          "name": "藏格矿业",
+          "main_net_yi": -0.5281
+        },
+        {
+          "code": "600219",
+          "name": "南山铝业",
+          "main_net_yi": -0.5014
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": 6.47,
-          "total_net_yi": 2.42,
-          "covered": 39
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 30.29,
@@ -2319,6 +2315,12 @@ window.GROUP_FUND_DATA = {
           "main_net_yi": 11.58,
           "total_net_yi": 8.52,
           "covered": 39
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": -0.74,
+          "total_net_yi": 0.0,
+          "covered": 39
         }
       ]
     },
@@ -2328,73 +2330,67 @@ window.GROUP_FUND_DATA = {
       "covered": 29,
       "missing": [],
       "coverage_pct": 100.0,
-      "date": "2026-12-14",
-      "main_net_yi": 6.32,
-      "main_net_change_yi": 10.84,
-      "five_day_main_net_yi": 5.25,
-      "positive_stock_count": 21,
-      "negative_stock_count": 6,
+      "date": "2026-12-15",
+      "main_net_yi": -1.94,
+      "main_net_change_yi": -8.26,
+      "five_day_main_net_yi": -5.58,
+      "positive_stock_count": 12,
+      "negative_stock_count": 15,
       "top_positive": [
         {
-          "code": "600150",
-          "name": "中国船舶",
-          "main_net_yi": 4.255
-        },
-        {
-          "code": "000768",
-          "name": "中航西飞",
-          "main_net_yi": 0.4158
-        },
-        {
-          "code": "688122",
-          "name": "西部超导",
-          "main_net_yi": 0.4124
-        },
-        {
-          "code": "688776",
-          "name": "国光电气",
-          "main_net_yi": 0.3297
-        },
-        {
-          "code": "600316",
-          "name": "洪都航空",
-          "main_net_yi": 0.2364
-        }
-      ],
-      "top_negative": [
-        {
-          "code": "688297",
-          "name": "中无人机",
-          "main_net_yi": -0.586
-        },
-        {
-          "code": "688568",
-          "name": "中科星图",
-          "main_net_yi": -0.2112
+          "code": "600760",
+          "name": "中航沈飞",
+          "main_net_yi": 0.7932
         },
         {
           "code": "302132",
           "name": "中航成飞",
-          "main_net_yi": -0.0939
+          "main_net_yi": 0.3792
         },
         {
-          "code": "300699",
-          "name": "光威复材",
-          "main_net_yi": -0.0257
+          "code": "600562",
+          "name": "国睿科技",
+          "main_net_yi": 0.2563
+        },
+        {
+          "code": "688543",
+          "name": "国科军工",
+          "main_net_yi": 0.2244
+        },
+        {
+          "code": "600316",
+          "name": "洪都航空",
+          "main_net_yi": 0.1718
+        }
+      ],
+      "top_negative": [
+        {
+          "code": "600150",
+          "name": "中国船舶",
+          "main_net_yi": -3.0517
+        },
+        {
+          "code": "000519",
+          "name": "中兵红箭",
+          "main_net_yi": -0.4315
+        },
+        {
+          "code": "688122",
+          "name": "西部超导",
+          "main_net_yi": -0.1301
+        },
+        {
+          "code": "600862",
+          "name": "中航高科",
+          "main_net_yi": -0.1151
         },
         {
           "code": "601606",
           "name": "长城军工",
-          "main_net_yi": -0.025
+          "main_net_yi": -0.0807
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-07",
-          "main_net_yi": -5.43,
-          "total_net_yi": -13.24,
-          "covered": 29
-        },
         {
           "date": "2026-12-08",
           "main_net_yi": 8.9,
@@ -2423,6 +2419,12 @@ window.GROUP_FUND_DATA = {
           "date": "2026-12-14",
           "main_net_yi": 6.32,
           "total_net_yi": 4.87,
+          "covered": 29
+        },
+        {
+          "date": "2026-12-15",
+          "main_net_yi": -1.94,
+          "total_net_yi": 0.0,
           "covered": 29
         }
       ]
