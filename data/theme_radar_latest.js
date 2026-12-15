@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:18:04+08:00",
+  "generated_at": "2026-12-15T10:19:02+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "青蒿素",
       "representative": "青蒿素",
-      "change_pct": 1.03,
+      "change_pct": 1.07,
       "constituents": 11,
-      "members": "青蒿素 +1.03%",
+      "members": "青蒿素 +1.07%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "汽车整车",
       "representative": "汽车整车",
-      "change_pct": 0.58,
+      "change_pct": 0.47,
       "constituents": 26,
-      "members": "汽车整车 +0.58%",
+      "members": "汽车整车 +0.47%",
       "rank": 2
     },
     {
       "date": "2026-12-15",
       "theme": "共享经济",
       "representative": "共享经济",
-      "change_pct": 0.38,
+      "change_pct": 0.31,
       "constituents": 21,
-      "members": "共享经济 +0.38%",
+      "members": "共享经济 +0.31%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "PVDF概念",
-      "representative": "PVDF概念",
-      "change_pct": 0.25,
-      "constituents": 15,
-      "members": "PVDF概念 +0.25%",
-      "rank": 4
     },
     {
       "date": "2026-12-15",
       "theme": "券商金股",
       "representative": "券商金股",
-      "change_pct": 0.2,
+      "change_pct": 0.16,
       "constituents": 28,
-      "members": "券商金股 +0.20%",
+      "members": "券商金股 +0.16%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "独家药品/特色药",
+      "representative": "特色药",
+      "change_pct": 0.15,
+      "constituents": 58,
+      "members": "特色药 +0.15% / 独家药品 +0.00%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.71,
+      "avg_change_pct": 1.65,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-14"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.22,
+      "avg_change_pct": 1.19,
       "avg_rank": 3.5,
       "latest_rank": 3,
       "dates": "12-15、12-14"
@@ -97,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.03,
+      "avg_change_pct": 1.07,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-15"
-    },
-    {
-      "theme": "PVDF概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.25,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-15"
     },
     {
@@ -117,7 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.2,
+      "avg_change_pct": 0.16,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-15"
+    },
+    {
+      "theme": "独家药品/特色药",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.15,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
