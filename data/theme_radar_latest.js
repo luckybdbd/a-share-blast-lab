@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:09:52+08:00",
+  "generated_at": "2026-12-15T10:11:50+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
   "daily_top": [
     {
       "date": "2026-12-15",
-      "theme": "汽车整车",
-      "representative": "汽车整车",
+      "theme": "青蒿素",
+      "representative": "青蒿素",
       "change_pct": 1.07,
-      "constituents": 26,
-      "members": "汽车整车 +1.07%",
+      "constituents": 11,
+      "members": "青蒿素 +1.07%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
-      "theme": "青蒿素",
-      "representative": "青蒿素",
-      "change_pct": 1.03,
-      "constituents": 11,
-      "members": "青蒿素 +1.03%",
+      "theme": "汽车整车",
+      "representative": "汽车整车",
+      "change_pct": 0.78,
+      "constituents": 26,
+      "members": "汽车整车 +0.78%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "共享经济",
-      "representative": "共享经济",
-      "change_pct": 0.59,
-      "constituents": 21,
-      "members": "共享经济 +0.59%",
-      "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "PVDF概念",
       "representative": "PVDF概念",
-      "change_pct": 0.4,
+      "change_pct": 0.54,
       "constituents": 15,
-      "members": "PVDF概念 +0.40%",
+      "members": "PVDF概念 +0.54%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "共享经济",
+      "representative": "共享经济",
+      "change_pct": 0.5,
+      "constituents": 21,
+      "members": "共享经济 +0.50%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "退税商店",
-      "representative": "退税商店",
+      "theme": "噪声防治",
+      "representative": "噪声防治",
       "change_pct": 0.25,
-      "constituents": 21,
-      "members": "退税商店 +0.25%",
+      "constituents": 9,
+      "members": "噪声防治 +0.25%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.96,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
+      "avg_change_pct": 1.81,
+      "avg_rank": 1.5,
+      "latest_rank": 2,
       "dates": "12-15、12-14"
     },
     {
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.32,
-      "avg_rank": 3.5,
-      "latest_rank": 3,
+      "avg_change_pct": 1.28,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-15、12-14"
     },
     {
@@ -97,9 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.03,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 1.07,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-15"
     },
     {
@@ -107,13 +107,13 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.4,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 0.54,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-15"
     },
     {
-      "theme": "退税商店",
+      "theme": "噪声防治",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
