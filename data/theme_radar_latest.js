@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T13:17:31+08:00",
+  "generated_at": "2026-12-15T13:18:55+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,59 +9,49 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 2.78,
+      "change_pct": 2.74,
       "constituents": 477,
-      "members": "机器人执行器 +2.78% / 减速器 +2.57% / 人形机器人 +1.91% / 机器视觉 +0.50%",
+      "members": "机器人执行器 +2.74% / 减速器 +2.53% / 人形机器人 +1.91% / 机器视觉 +0.57%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "同步磁阻电机",
       "representative": "同步磁阻电机",
-      "change_pct": 2.08,
+      "change_pct": 2.07,
       "constituents": 7,
-      "members": "同步磁阻电机 +2.08%",
+      "members": "同步磁阻电机 +2.07%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "第四代半导体",
-      "representative": "第四代半导体",
-      "change_pct": 1.77,
-      "constituents": 5,
-      "members": "第四代半导体 +1.77%",
-      "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.71,
+      "change_pct": 1.68,
       "constituents": 12,
-      "members": "PLC概念 +1.71%",
+      "members": "PLC概念 +1.68%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "第四代半导体",
+      "representative": "第四代半导体",
+      "change_pct": 1.59,
+      "constituents": 5,
+      "members": "第四代半导体 +1.59%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "汽车整车",
-      "representative": "汽车整车",
+      "theme": "物理AI",
+      "representative": "物理AI",
       "change_pct": 1.5,
-      "constituents": 26,
-      "members": "汽车整车 +1.50%",
+      "constituents": 89,
+      "members": "物理AI +1.50%",
       "rank": 5
     }
   ],
   "five_day": [
-    {
-      "theme": "汽车整车",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 2.17,
-      "avg_rank": 3.0,
-      "latest_rank": 5,
-      "dates": "12-15、12-14"
-    },
     {
       "theme": "同步磁阻电机",
       "current_streak": 1,
@@ -77,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.17,
-      "avg_rank": 3.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.15,
+      "avg_rank": 2.5,
+      "latest_rank": 3,
       "dates": "12-15、12-09"
     },
     {
@@ -87,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.15,
+      "avg_change_pct": 2.12,
       "avg_rank": 3.0,
       "latest_rank": 1,
       "dates": "12-15、12-09"
@@ -117,10 +107,30 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.77,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.59,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-15"
+    },
+    {
+      "theme": "物理AI",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.5,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-15"
+    },
+    {
+      "theme": "汽车整车",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.84,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-14"
     },
     {
       "theme": "调味品概念",
