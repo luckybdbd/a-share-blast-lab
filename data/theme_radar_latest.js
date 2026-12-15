@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T13:15:40+08:00",
+  "generated_at": "2026-12-15T13:17:31+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-15午盘",
@@ -9,55 +9,65 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-15",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 2.76,
+      "change_pct": 2.78,
       "constituents": 477,
-      "members": "机器人执行器 +2.76% / 减速器 +2.33% / 人形机器人 +1.87% / 机器视觉 +0.48%",
+      "members": "机器人执行器 +2.78% / 减速器 +2.57% / 人形机器人 +1.91% / 机器视觉 +0.50%",
       "rank": 1
     },
     {
       "date": "2026-12-15",
       "theme": "同步磁阻电机",
       "representative": "同步磁阻电机",
-      "change_pct": 2.02,
+      "change_pct": 2.08,
       "constituents": 7,
-      "members": "同步磁阻电机 +2.02%",
+      "members": "同步磁阻电机 +2.08%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-15",
-      "theme": "PLC概念",
-      "representative": "PLC概念",
-      "change_pct": 1.67,
-      "constituents": 12,
-      "members": "PLC概念 +1.67%",
-      "rank": 3
     },
     {
       "date": "2026-12-15",
       "theme": "第四代半导体",
       "representative": "第四代半导体",
-      "change_pct": 1.54,
+      "change_pct": 1.77,
       "constituents": 5,
-      "members": "第四代半导体 +1.54%",
+      "members": "第四代半导体 +1.77%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "PLC概念",
+      "representative": "PLC概念",
+      "change_pct": 1.71,
+      "constituents": 12,
+      "members": "PLC概念 +1.71%",
       "rank": 4
     },
     {
       "date": "2026-12-15",
-      "theme": "科创板做市股",
-      "representative": "科创板做市股",
-      "change_pct": 1.33,
-      "constituents": 45,
-      "members": "科创板做市股 +1.33%",
+      "theme": "汽车整车",
+      "representative": "汽车整车",
+      "change_pct": 1.5,
+      "constituents": 26,
+      "members": "汽车整车 +1.50%",
       "rank": 5
     }
   ],
   "five_day": [
     {
+      "theme": "汽车整车",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 2.17,
+      "avg_rank": 3.0,
+      "latest_rank": 5,
+      "dates": "12-15、12-14"
+    },
+    {
       "theme": "同步磁阻电机",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.35,
+      "avg_change_pct": 2.38,
       "avg_rank": 1.5,
       "latest_rank": 2,
       "dates": "12-15、12-09"
@@ -67,9 +77,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.96,
+      "avg_change_pct": 2.17,
       "avg_rank": 3.0,
-      "latest_rank": 3,
+      "latest_rank": 4,
+      "dates": "12-15、12-09"
+    },
+    {
+      "theme": "机器人",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 2.15,
+      "avg_rank": 3.0,
+      "latest_rank": 1,
       "dates": "12-15、12-09"
     },
     {
@@ -77,9 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 4.0,
-      "avg_rank": 3.0,
-      "latest_rank": 5,
+      "avg_change_pct": 4.16,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-11、12-10"
     },
     {
@@ -87,77 +107,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 3.07,
+      "avg_change_pct": 3.06,
       "avg_rank": 3.5,
-      "latest_rank": 4,
+      "latest_rank": 5,
       "dates": "12-11、12-10"
-    },
-    {
-      "theme": "机器人",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.76,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-15"
     },
     {
       "theme": "第四代半导体",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.54,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 1.77,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-15"
-    },
-    {
-      "theme": "科创板做市股",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.33,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-15"
-    },
-    {
-      "theme": "汽车整车",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.69,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-14"
-    },
-    {
-      "theme": "地摊经济",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.49,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-11"
-    },
-    {
-      "theme": "乳业",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 4.06,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-10"
     },
     {
       "theme": "调味品概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.48,
+      "avg_change_pct": 2.51,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-11"
@@ -167,10 +137,30 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.35,
+      "avg_change_pct": 2.23,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
+    },
+    {
+      "theme": "乳业",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 3.63,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-10"
+    },
+    {
+      "theme": "地摊经济",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.49,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-11"
     },
     {
       "theme": "VPN",
@@ -178,26 +168,16 @@ window.THEME_RADAR_DATA = {
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 2.32,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-09"
     },
     {
-      "theme": "净水概念",
+      "theme": "抽水蓄能",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.45,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-11"
-    },
-    {
-      "theme": "电网概念/智能电网/特高压",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.15,
+      "avg_change_pct": 2.09,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14"
@@ -207,17 +187,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.49,
+      "avg_change_pct": 3.42,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-10"
     },
     {
-      "theme": "抽水蓄能",
+      "theme": "净水概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.07,
+      "avg_change_pct": 2.45,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-11"
+    },
+    {
+      "theme": "共享经济",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.06,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
@@ -233,34 +223,24 @@ window.THEME_RADAR_DATA = {
       "dates": "12-09"
     },
     {
-      "theme": "退税商店",
+      "theme": "白酒",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.31,
+      "avg_change_pct": 3.28,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-10"
     },
     {
-      "theme": "共享经济",
+      "theme": "禽流感",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.06,
+      "avg_change_pct": 2.05,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
-    },
-    {
-      "theme": "IPv6",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.48,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-09"
     }
   ]
 };
