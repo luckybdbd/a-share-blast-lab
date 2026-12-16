@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T14:27:22+08:00",
+  "generated_at": "2026-12-16T14:28:33+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -11,7 +11,7 @@
       "representative": "机器人执行器",
       "change_pct": 3.16,
       "constituents": 488,
-      "members": "机器人执行器 +3.16% / 减速器 +1.44% / 人形机器人 +1.37% / 机器视觉 +0.71%",
+      "members": "机器人执行器 +3.16% / 减速器 +1.46% / 人形机器人 +1.39% / 机器视觉 +0.76%",
       "rank": 1
     },
     {
@@ -27,27 +27,27 @@
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.33,
+      "change_pct": 2.34,
       "constituents": 19,
-      "members": "智能音箱 +2.33%",
+      "members": "智能音箱 +2.34%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "屏下摄像/3D摄像头",
       "representative": "3D摄像头",
-      "change_pct": 2.27,
+      "change_pct": 2.24,
       "constituents": 16,
-      "members": "3D摄像头 +2.27% / 屏下摄像 +0.08%",
+      "members": "3D摄像头 +2.24% / 屏下摄像 +0.21%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "通信技术/5G概念/光通信模块",
       "representative": "光通信模块",
-      "change_pct": 1.98,
+      "change_pct": 2.06,
       "constituents": 448,
-      "members": "光通信模块 +1.98% / 通信技术 +0.83% / 5G概念 +0.66%",
+      "members": "光通信模块 +2.06% / 通信技术 +0.90% / 5G概念 +0.73%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.95,
+      "avg_change_pct": 1.96,
       "avg_rank": 3.5,
       "latest_rank": 3,
       "dates": "12-16、12-15"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.27,
+      "avg_change_pct": 2.24,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.98,
+      "avg_change_pct": 2.06,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
