@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T09:50:04+08:00",
+  "generated_at": "2026-12-16T09:51:39+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.27,
+      "change_pct": 2.39,
       "constituents": 19,
-      "members": "智能音箱 +2.27%",
+      "members": "智能音箱 +2.39%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.8,
+      "change_pct": 1.61,
       "constituents": 488,
-      "members": "机器人执行器 +1.80% / 减速器 +0.61% / 人形机器人 +0.39% / 机器视觉 -0.14%",
+      "members": "机器人执行器 +1.61% / 减速器 +0.54% / 人形机器人 +0.34% / 机器视觉 -0.18%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
-      "theme": "PLC概念",
-      "representative": "PLC概念",
-      "change_pct": 0.91,
-      "constituents": 12,
-      "members": "PLC概念 +0.91%",
+      "theme": "MLOps概念",
+      "representative": "MLOps概念",
+      "change_pct": 0.85,
+      "constituents": 10,
+      "members": "MLOps概念 +0.85%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "屏下摄像/3D摄像头",
       "representative": "3D摄像头",
-      "change_pct": 0.77,
+      "change_pct": 0.76,
       "constituents": 16,
-      "members": "3D摄像头 +0.77% / 屏下摄像 +0.03%",
+      "members": "3D摄像头 +0.76% / 屏下摄像 +0.11%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
-      "theme": "小金属概念/金属回收/金属铜",
-      "representative": "金属钴",
-      "change_pct": 0.52,
-      "constituents": 228,
-      "members": "金属钴 +0.52% / 小金属概念 -0.21% / 金属铅 -0.25% / 金属镍 -0.32% / 金属铜 -0.40% / 金属锌 -0.47%",
+      "theme": "锂矿概念",
+      "representative": "锂矿概念",
+      "change_pct": 0.74,
+      "constituents": 39,
+      "members": "锂矿概念 +0.74%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.82,
+      "avg_change_pct": 1.73,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.92,
+      "avg_change_pct": 1.98,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -83,11 +83,11 @@
       "dates": "12-11、12-10"
     },
     {
-      "theme": "PLC概念",
+      "theme": "MLOps概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.91,
+      "avg_change_pct": 0.85,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-16"
@@ -97,17 +97,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.77,
+      "avg_change_pct": 0.76,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
     },
     {
-      "theme": "小金属概念/金属回收/金属铜",
+      "theme": "锂矿概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.52,
+      "avg_change_pct": 0.74,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
