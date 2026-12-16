@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T09:46:29+08:00",
+  "generated_at": "2026-12-16T09:47:31+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 1.9,
+      "change_pct": 1.87,
       "constituents": 19,
-      "members": "智能音箱 +1.90%",
+      "members": "智能音箱 +1.87%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.28,
+      "change_pct": 1.25,
       "constituents": 488,
-      "members": "机器人执行器 +1.28% / 减速器 +0.15% / 人形机器人 -0.04% / 机器视觉 -0.56%",
+      "members": "机器人执行器 +1.25% / 减速器 +0.13% / 人形机器人 -0.10% / 机器视觉 -0.69%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "屏下摄像/3D摄像头",
-      "representative": "3D摄像头",
-      "change_pct": 0.54,
-      "constituents": 16,
-      "members": "3D摄像头 +0.54% / 屏下摄像 -0.19%",
-      "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 0.42,
+      "change_pct": 0.4,
       "constituents": 12,
-      "members": "PLC概念 +0.42%",
+      "members": "PLC概念 +0.40%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "屏下摄像/3D摄像头",
+      "representative": "3D摄像头",
+      "change_pct": 0.34,
+      "constituents": 16,
+      "members": "3D摄像头 +0.34% / 屏下摄像 -0.32%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
-      "theme": "虚拟现实/虚拟数字人/增强现实",
-      "representative": "混合现实",
-      "change_pct": 0.08,
-      "constituents": 296,
-      "members": "混合现实 +0.08% / 增强现实 -0.69% / 虚拟现实 -0.96% / 虚拟数字人 -1.45%",
+      "theme": "北上重仓",
+      "representative": "北上重仓",
+      "change_pct": -0.09,
+      "constituents": 50,
+      "members": "北上重仓 -0.09%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.56,
+      "avg_change_pct": 1.54,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.73,
+      "avg_change_pct": 1.72,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -83,31 +83,31 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-10"
     },
     {
-      "theme": "屏下摄像/3D摄像头",
+      "theme": "PLC概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.54,
+      "avg_change_pct": 0.4,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-16"
     },
     {
-      "theme": "PLC概念",
+      "theme": "屏下摄像/3D摄像头",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.42,
+      "avg_change_pct": 0.34,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
     },
     {
-      "theme": "虚拟现实/虚拟数字人/增强现实",
+      "theme": "北上重仓",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.08,
+      "avg_change_pct": -0.09,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
