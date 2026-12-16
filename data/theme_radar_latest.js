@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T09:47:31+08:00",
+  "generated_at": "2026-12-16T09:48:31+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 1.87,
+      "change_pct": 2.12,
       "constituents": 19,
-      "members": "智能音箱 +1.87%",
+      "members": "智能音箱 +2.12%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.25,
+      "change_pct": 1.35,
       "constituents": 488,
-      "members": "机器人执行器 +1.25% / 减速器 +0.13% / 人形机器人 -0.10% / 机器视觉 -0.69%",
+      "members": "机器人执行器 +1.35% / 减速器 +0.30% / 人形机器人 +0.10% / 机器视觉 -0.44%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 0.4,
+      "change_pct": 0.67,
       "constituents": 12,
-      "members": "PLC概念 +0.40%",
+      "members": "PLC概念 +0.67%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "屏下摄像/3D摄像头",
       "representative": "3D摄像头",
-      "change_pct": 0.34,
+      "change_pct": 0.56,
       "constituents": 16,
-      "members": "3D摄像头 +0.34% / 屏下摄像 -0.32%",
+      "members": "3D摄像头 +0.56% / 屏下摄像 -0.14%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
-      "theme": "北上重仓",
-      "representative": "北上重仓",
-      "change_pct": -0.09,
-      "constituents": 50,
-      "members": "北上重仓 -0.09%",
+      "theme": "小金属概念/金属回收/金属铜",
+      "representative": "金属钴",
+      "change_pct": 0.42,
+      "constituents": 228,
+      "members": "金属钴 +0.42% / 小金属概念 -0.32% / 金属铅 -0.36% / 金属镍 -0.43% / 金属铜 -0.51% / 金属锌 -0.57%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.54,
+      "avg_change_pct": 1.6,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.72,
+      "avg_change_pct": 1.85,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.4,
+      "avg_change_pct": 0.67,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-16"
@@ -97,17 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.34,
+      "avg_change_pct": 0.56,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
     },
     {
-      "theme": "北上重仓",
+      "theme": "小金属概念/金属回收/金属铜",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.09,
+      "avg_change_pct": 0.42,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
