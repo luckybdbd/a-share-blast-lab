@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T13:26:43+08:00",
+  "generated_at": "2026-12-16T13:28:46+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 3.23,
+      "change_pct": 3.14,
       "constituents": 488,
-      "members": "机器人执行器 +3.23% / 人形机器人 +1.71% / 减速器 +1.68% / 机器视觉 +1.19%",
+      "members": "机器人执行器 +3.14% / 人形机器人 +1.65% / 减速器 +1.61% / 机器视觉 +1.14%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.95,
+      "change_pct": 2.84,
       "constituents": 12,
-      "members": "PLC概念 +2.95%",
+      "members": "PLC概念 +2.84%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.73,
+      "change_pct": 2.67,
       "constituents": 19,
-      "members": "智能音箱 +2.73%",
+      "members": "智能音箱 +2.67%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "通信技术/5G概念/光通信模块",
       "representative": "光通信模块",
-      "change_pct": 2.63,
+      "change_pct": 2.57,
       "constituents": 448,
-      "members": "光通信模块 +2.63% / 通信技术 +1.38% / 5G概念 +1.19%",
+      "members": "光通信模块 +2.57% / 通信技术 +1.33% / 5G概念 +1.13%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "AI算力",
       "representative": "CPO概念",
-      "change_pct": 2.42,
+      "change_pct": 2.33,
       "constituents": 709,
-      "members": "CPO概念 +2.42% / 液冷服务器 +0.90% / 数据中心 +0.42% / 算力概念 +0.35% / AI语料 -0.24%",
+      "members": "CPO概念 +2.33% / 液冷服务器 +0.84% / 数据中心 +0.39% / 算力概念 +0.29% / AI语料 -0.28%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.54,
+      "avg_change_pct": 2.49,
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.15,
+      "avg_change_pct": 2.12,
       "avg_rank": 3.5,
       "latest_rank": 3,
       "dates": "12-16、12-15"
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.95,
+      "avg_change_pct": 2.84,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.63,
+      "avg_change_pct": 2.57,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.42,
+      "avg_change_pct": 2.33,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
