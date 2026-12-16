@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T09:59:51+08:00",
+  "generated_at": "2026-12-16T10:00:54+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.57,
+      "change_pct": 2.37,
       "constituents": 19,
-      "members": "智能音箱 +2.57%",
+      "members": "智能音箱 +2.37%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 2.07,
+      "change_pct": 1.72,
       "constituents": 488,
-      "members": "机器人执行器 +2.07% / 减速器 +0.83% / 人形机器人 +0.72% / 机器视觉 +0.19%",
+      "members": "机器人执行器 +1.72% / 减速器 +0.50% / 人形机器人 +0.40% / 机器视觉 -0.12%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.65,
+      "change_pct": 1.34,
       "constituents": 12,
-      "members": "PLC概念 +1.65%",
+      "members": "PLC概念 +1.34%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "MLOps概念",
-      "representative": "MLOps概念",
-      "change_pct": 1.51,
-      "constituents": 10,
-      "members": "MLOps概念 +1.51%",
-      "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 1.4,
+      "change_pct": 1.09,
       "constituents": 18,
-      "members": "IPv6 +1.40%",
+      "members": "IPv6 +1.09%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "锂矿概念",
+      "representative": "锂矿概念",
+      "change_pct": 0.97,
+      "constituents": 39,
+      "members": "锂矿概念 +0.97%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.96,
+      "avg_change_pct": 1.78,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.07,
+      "avg_change_pct": 1.97,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -87,19 +87,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.65,
+      "avg_change_pct": 1.34,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-16"
-    },
-    {
-      "theme": "MLOps概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.51,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-16"
     },
     {
@@ -107,7 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.4,
+      "avg_change_pct": 1.09,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-16"
+    },
+    {
+      "theme": "锂矿概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.97,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
