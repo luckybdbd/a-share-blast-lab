@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T11:14:25+08:00",
+  "generated_at": "2026-12-16T11:15:25+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 3.16,
+      "change_pct": 3.2,
       "constituents": 19,
-      "members": "智能音箱 +3.16%",
+      "members": "智能音箱 +3.20%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "通信技术/5G概念/光通信模块",
       "representative": "光通信模块",
-      "change_pct": 2.93,
+      "change_pct": 3.02,
       "constituents": 448,
-      "members": "光通信模块 +2.93% / 通信技术 +1.58% / 5G概念 +1.36%",
+      "members": "光通信模块 +3.02% / 通信技术 +1.65% / 5G概念 +1.44%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "AI算力",
-      "representative": "CPO概念",
-      "change_pct": 2.72,
-      "constituents": 709,
-      "members": "CPO概念 +2.72% / 液冷服务器 +1.05% / 数据中心 +0.41% / 算力概念 +0.41% / AI语料 -0.43%",
-      "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.67,
+      "change_pct": 2.77,
       "constituents": 12,
-      "members": "PLC概念 +2.67%",
+      "members": "PLC概念 +2.77%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "AI算力",
+      "representative": "CPO概念",
+      "change_pct": 2.77,
+      "constituents": 709,
+      "members": "CPO概念 +2.77% / 液冷服务器 +1.16% / 数据中心 +0.49% / 算力概念 +0.49% / AI语料 -0.34%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
-      "theme": "荣耀概念",
-      "representative": "荣耀概念",
-      "change_pct": 2.47,
-      "constituents": 55,
-      "members": "荣耀概念 +2.47%",
+      "theme": "机器人",
+      "representative": "机器人执行器",
+      "change_pct": 2.64,
+      "constituents": 488,
+      "members": "机器人执行器 +2.64% / 人形机器人 +1.71% / 机器视觉 +1.42% / 减速器 +1.41%",
       "rank": 5
     }
   ],
@@ -57,9 +57,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.37,
+      "avg_change_pct": 2.39,
       "avg_rank": 2.5,
       "latest_rank": 1,
+      "dates": "12-16、12-15"
+    },
+    {
+      "theme": "机器人",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 2.24,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
       "dates": "12-16、12-15"
     },
     {
@@ -77,19 +87,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.93,
+      "avg_change_pct": 3.02,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-16"
-    },
-    {
-      "theme": "AI算力",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.72,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-16"
     },
     {
@@ -97,19 +97,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.67,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.77,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-16"
     },
     {
-      "theme": "荣耀概念",
+      "theme": "AI算力",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.47,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 2.77,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-16"
     },
     {
@@ -171,16 +171,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-11"
-    },
-    {
-      "theme": "机器人",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.84,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-15"
     },
     {
       "theme": "乳业",
