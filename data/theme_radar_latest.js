@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T13:36:44+08:00",
+  "generated_at": "2026-12-16T13:37:55+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -11,43 +11,43 @@ window.THEME_RADAR_DATA = {
       "representative": "机器人执行器",
       "change_pct": 2.73,
       "constituents": 488,
-      "members": "机器人执行器 +2.73% / 减速器 +1.35% / 人形机器人 +1.27% / 机器视觉 +0.76%",
+      "members": "机器人执行器 +2.73% / 减速器 +1.40% / 人形机器人 +1.31% / 机器视觉 +0.81%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.59,
+      "change_pct": 2.63,
       "constituents": 12,
-      "members": "PLC概念 +2.59%",
+      "members": "PLC概念 +2.63%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.37,
+      "change_pct": 2.39,
       "constituents": 19,
-      "members": "智能音箱 +2.37%",
+      "members": "智能音箱 +2.39%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
-      "theme": "通信技术/5G概念/光通信模块",
-      "representative": "光通信模块",
-      "change_pct": 1.96,
-      "constituents": 448,
-      "members": "光通信模块 +1.96% / 通信技术 +0.89% / 5G概念 +0.70%",
+      "theme": "IPv6",
+      "representative": "IPv6",
+      "change_pct": 2.01,
+      "constituents": 18,
+      "members": "IPv6 +2.01%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "屏下摄像/3D摄像头",
       "representative": "3D摄像头",
-      "change_pct": 1.93,
+      "change_pct": 1.99,
       "constituents": 16,
-      "members": "3D摄像头 +1.93% / 屏下摄像 +0.32%",
+      "members": "3D摄像头 +1.99% / 屏下摄像 +0.40%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.97,
+      "avg_change_pct": 1.98,
       "avg_rank": 3.5,
       "latest_rank": 3,
       "dates": "12-16、12-15"
@@ -87,17 +87,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.59,
+      "avg_change_pct": 2.63,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16"
     },
     {
-      "theme": "通信技术/5G概念/光通信模块",
+      "theme": "IPv6",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.96,
+      "avg_change_pct": 2.01,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.93,
+      "avg_change_pct": 1.99,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
