@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T14:14:56+08:00",
+  "generated_at": "2026-12-16T14:16:35+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -11,43 +11,43 @@
       "representative": "机器人执行器",
       "change_pct": 2.96,
       "constituents": 488,
-      "members": "机器人执行器 +2.96% / 减速器 +1.31% / 人形机器人 +1.23% / 机器视觉 +0.56%",
+      "members": "机器人执行器 +2.96% / 减速器 +1.32% / 人形机器人 +1.22% / 机器视觉 +0.55%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.72,
+      "change_pct": 2.7,
       "constituents": 12,
-      "members": "PLC概念 +2.72%",
+      "members": "PLC概念 +2.70%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.12,
+      "change_pct": 2.08,
       "constituents": 19,
-      "members": "智能音箱 +2.12%",
+      "members": "智能音箱 +2.08%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "屏下摄像/3D摄像头",
       "representative": "3D摄像头",
-      "change_pct": 1.96,
+      "change_pct": 1.91,
       "constituents": 16,
-      "members": "3D摄像头 +1.96% / 屏下摄像 +0.03%",
+      "members": "3D摄像头 +1.91% / 屏下摄像 +0.06%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "通信技术/5G概念/光通信模块",
       "representative": "光通信模块",
-      "change_pct": 1.77,
+      "change_pct": 1.74,
       "constituents": 448,
-      "members": "光通信模块 +1.77% / 通信技术 +0.67% / 5G概念 +0.52%",
+      "members": "光通信模块 +1.74% / 通信技术 +0.65% / 5G概念 +0.51%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.85,
+      "avg_change_pct": 1.83,
       "avg_rank": 3.5,
       "latest_rank": 3,
       "dates": "12-16、12-15"
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.72,
+      "avg_change_pct": 2.7,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.96,
+      "avg_change_pct": 1.91,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.77,
+      "avg_change_pct": 1.74,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
