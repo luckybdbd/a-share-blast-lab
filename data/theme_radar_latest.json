@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T10:39:18+08:00",
+  "generated_at": "2026-12-16T10:40:19+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 1.39,
+      "change_pct": 1.54,
       "constituents": 19,
-      "members": "智能音箱 +1.39%",
+      "members": "智能音箱 +1.54%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "锂矿概念",
-      "representative": "锂矿概念",
-      "change_pct": 1.21,
-      "constituents": 39,
-      "members": "锂矿概念 +1.21%",
-      "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.11,
+      "change_pct": 1.26,
       "constituents": 12,
-      "members": "PLC概念 +1.11%",
+      "members": "PLC概念 +1.26%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "锂矿概念",
+      "representative": "锂矿概念",
+      "change_pct": 1.25,
+      "constituents": 39,
+      "members": "锂矿概念 +1.25%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 0.77,
+      "change_pct": 0.82,
       "constituents": 18,
-      "members": "IPv6 +0.77%",
+      "members": "IPv6 +0.82%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
-      "theme": "中芯概念",
-      "representative": "中芯概念",
-      "change_pct": 0.55,
-      "constituents": 66,
-      "members": "中芯概念 +0.55%",
+      "theme": "机器人",
+      "representative": "机器人执行器",
+      "change_pct": 0.73,
+      "constituents": 488,
+      "members": "机器人执行器 +0.73% / 人形机器人 -0.31% / 减速器 -0.38% / 机器视觉 -0.67%",
       "rank": 5
     }
   ],
@@ -57,18 +57,18 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.48,
+      "avg_change_pct": 1.56,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
     },
     {
-      "theme": "中芯概念",
+      "theme": "机器人",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.12,
-      "avg_rank": 4.0,
+      "avg_change_pct": 1.29,
+      "avg_rank": 3.5,
       "latest_rank": 5,
       "dates": "12-16、12-15"
     },
@@ -83,21 +83,21 @@
       "dates": "12-11、12-10"
     },
     {
-      "theme": "锂矿概念",
+      "theme": "PLC概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.21,
+      "avg_change_pct": 1.26,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16"
     },
     {
-      "theme": "PLC概念",
+      "theme": "锂矿概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.11,
+      "avg_change_pct": 1.25,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-16"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.77,
+      "avg_change_pct": 0.82,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
@@ -173,16 +173,6 @@
       "dates": "12-11"
     },
     {
-      "theme": "机器人",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.84,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-15"
-    },
-    {
       "theme": "乳业",
       "current_streak": 0,
       "max_streak": 1,
@@ -201,6 +191,16 @@
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14"
+    },
+    {
+      "theme": "中芯概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.7,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-15"
     },
     {
       "theme": "白酒/酿酒概念",
