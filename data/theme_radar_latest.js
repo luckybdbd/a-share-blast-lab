@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T09:37:30+08:00",
+  "generated_at": "2026-12-16T09:38:45+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.17,
+      "change_pct": 2.44,
       "constituents": 19,
-      "members": "智能音箱 +2.17%",
+      "members": "智能音箱 +2.44%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.09,
+      "change_pct": 1.21,
       "constituents": 488,
-      "members": "机器人执行器 +1.09% / 减速器 +0.07% / 人形机器人 -0.03% / 机器视觉 -0.49%",
+      "members": "机器人执行器 +1.21% / 减速器 +0.21% / 人形机器人 +0.12% / 机器视觉 -0.31%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "屏下摄像/3D摄像头",
       "representative": "3D摄像头",
-      "change_pct": 0.72,
+      "change_pct": 0.85,
       "constituents": 16,
-      "members": "3D摄像头 +0.72% / 屏下摄像 +0.12%",
+      "members": "3D摄像头 +0.85% / 屏下摄像 +0.32%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "荣耀概念",
+      "representative": "荣耀概念",
+      "change_pct": 0.36,
+      "constituents": 55,
+      "members": "荣耀概念 +0.36%",
+      "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "小金属概念/金属回收/金属铜",
       "representative": "金属钴",
-      "change_pct": 0.28,
+      "change_pct": 0.35,
       "constituents": 228,
-      "members": "金属钴 +0.28% / 金属镍 -0.38% / 金属铅 -0.48% / 金属铜 -0.53% / 小金属概念 -0.54% / 金属锌 -0.73%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "北上重仓",
-      "representative": "北上重仓",
-      "change_pct": 0.21,
-      "constituents": 50,
-      "members": "北上重仓 +0.21%",
+      "members": "金属钴 +0.35% / 金属镍 -0.22% / 金属铅 -0.38% / 金属铜 -0.40% / 小金属概念 -0.42% / 金属锌 -0.64%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.47,
+      "avg_change_pct": 1.52,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.87,
+      "avg_change_pct": 2.0,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -87,9 +87,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.72,
+      "avg_change_pct": 0.85,
       "avg_rank": 3.0,
       "latest_rank": 3,
+      "dates": "12-16"
+    },
+    {
+      "theme": "荣耀概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.36,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-16"
     },
     {
@@ -97,17 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.28,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-16"
-    },
-    {
-      "theme": "北上重仓",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.21,
+      "avg_change_pct": 0.35,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
