@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T10:29:02+08:00",
+  "generated_at": "2026-12-16T10:30:04+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -18,36 +18,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 0.99,
+      "change_pct": 1.03,
       "constituents": 12,
-      "members": "PLC概念 +0.99%",
+      "members": "PLC概念 +1.03%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "中芯概念",
       "representative": "中芯概念",
-      "change_pct": 0.72,
+      "change_pct": 0.7,
       "constituents": 66,
-      "members": "中芯概念 +0.72%",
+      "members": "中芯概念 +0.70%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 0.68,
+      "change_pct": 0.58,
       "constituents": 18,
-      "members": "IPv6 +0.68%",
+      "members": "IPv6 +0.58%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "锂矿概念",
       "representative": "锂矿概念",
-      "change_pct": 0.66,
+      "change_pct": 0.58,
       "constituents": 39,
-      "members": "锂矿概念 +0.66%",
+      "members": "锂矿概念 +0.58%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.21,
+      "avg_change_pct": 1.2,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-16、12-15"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.99,
+      "avg_change_pct": 1.03,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.68,
+      "avg_change_pct": 0.58,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.66,
+      "avg_change_pct": 0.58,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
