@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T10:00:54+08:00",
+  "generated_at": "2026-12-16T10:02:13+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,18 +9,18 @@
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.37,
+      "change_pct": 2.29,
       "constituents": 19,
-      "members": "智能音箱 +2.37%",
+      "members": "智能音箱 +2.29%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.72,
+      "change_pct": 1.56,
       "constituents": 488,
-      "members": "机器人执行器 +1.72% / 减速器 +0.50% / 人形机器人 +0.40% / 机器视觉 -0.12%",
+      "members": "机器人执行器 +1.56% / 减速器 +0.37% / 人形机器人 +0.30% / 机器视觉 -0.14%",
       "rank": 2
     },
     {
@@ -36,18 +36,18 @@
       "date": "2026-12-16",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 1.09,
+      "change_pct": 1.1,
       "constituents": 18,
-      "members": "IPv6 +1.09%",
+      "members": "IPv6 +1.10%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
-      "theme": "锂矿概念",
-      "representative": "锂矿概念",
-      "change_pct": 0.97,
-      "constituents": 39,
-      "members": "锂矿概念 +0.97%",
+      "theme": "电子身份证",
+      "representative": "电子身份证",
+      "change_pct": 1.04,
+      "constituents": 38,
+      "members": "电子身份证 +1.04%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.78,
+      "avg_change_pct": 1.7,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.97,
+      "avg_change_pct": 1.93,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -97,17 +97,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.09,
+      "avg_change_pct": 1.1,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
     },
     {
-      "theme": "锂矿概念",
+      "theme": "电子身份证",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.97,
+      "avg_change_pct": 1.04,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
