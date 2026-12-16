@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T11:12:26+08:00",
+  "generated_at": "2026-12-16T11:13:26+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 3.11,
+      "change_pct": 3.24,
       "constituents": 19,
-      "members": "智能音箱 +3.11%",
+      "members": "智能音箱 +3.24%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "PLC概念",
-      "representative": "PLC概念",
-      "change_pct": 2.57,
-      "constituents": 12,
-      "members": "PLC概念 +2.57%",
-      "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "通信技术/5G概念/光通信模块",
       "representative": "光通信模块",
-      "change_pct": 2.55,
+      "change_pct": 2.96,
       "constituents": 448,
-      "members": "光通信模块 +2.55% / 通信技术 +1.32% / 5G概念 +1.11%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "机器人",
-      "representative": "机器人执行器",
-      "change_pct": 2.45,
-      "constituents": 488,
-      "members": "机器人执行器 +2.45% / 人形机器人 +1.46% / 减速器 +1.19% / 机器视觉 +1.11%",
-      "rank": 4
+      "members": "光通信模块 +2.96% / 通信技术 +1.60% / 5G概念 +1.37%",
+      "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "AI算力",
       "representative": "CPO概念",
-      "change_pct": 2.24,
+      "change_pct": 2.7,
       "constituents": 709,
-      "members": "CPO概念 +2.24% / 液冷服务器 +0.87% / 数据中心 +0.26% / 算力概念 +0.24% / AI语料 -0.64%",
+      "members": "CPO概念 +2.70% / 液冷服务器 +1.07% / 数据中心 +0.43% / 算力概念 +0.42% / AI语料 -0.42%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "PLC概念",
+      "representative": "PLC概念",
+      "change_pct": 2.68,
+      "constituents": 12,
+      "members": "PLC概念 +2.68%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "机器人",
+      "representative": "机器人执行器",
+      "change_pct": 2.53,
+      "constituents": 488,
+      "members": "机器人执行器 +2.53% / 人形机器人 +1.63% / 机器视觉 +1.31% / 减速器 +1.30%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.34,
+      "avg_change_pct": 2.41,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.15,
-      "avg_rank": 3.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.19,
+      "avg_rank": 3.5,
+      "latest_rank": 5,
       "dates": "12-16、12-15"
     },
     {
@@ -83,23 +83,13 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-10"
     },
     {
-      "theme": "PLC概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.57,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-16"
-    },
-    {
       "theme": "通信技术/5G概念/光通信模块",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.55,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.96,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-16"
     },
     {
@@ -107,9 +97,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.24,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 2.7,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-16"
+    },
+    {
+      "theme": "PLC概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.68,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-16"
     },
     {
