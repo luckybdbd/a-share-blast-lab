@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T11:01:17+08:00",
+  "generated_at": "2026-12-16T11:02:17+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.05,
+      "change_pct": 2.22,
       "constituents": 19,
-      "members": "智能音箱 +2.05%",
+      "members": "智能音箱 +2.22%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.68,
+      "change_pct": 1.86,
       "constituents": 12,
-      "members": "PLC概念 +1.68%",
+      "members": "PLC概念 +1.86%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.41,
+      "change_pct": 1.62,
       "constituents": 488,
-      "members": "机器人执行器 +1.41% / 人形机器人 +0.42% / 减速器 +0.32% / 机器视觉 +0.04%",
+      "members": "机器人执行器 +1.62% / 人形机器人 +0.65% / 减速器 +0.54% / 机器视觉 +0.26%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "锂矿概念",
-      "representative": "锂矿概念",
-      "change_pct": 1.32,
-      "constituents": 39,
-      "members": "锂矿概念 +1.32%",
-      "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "通信技术/5G概念/光通信模块",
       "representative": "光通信模块",
-      "change_pct": 1.01,
+      "change_pct": 1.39,
       "constituents": 448,
-      "members": "光通信模块 +1.01% / 通信技术 +0.17% / 5G概念 -0.02%",
+      "members": "光通信模块 +1.39% / 通信技术 +0.46% / 5G概念 +0.27%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "锂矿概念",
+      "representative": "锂矿概念",
+      "change_pct": 1.38,
+      "constituents": 39,
+      "members": "锂矿概念 +1.38%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.81,
+      "avg_change_pct": 1.9,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.62,
+      "avg_change_pct": 1.73,
       "avg_rank": 2.5,
       "latest_rank": 3,
       "dates": "12-16、12-15"
@@ -87,19 +87,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.68,
+      "avg_change_pct": 1.86,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-16"
-    },
-    {
-      "theme": "锂矿概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.32,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-16"
     },
     {
@@ -107,7 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.01,
+      "avg_change_pct": 1.39,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-16"
+    },
+    {
+      "theme": "锂矿概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.38,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
