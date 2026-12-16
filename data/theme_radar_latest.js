@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T10:54:18+08:00",
+  "generated_at": "2026-12-16T10:55:17+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.07,
+      "change_pct": 1.97,
       "constituents": 19,
-      "members": "智能音箱 +2.07%",
+      "members": "智能音箱 +1.97%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.97,
+      "change_pct": 1.85,
       "constituents": 12,
-      "members": "PLC概念 +1.97%",
+      "members": "PLC概念 +1.85%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.79,
+      "change_pct": 1.63,
       "constituents": 488,
-      "members": "机器人执行器 +1.79% / 减速器 +0.60% / 人形机器人 +0.53% / 机器视觉 +0.06%",
+      "members": "机器人执行器 +1.63% / 减速器 +0.48% / 人形机器人 +0.45% / 机器视觉 +0.03%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "锂矿概念",
       "representative": "锂矿概念",
-      "change_pct": 1.23,
+      "change_pct": 1.26,
       "constituents": 39,
-      "members": "锂矿概念 +1.23%",
+      "members": "锂矿概念 +1.26%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
-      "theme": "屏下摄像/3D摄像头",
-      "representative": "3D摄像头",
-      "change_pct": 0.91,
-      "constituents": 16,
-      "members": "3D摄像头 +0.91% / 屏下摄像 -0.10%",
+      "theme": "中芯概念",
+      "representative": "中芯概念",
+      "change_pct": 0.9,
+      "constituents": 66,
+      "members": "中芯概念 +0.90%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.82,
+      "avg_change_pct": 1.77,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -67,9 +67,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.81,
+      "avg_change_pct": 1.73,
       "avg_rank": 2.5,
       "latest_rank": 3,
+      "dates": "12-16、12-15"
+    },
+    {
+      "theme": "中芯概念",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 1.3,
+      "avg_rank": 4.0,
+      "latest_rank": 5,
       "dates": "12-16、12-15"
     },
     {
@@ -87,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.97,
+      "avg_change_pct": 1.85,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16"
@@ -97,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.23,
+      "avg_change_pct": 1.26,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-16"
-    },
-    {
-      "theme": "屏下摄像/3D摄像头",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.91,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-16"
     },
     {
@@ -191,16 +191,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14"
-    },
-    {
-      "theme": "中芯概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.7,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-15"
     },
     {
       "theme": "白酒/酿酒概念",
