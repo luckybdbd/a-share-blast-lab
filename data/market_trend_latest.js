@@ -1,7 +1,7 @@
 window.MARKET_TREND_DATA = {
   "dataDate": "2026-12-16",
-  "generatedAt": "2026-12-16 11:34",
-  "reportGeneratedAt": "2026-12-16 11:34",
+  "generatedAt": "2026-12-16 12:55",
+  "reportGeneratedAt": "2026-12-16 12:55",
   "isIntraday": true,
   "session": "intraday",
   "sourceReport": "多空阶段_2026-12-16.xlsx",
@@ -10,7 +10,7 @@ window.MARKET_TREND_DATA = {
   "summary": "  AI硬件 · 近 7 个交易日（12-08 ~ 12-16）：空明显变多（+64 只），记得减仓 —— 手上 MA5 刚拐头的先处理｜多 62→39 只、空 13→77 只、空转多 0→200、多转空 255→14",
   "overview": {
     "groups": 23,
-    "uniqueStocks": 987,
+    "uniqueStocks": 986,
     "positiveGroups": 20,
     "negativeGroups": 2,
     "positiveTransitions": 253,
@@ -410,6 +410,96 @@ window.MARKET_TREND_DATA = {
       ]
     },
     {
+      "name": "机器人",
+      "date": "2026-12-16",
+      "total": 67,
+      "bull": 46,
+      "turnBull": 17,
+      "turnBear": 3,
+      "bear": 1,
+      "newBull": 4,
+      "confirm": 12,
+      "direct": 1,
+      "positive": 17,
+      "negative": 0,
+      "bullPct": 68.66,
+      "state": "空→多跳级",
+      "action": "跳级修复，优先确认持续性",
+      "change": "多 32→46；空转多 26→17；多转空 3→3；空 7→1",
+      "id": "robot",
+      "code": "ROBOTICS",
+      "score": 46.3,
+      "fulfilled": 12,
+      "netBias": 45,
+      "phase": "空→多跳级",
+      "badge": "修复加速",
+      "tone": "lime",
+      "setup": "17",
+      "setupCaption": "空转多候选",
+      "confirmValue": "12",
+      "confirmCaption": "今日转多确认",
+      "thesis": "多头 46/67，空头 1；空转多候选 17，今日转多确认 12，反向转空 3。多 32→46；空转多 26→17；多转空 3→3；空 7→1，跳级修复，优先确认持续性。",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "bull": 9,
+          "turnBull": 1,
+          "turnBear": 43,
+          "bear": 14,
+          "bullPct": 13.43
+        },
+        {
+          "date": "2026-12-09",
+          "bull": 13,
+          "turnBull": 3,
+          "turnBear": 45,
+          "bear": 6,
+          "bullPct": 19.4
+        },
+        {
+          "date": "2026-12-10",
+          "bull": 12,
+          "turnBull": 14,
+          "turnBear": 39,
+          "bear": 2,
+          "bullPct": 17.91
+        },
+        {
+          "date": "2026-12-11",
+          "bull": 16,
+          "turnBull": 39,
+          "turnBear": 5,
+          "bear": 7,
+          "bullPct": 23.88
+        },
+        {
+          "date": "2026-12-14",
+          "bull": 22,
+          "turnBull": 43,
+          "turnBear": 0,
+          "bear": 2,
+          "bullPct": 32.84
+        },
+        {
+          "date": "2026-12-15",
+          "bull": 31,
+          "turnBull": 26,
+          "turnBear": 3,
+          "bear": 7,
+          "bullPct": 46.27
+        },
+        {
+          "date": "2026-12-16",
+          "total": 67,
+          "bull": 46,
+          "turnBull": 17,
+          "turnBear": 3,
+          "bear": 1,
+          "bullPct": 68.66
+        }
+      ]
+    },
+    {
       "name": "半导体上游",
       "date": "2026-12-16",
       "total": 48,
@@ -496,96 +586,6 @@ window.MARKET_TREND_DATA = {
           "turnBear": 1,
           "bear": 11,
           "bullPct": 22.92
-        }
-      ]
-    },
-    {
-      "name": "机器人",
-      "date": "2026-12-16",
-      "total": 68,
-      "bull": 47,
-      "turnBull": 17,
-      "turnBear": 3,
-      "bear": 1,
-      "newBull": 4,
-      "confirm": 12,
-      "direct": 1,
-      "positive": 17,
-      "negative": 0,
-      "bullPct": 69.12,
-      "state": "空→多跳级",
-      "action": "跳级修复，优先确认持续性",
-      "change": "多 32→47；空转多 26→17；多转空 3→3；空 7→1",
-      "id": "robot",
-      "code": "ROBOTICS",
-      "score": 45.6,
-      "fulfilled": 12,
-      "netBias": 46,
-      "phase": "空→多跳级",
-      "badge": "修复加速",
-      "tone": "lime",
-      "setup": "17",
-      "setupCaption": "空转多候选",
-      "confirmValue": "12",
-      "confirmCaption": "今日转多确认",
-      "thesis": "多头 47/68，空头 1；空转多候选 17，今日转多确认 12，反向转空 3。多 32→47；空转多 26→17；多转空 3→3；空 7→1，跳级修复，优先确认持续性。",
-      "history": [
-        {
-          "date": "2026-12-08",
-          "bull": 10,
-          "turnBull": 1,
-          "turnBear": 43,
-          "bear": 14,
-          "bullPct": 14.71
-        },
-        {
-          "date": "2026-12-09",
-          "bull": 14,
-          "turnBull": 3,
-          "turnBear": 45,
-          "bear": 6,
-          "bullPct": 20.59
-        },
-        {
-          "date": "2026-12-10",
-          "bull": 13,
-          "turnBull": 14,
-          "turnBear": 39,
-          "bear": 2,
-          "bullPct": 19.12
-        },
-        {
-          "date": "2026-12-11",
-          "bull": 17,
-          "turnBull": 39,
-          "turnBear": 5,
-          "bear": 7,
-          "bullPct": 25.0
-        },
-        {
-          "date": "2026-12-14",
-          "bull": 23,
-          "turnBull": 43,
-          "turnBear": 0,
-          "bear": 2,
-          "bullPct": 33.82
-        },
-        {
-          "date": "2026-12-15",
-          "bull": 32,
-          "turnBull": 26,
-          "turnBear": 3,
-          "bear": 7,
-          "bullPct": 47.06
-        },
-        {
-          "date": "2026-12-16",
-          "total": 68,
-          "bull": 47,
-          "turnBull": 17,
-          "turnBear": 3,
-          "bear": 1,
-          "bullPct": 69.12
         }
       ]
     },
