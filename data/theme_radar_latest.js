@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T14:18:10+08:00",
+  "generated_at": "2026-12-16T14:19:09+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 2.79,
+      "change_pct": 2.78,
       "constituents": 488,
-      "members": "机器人执行器 +2.79% / 减速器 +1.14% / 人形机器人 +1.04% / 机器视觉 +0.41%",
+      "members": "机器人执行器 +2.78% / 减速器 +1.13% / 人形机器人 +1.03% / 机器视觉 +0.40%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.51,
+      "change_pct": 2.53,
       "constituents": 12,
-      "members": "PLC概念 +2.51%",
+      "members": "PLC概念 +2.53%",
       "rank": 2
     },
     {
@@ -36,18 +36,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "屏下摄像/3D摄像头",
       "representative": "3D摄像头",
-      "change_pct": 1.81,
+      "change_pct": 1.74,
       "constituents": 16,
-      "members": "3D摄像头 +1.81% / 屏下摄像 -0.19%",
+      "members": "3D摄像头 +1.74% / 屏下摄像 -0.19%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "通信技术/5G概念/光通信模块",
       "representative": "光通信模块",
-      "change_pct": 1.55,
+      "change_pct": 1.53,
       "constituents": 448,
-      "members": "光通信模块 +1.55% / 通信技术 +0.47% / 5G概念 +0.33%",
+      "members": "光通信模块 +1.53% / 通信技术 +0.46% / 5G概念 +0.32%",
       "rank": 5
     }
   ],
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.51,
+      "avg_change_pct": 2.53,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.81,
+      "avg_change_pct": 1.74,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.55,
+      "avg_change_pct": 1.53,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
