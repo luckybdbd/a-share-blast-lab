@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T09:28:29+08:00",
+  "generated_at": "2026-12-16T09:30:28+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,67 +9,67 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 0.4,
+      "change_pct": 1.75,
       "constituents": 19,
-      "members": "智能音箱 +0.40%",
+      "members": "智能音箱 +1.75%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "网约车",
-      "representative": "网约车",
-      "change_pct": 0.05,
-      "constituents": 17,
-      "members": "网约车 +0.05%",
-      "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 0.02,
+      "change_pct": 0.72,
       "constituents": 488,
-      "members": "机器人执行器 +0.02% / 减速器 -0.24% / 人形机器人 -0.63% / 机器视觉 -0.84%",
+      "members": "机器人执行器 +0.72% / 减速器 +0.22% / 人形机器人 -0.03% / 机器视觉 -0.53%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "荣耀概念",
+      "representative": "荣耀概念",
+      "change_pct": 0.22,
+      "constituents": 55,
+      "members": "荣耀概念 +0.22%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
-      "theme": "共享经济",
-      "representative": "共享经济",
-      "change_pct": -0.09,
-      "constituents": 21,
-      "members": "共享经济 -0.09%",
+      "theme": "无线耳机/无线充电",
+      "representative": "无线耳机",
+      "change_pct": 0.14,
+      "constituents": 114,
+      "members": "无线耳机 +0.14% / 无线充电 -0.63%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
-      "theme": "青蒿素",
-      "representative": "青蒿素",
-      "change_pct": -0.16,
-      "constituents": 11,
-      "members": "青蒿素 -0.16%",
+      "theme": "AI眼镜",
+      "representative": "AI眼镜",
+      "change_pct": 0.01,
+      "constituents": 148,
+      "members": "AI眼镜 +0.01%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "智能音箱",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 0.99,
-      "avg_rank": 2.5,
-      "latest_rank": 1,
-      "dates": "12-16、12-15"
-    },
-    {
       "theme": "机器人",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 0.93,
+      "avg_change_pct": 1.28,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-16、12-15"
+    },
+    {
+      "theme": "智能音箱",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 1.66,
       "avg_rank": 2.5,
-      "latest_rank": 3,
+      "latest_rank": 1,
       "dates": "12-16、12-15"
     },
     {
@@ -83,31 +83,31 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-10"
     },
     {
-      "theme": "网约车",
+      "theme": "荣耀概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.05,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 0.22,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-16"
     },
     {
-      "theme": "共享经济",
+      "theme": "无线耳机/无线充电",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.09,
+      "avg_change_pct": 0.14,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
     },
     {
-      "theme": "青蒿素",
+      "theme": "AI眼镜",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": -0.16,
+      "avg_change_pct": 0.01,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
