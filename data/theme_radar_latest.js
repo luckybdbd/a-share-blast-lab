@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T10:26:05+08:00",
+  "generated_at": "2026-12-16T10:27:24+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,37 +9,19 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 1.36,
+      "change_pct": 1.35,
       "constituents": 19,
-      "members": "智能音箱 +1.36%",
+      "members": "智能音箱 +1.35%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 0.95,
+      "change_pct": 0.88,
       "constituents": 12,
-      "members": "PLC概念 +0.95%",
+      "members": "PLC概念 +0.88%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "中芯概念",
-      "representative": "中芯概念",
-      "change_pct": 0.71,
-      "constituents": 66,
-      "members": "中芯概念 +0.71%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "高带宽内存",
-      "representative": "高带宽内存",
-      "change_pct": 0.68,
-      "constituents": 28,
-      "members": "高带宽内存 +0.68%",
-      "rank": 4
     },
     {
       "date": "2026-12-16",
@@ -48,28 +30,46 @@ window.THEME_RADAR_DATA = {
       "change_pct": 0.64,
       "constituents": 18,
       "members": "IPv6 +0.64%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "中芯概念",
+      "representative": "中芯概念",
+      "change_pct": 0.59,
+      "constituents": 66,
+      "members": "中芯概念 +0.59%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "高带宽内存",
+      "representative": "高带宽内存",
+      "change_pct": 0.55,
+      "constituents": 28,
+      "members": "高带宽内存 +0.55%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "高带宽内存",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 1.65,
-      "avg_rank": 2.5,
-      "latest_rank": 4,
-      "dates": "12-16、12-15"
-    },
-    {
       "theme": "智能音箱",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.47,
+      "avg_change_pct": 1.46,
       "avg_rank": 2.5,
       "latest_rank": 1,
+      "dates": "12-16、12-15"
+    },
+    {
+      "theme": "高带宽内存",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 1.58,
+      "avg_rank": 3.0,
+      "latest_rank": 5,
       "dates": "12-16、12-15"
     },
     {
@@ -77,9 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.21,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.15,
+      "avg_rank": 3.5,
+      "latest_rank": 4,
       "dates": "12-16、12-15"
     },
     {
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.95,
+      "avg_change_pct": 0.88,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16"
@@ -108,8 +108,8 @@ window.THEME_RADAR_DATA = {
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 0.64,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-16"
     },
     {
