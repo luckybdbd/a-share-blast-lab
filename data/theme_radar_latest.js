@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T13:08:29+08:00",
+  "generated_at": "2026-12-16T13:09:30+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 3.81,
+      "change_pct": 3.76,
       "constituents": 488,
-      "members": "机器人执行器 +3.81% / 减速器 +2.05% / 人形机器人 +1.96% / 机器视觉 +1.25%",
+      "members": "机器人执行器 +3.76% / 减速器 +2.02% / 人形机器人 +1.96% / 机器视觉 +1.27%",
       "rank": 1
     },
     {
@@ -27,27 +27,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.93,
+      "change_pct": 2.98,
       "constituents": 19,
-      "members": "智能音箱 +2.93%",
+      "members": "智能音箱 +2.98%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "屏下摄像/3D摄像头",
       "representative": "3D摄像头",
-      "change_pct": 2.31,
+      "change_pct": 2.41,
       "constituents": 16,
-      "members": "3D摄像头 +2.31% / 屏下摄像 +0.79%",
+      "members": "3D摄像头 +2.41% / 屏下摄像 +0.88%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "锂矿概念",
       "representative": "锂矿概念",
-      "change_pct": 2.17,
+      "change_pct": 2.19,
       "constituents": 39,
-      "members": "锂矿概念 +2.17%",
+      "members": "锂矿概念 +2.19%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.83,
+      "avg_change_pct": 2.8,
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.25,
+      "avg_change_pct": 2.27,
       "avg_rank": 3.5,
       "latest_rank": 3,
       "dates": "12-16、12-15"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.31,
+      "avg_change_pct": 2.41,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.17,
+      "avg_change_pct": 2.19,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
