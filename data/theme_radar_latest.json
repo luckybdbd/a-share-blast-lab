@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T11:02:17+08:00",
+  "generated_at": "2026-12-16T11:03:18+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.22,
+      "change_pct": 2.54,
       "constituents": 19,
-      "members": "智能音箱 +2.22%",
+      "members": "智能音箱 +2.54%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.86,
+      "change_pct": 2.13,
       "constituents": 12,
-      "members": "PLC概念 +1.86%",
+      "members": "PLC概念 +2.13%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.62,
+      "change_pct": 2.04,
       "constituents": 488,
-      "members": "机器人执行器 +1.62% / 人形机器人 +0.65% / 减速器 +0.54% / 机器视觉 +0.26%",
+      "members": "机器人执行器 +2.04% / 人形机器人 +1.05% / 减速器 +0.93% / 机器视觉 +0.67%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "通信技术/5G概念/光通信模块",
       "representative": "光通信模块",
-      "change_pct": 1.39,
+      "change_pct": 1.91,
       "constituents": 448,
-      "members": "光通信模块 +1.39% / 通信技术 +0.46% / 5G概念 +0.27%",
+      "members": "光通信模块 +1.91% / 通信技术 +0.87% / 5G概念 +0.68%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
-      "theme": "锂矿概念",
-      "representative": "锂矿概念",
-      "change_pct": 1.38,
-      "constituents": 39,
-      "members": "锂矿概念 +1.38%",
+      "theme": "纳米银",
+      "representative": "纳米银",
+      "change_pct": 1.8,
+      "constituents": 10,
+      "members": "纳米银 +1.80%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.9,
+      "avg_change_pct": 2.06,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.73,
+      "avg_change_pct": 1.94,
       "avg_rank": 2.5,
       "latest_rank": 3,
       "dates": "12-16、12-15"
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.86,
+      "avg_change_pct": 2.13,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16"
@@ -97,17 +97,17 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.39,
+      "avg_change_pct": 1.91,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
     },
     {
-      "theme": "锂矿概念",
+      "theme": "纳米银",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.38,
+      "avg_change_pct": 1.8,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
