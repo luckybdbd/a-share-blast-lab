@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T09:34:29+08:00",
+  "generated_at": "2026-12-16T09:35:29+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 3.22,
+      "change_pct": 2.89,
       "constituents": 19,
-      "members": "智能音箱 +3.22%",
+      "members": "智能音箱 +2.89%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 2.16,
+      "change_pct": 1.72,
       "constituents": 488,
-      "members": "机器人执行器 +2.16% / 减速器 +0.92% / 人形机器人 +0.79% / 机器视觉 +0.27%",
+      "members": "机器人执行器 +1.72% / 减速器 +0.53% / 人形机器人 +0.47% / 机器视觉 -0.06%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "屏下摄像/3D摄像头",
       "representative": "3D摄像头",
-      "change_pct": 1.54,
+      "change_pct": 1.45,
       "constituents": 16,
-      "members": "3D摄像头 +1.54% / 屏下摄像 +0.69%",
+      "members": "3D摄像头 +1.45% / 屏下摄像 +0.60%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "玻璃基板/3D玻璃",
       "representative": "3D玻璃",
-      "change_pct": 1.12,
+      "change_pct": 0.85,
       "constituents": 75,
-      "members": "3D玻璃 +1.12% / 玻璃基板 +0.18%",
+      "members": "3D玻璃 +0.85% / 玻璃基板 -0.00%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
-      "theme": "虚拟现实/虚拟数字人/增强现实",
-      "representative": "混合现实",
-      "change_pct": 0.94,
-      "constituents": 296,
-      "members": "混合现实 +0.94% / 增强现实 +0.08% / 虚拟现实 -0.16% / 虚拟数字人 -0.88%",
+      "theme": "荣耀概念",
+      "representative": "荣耀概念",
+      "change_pct": 0.53,
+      "constituents": 55,
+      "members": "荣耀概念 +0.53%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.0,
+      "avg_change_pct": 1.78,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.4,
+      "avg_change_pct": 2.23,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.54,
+      "avg_change_pct": 1.45,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-16"
@@ -97,17 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.12,
+      "avg_change_pct": 0.85,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
     },
     {
-      "theme": "虚拟现实/虚拟数字人/增强现实",
+      "theme": "荣耀概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.94,
+      "avg_change_pct": 0.53,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
