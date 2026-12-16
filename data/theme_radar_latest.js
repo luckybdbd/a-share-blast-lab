@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T14:28:33+08:00",
+  "generated_at": "2026-12-16T14:30:28+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,36 +9,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 3.16,
+      "change_pct": 3.24,
       "constituents": 488,
-      "members": "机器人执行器 +3.16% / 减速器 +1.46% / 人形机器人 +1.39% / 机器视觉 +0.76%",
+      "members": "机器人执行器 +3.24% / 减速器 +1.48% / 人形机器人 +1.43% / 机器视觉 +0.81%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.82,
+      "change_pct": 2.8,
       "constituents": 12,
-      "members": "PLC概念 +2.82%",
+      "members": "PLC概念 +2.80%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.34,
+      "change_pct": 2.35,
       "constituents": 19,
-      "members": "智能音箱 +2.34%",
+      "members": "智能音箱 +2.35%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "屏下摄像/3D摄像头",
       "representative": "3D摄像头",
-      "change_pct": 2.24,
+      "change_pct": 2.27,
       "constituents": 16,
-      "members": "3D摄像头 +2.24% / 屏下摄像 +0.21%",
+      "members": "3D摄像头 +2.27% / 屏下摄像 +0.23%",
       "rank": 4
     },
     {
@@ -47,7 +47,7 @@ window.THEME_RADAR_DATA = {
       "representative": "光通信模块",
       "change_pct": 2.06,
       "constituents": 448,
-      "members": "光通信模块 +2.06% / 通信技术 +0.90% / 5G概念 +0.73%",
+      "members": "光通信模块 +2.06% / 通信技术 +0.93% / 5G概念 +0.77%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.5,
+      "avg_change_pct": 2.54,
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.82,
+      "avg_change_pct": 2.8,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.24,
+      "avg_change_pct": 2.27,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
