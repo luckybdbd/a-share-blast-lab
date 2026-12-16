@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T13:02:18+08:00",
+  "generated_at": "2026-12-16T13:04:18+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 3.03,
+      "change_pct": 3.62,
       "constituents": 488,
-      "members": "机器人执行器 +3.03% / 人形机器人 +1.73% / 减速器 +1.63% / 机器视觉 +1.23%",
+      "members": "机器人执行器 +3.62% / 人形机器人 +2.07% / 减速器 +2.01% / 机器视觉 +1.53%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.82,
+      "change_pct": 3.07,
       "constituents": 19,
-      "members": "智能音箱 +2.82%",
+      "members": "智能音箱 +3.07%",
       "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.75,
+      "change_pct": 2.91,
       "constituents": 12,
-      "members": "PLC概念 +2.75%",
+      "members": "PLC概念 +2.91%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "通信技术/5G概念/光通信模块",
       "representative": "光通信模块",
-      "change_pct": 2.66,
+      "change_pct": 2.89,
       "constituents": 448,
-      "members": "光通信模块 +2.66% / 通信技术 +1.36% / 5G概念 +1.17%",
+      "members": "光通信模块 +2.89% / 通信技术 +1.57% / 5G概念 +1.37%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "AI算力",
       "representative": "CPO概念",
-      "change_pct": 2.42,
+      "change_pct": 2.67,
       "constituents": 709,
-      "members": "CPO概念 +2.42% / 液冷服务器 +0.94% / 数据中心 +0.37% / 算力概念 +0.30% / AI语料 -0.49%",
+      "members": "CPO概念 +2.67% / 液冷服务器 +1.16% / 数据中心 +0.54% / 算力概念 +0.51% / AI语料 -0.19%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.44,
+      "avg_change_pct": 2.73,
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.19,
+      "avg_change_pct": 2.32,
       "avg_rank": 3.0,
       "latest_rank": 2,
       "dates": "12-16、12-15"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.75,
+      "avg_change_pct": 2.91,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-16"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.66,
+      "avg_change_pct": 2.89,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.42,
+      "avg_change_pct": 2.67,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
