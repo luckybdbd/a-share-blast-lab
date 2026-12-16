@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T10:04:51+08:00",
+  "generated_at": "2026-12-16T10:05:51+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,36 +9,36 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.2,
+      "change_pct": 2.19,
       "constituents": 19,
-      "members": "智能音箱 +2.20%",
+      "members": "智能音箱 +2.19%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "机器人",
-      "representative": "机器人执行器",
-      "change_pct": 1.59,
-      "constituents": 488,
-      "members": "机器人执行器 +1.59% / 减速器 +0.39% / 人形机器人 +0.26% / 机器视觉 -0.17%",
-      "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.39,
+      "change_pct": 1.36,
       "constituents": 12,
-      "members": "PLC概念 +1.39%",
+      "members": "PLC概念 +1.36%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "机器人",
+      "representative": "机器人执行器",
+      "change_pct": 1.35,
+      "constituents": 488,
+      "members": "机器人执行器 +1.35% / 减速器 +0.24% / 人形机器人 +0.16% / 机器视觉 -0.23%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 1.21,
+      "change_pct": 1.17,
       "constituents": 18,
-      "members": "IPv6 +1.21%",
+      "members": "IPv6 +1.17%",
       "rank": 4
     },
     {
@@ -53,23 +53,23 @@ window.THEME_RADAR_DATA = {
   ],
   "five_day": [
     {
-      "theme": "机器人",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 1.72,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-16、12-15"
-    },
-    {
       "theme": "智能音箱",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.89,
+      "avg_change_pct": 1.88,
       "avg_rank": 2.5,
       "latest_rank": 1,
+      "dates": "12-16、12-15"
+    },
+    {
+      "theme": "机器人",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 1.6,
+      "avg_rank": 2.5,
+      "latest_rank": 3,
       "dates": "12-16、12-15"
     },
     {
@@ -87,9 +87,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.39,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.36,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-16"
     },
     {
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.21,
+      "avg_change_pct": 1.17,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
