@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T09:39:30+08:00",
+  "generated_at": "2026-12-16T09:41:30+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,18 +9,18 @@
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.81,
+      "change_pct": 2.58,
       "constituents": 19,
-      "members": "智能音箱 +2.81%",
+      "members": "智能音箱 +2.58%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 1.85,
+      "change_pct": 1.91,
       "constituents": 488,
-      "members": "机器人执行器 +1.85% / 减速器 +0.72% / 人形机器人 +0.59% / 机器视觉 +0.11%",
+      "members": "机器人执行器 +1.91% / 减速器 +0.69% / 人形机器人 +0.53% / 机器视觉 +0.18%",
       "rank": 2
     },
     {
@@ -29,16 +29,16 @@
       "representative": "3D摄像头",
       "change_pct": 1.21,
       "constituents": 16,
-      "members": "3D摄像头 +1.21% / 屏下摄像 +0.43%",
+      "members": "3D摄像头 +1.21% / 屏下摄像 +0.40%",
       "rank": 3
     },
     {
       "date": "2026-12-16",
       "theme": "虚拟现实/虚拟数字人/增强现实",
       "representative": "混合现实",
-      "change_pct": 0.8,
+      "change_pct": 0.73,
       "constituents": 296,
-      "members": "混合现实 +0.80% / 增强现实 -0.01% / 虚拟现实 -0.36% / 虚拟数字人 -1.20%",
+      "members": "混合现实 +0.73% / 增强现实 -0.02% / 虚拟现实 -0.34% / 虚拟数字人 -1.08%",
       "rank": 4
     },
     {
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.85,
+      "avg_change_pct": 1.88,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.19,
+      "avg_change_pct": 2.08,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.8,
+      "avg_change_pct": 0.73,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
