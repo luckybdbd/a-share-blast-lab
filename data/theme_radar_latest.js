@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T11:19:26+08:00",
+  "generated_at": "2026-12-16T11:21:26+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,67 +9,67 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 3.51,
+      "change_pct": 3.37,
       "constituents": 19,
-      "members": "智能音箱 +3.51%",
+      "members": "智能音箱 +3.37%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "通信技术/5G概念/光通信模块",
-      "representative": "光通信模块",
-      "change_pct": 3.11,
-      "constituents": 448,
-      "members": "光通信模块 +3.11% / 通信技术 +1.75% / 5G概念 +1.53%",
-      "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 2.97,
+      "change_pct": 3.03,
       "constituents": 488,
-      "members": "机器人执行器 +2.97% / 人形机器人 +1.93% / 减速器 +1.66% / 机器视觉 +1.61%",
-      "rank": 3
+      "members": "机器人执行器 +3.03% / 人形机器人 +1.90% / 减速器 +1.76% / 机器视觉 +1.55%",
+      "rank": 2
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 2.86,
+      "change_pct": 2.95,
       "constituents": 12,
-      "members": "PLC概念 +2.86%",
+      "members": "PLC概念 +2.95%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "通信技术/5G概念/光通信模块",
+      "representative": "光通信模块",
+      "change_pct": 2.78,
+      "constituents": 448,
+      "members": "光通信模块 +2.78% / 通信技术 +1.53% / 5G概念 +1.33%",
       "rank": 4
     },
     {
       "date": "2026-12-16",
-      "theme": "AI算力",
-      "representative": "CPO概念",
-      "change_pct": 2.83,
-      "constituents": 709,
-      "members": "CPO概念 +2.83% / 液冷服务器 +1.26% / 数据中心 +0.61% / 算力概念 +0.60% / AI语料 -0.19%",
+      "theme": "荣耀概念",
+      "representative": "荣耀概念",
+      "change_pct": 2.58,
+      "constituents": 55,
+      "members": "荣耀概念 +2.58%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "智能音箱",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 2.54,
-      "avg_rank": 2.5,
-      "latest_rank": 1,
-      "dates": "12-16、12-15"
-    },
-    {
       "theme": "机器人",
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.41,
+      "avg_change_pct": 2.44,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-16、12-15"
+    },
+    {
+      "theme": "智能音箱",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 2.47,
       "avg_rank": 2.5,
-      "latest_rank": 3,
+      "latest_rank": 1,
       "dates": "12-16、12-15"
     },
     {
@@ -83,31 +83,31 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11、12-10"
     },
     {
-      "theme": "通信技术/5G概念/光通信模块",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.11,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-16"
-    },
-    {
       "theme": "PLC概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.86,
+      "avg_change_pct": 2.95,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-16"
+    },
+    {
+      "theme": "通信技术/5G概念/光通信模块",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.78,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
     },
     {
-      "theme": "AI算力",
+      "theme": "荣耀概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.83,
+      "avg_change_pct": 2.58,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
