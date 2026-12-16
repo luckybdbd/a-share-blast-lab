@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T09:58:50+08:00",
+  "generated_at": "2026-12-16T09:59:51+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-16午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-16",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.58,
+      "change_pct": 2.57,
       "constituents": 19,
-      "members": "智能音箱 +2.58%",
+      "members": "智能音箱 +2.57%",
       "rank": 1
     },
     {
       "date": "2026-12-16",
       "theme": "机器人",
       "representative": "机器人执行器",
-      "change_pct": 2.15,
+      "change_pct": 2.07,
       "constituents": 488,
-      "members": "机器人执行器 +2.15% / 减速器 +0.87% / 人形机器人 +0.69% / 机器视觉 +0.12%",
+      "members": "机器人执行器 +2.07% / 减速器 +0.83% / 人形机器人 +0.72% / 机器视觉 +0.19%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "MLOps概念",
-      "representative": "MLOps概念",
-      "change_pct": 1.76,
-      "constituents": 10,
-      "members": "MLOps概念 +1.76%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "电子身份证",
-      "representative": "电子身份证",
-      "change_pct": 1.67,
-      "constituents": 38,
-      "members": "电子身份证 +1.67%",
-      "rank": 4
     },
     {
       "date": "2026-12-16",
       "theme": "PLC概念",
       "representative": "PLC概念",
-      "change_pct": 1.58,
+      "change_pct": 1.65,
       "constituents": 12,
-      "members": "PLC概念 +1.58%",
+      "members": "PLC概念 +1.65%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "MLOps概念",
+      "representative": "MLOps概念",
+      "change_pct": 1.51,
+      "constituents": 10,
+      "members": "MLOps概念 +1.51%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "IPv6",
+      "representative": "IPv6",
+      "change_pct": 1.4,
+      "constituents": 18,
+      "members": "IPv6 +1.40%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.0,
+      "avg_change_pct": 1.96,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-16、12-15"
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.08,
+      "avg_change_pct": 2.07,
       "avg_rank": 2.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -83,31 +83,31 @@
       "dates": "12-11、12-10"
     },
     {
-      "theme": "MLOps概念",
+      "theme": "PLC概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.76,
+      "avg_change_pct": 1.65,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-16"
     },
     {
-      "theme": "电子身份证",
+      "theme": "MLOps概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.67,
+      "avg_change_pct": 1.51,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-16"
     },
     {
-      "theme": "PLC概念",
+      "theme": "IPv6",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.58,
+      "avg_change_pct": 1.4,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-16"
