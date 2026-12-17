@@ -99,7 +99,7 @@ let marketData = window.MARKET_TREND_DATA || {
       setupCaption: "今日空转多",
       confirm: "2",
       confirmCaption: "今日转多确认",
-      thesis: "AI 硬件链的跟随修复方向，无反向转空，但多头占比仍低，需要等待转多确认数继续抬升。",
+      thesis: "AI 硬件链的跟随修复方向，无多转空存量，但多头占比仍低，需要等待转多确认数继续抬升。",
     },
     {
       id: "mlcc",
@@ -159,7 +159,7 @@ let marketData = window.MARKET_TREND_DATA || {
       setupCaption: "今日空转多",
       confirm: "2",
       confirmCaption: "今日转多确认",
-      thesis: "无反向转空，候选池持续存在，是半导体主线的次生观察方向，当前转多确认强度弱于芯片本体。",
+      thesis: "无多转空存量，候选池持续存在，是半导体主线的次生观察方向，当前转多确认强度弱于芯片本体。",
     },
     {
       id: "ai-app",
@@ -179,7 +179,7 @@ let marketData = window.MARKET_TREND_DATA || {
       setupCaption: "今日空转多",
       confirm: "5",
       confirmCaption: "今日转多确认",
-      thesis: "多头占比不低，但反向转空达到 5 只。这里最大的风险不是没热度，而是强弱同时出现。",
+      thesis: "多头占比不低，但多转空存量达到 5 只。这里最大的风险不是没热度，而是强弱同时出现。",
     },
     {
       id: "pcb",
@@ -509,7 +509,7 @@ function updateSpotlight(group) {
   document.getElementById("focusPhase").textContent = group.phase;
   document.getElementById("focusBadge").textContent = group.badge;
   document.getElementById("focusName").textContent = group.name;
-  document.getElementById("focusThesis").textContent = group.thesis;
+  document.getElementById("focusThesis").textContent = group.thesis + "  强度分解（"+group.direct+"×3 + "+group.confirm+"×2 + "+group.newBull+" − "+group.negative+"）÷ "+group.total+" × 100，限幅后 "+group.score+" 分。";
   document.getElementById("focusScore").textContent = group.score.toFixed(1);
   document.getElementById("focusSetup").textContent = group.setup;
   document.getElementById("focusSetupCaption").textContent = group.setupCaption;
@@ -646,22 +646,22 @@ function renderMarketOverview() {
   if (sourceNote) {
     sourceNote.innerHTML = usingSinaFallback
       ? "口径：东方财富接口不可用时自动切换新浪财经资金流，<b>个股使用 r0_net（主力净流入）</b>，板块使用净流入资金。行业采用证监会行业分类、概念采用新浪概念分类；切换备用源时板块分类和覆盖数量会与东方财富不同。"
-      : "口径：东方财富全市场接口 <b>f62（主力净流入）</b>。行业与概念板块存在成分重叠，不能横向相加；个股合计仅覆盖当日有有效资金流数据的标的。分钟级最大流出/最大流入必须在交易时段采样，收盘后公共接口不保留历史曲线。";
+      : "口径：东方财富全市场接口 <b>f62（主力净流入）</b>。行业与概念板块存在成分重叠，不能横向相加；个股合计仅覆盖当日有有效资金流数据的标的。分钟级最低净流入/最高净流入必须在交易时段采样，收盘后公共接口不保留历史曲线。";
   }
 
   document.getElementById("marketOverview").innerHTML = `
     <article class="market-stat">
       <span>有效个股主力合计</span>
       <strong class="fund-number ${fundTone(marketTotal)}">${formatFund(marketTotal)}</strong>
-      <small>${Number(inflowCount || 0).toLocaleString("zh-CN")} 流入 / ${Number(outflowCount || 0).toLocaleString("zh-CN")} 流出 · 有效 ${validStockCount.toLocaleString("zh-CN")} 只</small>
+      <small>${Number(inflowCount || 0).toLocaleString("zh-CN")} 流入 / ${Number(outflowCount || 0).toLocaleString("zh-CN")} 流出 · 有效 ${validStockCount.toLocaleString("zh-CN")} 只 · 净额为零 ${validStockCount>=inflowCount+outflowCount ? validStockCount-inflowCount-outflowCount : "—"}</small>
     </article>
     <article class="market-stat">
-      <span>概念最大流入</span>
+      <span>概念最高净流入</span>
       <strong class="fund-number inflow">${conceptTop ? formatFund(conceptTop.flow_yi) : "—"}</strong>
       <small>${conceptTop ? `${conceptTop.name} · ${conceptTop.change_pct > 0 ? "+" : ""}${conceptTop.change_pct.toFixed(2)}%` : "暂无数据"}</small>
     </article>
     <article class="market-stat">
-      <span>概念最大流出</span>
+      <span>概念最低净流入</span>
       <strong class="fund-number outflow">${conceptBottom ? formatFund(conceptBottom.flow_yi) : "—"}</strong>
       <small>${conceptBottom ? `${conceptBottom.name} · ${conceptBottom.change_pct > 0 ? "+" : ""}${conceptBottom.change_pct.toFixed(2)}%` : "暂无数据"}</small>
     </article>
@@ -819,9 +819,9 @@ function renderMarketTable() {
           <th>板块</th>
           ${sortHeader("涨幅", "change_pct")}
           ${sortHeader("当日主力", "flow_yi")}
-          <th>最大流出 / 时间</th>
-          <th>最大流入 / 时间</th>
-          <th>回补幅度</th>
+          <th>最低净流入 / 时间</th>
+          <th>最高净流入 / 时间</th>
+          <th>较低点变化</th>
           <th>上涨 / 下跌</th>
         </tr>
       </thead>
@@ -832,10 +832,10 @@ function renderMarketTable() {
             <td data-label="板块"><span class="fund-group-name"><strong>${row.name}</strong><small>${row.code}</small></span></td>
             <td data-label="涨幅" class="${metricClass(row.change_pct)}">${row.change_pct > 0 ? "+" : ""}${Number(row.change_pct).toFixed(2)}%</td>
             <td data-label="当日主力"><span class="fund-number ${fundTone(row.flow_yi)}">${formatFund(row.flow_yi)}</span></td>
-            <td data-label="最大流出 / 时间" class="chip-track-time">${row.track ? `<b class="fund-number ${fundTone(row.track.minimum_yi)}">${formatFund(row.track.minimum_yi)}</b><small>${row.track.minimum_time}</small>` : `<span class="not-sampled">未采样</span>`}</td>
-            <td data-label="最大流入 / 时间" class="chip-track-time">${row.track ? `<b class="fund-number ${fundTone(row.track.maximum_yi)}">${formatFund(row.track.maximum_yi)}</b><small>${row.track.maximum_time}</small>` : `<span class="not-sampled">未采样</span>`}</td>
-            <td data-label="回补幅度">${row.track ? formatFund(row.track.rebound_yi) : "—"}</td>
-            <td data-label="上涨 / 下跌" class="chip-advance-decline">${row.up_count} / ${row.down_count}</td>
+            <td data-label="最低净流入 / 时间" class="chip-track-time">${row.track ? `<b class="fund-number ${fundTone(row.track.minimum_yi)}">${formatFund(row.track.minimum_yi)}</b><small>${row.track.minimum_time}</small>` : `<span class="not-sampled">未采样</span>`}</td>
+            <td data-label="最高净流入 / 时间" class="chip-track-time">${row.track ? `<b class="fund-number ${fundTone(row.track.maximum_yi)}">${formatFund(row.track.maximum_yi)}</b><small>${row.track.maximum_time}</small>` : `<span class="not-sampled">未采样</span>`}</td>
+            <td data-label="较低点变化">${row.track ? formatFund(row.track.rebound_yi) : "—"}</td>
+            <td data-label="上涨 / 下跌" class="chip-advance-decline">${boardBreadth(row)}</td>
           </tr>
         `).join("")}
       </tbody>
@@ -853,11 +853,11 @@ function renderIntradayReadout() {
         <div>
           <span>盘中轨迹 / 待采集</span>
           <strong>盘中极值等待交易时段采样</strong>
-          <p>下一次交易时段启动全市场采集后，这里将记录全市场与每个板块的最大流出、发生时间、最大流入、发生时间和收盘值。10 月 23 日的分钟历史无法从公共接口回补。</p>
+          <p>下一次交易时段启动全市场采集后，这里将记录全市场与每个板块的最低净流入、发生时间、最高净流入、发生时间和收盘值。10 月 23 日的分钟历史无法从公共接口回补。</p>
         </div>
         <div class="pending-metrics">
-          <span>最大流出 <b>待采集</b></span>
-          <span>最大流入 <b>待采集</b></span>
+          <span>最低净流入 <b>待采集</b></span>
+          <span>最高净流入 <b>待采集</b></span>
           <span>收盘值 <b>待采集</b></span>
         </div>
       </div>
@@ -875,10 +875,10 @@ function renderIntradayReadout() {
       <small>${fullMarketIntraday.first_capture_at?.slice(11, 19)} → ${fullMarketIntraday.last_capture_at?.slice(11, 19)} · ${fullMarketIntraday.board_count} 个板块</small>
     </div>
     <div class="intraday-metrics">
-      <article><span>最大流出</span><b class="fund-number outflow">${formatFund(market.minimum_yi)}</b><small>${market.minimum_time}</small></article>
-      <article><span>最大流入</span><b class="fund-number inflow">${formatFund(market.maximum_yi)}</b><small>${market.maximum_time}</small></article>
+      <article><span>最低净流入</span><b class="fund-number ${fundTone(market.minimum_yi)}">${formatFund(market.minimum_yi)}</b><small>${market.minimum_time}</small></article>
+      <article><span>最高净流入</span><b class="fund-number ${fundTone(market.maximum_yi)}">${formatFund(market.maximum_yi)}</b><small>${market.maximum_time}</small></article>
       <article><span>收盘值</span><b class="fund-number ${fundTone(market.close_yi)}">${formatFund(market.close_yi)}</b><small>${market.close_time}</small></article>
-      <article><span>回补幅度</span><b>${formatFund(market.rebound_yi)}</b><small>最新 − 最大流出</small></article>
+      <article><span>较低点变化</span><b>${formatFund(market.rebound_yi)}</b><small>最新 − 最低净流入</small></article>
     </div>
   `;
 }
@@ -1192,9 +1192,9 @@ function renderChipSegmentTable() {
           ${sortHeader(isLive ? "盘中主力" : "当日主力", "flow_yi")}
           ${sortHeader(isLive ? `较 ${basisDate}` : "较前日", "day_change_yi")}
           ${sortHeader(isLive ? "5日滚动" : "5日累计", "five_day_main_net_yi")}
-          <th>最大流出 / 时间</th>
-          <th>最大流入 / 时间</th>
-          <th>回补幅度</th>
+          <th>最低净流入 / 时间</th>
+          <th>最高净流入 / 时间</th>
+          <th>较低点变化</th>
           <th>上涨 / 下跌</th>
         </tr>
       </thead>
@@ -1216,7 +1216,7 @@ function renderChipSegmentTable() {
             <td class="chip-track-time">${row.track ? `<b class="fund-number ${fundTone(row.track.minimum_yi)}">${formatFund(row.track.minimum_yi)}</b><small>${row.track.minimum_time || "—"}</small>` : `<span class="not-sampled">未采样</span>`}</td>
             <td class="chip-track-time">${row.track ? `<b class="fund-number ${fundTone(row.track.maximum_yi)}">${formatFund(row.track.maximum_yi)}</b><small>${row.track.maximum_time || "—"}</small>` : `<span class="not-sampled">未采样</span>`}</td>
             <td>${row.track ? formatFund(row.track.rebound_yi) : "—"}</td>
-            <td class="chip-advance-decline">${row.up_count} / ${row.down_count}</td>
+            <td class="chip-advance-decline">${row.up_count == null || row.down_count == null || !(row.up_count || row.down_count || row.flat_count) ? '—' : row.up_count+' / '+row.down_count}</td>
           </tr>
         `).join("")}
       </tbody>
@@ -1261,7 +1261,7 @@ function renderThemeStrength() {
   document.getElementById("themeRadarDate").textContent = data.date || "—";
   document.getElementById("themeRadarUpdated").textContent = updated;
   document.getElementById("themeLatestDate").textContent =
-    data.period_label ||
+    (data.source_kind==="intraday" && data.generated_at ? data.date+" 盘中快照 "+data.generated_at.slice(11,16) : data.period_label) ||
     `${data.date || "—"} ${data.source_kind === "intraday" ? "盘中" : "收盘"}`;
 
   document.getElementById("themeOverview").innerHTML = `
@@ -1389,7 +1389,7 @@ function renderValidationChecklist() {
         validationReading("芯片结构 · 净转多", chip.score.toFixed(1), `${chip.bullPct.toFixed(1)}% 多头占比`),
       ].join(""),
       confirmation: "AI芯片与数字芯片设计保持净流入，国产芯片跌幅收窄；半导体芯片净转多强度回到正值且确认数继续增加。",
-      invalidation: "国产芯片、半导体概念和存储芯片继续扩大净流出；半导体芯片反向转空增加或净转多强度继续下探。",
+      invalidation: "国产芯片、半导体概念和存储芯片继续扩大净流出；半导体芯片多转空存量增加或净转多强度继续下探。",
     }),
     validationCard({
       priority: "B",
@@ -1400,24 +1400,24 @@ function renderValidationChecklist() {
         validationReading("净转多强度", robot.score.toFixed(1), "仍为正"),
         validationReading("多头占比", `${robot.bullPct.toFixed(1)}%`, `${robot.bull} 多 / ${robot.bear} 空`),
         validationReading("转多确认", `${robot.confirm}只`, `${robot.turnBull} 只仍是候选`),
-        validationReading("反向转空", `${robot.turnBear}只`, "相对可控"),
+        validationReading("多转空存量", `${robot.turnBear}只`, "相对可控"),
       ].join(""),
-      confirmation: "反向转空不超过 2 只、多头占比不低于 75%，且转多确认回升到 3 只以上。",
-      invalidation: "反向转空达到 5 只以上，或多头占比跌破 70%；净转多强度转负时降为观察。",
+      confirmation: "多转空存量不超过 2 只、多头占比不低于 75%，且转多确认回升到 3 只以上。",
+      invalidation: "多转空存量达到 5 只以上，或多头占比跌破 70%；净转多强度转负时降为观察。",
     }),
     validationCard({
       priority: "C",
       index: "03",
       title: "存储芯片 / 半导体设备",
-      state: `存储净转多强度 ${memory.score.toFixed(1)}，半导体设备为 ${equipment.score.toFixed(1)}；两条芯片次线均未转正，且半导体芯片反向转空已增至 ${chip.turnBear} 只。`,
+      state: `存储净转多强度 ${memory.score.toFixed(1)}，半导体设备为 ${equipment.score.toFixed(1)}；两条芯片次线均未转正，且半导体芯片多转空存量已增至 ${chip.turnBear} 只。`,
       readings: [
         validationReading("存储 · 净转多", memory.score.toFixed(1), `${memory.bullPct.toFixed(1)}% 多头占比`),
         validationReading("半导体设备 · 净转多", equipment.score.toFixed(1), `${equipment.bull} 多 / ${equipment.bear} 空`),
         validationReading("存储 · 收盘资金", formatFund(storage.five_day_main_net_yi), `${chipSegmentData.date.slice(5)} 五日累计`),
         validationReading("半导体设备 · 空转多", `${equipment.turnBull}只`, `确认 ${equipment.confirm} 只`),
       ].join(""),
-      confirmation: "存储与半导体设备净转多强度同步转正，且半导体芯片反向转空降至 4 只以下。",
-      invalidation: "存储或半导体设备继续为零或负值，或反向转空继续扩大，维持观察。",
+      confirmation: "存储与半导体设备净转多强度同步转正，且半导体芯片多转空存量降至 4 只以下。",
+      invalidation: "存储或半导体设备继续为零或负值，或多转空存量继续扩大，维持观察。",
     }),
   ].join("");
 }
@@ -1758,6 +1758,7 @@ async function refreshDynamicSections() {
     console.warn("60-second refresh failed", error);
   } finally {
     dynamicRefreshRunning = false;
+    window.dispatchEvent(new Event("desk-refresh"));
   }
 }
 
@@ -2788,7 +2789,7 @@ function renderTrendOverview() {
       `${overview.groups} 组中 ${overview.positiveGroups} 组净转多为正，` +
       `整体转多 ${overview.positiveTransitions} 次、转空 ${overview.negativeTransitions} 次。` +
       `${leaderNames || "没有分组"}居前；${top.name}转多确认 ${top.confirm} 只，` +
-      `${reverseLeader.name}反向转空 ${reverseLeader.turnBear} 只。`;
+      `${reverseLeader.name}多转空存量 ${reverseLeader.turnBear} 只。`;
   }
   document.getElementById("heroGroupCount").textContent = String(overview.groups);
   document.getElementById("heroStockCount").textContent = String(overview.uniqueStocks);
@@ -2845,7 +2846,7 @@ function renderTrendOverview() {
   const tapeItems = [
     `<span><b>${top.name}</b> 净转多 ${top.score.toFixed(1)} / 多头占比 ${top.bullPct.toFixed(1)}%</span>`,
     `<span><b>${runnerUp.name}</b> 净转多 ${runnerUp.score.toFixed(1)} / 确认 ${runnerUp.confirm}</span>`,
-    `<span><b>${reverseLeader.name}</b> 反向转空 ${reverseLeader.turnBear}</span>`,
+    `<span><b>${reverseLeader.name}</b> 多转空存量 ${reverseLeader.turnBear}</span>`,
     `<span><b>全组</b> 转多 ${overview.positiveTransitions} / 转空 ${overview.negativeTransitions}</span>`,
   ];
   const tape = document.getElementById("signalTapeTrack");
@@ -2862,7 +2863,7 @@ function renderTrendOverview() {
   document.getElementById("insightBody").textContent =
     `${overview.groups} 个分组中只有 ${overview.positiveGroups} 个净转多强度为正，${overview.negativeGroups} 个为负。` +
     `${top.name}以 ${top.score.toFixed(1)} 居首，多头占比 ${top.bullPct.toFixed(1)}%，转多确认 ${top.confirm} 只；` +
-    `${reverseLeader.name}反向转空 ${reverseLeader.turnBear} 只，${weakest.name}净转多 ${weakest.score.toFixed(1)}，整体扩散不足。`;
+    `${reverseLeader.name}多转空存量 ${reverseLeader.turnBear} 只，${weakest.name}净转多 ${weakest.score.toFixed(1)}，整体扩散不足。`;
   document.getElementById("insightTags").innerHTML =
     `<span>${top.name}居前</span><span>${overview.negativeGroups} 组承压</span><span>动态迁移</span>`;
 
@@ -2898,7 +2899,7 @@ function renderTrendOverview() {
         ? Math.round((current / start - 1) * 1000) / 10
         : 0;
       const tone = series.kind === "repair" ? "positive" : "negative";
-      const direction = series.kind === "repair" ? "改善" : "承压";
+      const direction = current>start ? "候选增加" : current<start ? "候选减少" : "持平";
       const bars = series.values
         .map((value) => `<i style="--h: ${peak ? Math.max(4, Math.round((value / peak) * 100)) : 4}%"></i>`)
         .join("");
@@ -2907,7 +2908,7 @@ function renderTrendOverview() {
           <span class="shift-label">${group.name} / ${direction}</span>
           <div class="shift-value"><strong>${start} → ${current}</strong><span>${changePct >= 0 ? "+" : ""}${changePct.toFixed(1)}%</span></div>
           <h3>${group.name}：三日候选${series.kind === "repair" ? "增加" : "收缩"}</h3>
-          <p>空转多候选 ${start}→${current}；多头占比 ${group.bullPct.toFixed(1)}%，转多确认 ${group.confirm} 只，反向转空 ${group.turnBear} 只。</p>
+          <p>空转多候选 ${start}→${current}；多头占比 ${group.bullPct.toFixed(1)}%，转多确认 ${group.confirm} 只，多转空存量 ${group.turnBear} 只。</p>
           <div class="mini-bars" aria-hidden="true">${bars}</div>
         </article>
       `;
@@ -2971,10 +2972,10 @@ async function copyBrief() {
     `大A爆破实验室｜${marketData.dataDate} ${marketData.generatedAt} 多空趋势`,
     `净转多居前：${leaders}。`,
     `全组迁移：转多 ${marketData.overview.positiveTransitions} 次 / 转空 ${marketData.overview.negativeTransitions} 次；${marketData.overview.positiveGroups} 组为正、${marketData.overview.negativeGroups} 组为负。`,
-    `${top.name}：多头 ${top.bull}/${top.total}（${top.bullPct.toFixed(1)}%），确认 ${top.confirm} 只，反向转空 ${top.turnBear} 只。`,
+    `${top.name}：多头 ${top.bull}/${top.total}（${top.bullPct.toFixed(1)}%），确认 ${top.confirm} 只，多转空存量 ${top.turnBear} 只。`,
     `最弱分组：${weakest.name}，净转多强度 ${weakest.score.toFixed(1)}，多头占比 ${weakest.bullPct.toFixed(1)}%。`,
     marketLine,
-    "结论：当前是少数分组修复、多数分组承压的结构；优先看转多确认能否扩散，以及反向转空是否继续增加。",
+    "结论：当前是少数分组修复、多数分组承压的结构；优先看转多确认能否扩散，以及多转空存量是否继续增加。",
     "仅作 MA 结构研究，不构成投资建议。",
   ].join("\n");
 
@@ -3075,3 +3076,10 @@ renderThemeRadarSections();
 initCollectorControl();
 initMasterMonitorControl();
 initAutoRefresh();
+
+function boardBreadth(row){
+  const q=window.deskQuote, b=q?.boards?.[row.code];
+  if(row.up_count||row.down_count||row.flat_count)return row.up_count+' / '+row.down_count;
+  if(!b||!b[2]||q.stamp.slice(0,10)!==(fullMarketIntraday?.available?fullMarketIntraday.date:fullMarketData.date))return '无有效行情';
+  return b[0]+' / '+b[1]+'<small title="新浪成分 '+b[4]+' · 行情 '+q.stamp+'">覆盖 '+b[2]+'/'+b[3]+' · '+q.stamp.slice(11)+'</small>';
+}

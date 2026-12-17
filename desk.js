@@ -1,0 +1,242 @@
+(() => {
+const root=document.querySelector('#desk')
+const $=s=>root.querySelector(s)
+const min=t=>Number(t.slice(0,2))*60+Number(t.slice(3))
+const session=t=>t<='11:30'?1:t>='13:00'?2:0
+const signed=n=>n==null?'—':(n>0?'+':'')+n.toFixed(2)
+const color=n=>n>0?'#c53b35':n<0?'#07815b':'#687479'
+const metric=n=>'<strong style="color:'+color(n)+'">'+signed(n)+'</strong>'
+const read=async path=>{
+ const res=await fetch('data/desk/'+path+'.json',{cache:'no-store',signal:AbortSignal.timeout(12000)})
+ if(!res.ok) throw Error(path)
+ return res.json()
+}
+let frames={},flows={},times=[],day='',win=15,index=0,timer,request=0,selected='',sound=false,ctx
+const stars=new Set(JSON.parse(localStorage.getItem('desk-stars')||'[]'))
+const alerted=new Map()
+root.className='shell'
+let quotes,stages
+function mode(){document.body.classList.toggle('watching',!location.hash||location.hash==='#desk')}
+addEventListener('hashchange',()=>{mode();requestAnimationFrame(()=>document.querySelector(location.hash==='#desk'?'#desk':'.main-nav a.active')?.blur())})
+mode()
+root.innerHTML=`
+<div class="dhead"><b>大A爆破实验室</b><span class="dmode">盘中</span><a href="#overview">复盘 ↗</a><button id="dmonitor"></button><span id="dstatus" role="status">读取快照…</span><details><summary>设置</summary><div><button id="dsound">声音关</button><p>同组同向冷却 10 分钟，仅实时提醒。异动阈值在时间轴调整。</p>市场温度为各组多头占比的等权均值。改善指净转多强度为正。市场广度按有效涨跌幅统计。盘中超过 3 分钟未更新提示延迟。</div></details></div>
+<div class="dbar"><b>盘中雷达</b><select aria-label="选择回放日"></select>
+<button id="dplay">播放</button><input type="range" min="0" value="0" aria-label="回放进度"><b id="dtime"></b>
+<label><input id="dfav" type="checkbox"> 只看自选</label><span id="dnote"></span></div>
+<div id="dmain"></div>`
+const master=document.getElementById('masterMonitorButton')
+function sync(){
+ const btn=$('#dmonitor')
+ btn.textContent='● '+master.querySelector('span').textContent
+ btn.dataset.state=master.dataset.state;btn.disabled=master.disabled;btn.title=master.title
+}
+new MutationObserver(sync).observe(master,{attributes:true,subtree:true,childList:true});sync()
+$('#dmonitor').onclick=()=>master.click()
+const select=$('select'),slider=$('[type=range]')
+function pause(){clearInterval(timer);timer=null;$('#dplay').textContent='播放'}
+async function load(){
+ const id=++request
+ try{
+ const [days,q,st]=await Promise.all([read('days'),read('quotes').catch(()=>null),read('stages').catch(()=>null)])
+ if(id!==request)return
+ quotes=q;stages=st;window.deskQuote=q;renderMarketTable()
+ const date=select.value||marketData.dataDate
+ if(!days.includes(date))throw Error('day')
+ const [data,f]=await Promise.all([read(date),read('fund-days').then(days=>days.includes(date)?read(date+'-flow'):{}).catch(()=>({}))])
+ if(id!==request)return
+ const ts=Object.keys(data).filter(t=>session(t)&&t>='09:15'&&t<='15:00').sort()
+ if(!ts.length)throw Error('empty')
+ const value=select.value
+ select.innerHTML='<option value="">最新快照</option>'+days.map(d=>'<option>'+d+'</option>').join('')
+ select.value=value
+ day=date;frames=data;flows=f;times=ts;slider.max=ts.length-1
+ index=value?0:ts.length-1
+ draw(true)
+ }catch(e){if(id===request){$('#dstatus').className='warn';$('#dstatus').textContent='快照不可用，请检查结构采集。可切换到复盘。';$('#dmain').replaceChildren();times=[]}}
+}
+function prior(keys,t,w,tolerance=2){
+ const target=min(t)-w
+ return keys.findLast(k=>session(k)===session(t)&&min(k)<=target&&target-min(k)<=tolerance)
+}
+function draw(refresh=false){
+ const t=times[index];if(!t)return
+ slider.value=index
+ const live=!select.value
+ const latest=live&&marketData.dataDate===day
+ const keys=Object.keys(flows).sort(), ft=prior(keys,t,0,3), bt=prior(keys,t,win,3)
+ const base=prior(times,t,win)
+ const all=marketData.groups.filter(g=>frames[t][g.id]).map(g=>{
+ const [pct,candidates,n,score]=frames[t][g.id],old=frames[base]?.[g.id]
+ const diff=old?.[2]===n?+(pct-old[0]).toFixed(2):null
+ const now=flows[ft]?.[1][g.id],before=flows[bt]?.[1][g.id]
+ const flow=now&&before&&now[2]===before[2]&&flows[ft][0]===flows[bt][0]?+(now[0]-before[0]).toFixed(3):null
+ const state=flow==null||diff==null?'—':flow>0?(diff>0?'同步增强':diff<0?'资金回流':'资金先行'):flow<0?(diff<0?'同步减弱':diff>0?'背离':'资金流出'):'资金持平'
+ return {g,pct,n,candidates,score,diff,flow,state,amount:now?.[1]}
+ }).sort((a,b)=>(Math.abs(b.diff||0)-Math.abs(a.diff||0))||b.pct-a.pct)
+ const rows=all.filter(r=>!$('#dfav').checked||stars.has(r.g.id))
+ $('#dtime').textContent=t
+ const source=latest&&fullMarketIntraday?.date===day&&fullMarketIntraday.available&&fullMarketIntraday.source?(fullMarketIntraday.source.includes('新浪')?'含新浪备用源':'东财'):'—'
+ $('#dnote').textContent=day+' · '+(live?(marketData.isIntraday?'盘中快照':'盘后快照'):'历史回放，仅本面板')+' · '+Object.keys(frames[t]).length+' 组 · 结构 '+(base||'缺基准')+' → '+t+' · 分组资金 '+(ft?flows[ft][0]+' '+(bt||'缺基准')+' → '+ft:'暂无分钟数据')
+ const valid=latest&&quotes?.stamp.slice(0,10)===day
+ const market=valid?quotes.market:null
+ const now=new Date(Date.now()+8*3600000).toISOString(),clock=now.slice(11,16)
+ const active=now.slice(0,10)===day&&clock>='09:15'&&clock<'15:00'&&session(clock)
+ const warnings=[]
+ if(live){
+ if(source.includes('新浪')||quotes?.source==='新浪')warnings.push('备用源')
+ if(!valid)warnings.push('行情缺失或跨日')
+ if(source==='—')warnings.push('资金源异常')
+ const cashTime=fullMarketIntraday?.market?.close_time?.slice(0,5)
+ if(active&&clock>='09:35'&&(!cashTime||min(clock)-min(cashTime)>3))warnings.push('全市场资金延迟')
+ if(stages?.stamp?.slice(0,16)!==day+' '+t)warnings.push('阶段明细未同步')
+ if(valid&&Object.values(quotes.boards||{}).some(b=>b[4]!==day))warnings.push('部分成分沿用旧名单')
+ if(now.slice(0,10)!==day)warnings.push('非今日数据')
+ if(active&&min(clock)-min(t)>3)warnings.push('结构延迟')
+ if(active&&valid&&clock>='09:30'&&min(clock)-min(quotes.stamp.slice(11))>3)warnings.push('行情延迟')
+ if(active&&clock>='09:35'&&!ft)warnings.push('分组资金延迟')
+ }
+ $('#dstatus').className=warnings.length?'warn':''
+ $('#dstatus').textContent=live?[source,valid?'个股 '+quotes.source+' '+quotes.stamp.slice(11):'',...warnings.filter(x=>x!=='备用源'||!source.includes('备用'))].filter(Boolean).join(' · '):'历史回放 · '+day
+ const temp=all.reduce((s,r)=>s+r.pct,0)/all.length
+ const total=latest&&fullMarketIntraday?.date===day&&fullMarketIntraday.available?fullMarketIntraday.market?.close_yi:null
+ const overview=latest&&marketData.generatedAt.slice(0,16)===day+' '+t?marketData.overview:null
+ const scored=all.filter(r=>r.score!=null)
+ const max=k=>rows.filter(r=>r[k]!=null).sort((a,b)=>b[k]-a[k])[0]
+ const leader=max('pct'),best=max('score')
+ const card=(label,v,hint)=>'<div><small>'+label+'</small><b>'+v+'</b><small>'+hint+'</small></div>'
+ const matrix=rows.some(r=>r.score!=null)
+ const x=v=>32+v*4.5,y=v=>150-Math.max(-120,Math.min(120,v*(matrix?2:6)))
+ const split=x(30)
+ const focus=rows.find(r=>r.g.id===selected)||best||leader
+ const points=rows.filter(r=>(matrix?r.score:r.diff)!=null).map(r=>{
+ const v=matrix?r.score:r.diff
+ const a=x(r.pct),b=y(v),c=color(r.flow??v)
+ const path=times.slice(0,index+1).filter(k=>session(k)===session(t)&&min(t)-min(k)<=30).map(k=>{
+ const p=frames[k][r.g.id],q=frames[prior(times,k,win)]?.[r.g.id]
+ const z=matrix?p?.[3]:p&&q&&p[2]===q[2]?p[0]-q[0]:null
+ return z==null?'':x(p[0])+','+y(z)
+ }).join(' ')
+ return `<g data-id="${r.g.id}"><title>${r.g.name} · ${r.pct}% / ${v}</title><polyline fill="none" stroke="${c}" opacity=".35" stroke-width="2" points="${path}"/><circle cx="${a}" cy="${b}" r="${Math.min(14,5+Math.sqrt(r.amount||0)/5)}" fill="${c}" stroke="white" opacity=".8"/>${r===focus?'<text x="'+(a>340?a-95:a+9)+'" y="'+(b-8)+'">'+r.g.name+'</text>':''}</g>`
+ }).join('')
+ const events=[]
+ const limit=Number(localStorage.getItem('desk-limit')||2)
+ const cooldown=new Map()
+ for(const k of times.slice(0,index+1)){
+ const back=prior(times,k,win);if(!back)continue
+ for(const g of marketData.groups){
+ if($('#dfav').checked&&!stars.has(g.id))continue
+ const p=frames[k][g.id],q=frames[back][g.id]
+ if(!p||!q||p[2]!==q[2])continue
+ const delta=+(p[0]-q[0]).toFixed(2),key=g.id+':'+Math.sign(delta)
+ if(Math.abs(delta)<limit||min(k)-cooldown.get(key)<10)continue
+ cooldown.set(key,min(k))
+ events.push('<div data-id="'+g.id+'">'+k+'　'+g.name+'　'+metric(delta)+' 个百分点</div>')
+ if(refresh&&sound&&live&&marketData.isIntraday&&k===t&&Date.now()-Date.parse(day+'T'+t+':00+08:00')<180000&&!(Date.now()-alerted.get(key)<600000)){
+ alerted.set(key,Date.now())
+ if(Date.now()-(alerted.get('last')||0)>3000){
+ alerted.set('last',Date.now());const osc=ctx.createOscillator(),gain=ctx.createGain()
+ gain.gain.value=.04;osc.frequency.value=delta>0?720:390;osc.connect(gain).connect(ctx.destination);osc.start();osc.stop(ctx.currentTime+.16)
+ }
+ }
+ }
+ }
+ const panel=$('#dmain'),scroll=$('.dlist')?.scrollTop||0
+ const kept=['.dres','.devents','.dstock'].map(k=>[k,$(k)?.scrollTop||0])
+ const pathOpen=$('.pathbox')?.open
+ const same=panel.dataset.group===focus?.g.id
+ panel.dataset.group=focus?.g.id||''
+ panel.innerHTML=`<div class="dcards">
+ ${card('市场温度',all.length?temp.toFixed(1)+'%':'—','多头占比 · '+all.length+' 组等权')}
+ ${card('转多 / 转空',overview?overview.positiveTransitions+' / '+overview.negativeTransitions:'—','较上一交易日 · 次')}
+ ${card('改善板块',scored.length?scored.filter(r=>r.score>0).length+' / '+scored.length:'—','净转多强度为正')}
+ ${card('资金净额',total!=null?metric(total)+' 亿':'—','全市场主力 · 当日累计')}
+ ${card('市场广度',market?market[0]+' ↑ / '+market[1]+' ↓':'—',market?'平 '+(market[2]-market[0]-market[1])+' · 有效 '+market[2]+' 只':'无同期快照')}</div>
+ <div class="dgrid"><div class="dbox quadrant"><b>板块轮动</b>　<small>纵轴 · ${matrix?'净转多强度':'多头占比变化（百分点）'}</small>
+ <svg viewBox="0 0 510 300" aria-label="板块轮动四象限">
+ <path d="M32 150H482 M${split} 15V280" stroke="#b7c3c6" stroke-dasharray="4 4"/>
+ <g fill="#758386"><text x="35" y="20">低位改善</text><text x="410" y="20">强势扩散</text><text x="35" y="276">低位走弱</text><text x="410" y="276">高位回落</text><text x="8" y="154">0</text><text x="30" y="296">0%</text><text x="155" y="296">30%</text><text x="360" y="296">多头占比 → 100%</text></g>${points}</svg>
+ <small>点选查看板块 · 尾迹近 30 分钟 · ${ft?'气泡按成交额缩放，有资金增量时按增量着色':'按纵轴正负着色'} · 超界贴边</small>
+ <div class="dfocus">${focus?focus.g.name+'　多头 '+focus.pct+'%　候选 '+focus.candidates+'　强度 '+(focus.score??'—')+'　'+focus.state:''}</div>
+ </div>
+ <div class="dbox ranks"><b>盘中异动榜</b>　${[5,15,30].map(w=>'<button data-win="'+w+'" aria-pressed="'+(win===w)+'">'+w+' 分</button>').join('')}
+ <div class="dlist"><table><thead><tr><th>自选 / 分组</th><th>多头 %</th><th>Δ 百分点</th><th>资金 Δ 亿</th><th>同步性</th></tr></thead><tbody>${rows.map(r=>`<tr data-id="${r.g.id}" class="${r===focus?'dactive':''}"><td><button data-star="${r.g.id}" aria-label="收藏 ${r.g.name}">${stars.has(r.g.id)?'★':'☆'}</button>${r.g.name}</td><td>${r.pct.toFixed(1)}</td><td>${metric(r.diff)}</td><td>${metric(r.flow)}</td><td>${r.state}</td></tr>`).join('')}</tbody></table>${rows.length?'':'取消「只看自选」后点 ☆ 收藏'}</div>
+ <small>按变化绝对值排序 · 午休分段 · — 缺可比快照</small></div>
+ <div class="dbox resonance"><b>资金与结构共振</b>　<small>${ft&&bt?'同源全覆盖 · '+win+' 分钟':'缺分钟增量，显示当日累计与净转多强度'}</small>
+ <div class="dres">${resonance(rows,valid,ft&&bt)}</div></div>
+ <div class="dbox timeline"><b>实时事件时间轴</b>　<label>阈值 <select id="dlimit">${[1,2,3,5].map(v=>'<option '+(limit===v?'selected':'')+'>'+v+'</option>').join('')}</select> 个百分点</label>
+ <div class="devents">${events.reverse().join('')||'暂无满足条件的变化'}</div></div>
+</div>
+ ${focus?detail(focus,valid,latest,t):'请先选择分组'}
+ ${overview&&focus?'<details class="pathbox"><summary>展开个股阶段迁移统计</summary>'+migration(focus.g)+'</details>':''}`
+ $('.dlist').scrollTop=scroll
+ for(const [k,v] of kept)if($(k)&&(same||k!=='.dstock'))$(k).scrollTop=v
+ if(pathOpen&&$('.pathbox'))$('.pathbox').open=true
+}
+function members(g){
+ return stages?.stamp?.slice(0,16)===day+' '+times[index]?Object.entries(stages.groups[g.id]||{}):[]
+}
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+function resonance(rows,valid,minute){
+ return rows.map(r=>{
+ let f=r.flow, label=r.state, v=r.diff
+ if(!minute&&valid){
+ const group=members(r.g), values=group.map(([c])=>quotes.stocks[c]?.[2])
+ v=r.score
+ if(group.length&&values.every(Number.isFinite)){
+ f=values.reduce((x,y)=>x+y,0)
+ label=v==null?'—':v===0||!f?'中性':v>0?(f>0?'同步增强':'背离'):(f<0?'同步减弱':'资金回流')
+ }
+ }
+ return {r,f,label,v}
+ }).sort((a,b)=>Math.abs(b.f||0)-Math.abs(a.f||0)).map(({r,f,label,v})=>
+ `<div data-id="${r.g.id}"><span>${r.g.name}</span><span>${metric(v)} ${minute?'百分点':'分'}</span><span>${metric(f)} 亿</span><span>${label}</span></div>`).join('')||'暂无自选'
+}
+function detail(row,valid,latest,t){
+ const g=row.g
+ const list=times.slice(0,index+1).filter(k=>frames[k][g.id])
+ const vals=list.map(k=>frames[k][g.id][0])
+ const low=Math.max(0,Math.floor(Math.min(...vals)-1)),high=Math.min(100,Math.ceil(Math.max(...vals)+1))
+ const x=k=>42+500*(min(k)-555-(session(k)===2?90:0))/255
+ const y=v=>10+89*(high-v)/(high-low)
+ const line=list.map((k,i)=>(i&&session(k)===session(list[i-1])&&min(k)-min(list[i-1])<=4?'L':'M')+x(k)+' '+y(vals[i])).join(' ')
+ const items=latest?members(g).map(([code,stage])=>[code,stage,...(valid?quotes.stocks[code]||[]:[])]).sort((a,b)=>(b[3]??-999)-(a[3]??-999)):[]
+ return `<div class="detailrow"><div class="dbox"><b>${g.name} · 多头占比分时</b>　${t}　${row.pct}%　<small>候选 ${row.candidates} 只 · 强度 ${row.score??'—'}</small>
+ <svg viewBox="0 0 555 124" aria-label="选中分组多头占比分时">
+ <path d="M42 10H542 M42 99H542 M307 10V99" stroke="#dce4e3" fill="none" stroke-dasharray="4 4"/>
+ <g fill="#607271"><text y="15">${high}%</text><text y="100">${low}%</text><text x="40" y="120">09:15</text><text x="260" y="120">11:30 / 13:00</text><text x="508" y="120">15:00</text></g>
+ <path d="${line}" stroke="#01776d" stroke-width="2" fill="none"/>${list.map((k,i)=>`<circle cx="${x(k)}" cy="${y(vals[i])}" fill="#00776d" r="${k===t?4:1.6}"><title>${k} · ${vals[i]}%</title></circle>`).join('')}</svg></div>
+ <div class="dbox"><b>${g.name} · 成分股</b>　<small>${latest?'共 '+items.length+' 只 · 按涨幅排序 · 资金单位亿':'历史未存个股明细'}</small><div class="dstock">
+ ${items.map(([code,stage,name,pct,flow])=>`<div><span>${code}</span><b>${esc(name||'缺行情')}</b><span>${stage}</span><span>${metric(pct)}${pct==null?'':'%'}</span><span>${metric(flow)}</span></div>`).join('')||'该时间点暂无成分明细'}</div></div></div>`
+}
+function migration(g){
+ if(!g.paths)return ''
+ const p=g.paths,n=Object.keys(p).filter(k=>k.startsWith('空转多→')).reduce((a,k)=>a+p[k],0)
+ const rate=k=>n?(100*p['空转多→'+k]/n).toFixed(1)+'%':'—'
+ return `<div class="dbox"><b>${g.name} · 昨日候选 ${g.previousCandidates} 只　可追踪 ${n} 只　兑现 ${rate('多')}　退回空头 ${rate('空')}</b>　<button id="dtrend" data-group="${g.id}">分时走势 ↗</button><p>${Object.entries(p).filter(([k])=>new Set(k.split('→')).size>1).map(([k,v])=>k+' '+v).join('　 ')} </p><small>同股比较 · 昨日候选仍在候选池 ${p['空转多→空转多']} 只 · 负向迁移 ${g.negative} 次 · 新增蓄势 ${g.newBull} 只</small></div>`
+}
+root.onclick=e=>{
+ const b=e.target.closest('button')
+ if(b?.dataset.star){const k=b.dataset.star;stars.has(k)?stars.delete(k):stars.add(k);localStorage.setItem('desk-stars',JSON.stringify([...stars]));draw();return}
+ if(b?.dataset.win){win=+b.dataset.win;draw();return}
+ if(b?.id==='dtrend')return openGroupTrend(marketData.groups.find(g=>g.id===b.dataset.group))
+ if(b?.id==='dsound'){ctx??=new AudioContext();ctx.resume();sound=!sound;b.textContent=sound?'声音开':'声音关';return}
+ if(b?.id==='dplay'){
+ if(timer)return pause()
+ if(!times.length)return;request++
+ select.value=day;if(index===times.length-1)index=0
+ draw();b.textContent='暂停';timer=setInterval(()=>{if(index>=times.length-1)return pause();index++;draw()},900);return
+ }
+ const row=e.target.closest('[data-id]');if(row){selected=row.dataset.id;draw()}
+}
+select.onchange=()=>{pause();load()}
+slider.oninput=()=>{pause();request++;select.value=day;index=+slider.value;draw()}
+$('#dfav').onchange=()=>draw()
+root.onchange=e=>{if(e.target.id==='dlimit'){localStorage.setItem('desk-limit',e.target.value);draw()}}
+let lastLoad=0
+function poll(){if(!select.value&&!timer){lastLoad=Date.now();load()}}
+addEventListener('desk-refresh',poll)
+poll()
+setInterval(()=>{if(Date.now()-lastLoad>75000)poll()},15000)
+})()
+

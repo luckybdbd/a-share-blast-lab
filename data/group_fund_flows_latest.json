@@ -1,7 +1,7 @@
 {
   "source": "新浪财经 MoneyFlow.ssl_qsfx_zjlrqs；当日缺失时用东方财富 f62 补齐",
   "definition": "主力净流入；历史 r0_net，当日 f62",
-  "retrieved_at": "2026-12-17T15:09:22+08:00",
+  "retrieved_at": "2026-12-17T23:31:24+08:00",
   "date": "2026-12-17",
   "dates": [
     "2026-12-10",
@@ -112,7 +112,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 28.04,
-          "total_net_yi": 0.0,
+          "total_net_yi": 14.69,
           "covered": 67
         }
       ]
@@ -217,7 +217,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 32.25,
-          "total_net_yi": 0.0,
+          "total_net_yi": 20.78,
           "covered": 45
         }
       ]
@@ -322,7 +322,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 2.53,
-          "total_net_yi": 0.0,
+          "total_net_yi": -3.44,
           "covered": 23
         }
       ]
@@ -427,7 +427,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 42.41,
-          "total_net_yi": 0.0,
+          "total_net_yi": 33.5,
           "covered": 44
         }
       ]
@@ -435,11 +435,9 @@
     "半导体设备": {
       "group": "半导体设备",
       "constituents": 48,
-      "covered": 47,
-      "missing": [
-        "301611"
-      ],
-      "coverage_pct": 97.92,
+      "covered": 48,
+      "missing": [],
+      "coverage_pct": 100.0,
       "date": "2026-12-17",
       "main_net_yi": -16.88,
       "main_net_change_yi": -24.0,
@@ -503,39 +501,39 @@
       "daily": [
         {
           "date": "2026-12-10",
-          "main_net_yi": 60.16,
-          "total_net_yi": 62.3,
-          "covered": 47
+          "main_net_yi": 60.7,
+          "total_net_yi": 62.69,
+          "covered": 48
         },
         {
           "date": "2026-12-11",
           "main_net_yi": -9.77,
           "total_net_yi": -9.81,
-          "covered": 47
+          "covered": 48
         },
         {
           "date": "2026-12-14",
           "main_net_yi": -7.27,
           "total_net_yi": -15.1,
-          "covered": 47
+          "covered": 48
         },
         {
           "date": "2026-12-15",
           "main_net_yi": 60.19,
           "total_net_yi": 72.14,
-          "covered": 47
+          "covered": 48
         },
         {
           "date": "2026-12-16",
           "main_net_yi": 7.11,
           "total_net_yi": 1.94,
-          "covered": 47
+          "covered": 48
         },
         {
           "date": "2026-12-17",
           "main_net_yi": -16.88,
-          "total_net_yi": 0.0,
-          "covered": 47
+          "total_net_yi": -31.76,
+          "covered": 48
         }
       ]
     },
@@ -639,7 +637,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": -4.17,
-          "total_net_yi": 0.0,
+          "total_net_yi": -17.22,
           "covered": 48
         }
       ]
@@ -744,7 +742,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 0.97,
-          "total_net_yi": 0.0,
+          "total_net_yi": -1.6,
           "covered": 13
         }
       ]
@@ -849,22 +847,22 @@
         {
           "date": "2026-12-17",
           "main_net_yi": -3.87,
-          "total_net_yi": 0.0,
+          "total_net_yi": -9.39,
           "covered": 11
         }
       ]
     },
     "AIDC": {
       "group": "AIDC",
-      "constituents": 31,
-      "covered": 31,
+      "constituents": 32,
+      "covered": 32,
       "missing": [],
       "coverage_pct": 100.0,
       "date": "2026-12-17",
-      "main_net_yi": 9.14,
-      "main_net_change_yi": 1.02,
-      "five_day_main_net_yi": 17.84,
-      "positive_stock_count": 18,
+      "main_net_yi": 9.46,
+      "main_net_change_yi": 1.42,
+      "five_day_main_net_yi": 17.96,
+      "positive_stock_count": 19,
       "negative_stock_count": 11,
       "top_positive": [
         {
@@ -923,39 +921,39 @@
       "daily": [
         {
           "date": "2026-12-10",
-          "main_net_yi": 4.48,
-          "total_net_yi": 4.66,
-          "covered": 31
+          "main_net_yi": 4.29,
+          "total_net_yi": 4.0,
+          "covered": 32
         },
         {
           "date": "2026-12-11",
-          "main_net_yi": -3.02,
-          "total_net_yi": -7.31,
-          "covered": 31
+          "main_net_yi": -3.25,
+          "total_net_yi": -7.93,
+          "covered": 32
         },
         {
           "date": "2026-12-14",
-          "main_net_yi": 4.46,
-          "total_net_yi": 1.26,
-          "covered": 31
+          "main_net_yi": 4.93,
+          "total_net_yi": 1.43,
+          "covered": 32
         },
         {
           "date": "2026-12-15",
-          "main_net_yi": -0.86,
-          "total_net_yi": -0.12,
-          "covered": 31
+          "main_net_yi": -1.21,
+          "total_net_yi": -0.21,
+          "covered": 32
         },
         {
           "date": "2026-12-16",
-          "main_net_yi": 8.12,
-          "total_net_yi": 7.93,
-          "covered": 31
+          "main_net_yi": 8.03,
+          "total_net_yi": 7.92,
+          "covered": 32
         },
         {
           "date": "2026-12-17",
-          "main_net_yi": 9.14,
-          "total_net_yi": 0.0,
-          "covered": 31
+          "main_net_yi": 9.46,
+          "total_net_yi": 11.02,
+          "covered": 32
         }
       ]
     },
@@ -1059,7 +1057,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 2.78,
-          "total_net_yi": 0.0,
+          "total_net_yi": -9.57,
           "covered": 68
         }
       ]
@@ -1164,7 +1162,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": -1.3,
-          "total_net_yi": 0.0,
+          "total_net_yi": -7.37,
           "covered": 59
         }
       ]
@@ -1269,22 +1267,22 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 32.08,
-          "total_net_yi": 0.0,
+          "total_net_yi": 38.28,
           "covered": 39
         }
       ]
     },
     "机器人": {
       "group": "机器人",
-      "constituents": 67,
-      "covered": 67,
+      "constituents": 69,
+      "covered": 69,
       "missing": [],
       "coverage_pct": 100.0,
       "date": "2026-12-17",
-      "main_net_yi": 55.17,
-      "main_net_change_yi": -32.42,
-      "five_day_main_net_yi": 244.71,
-      "positive_stock_count": 57,
+      "main_net_yi": 57.33,
+      "main_net_change_yi": -30.68,
+      "five_day_main_net_yi": 247.42,
+      "positive_stock_count": 59,
       "negative_stock_count": 10,
       "top_positive": [
         {
@@ -1343,39 +1341,39 @@
       "daily": [
         {
           "date": "2026-12-10",
-          "main_net_yi": -1.47,
-          "total_net_yi": -14.36,
-          "covered": 67
+          "main_net_yi": -1.4,
+          "total_net_yi": -14.73,
+          "covered": 69
         },
         {
           "date": "2026-12-11",
-          "main_net_yi": 16.45,
-          "total_net_yi": 17.45,
-          "covered": 67
+          "main_net_yi": 16.32,
+          "total_net_yi": 17.27,
+          "covered": 69
         },
         {
           "date": "2026-12-14",
-          "main_net_yi": 28.57,
-          "total_net_yi": 25.33,
-          "covered": 67
+          "main_net_yi": 28.8,
+          "total_net_yi": 25.28,
+          "covered": 69
         },
         {
           "date": "2026-12-15",
-          "main_net_yi": 56.94,
-          "total_net_yi": 66.56,
-          "covered": 67
+          "main_net_yi": 56.96,
+          "total_net_yi": 66.8,
+          "covered": 69
         },
         {
           "date": "2026-12-16",
-          "main_net_yi": 87.58,
-          "total_net_yi": 90.27,
-          "covered": 67
+          "main_net_yi": 88.01,
+          "total_net_yi": 90.76,
+          "covered": 69
         },
         {
           "date": "2026-12-17",
-          "main_net_yi": 55.17,
-          "total_net_yi": 0.0,
-          "covered": 67
+          "main_net_yi": 57.33,
+          "total_net_yi": 43.11,
+          "covered": 69
         }
       ]
     },
@@ -1479,7 +1477,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 11.58,
-          "total_net_yi": 0.0,
+          "total_net_yi": 4.55,
           "covered": 86
         }
       ]
@@ -1584,7 +1582,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": -5.72,
-          "total_net_yi": 0.0,
+          "total_net_yi": -11.59,
           "covered": 60
         }
       ]
@@ -1689,7 +1687,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": -0.8,
-          "total_net_yi": 0.0,
+          "total_net_yi": -15.02,
           "covered": 55
         }
       ]
@@ -1794,7 +1792,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": -1.77,
-          "total_net_yi": 0.0,
+          "total_net_yi": -4.79,
           "covered": 30
         }
       ]
@@ -1899,7 +1897,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 3.63,
-          "total_net_yi": 0.0,
+          "total_net_yi": 0.44,
           "covered": 46
         }
       ]
@@ -2004,7 +2002,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": -2.66,
-          "total_net_yi": 0.0,
+          "total_net_yi": -4.91,
           "covered": 15
         }
       ]
@@ -2109,7 +2107,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 7.43,
-          "total_net_yi": 0.0,
+          "total_net_yi": 6.98,
           "covered": 44
         }
       ]
@@ -2214,7 +2212,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 13.42,
-          "total_net_yi": 0.0,
+          "total_net_yi": 9.05,
           "covered": 22
         }
       ]
@@ -2319,7 +2317,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": 3.48,
-          "total_net_yi": 0.0,
+          "total_net_yi": -1.76,
           "covered": 39
         }
       ]
@@ -2424,7 +2422,7 @@
         {
           "date": "2026-12-17",
           "main_net_yi": -0.83,
-          "total_net_yi": 0.0,
+          "total_net_yi": -1.67,
           "covered": 29
         }
       ]
@@ -2440,11 +2438,11 @@
     "半导体上游": 48,
     "MLCC": 13,
     "存储": 11,
-    "AIDC": 31,
+    "AIDC": 32,
     "算力": 68,
     "AI应用": 59,
     "网络安全": 39,
-    "机器人": 67,
+    "机器人": 69,
     "药": 86,
     "互金证券": 60,
     "固态锂电": 55,
