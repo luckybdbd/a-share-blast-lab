@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T13:46:48+08:00",
+  "generated_at": "2026-12-17T13:48:48+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-17午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-17",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 3.96,
+      "change_pct": 3.75,
       "constituents": 18,
-      "members": "IPv6 +3.96%",
+      "members": "IPv6 +3.75%",
       "rank": 1
     },
     {
       "date": "2026-12-17",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 2.82,
+      "change_pct": 2.6,
       "constituents": 19,
-      "members": "VPN +2.82%",
+      "members": "VPN +2.60%",
       "rank": 2
     },
     {
       "date": "2026-12-17",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 2.59,
+      "change_pct": 2.38,
       "constituents": 225,
-      "members": "数据安全 +2.59% / 数字水印 +2.21% / 网络安全 +2.07% / 数据确权 +1.66% / 时空大数据 +0.83%",
+      "members": "数据安全 +2.38% / 数字水印 +2.03% / 网络安全 +1.87% / 数据确权 +1.47% / 时空大数据 +0.66%",
       "rank": 3
     },
     {
       "date": "2026-12-17",
       "theme": "AI眼镜",
       "representative": "AI眼镜",
-      "change_pct": 2.38,
+      "change_pct": 2.17,
       "constituents": 148,
-      "members": "AI眼镜 +2.38%",
+      "members": "AI眼镜 +2.17%",
       "rank": 4
     },
     {
       "date": "2026-12-17",
       "theme": "无线耳机/无线充电",
       "representative": "无线耳机",
-      "change_pct": 2.28,
+      "change_pct": 2.11,
       "constituents": 114,
-      "members": "无线耳机 +2.28% / 无线充电 +1.54%",
+      "members": "无线耳机 +2.11% / 无线充电 +1.36%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.86,
+      "avg_change_pct": 2.75,
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-17、12-16"
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.19,
+      "avg_change_pct": 2.08,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "12-17、12-16"
@@ -77,7 +77,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.73,
+      "avg_change_pct": 1.65,
       "avg_rank": 4.5,
       "latest_rank": 5,
       "dates": "12-17、12-16"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.59,
+      "avg_change_pct": 2.38,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-17"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.38,
+      "avg_change_pct": 2.17,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-17"
