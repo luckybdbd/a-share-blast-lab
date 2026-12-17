@@ -1,6 +1,6 @@
 window.GROUP_INTRADAY_TRENDS = {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T14:59:02+08:00",
+  "updated_at": "2026-12-17T14:59:45+08:00",
   "source": "real-time multi-stage snapshots",
   "groups": {
     "pcb": [
