@@ -1,60 +1,60 @@
 window.THEME_RADAR_DATA = {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T15:14:20+08:00",
-  "source": "归档 / 当日题材强度",
-  "source_kind": "archive",
-  "period_label": "12-16收盘",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T09:25:39+08:00",
+  "source": "今日盘中 / 当日题材强度",
+  "source_kind": "intraday",
+  "period_label": "12-17午盘",
   "daily_top": [
     {
-      "date": "2026-12-16",
-      "theme": "机器人",
-      "representative": "机器人执行器",
-      "change_pct": 3.04,
-      "constituents": 488,
-      "members": "机器人执行器 +3.04% / 减速器 +1.24% / 人形机器人 +1.23% / 机器视觉 +0.49%",
+      "date": "2026-12-17",
+      "theme": "第四代半导体",
+      "representative": "第四代半导体",
+      "change_pct": 1.13,
+      "constituents": 5,
+      "members": "第四代半导体 +1.13%",
       "rank": 1
     },
     {
-      "date": "2026-12-16",
-      "theme": "PLC概念",
-      "representative": "PLC概念",
-      "change_pct": 2.66,
-      "constituents": 12,
-      "members": "PLC概念 +2.66%",
+      "date": "2026-12-17",
+      "theme": "光刻机",
+      "representative": "光刻机",
+      "change_pct": 1.1,
+      "constituents": 43,
+      "members": "光刻机 +1.10%",
       "rank": 2
     },
     {
-      "date": "2026-12-16",
-      "theme": "智能音箱",
-      "representative": "智能音箱",
-      "change_pct": 2.18,
-      "constituents": 19,
-      "members": "智能音箱 +2.18%",
+      "date": "2026-12-17",
+      "theme": "大基金持股",
+      "representative": "大基金持股",
+      "change_pct": 1.08,
+      "constituents": 30,
+      "members": "大基金持股 +1.08%",
       "rank": 3
     },
     {
-      "date": "2026-12-16",
-      "theme": "屏下摄像/3D摄像头",
-      "representative": "3D摄像头",
-      "change_pct": 2.02,
-      "constituents": 16,
-      "members": "3D摄像头 +2.02% / 屏下摄像 -0.11%",
+      "date": "2026-12-17",
+      "theme": "IPv6",
+      "representative": "IPv6",
+      "change_pct": 1.02,
+      "constituents": 18,
+      "members": "IPv6 +1.02%",
       "rank": 4
     },
     {
-      "date": "2026-12-16",
-      "theme": "玻璃基板/3D玻璃",
-      "representative": "3D玻璃",
-      "change_pct": 1.81,
-      "constituents": 75,
-      "members": "3D玻璃 +1.81% / 玻璃基板 +0.95%",
+      "date": "2026-12-17",
+      "theme": "芯片概念/汽车电子/消费电子概念",
+      "representative": "存储芯片",
+      "change_pct": 0.99,
+      "constituents": 1064,
+      "members": "存储芯片 +0.99% / MCU芯片 +0.96% / 汽车芯片 +0.96% / 消费电子概念 +0.83% / 汽车电子 +0.78% / AI芯片 +0.77%",
       "rank": 5
     }
   ],
   "five_day": [
     {
       "theme": "机器人",
-      "current_streak": 2,
+      "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
       "avg_change_pct": 2.44,
@@ -64,7 +64,7 @@ window.THEME_RADAR_DATA = {
     },
     {
       "theme": "智能音箱",
-      "current_streak": 2,
+      "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
       "avg_change_pct": 1.88,
@@ -73,44 +73,54 @@ window.THEME_RADAR_DATA = {
       "dates": "12-16、12-15"
     },
     {
-      "theme": "旅游概念/旅游酒店",
-      "current_streak": 0,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 4.16,
-      "avg_rank": 2.0,
-      "latest_rank": 3,
-      "dates": "12-11、12-10"
-    },
-    {
-      "theme": "PLC概念",
+      "theme": "第四代半导体",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.66,
+      "avg_change_pct": 1.13,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-17"
+    },
+    {
+      "theme": "光刻机",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.1,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-16"
+      "dates": "12-17"
     },
     {
-      "theme": "屏下摄像/3D摄像头",
+      "theme": "大基金持股",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.02,
+      "avg_change_pct": 1.08,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-17"
+    },
+    {
+      "theme": "IPv6",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.02,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-16"
+      "dates": "12-17"
     },
     {
-      "theme": "玻璃基板/3D玻璃",
+      "theme": "芯片概念/汽车电子/消费电子概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.81,
+      "avg_change_pct": 0.99,
       "avg_rank": 5.0,
       "latest_rank": 5,
-      "dates": "12-16"
+      "dates": "12-17"
     },
     {
       "theme": "地热能",
@@ -143,16 +153,6 @@ window.THEME_RADAR_DATA = {
       "dates": "12-15"
     },
     {
-      "theme": "冰雪经济",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.73,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-10"
-    },
-    {
       "theme": "汽车整车",
       "current_streak": 0,
       "max_streak": 1,
@@ -161,6 +161,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
+    },
+    {
+      "theme": "PLC概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.66,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-16"
     },
     {
       "theme": "社区团购",
@@ -173,16 +183,6 @@ window.THEME_RADAR_DATA = {
       "dates": "12-11"
     },
     {
-      "theme": "乳业",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.63,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-10"
-    },
-    {
       "theme": "轮毂电机",
       "current_streak": 0,
       "max_streak": 1,
@@ -193,6 +193,16 @@ window.THEME_RADAR_DATA = {
       "dates": "12-14"
     },
     {
+      "theme": "旅游概念/旅游酒店",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.58,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-11"
+    },
+    {
       "theme": "中芯概念",
       "current_streak": 0,
       "max_streak": 1,
@@ -201,16 +211,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-15"
-    },
-    {
-      "theme": "白酒/酿酒概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.53,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-10"
     },
     {
       "theme": "调味品概念",
@@ -233,14 +233,14 @@ window.THEME_RADAR_DATA = {
       "dates": "12-14"
     },
     {
-      "theme": "预制菜概念",
+      "theme": "屏下摄像/3D摄像头",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.42,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-10"
+      "avg_change_pct": 2.02,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-16"
     },
     {
       "theme": "地摊经济",
@@ -261,6 +261,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
+    },
+    {
+      "theme": "玻璃基板/3D玻璃",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.81,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-16"
     },
     {
       "theme": "同步磁阻电机",
