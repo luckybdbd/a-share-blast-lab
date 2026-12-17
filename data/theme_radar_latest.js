@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T09:43:25+08:00",
+  "generated_at": "2026-12-17T09:45:11+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-17午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-17",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 2.61,
+      "change_pct": 3.06,
       "constituents": 18,
-      "members": "IPv6 +2.61%",
+      "members": "IPv6 +3.06%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-17",
-      "theme": "无线耳机/无线充电",
-      "representative": "无线耳机",
-      "change_pct": 2.32,
-      "constituents": 114,
-      "members": "无线耳机 +2.32% / 无线充电 +1.02%",
-      "rank": 2
     },
     {
       "date": "2026-12-17",
       "theme": "AI眼镜",
       "representative": "AI眼镜",
-      "change_pct": 2.25,
+      "change_pct": 2.45,
       "constituents": 148,
-      "members": "AI眼镜 +2.25%",
+      "members": "AI眼镜 +2.45%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "无线耳机/无线充电",
+      "representative": "无线耳机",
+      "change_pct": 2.42,
+      "constituents": 114,
+      "members": "无线耳机 +2.42% / 无线充电 +1.08%",
       "rank": 3
     },
     {
       "date": "2026-12-17",
-      "theme": "AIPC",
-      "representative": "AIPC",
-      "change_pct": 2.2,
-      "constituents": 63,
-      "members": "AIPC +2.20%",
+      "theme": "VPN",
+      "representative": "VPN",
+      "change_pct": 2.4,
+      "constituents": 19,
+      "members": "VPN +2.40%",
       "rank": 4
     },
     {
       "date": "2026-12-17",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 1.91,
+      "change_pct": 2.21,
       "constituents": 10,
-      "members": "MLOps概念 +1.91%",
+      "members": "MLOps概念 +2.21%",
       "rank": 5
     }
   ],
@@ -57,9 +57,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.19,
+      "avg_change_pct": 2.41,
       "avg_rank": 1.5,
       "latest_rank": 1,
+      "dates": "12-17、12-16"
+    },
+    {
+      "theme": "VPN",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 1.98,
+      "avg_rank": 3.5,
+      "latest_rank": 4,
       "dates": "12-17、12-16"
     },
     {
@@ -67,9 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.75,
-      "avg_rank": 3.0,
-      "latest_rank": 2,
+      "avg_change_pct": 1.8,
+      "avg_rank": 3.5,
+      "latest_rank": 3,
       "dates": "12-17、12-16"
     },
     {
@@ -77,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.42,
+      "avg_change_pct": 1.57,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-17、12-16"
@@ -87,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.58,
+      "avg_change_pct": 2.44,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-16、12-15"
@@ -97,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.25,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-17"
-    },
-    {
-      "theme": "AIPC",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.2,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.45,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-17"
     },
     {
@@ -123,11 +123,11 @@ window.THEME_RADAR_DATA = {
       "dates": "12-14"
     },
     {
-      "theme": "社区团购",
+      "theme": "户外露营",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.66,
+      "avg_change_pct": 2.74,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-11"
@@ -137,17 +137,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.69,
+      "avg_change_pct": 2.84,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
     },
     {
-      "theme": "户外露营",
+      "theme": "社区团购",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.58,
+      "avg_change_pct": 2.66,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-11"
@@ -163,34 +163,24 @@ window.THEME_RADAR_DATA = {
       "dates": "12-15"
     },
     {
-      "theme": "净水概念",
+      "theme": "旅游概念/旅游酒店",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.45,
+      "avg_change_pct": 2.58,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-11"
     },
     {
-      "theme": "电网概念/特高压",
+      "theme": "共享经济",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.15,
+      "avg_change_pct": 2.06,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14"
-    },
-    {
-      "theme": "VPN",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.56,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-16"
     },
     {
       "theme": "存储芯片",
@@ -203,21 +193,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-15"
     },
     {
-      "theme": "冰雪经济",
+      "theme": "净水概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.41,
+      "avg_change_pct": 2.45,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-11"
     },
     {
-      "theme": "独家药品/特色药",
+      "theme": "电网概念/特高压",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.89,
+      "avg_change_pct": 2.04,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
@@ -233,21 +223,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-15"
     },
     {
-      "theme": "旅游概念/旅游酒店",
+      "theme": "冰雪经济",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.39,
+      "avg_change_pct": 2.4,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-11"
     },
     {
-      "theme": "滨海新区",
+      "theme": "独家药品/特色药",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.88,
+      "avg_change_pct": 1.89,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
