@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T09:50:35+08:00",
+  "generated_at": "2026-12-17T09:52:09+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-17午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-17",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 2.68,
+      "change_pct": 3.59,
       "constituents": 18,
-      "members": "IPv6 +2.68%",
+      "members": "IPv6 +3.59%",
       "rank": 1
     },
     {
       "date": "2026-12-17",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 1.98,
+      "change_pct": 2.81,
       "constituents": 19,
-      "members": "VPN +1.98%",
+      "members": "VPN +2.81%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-17",
-      "theme": "AI眼镜",
-      "representative": "AI眼镜",
-      "change_pct": 1.8,
-      "constituents": 148,
-      "members": "AI眼镜 +1.80%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-17",
-      "theme": "无线耳机/无线充电",
-      "representative": "无线耳机",
-      "change_pct": 1.75,
-      "constituents": 114,
-      "members": "无线耳机 +1.75% / 无线充电 +0.58%",
-      "rank": 4
     },
     {
       "date": "2026-12-17",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 1.69,
+      "change_pct": 2.55,
       "constituents": 10,
-      "members": "MLOps概念 +1.69%",
+      "members": "MLOps概念 +2.55%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "数据要素/安全",
+      "representative": "数据安全",
+      "change_pct": 2.25,
+      "constituents": 225,
+      "members": "数据安全 +2.25% / 数字水印 +1.90% / 网络安全 +1.70% / 数据确权 +1.35% / 时空大数据 +0.64%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "AI眼镜",
+      "representative": "AI眼镜",
+      "change_pct": 2.15,
+      "constituents": 148,
+      "members": "AI眼镜 +2.15%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.22,
+      "avg_change_pct": 2.67,
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-17、12-16"
@@ -67,19 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.77,
+      "avg_change_pct": 2.19,
       "avg_rank": 2.5,
       "latest_rank": 2,
-      "dates": "12-17、12-16"
-    },
-    {
-      "theme": "无线耳机/无线充电",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 1.46,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-17、12-16"
     },
     {
@@ -87,9 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.31,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 1.74,
+      "avg_rank": 4.0,
+      "latest_rank": 3,
       "dates": "12-17、12-16"
     },
     {
@@ -103,13 +93,23 @@ window.THEME_RADAR_DATA = {
       "dates": "12-16、12-15"
     },
     {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.25,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-17"
+    },
+    {
       "theme": "AI眼镜",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.8,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.15,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-17"
     },
     {
@@ -221,6 +221,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15"
+    },
+    {
+      "theme": "无线耳机/无线充电",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.18,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-16"
     },
     {
       "theme": "冰雪经济",
