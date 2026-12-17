@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T11:14:06+08:00",
+  "generated_at": "2026-12-17T11:16:05+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-17午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-17",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 3.98,
+      "change_pct": 4.02,
       "constituents": 18,
-      "members": "IPv6 +3.98%",
+      "members": "IPv6 +4.02%",
       "rank": 1
     },
     {
       "date": "2026-12-17",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 2.98,
+      "change_pct": 2.99,
       "constituents": 19,
-      "members": "VPN +2.98%",
+      "members": "VPN +2.99%",
       "rank": 2
     },
     {
       "date": "2026-12-17",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 2.35,
+      "change_pct": 2.43,
       "constituents": 225,
-      "members": "数据安全 +2.35% / 网络安全 +2.01% / 数字水印 +1.88% / 数据确权 +1.55% / 时空大数据 +0.76%",
+      "members": "数据安全 +2.43% / 网络安全 +2.05% / 数字水印 +1.93% / 数据确权 +1.55% / 时空大数据 +0.82%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-17",
-      "theme": "MLOps概念",
-      "representative": "MLOps概念",
-      "change_pct": 2.25,
-      "constituents": 10,
-      "members": "MLOps概念 +2.25%",
-      "rank": 4
     },
     {
       "date": "2026-12-17",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 2.2,
+      "change_pct": 2.27,
       "constituents": 93,
-      "members": "量子科技 +2.20%",
+      "members": "量子科技 +2.27%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "AI眼镜",
+      "representative": "AI眼镜",
+      "change_pct": 2.24,
+      "constituents": 148,
+      "members": "AI眼镜 +2.24%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.87,
+      "avg_change_pct": 2.89,
       "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-17、12-16"
@@ -67,19 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.27,
+      "avg_change_pct": 2.28,
       "avg_rank": 2.5,
       "latest_rank": 2,
-      "dates": "12-17、12-16"
-    },
-    {
-      "theme": "MLOps概念",
-      "current_streak": 2,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 1.59,
-      "avg_rank": 4.5,
-      "latest_rank": 4,
       "dates": "12-17、12-16"
     },
     {
@@ -97,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.35,
+      "avg_change_pct": 2.43,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-17"
@@ -107,7 +97,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.2,
+      "avg_change_pct": 2.27,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-17"
+    },
+    {
+      "theme": "AI眼镜",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.24,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-17"
@@ -261,6 +261,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
+    },
+    {
+      "theme": "MLOps概念",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.94,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-16"
     }
   ]
 };
