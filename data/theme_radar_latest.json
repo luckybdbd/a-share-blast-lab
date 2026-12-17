@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T14:22:28+08:00",
+  "generated_at": "2026-12-17T14:23:28+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-17午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-17",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 4.08,
+      "change_pct": 4.07,
       "constituents": 18,
-      "members": "IPv6 +4.08%",
+      "members": "IPv6 +4.07%",
       "rank": 1
     },
     {
       "date": "2026-12-17",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 3.24,
+      "change_pct": 3.19,
       "constituents": 225,
-      "members": "数据安全 +3.24% / 数字水印 +2.56% / 网络安全 +2.45% / 数据确权 +2.02% / 时空大数据 +1.12%",
+      "members": "数据安全 +3.19% / 数字水印 +2.52% / 网络安全 +2.41% / 数据确权 +1.97% / 时空大数据 +1.08%",
       "rank": 2
     },
     {
       "date": "2026-12-17",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 3.06,
+      "change_pct": 3.04,
       "constituents": 19,
-      "members": "VPN +3.06%",
+      "members": "VPN +3.04%",
       "rank": 3
     },
     {
       "date": "2026-12-17",
       "theme": "量子科技",
       "representative": "量子科技",
-      "change_pct": 2.65,
+      "change_pct": 2.61,
       "constituents": 93,
-      "members": "量子科技 +2.65%",
+      "members": "量子科技 +2.61%",
       "rank": 4
     },
     {
       "date": "2026-12-17",
       "theme": "数字货币",
       "representative": "数字货币",
-      "change_pct": 2.43,
+      "change_pct": 2.37,
       "constituents": 83,
-      "members": "数字货币 +2.43%",
+      "members": "数字货币 +2.37%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.31,
+      "avg_change_pct": 2.3,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-17、12-16"
@@ -87,7 +87,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.24,
+      "avg_change_pct": 3.19,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-17"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.65,
+      "avg_change_pct": 2.61,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-17"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.43,
+      "avg_change_pct": 2.37,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-17"
