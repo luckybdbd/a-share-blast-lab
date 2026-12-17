@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T09:41:36+08:00",
+  "generated_at": "2026-12-17T09:42:09+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-17午盘",
   "daily_top": [
     {
       "date": "2026-12-17",
+      "theme": "IPv6",
+      "representative": "IPv6",
+      "change_pct": 2.71,
+      "constituents": 18,
+      "members": "IPv6 +2.71%",
+      "rank": 1
+    },
+    {
+      "date": "2026-12-17",
       "theme": "无线耳机/无线充电",
       "representative": "无线耳机",
-      "change_pct": 2.72,
+      "change_pct": 2.51,
       "constituents": 114,
-      "members": "无线耳机 +2.72% / 无线充电 +1.46%",
-      "rank": 1
+      "members": "无线耳机 +2.51% / 无线充电 +1.25%",
+      "rank": 2
     },
     {
       "date": "2026-12-17",
       "theme": "AI眼镜",
       "representative": "AI眼镜",
-      "change_pct": 2.63,
+      "change_pct": 2.45,
       "constituents": 148,
-      "members": "AI眼镜 +2.63%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-17",
-      "theme": "IPv6",
-      "representative": "IPv6",
-      "change_pct": 2.52,
-      "constituents": 18,
-      "members": "IPv6 +2.52%",
+      "members": "AI眼镜 +2.45%",
       "rank": 3
     },
     {
       "date": "2026-12-17",
-      "theme": "AIPC",
-      "representative": "AIPC",
-      "change_pct": 2.01,
-      "constituents": 63,
-      "members": "AIPC +2.01%",
+      "theme": "VPN",
+      "representative": "VPN",
+      "change_pct": 2.02,
+      "constituents": 19,
+      "members": "VPN +2.02%",
       "rank": 4
     },
     {
       "date": "2026-12-17",
-      "theme": "EDR概念",
-      "representative": "EDR概念",
-      "change_pct": 1.94,
-      "constituents": 14,
-      "members": "EDR概念 +1.94%",
+      "theme": "MLOps概念",
+      "representative": "MLOps概念",
+      "change_pct": 1.91,
+      "constituents": 10,
+      "members": "MLOps概念 +1.91%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.14,
-      "avg_rank": 2.5,
-      "latest_rank": 3,
+      "avg_change_pct": 2.23,
+      "avg_rank": 1.5,
+      "latest_rank": 1,
       "dates": "12-17、12-16"
     },
     {
@@ -67,9 +67,29 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.95,
-      "avg_rank": 2.5,
-      "latest_rank": 1,
+      "avg_change_pct": 1.84,
+      "avg_rank": 3.0,
+      "latest_rank": 2,
+      "dates": "12-17、12-16"
+    },
+    {
+      "theme": "VPN",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 1.79,
+      "avg_rank": 3.5,
+      "latest_rank": 4,
+      "dates": "12-17、12-16"
+    },
+    {
+      "theme": "MLOps概念",
+      "current_streak": 2,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 1.42,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-17、12-16"
     },
     {
@@ -87,29 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.63,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-17"
-    },
-    {
-      "theme": "AIPC",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.01,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-17"
-    },
-    {
-      "theme": "EDR概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.94,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
+      "avg_change_pct": 2.45,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-17"
     },
     {
@@ -183,16 +183,6 @@ window.THEME_RADAR_DATA = {
       "dates": "12-14"
     },
     {
-      "theme": "VPN",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.56,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-16"
-    },
-    {
       "theme": "存储芯片",
       "current_streak": 0,
       "max_streak": 1,
@@ -261,16 +251,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-15"
-    },
-    {
-      "theme": "MLOps概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.94,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-16"
     }
   ]
 };
