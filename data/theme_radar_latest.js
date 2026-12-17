@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T09:36:27+08:00",
+  "generated_at": "2026-12-17T09:38:03+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-17午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-17",
       "theme": "无线耳机/无线充电",
       "representative": "无线耳机",
-      "change_pct": 2.37,
+      "change_pct": 2.36,
       "constituents": 114,
-      "members": "无线耳机 +2.37% / 无线充电 +1.18%",
+      "members": "无线耳机 +2.36% / 无线充电 +1.14%",
       "rank": 1
     },
     {
       "date": "2026-12-17",
       "theme": "AI眼镜",
       "representative": "AI眼镜",
-      "change_pct": 2.18,
+      "change_pct": 2.25,
       "constituents": 148,
-      "members": "AI眼镜 +2.18%",
+      "members": "AI眼镜 +2.25%",
       "rank": 2
     },
     {
       "date": "2026-12-17",
       "theme": "IPv6",
       "representative": "IPv6",
-      "change_pct": 1.97,
+      "change_pct": 2.07,
       "constituents": 18,
-      "members": "IPv6 +1.97%",
+      "members": "IPv6 +2.07%",
       "rank": 3
     },
     {
       "date": "2026-12-17",
       "theme": "AIPC",
       "representative": "AIPC",
-      "change_pct": 1.78,
+      "change_pct": 1.81,
       "constituents": 63,
-      "members": "AIPC +1.78%",
+      "members": "AIPC +1.81%",
       "rank": 4
     },
     {
       "date": "2026-12-17",
       "theme": "EDR概念",
       "representative": "EDR概念",
-      "change_pct": 1.41,
+      "change_pct": 1.52,
       "constituents": 14,
-      "members": "EDR概念 +1.41%",
+      "members": "EDR概念 +1.52%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 2,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 1.86,
+      "avg_change_pct": 1.92,
       "avg_rank": 2.5,
       "latest_rank": 3,
       "dates": "12-17、12-16"
@@ -87,7 +87,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.18,
+      "avg_change_pct": 2.25,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-17"
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.78,
+      "avg_change_pct": 1.81,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-17"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.41,
+      "avg_change_pct": 1.52,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-17"
