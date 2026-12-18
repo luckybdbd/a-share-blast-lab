@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T10:22:59+08:00",
+  "generated_at": "2026-12-18T10:23:58+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-18",
       "theme": "自由贸易港",
       "representative": "自由贸易港",
-      "change_pct": 2.98,
+      "change_pct": 2.94,
       "constituents": 27,
-      "members": "自由贸易港 +2.98%",
+      "members": "自由贸易港 +2.94%",
       "rank": 1
     },
     {
       "date": "2026-12-18",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 2.79,
+      "change_pct": 2.8,
       "constituents": 19,
-      "members": "免税概念 +2.79%",
+      "members": "免税概念 +2.80%",
       "rank": 2
     },
     {
@@ -29,25 +29,25 @@ window.THEME_RADAR_DATA = {
       "representative": "旅游酒店",
       "change_pct": 2.25,
       "constituents": 68,
-      "members": "旅游酒店 +2.25% / 旅游概念 +1.32%",
+      "members": "旅游酒店 +2.25% / 旅游概念 +1.31%",
       "rank": 3
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "地摊经济",
+      "representative": "地摊经济",
+      "change_pct": 1.66,
+      "constituents": 29,
+      "members": "地摊经济 +1.66%",
+      "rank": 4
     },
     {
       "date": "2026-12-18",
       "theme": "蓝宝石",
       "representative": "蓝宝石",
-      "change_pct": 1.79,
+      "change_pct": 1.61,
       "constituents": 18,
-      "members": "蓝宝石 +1.79%",
-      "rank": 4
-    },
-    {
-      "date": "2026-12-18",
-      "theme": "资源开采概念",
-      "representative": "资源开采概念",
-      "change_pct": 1.67,
-      "constituents": 30,
-      "members": "资源开采概念 +1.67%",
+      "members": "蓝宝石 +1.61%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.98,
+      "avg_change_pct": 2.94,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-18"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.79,
+      "avg_change_pct": 2.8,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-18"
@@ -123,21 +123,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-18"
     },
     {
-      "theme": "蓝宝石",
+      "theme": "地摊经济",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.79,
+      "avg_change_pct": 1.66,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-18"
     },
     {
-      "theme": "资源开采概念",
+      "theme": "蓝宝石",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.67,
+      "avg_change_pct": 1.61,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
