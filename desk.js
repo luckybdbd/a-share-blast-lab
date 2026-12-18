@@ -11,6 +11,7 @@ const read=async path=>{
  if(!res.ok) throw Error(path)
  return res.json()
 }
+let tide=true, tideLimit=Number(localStorage.getItem('desk-tide-limit'))||10
 let frames={},flows={},times=[],day='',win=15,index=0,timer,request=0,selected='',sound=false,ctx
 const stars=new Set(JSON.parse(localStorage.getItem('desk-stars')||'[]'))
 const alerted=new Map()
@@ -20,7 +21,9 @@ function mode(){document.body.classList.toggle('watching',!location.hash||locati
 addEventListener('hashchange',()=>{mode();requestAnimationFrame(()=>document.querySelector(location.hash==='#desk'?'#desk':'.main-nav a.active')?.blur())})
 mode()
 root.innerHTML=`
-<div class="dhead"><b>大A爆破实验室</b><span class="dmode">盘中</span><a href="#overview">复盘 ↗</a><button id="dmonitor"></button><span id="dstatus" role="status">读取快照…</span><details><summary>设置</summary><div><button id="dsound">声音关</button><p>同组同向冷却 10 分钟，仅实时提醒。异动阈值在时间轴调整。</p>市场温度为各组多头占比的等权均值。改善指净转多强度为正。市场广度按有效涨跌幅统计。盘中超过 3 分钟未更新提示延迟。</div></details></div>
+<div class="dhead"><b>大A爆破实验室</b><span class="dmode">盘中</span><a href="#overview">复盘 ↗</a><button id="dmonitor"></button><span id="dstatus" role="status">读取快照…</span><details><summary>设置</summary><div><button id="dsound">声音关</button><p>同组同向冷却 10 分钟，仅实时提醒。异动阈值在时间轴调整。</p><p>板块扩散率＝（多＋空转多）÷ 板块总数量。分组变更后重新计算高点，旧快照按总数量判断是否可比。</p>
+<label>短时退潮阈值 <select id="tideLimit">${[5,10,15,20].map(n=>'<option '+(n===tideLimit?'selected':'')+'>'+n+'</option>').join('')}</select> 个百分点</label>
+<p>所选窗口下降达阈值，或日内扩散率曾达 60% 且回落至少 15 个百分点，标记退潮。午休前后不做短时比较。高点仅取已采集的可比快照。</p>市场温度为各组多头占比的等权均值。改善指净转多强度为正。市场广度按有效涨跌幅统计。盘中超过 3 分钟未更新提示延迟。</div></details></div>
 <div class="dbar"><b>盘中雷达</b><select aria-label="选择回放日"></select>
 <button id="dplay">播放</button><input type="range" min="0" value="0" aria-label="回放进度"><b id="dtime"></b>
 <label><input id="dfav" type="checkbox"> 只看自选</label><span id="dnote"></span></div>
@@ -33,7 +36,7 @@ function sync(){
 }
 new MutationObserver(sync).observe(master,{attributes:true,subtree:true,childList:true});sync()
 $('#dmonitor').onclick=()=>master.click()
-const select=$('select'),slider=$('[type=range]')
+const select=$('.dbar select'),slider=$('[type=range]')
 function pause(){clearInterval(timer);timer=null;$('#dplay').textContent='播放'}
 async function load(){
  const id=++request
@@ -59,6 +62,50 @@ function prior(keys,t,w,tolerance=2){
  const target=min(t)-w
  return keys.findLast(k=>session(k)===session(t)&&min(k)<=target&&target-min(k)<=tolerance)
 }
+function diffusionSeries(id,keys,windowMinutes,threshold){
+ const result=[],peaks=new Map()
+ let lastAlert=-Infinity,segment=0,previous=''
+ for(const k of keys){
+  const data=frames[k][id]
+  if(!data)continue
+  const [pct,candidates,total,,exactBull,signature]=data
+  // Older snapshots stored bullPct rounded to two decimals.
+  const bull=exactBull??Math.round(pct*total/100)
+  const included=bull+candidates
+  const reliable=total>0&&Number.isInteger(bull)&&Number.isInteger(candidates)&&bull>=0&&candidates>=0&&included<=total
+  const value=reliable?100*included/total:null
+  const pool=total+'|'+(signature||'legacy')
+  if(previous!==pool){segment++;previous=pool;lastAlert=-Infinity}
+  const identity=segment
+  let peak=peaks.get(identity),delta=null,drop=null
+  if(reliable){
+   const old=result.findLast(p=>session(p.k)===session(k)&&min(p.k)<=min(k)-windowMinutes)
+   if(old?.reliable&&old.identity===identity&&min(k)-min(old.k)<=windowMinutes+2)delta=value-old.value
+   if(peak)drop=value-Math.max(peak.value,value)
+   if(!peak||peak.value<value){peak={value,k};peaks.set(identity,peak)}
+  }
+  const fast=delta!=null&&delta<=-threshold+1e-8
+  const deep=drop!=null&&peak.value>=60&&drop<=-15+1e-8
+  const flag=fast||deep
+  const alert=flag&&!result.at(-1)?.flag&&min(k)-lastAlert>=10
+  if(alert)lastAlert=min(k)
+  result.push({k,value,bull,candidates,included,total,identity,reliable,peak,delta,drop,flag,alert,
+    label:!reliable?'数据缺失':fast&&deep?'加速退潮':fast?'短时退潮':deep?'高位退潮':delta==null?'待比较':delta<0?'收缩':delta>0?'扩散':'持平'})
+ }
+ return result
+}
+function tideTable(rows,stamp,focus){
+ const ordered=[...rows].sort((a,b)=>Number(!!b.tide?.flag)-Number(!!a.tide?.flag)||
+ (a.tide?.delta??Infinity)-(b.tide?.delta??Infinity)||(a.tide?.drop??Infinity)-(b.tide?.drop??Infinity)||(a.tide?.value??101)-(b.tide?.value??101))
+ return `<div class="dlist"><table><thead><tr><th>分组 · ${ordered.filter(r=>r.tide?.flag).length} 退潮</th><th>多＋空转多 / 总数</th><th>扩散率</th><th>${win}分 Δ</th><th>距高点</th><th>状态</th></tr></thead><tbody>${ordered.map(r=>{
+ const v=r.tide
+ return `<tr data-id="${r.g.id}" class="${focus===r?'dactive':''}"><td><button data-star="${r.g.id}" aria-label="收藏 ${r.g.name}">${stars.has(r.g.id)?'★':'☆'}</button>${r.g.name}</td>
+ <td title="成分总数 ${v?.total??'—'}">${v?.reliable?'('+v.bull+'+'+v.candidates+') / '+v.total:'—'}</td>
+ <td style="background:linear-gradient(to right,#e3efed ${v?.value||0}%,transparent 0)">${v?.value==null?'—':v.value.toFixed(1)+'%'}</td><td>${metric(v?.delta)}</td>
+ <td title="${v?.peak?v.peak.k+' 高点 '+v.peak.value.toFixed(1)+'%':'缺可比快照'}">${metric(v?.drop)}</td>
+ <td class="${v?.flag?'tideWarn':''}">${v?.label||'待采集'}</td></tr>`
+ }).join('')}</tbody></table>${rows.length?'':'取消「只看自选」后点 ☆ 收藏'}</div><small>${stamp?stamp+' · （多＋空转多）÷ 总数 · 变化单位为百分点':'暂无同期扩散率 · 等待交易时段采样'}</small>`
+}
 function draw(refresh=false){
  const t=times[index];if(!t)return
  slider.value=index
@@ -66,13 +113,17 @@ function draw(refresh=false){
  const latest=live&&marketData.dataDate===day
  const keys=Object.keys(flows).sort(), ft=prior(keys,t,0,3), bt=prior(keys,t,win,3)
  const base=prior(times,t,win)
+ const dk=times.slice(0,index+1)
+ const stamp=t
  const all=marketData.groups.filter(g=>frames[t][g.id]).map(g=>{
  const [pct,candidates,n,score]=frames[t][g.id],old=frames[base]?.[g.id]
  const diff=old?.[2]===n?+(pct-old[0]).toFixed(2):null
  const now=flows[ft]?.[1][g.id],before=flows[bt]?.[1][g.id]
  const flow=now&&before&&now[2]===before[2]&&flows[ft][0]===flows[bt][0]?+(now[0]-before[0]).toFixed(3):null
  const state=flow==null||diff==null?'—':flow>0?(diff>0?'同步增强':diff<0?'资金回流':'资金先行'):flow<0?(diff<0?'同步减弱':diff>0?'背离':'资金流出'):'资金持平'
- return {g,pct,n,candidates,score,diff,flow,state,amount:now?.[1]}
+ const series=diffusionSeries(g.id,dk,win,tideLimit)
+ const tidePoint=stamp&&series.at(-1)?.k===stamp?series.at(-1):null
+ return {g,series,tide:tidePoint,pct,n,candidates,score,diff,flow,state,amount:now?.[1]}
  }).sort((a,b)=>(Math.abs(b.diff||0)-Math.abs(a.diff||0))||b.pct-a.pct)
  const rows=all.filter(r=>!$('#dfav').checked||stars.has(r.g.id))
  $('#dtime').textContent=t
@@ -108,7 +159,7 @@ function draw(refresh=false){
  const matrix=rows.some(r=>r.score!=null)
  const x=v=>32+v*4.5,y=v=>150-Math.max(-120,Math.min(120,v*(matrix?2:6)))
  const split=x(30)
- const focus=rows.find(r=>r.g.id===selected)||best||leader
+ const focus=rows.find(r=>r.g.id===selected)||(tide&&rows.filter(r=>r.tide).sort((a,b)=>Number(b.tide.flag)-Number(a.tide.flag)||(a.tide.delta??Infinity)-(b.tide.delta??Infinity)||(a.tide.drop??Infinity)-(b.tide.drop??Infinity)||a.tide.value-b.tide.value)[0])||best||leader
  const points=rows.filter(r=>(matrix?r.score:r.diff)!=null).map(r=>{
  const v=matrix?r.score:r.diff
  const a=x(r.pct),b=y(v),c=color(r.flow??v)
@@ -141,6 +192,22 @@ function draw(refresh=false){
  }
  }
  }
+ for(const r of rows)for(const v of r.series){
+  if(!v.alert)continue
+  events.push('<div class="tideWarn" data-id="'+r.g.id+'">'+v.k+'　'+r.g.name+' · '+v.label+'　扩散率 '+v.value.toFixed(1)+'%　'+(v.delta!=null&&v.delta<=-tideLimit?win+'分 '+signed(v.delta):'距高点 '+signed(v.drop))+' 个百分点</div>')
+  const key='tide:'+r.g.id
+  const age=Date.now()-Date.parse(day+'T'+v.k+':00+08:00')
+  if(refresh&&sound&&live&&marketData.isIntraday&&stamp===v.k&&age>=0&&age<180000&&!(Date.now()-alerted.get(key)<600000)){
+   alerted.set(key,Date.now())
+   if(Date.now()-(alerted.get('last')||0)>3000){
+    alerted.set('last',Date.now())
+    const osc=ctx.createOscillator(),gain=ctx.createGain()
+    gain.gain.value=.04;osc.frequency.value=530;osc.frequency.linearRampToValueAtTime(260,ctx.currentTime+.35)
+    osc.connect(gain).connect(ctx.destination);osc.start();osc.stop(ctx.currentTime+.36)
+   }
+  }
+ }
+ events.sort((a,b)=>a.split('>')[1].slice(0,5).localeCompare(b.split('>')[1].slice(0,5)))
  const panel=$('#dmain'),scroll=$('.dlist')?.scrollTop||0
  const kept=['.dres','.devents','.dstock'].map(k=>[k,$(k)?.scrollTop||0])
  const pathOpen=$('.pathbox')?.open
@@ -159,12 +226,12 @@ function draw(refresh=false){
  <small>点选查看板块 · 尾迹近 30 分钟 · ${ft?'气泡按成交额缩放，有资金增量时按增量着色':'按纵轴正负着色'} · 超界贴边</small>
  <div class="dfocus">${focus?focus.g.name+'　多头 '+focus.pct+'%　候选 '+focus.candidates+'　强度 '+(focus.score??'—')+'　'+focus.state:''}</div>
  </div>
- <div class="dbox ranks"><b>盘中异动榜</b>　${[5,15,30].map(w=>'<button data-win="'+w+'" aria-pressed="'+(win===w)+'">'+w+' 分</button>').join('')}
- <div class="dlist"><table><thead><tr><th>自选 / 分组</th><th>多头 %</th><th>Δ 百分点</th><th>资金 Δ 亿</th><th>同步性</th></tr></thead><tbody>${rows.map(r=>`<tr data-id="${r.g.id}" class="${r===focus?'dactive':''}"><td><button data-star="${r.g.id}" aria-label="收藏 ${r.g.name}">${stars.has(r.g.id)?'★':'☆'}</button>${r.g.name}</td><td>${r.pct.toFixed(1)}</td><td>${metric(r.diff)}</td><td>${metric(r.flow)}</td><td>${r.state}</td></tr>`).join('')}</tbody></table>${rows.length?'':'取消「只看自选」后点 ☆ 收藏'}</div>
- <small>按变化绝对值排序 · 午休分段 · — 缺可比快照</small></div>
+ <div class="dbox ranks"><button data-tab="tide" aria-pressed="${tide}">扩散率 · 退潮榜</button> <button data-tab="rank" aria-pressed="${!tide}">盘中异动榜</button>　${[5,15,30].map(w=>'<button data-win="'+w+'" aria-pressed="'+(win===w)+'">'+w+' 分</button>').join('')}
+ ${tide?tideTable(rows,stamp,focus):` <div class="dlist"><table><thead><tr><th>自选 / 分组</th><th>多头 %</th><th>Δ 百分点</th><th>资金 Δ 亿</th><th>同步性</th></tr></thead><tbody>${rows.map(r=>`<tr data-id="${r.g.id}" class="${r===focus?'dactive':''}"><td><button data-star="${r.g.id}" aria-label="收藏 ${r.g.name}">${stars.has(r.g.id)?'★':'☆'}</button>${r.g.name}</td><td>${r.pct.toFixed(1)}</td><td>${metric(r.diff)}</td><td>${metric(r.flow)}</td><td>${r.state}</td></tr>`).join('')}</tbody></table>${rows.length?'':'取消「只看自选」后点 ☆ 收藏'}</div>
+ <small>按变化绝对值排序 · 午休分段 · — 缺可比快照</small>` }</div>
  <div class="dbox resonance"><b>资金与结构共振</b>　<small>${ft&&bt?'同源全覆盖 · '+win+' 分钟':'缺分钟增量，显示当日累计与净转多强度'}</small>
  <div class="dres">${resonance(rows,valid,ft&&bt)}</div></div>
- <div class="dbox timeline"><b>实时事件时间轴</b>　<label>阈值 <select id="dlimit">${[1,2,3,5].map(v=>'<option '+(limit===v?'selected':'')+'>'+v+'</option>').join('')}</select> 个百分点</label>
+ <div class="dbox timeline"><b>实时事件时间轴</b>　<label>多头阈值 <select id="dlimit">${[1,2,3,5].map(v=>'<option '+(limit===v?'selected':'')+'>'+v+'</option>').join('')}</select> 个百分点</label>
  <div class="devents">${events.reverse().join('')||'暂无满足条件的变化'}</div></div>
 </div>
  ${focus?detail(focus,valid,latest,t):'请先选择分组'}
@@ -194,15 +261,17 @@ function resonance(rows,valid,minute){
 }
 function detail(row,valid,latest,t){
  const g=row.g
- const list=times.slice(0,index+1).filter(k=>frames[k][g.id])
- const vals=list.map(k=>frames[k][g.id][0])
+ const samples=row.series.filter(p=>p.reliable&&p.identity===row.tide?.identity)
+ const useTide=tide&&samples.length>0
+ const list=useTide?samples.map(p=>p.k):times.slice(0,index+1).filter(k=>frames[k][g.id])
+ const vals=useTide?samples.map(p=>+p.value.toFixed(2)):list.map(k=>frames[k][g.id][0])
  const low=Math.max(0,Math.floor(Math.min(...vals)-1)),high=Math.min(100,Math.ceil(Math.max(...vals)+1))
  const x=k=>42+500*(min(k)-555-(session(k)===2?90:0))/255
  const y=v=>10+89*(high-v)/(high-low)
  const line=list.map((k,i)=>(i&&session(k)===session(list[i-1])&&min(k)-min(list[i-1])<=4?'L':'M')+x(k)+' '+y(vals[i])).join(' ')
  const items=latest?members(g).map(([code,stage])=>[code,stage,...(valid?quotes.stocks[code]||[]:[])]).sort((a,b)=>(b[3]??-999)-(a[3]??-999)):[]
- return `<div class="detailrow"><div class="dbox"><b>${g.name} · 多头占比分时</b>　${t}　${row.pct}%　<small>候选 ${row.candidates} 只 · 强度 ${row.score??'—'}</small>
- <svg viewBox="0 0 555 124" aria-label="选中分组多头占比分时">
+ return `<div class="detailrow"><div class="dbox"><b>${g.name} · ${useTide?'扩散率分时':'多头占比分时'}</b>　${useTide?row.tide.k:t}　${vals.at(-1)}%　<small>${tide&&row.tide?.value!=null?'（'+row.tide.bull+'＋'+row.tide.candidates+'）/'+row.tide.total+' · '+(samples.length>1?'峰值 '+row.tide.peak.value.toFixed(1)+'% '+row.tide.peak.k:'扩散率 '+row.tide.value.toFixed(1)+'% · 待积累'):'候选 '+row.candidates+' 只'}</small>
+ <svg viewBox="0 0 555 124" aria-label="选中分组分时">
  <path d="M42 10H542 M42 99H542 M307 10V99" stroke="#dce4e3" fill="none" stroke-dasharray="4 4"/>
  <g fill="#607271"><text y="15">${high}%</text><text y="100">${low}%</text><text x="40" y="120">09:15</text><text x="260" y="120">11:30 / 13:00</text><text x="508" y="120">15:00</text></g>
  <path d="${line}" stroke="#01776d" stroke-width="2" fill="none"/>${list.map((k,i)=>`<circle cx="${x(k)}" cy="${y(vals[i])}" fill="#00776d" r="${k===t?4:1.6}"><title>${k} · ${vals[i]}%</title></circle>`).join('')}</svg></div>
@@ -217,6 +286,7 @@ function migration(g){
 }
 root.onclick=e=>{
  const b=e.target.closest('button')
+ if(b?.dataset.tab){tide=b.dataset.tab==='tide';draw();$('.dlist').scrollTop=0;return}
  if(b?.dataset.star){const k=b.dataset.star;stars.has(k)?stars.delete(k):stars.add(k);localStorage.setItem('desk-stars',JSON.stringify([...stars]));draw();return}
  if(b?.dataset.win){win=+b.dataset.win;draw();return}
  if(b?.id==='dtrend')return openGroupTrend(marketData.groups.find(g=>g.id===b.dataset.group))
@@ -232,7 +302,7 @@ root.onclick=e=>{
 select.onchange=()=>{pause();load()}
 slider.oninput=()=>{pause();request++;select.value=day;index=+slider.value;draw()}
 $('#dfav').onchange=()=>draw()
-root.onchange=e=>{if(e.target.id==='dlimit'){localStorage.setItem('desk-limit',e.target.value);draw()}}
+root.onchange=e=>{if(e.target.id==='tideLimit'){tideLimit=+e.target.value;localStorage.setItem('desk-tide-limit',tideLimit);draw()}if(e.target.id==='dlimit'){localStorage.setItem('desk-limit',e.target.value);draw()}}
 let lastLoad=0
 function poll(){if(!select.value&&!timer){lastLoad=Date.now();load()}}
 addEventListener('desk-refresh',poll)

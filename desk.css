@@ -85,3 +85,9 @@ body.watching{padding:0!important;background:#f0f3f4}
 #desk .dres>div,#desk .dstock>div{font-size:12px;gap:2px}
 #desk .dstock>div{min-width:310px}
 }
+
+#desk .tideWarn{color:#99500b;background:#fff1d6;font-weight:700}
+#desk .ranks td,#desk .ranks th{font-size:12px;padding:3px 4px}
+#desk .ranks td button{padding:0 4px}
+#desk .dhead details div{max-height:80vh;overflow:auto;width:min(360px,92vw)}
+#desk .dhead details p{margin:9px 0}

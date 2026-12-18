@@ -245,6 +245,10 @@ def detail_transitions(
         for code in shared
     )
     return {
+        "paths": {a+"→"+b: sum(previous[c]==a and current[c]==b for c in shared)
+                  for a in ("空","空转多","多","多转空") for b in ("空","空转多","多","多转空")},
+        "shared": len(shared),
+        "previousCandidates": list(previous.values()).count("空转多"),
         "newBull": new_bull,
         "confirm": confirm,
         "direct": direct,
@@ -295,7 +299,7 @@ def phase_for(row: dict[str, object], score: float) -> tuple[str, str, str]:
 def make_thesis(row: dict[str, object]) -> str:
     return (
         f"多头 {row['bull']}/{row['total']}，空头 {row['bear']}；"
-        f"空转多候选 {row['turnBull']}，今日转多确认 {row['confirm']}，反向转空 {row['turnBear']}。"
+        f"空转多候选 {row['turnBull']}，今日转多确认 {row['confirm']}，多转空存量 {row['turnBear']}。"
         f"{row['change']}，{row['action']}。"
     )
 
@@ -580,6 +584,15 @@ def main() -> None:
         encoding="utf-8",
     )
 
+    try:
+        from desk_data import archive
+        book = openpyxl.load_workbook(cycle_path, read_only=True, data_only=True)
+        try:
+            archive(output_dir, payload, read_detail_groups(book))
+        finally:
+            book.close()
+    except Exception as exc:
+        print("[desk] archive failed", exc)
     assets_dir = output_dir.parent / "assets"
     assets_dir.mkdir(parents=True, exist_ok=True)
     if brief_path is not None:

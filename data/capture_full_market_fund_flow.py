@@ -472,6 +472,7 @@ def snapshot_once(target_date: str | None = None) -> dict[str, Any]:
     for scope in SCOPES:
         rows, host, total = fetch_scope(scope)
         rows = filter_scope_rows(scope, rows)
+        if scope == "stock": stock_host = host
         raw[scope] = rows
         totals[scope] = len(rows)
         hosts.add(host)
@@ -482,6 +483,12 @@ def snapshot_once(target_date: str | None = None) -> dict[str, Any]:
 
     stocks = raw["stock"]
     enrich_top_stock_quotes(stocks)
+    if date == captured_at.date().isoformat() and captured_at.hour >= 15:
+        try:
+            from desk_data import quotes
+            quotes(DATA_DIR,captured_at.replace(hour=15,minute=0),stocks,stock_host)
+        except Exception as exc:
+            print("[desk] close quotes",exc)
     market = summarize_stocks(stocks)
     payload = {
         "date": date,
@@ -791,6 +798,11 @@ def append_live_market(state: dict[str, Any], captured_at: datetime) -> None:
     stocks, host, _ = fetch_scope("stock")
     enrich_top_stock_quotes(stocks)
     market = summarize_stocks(stocks)
+    try:
+        from desk_data import record_flow
+        record_flow(DATA_DIR, captured_at, stocks, host)
+    except Exception as exc:
+        print("[desk] flow failed", exc)
     latest = {
         "time": captured_at.strftime("%H:%M:%S"),
         "count": market["count"],
@@ -945,6 +957,12 @@ def watch(
     now = now_cn()
     date = now.date().isoformat()
     state = load_live_state(date)
+    try:
+        import subprocess, sys
+        subprocess.Popen([sys.executable, str(DATA_DIR/'desk_members.py')],
+                         creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+    except Exception as exc:
+        print("[desk] membership refresh",exc)
     last_stock_at = (
         datetime.fromisoformat(state["latest_stock_snapshot"]["captured_at"])
         if (state.get("latest_stock_snapshot") or {}).get("captured_at")
