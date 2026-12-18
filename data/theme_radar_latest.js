@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T11:02:33+08:00",
+  "generated_at": "2026-12-18T11:04:33+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -18,27 +18,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-18",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 3.02,
+      "change_pct": 2.98,
       "constituents": 19,
-      "members": "免税概念 +3.02%",
+      "members": "免税概念 +2.98%",
       "rank": 2
     },
     {
       "date": "2026-12-18",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 2.55,
+      "change_pct": 2.43,
       "constituents": 68,
-      "members": "旅游酒店 +2.55% / 旅游概念 +1.50%",
+      "members": "旅游酒店 +2.43% / 旅游概念 +1.45%",
       "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "CRO",
       "representative": "CRO",
-      "change_pct": 1.74,
+      "change_pct": 1.78,
       "constituents": 53,
-      "members": "CRO +1.74%",
+      "members": "CRO +1.78%",
       "rank": 4
     },
     {
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.02,
+      "avg_change_pct": 2.98,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-18"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.55,
+      "avg_change_pct": 2.43,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-18"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.74,
+      "avg_change_pct": 1.78,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-18"

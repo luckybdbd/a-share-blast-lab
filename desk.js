@@ -21,7 +21,7 @@ function mode(){document.body.classList.toggle('watching',!location.hash||locati
 addEventListener('hashchange',()=>{mode();requestAnimationFrame(()=>document.querySelector(location.hash==='#desk'?'#desk':'.main-nav a.active')?.blur())})
 mode()
 root.innerHTML=`
-<div class="dhead"><b>大A爆破实验室</b><span class="dmode">盘中</span><a href="#overview">复盘 ↗</a><button id="dmonitor"></button><span id="dstatus" role="status">读取快照…</span><details><summary>设置</summary><div><button id="dsound">声音关</button><p>同组同向冷却 10 分钟，仅实时提醒。异动阈值在时间轴调整。</p><p>板块扩散率＝（多＋空转多）÷ 板块总数量。分组变更后重新计算高点，旧快照按总数量判断是否可比。</p>
+<div class="dhead"><b>大A爆破实验室</b><span class="dmode">盘中</span><a href="#overview">复盘 ↗</a><button id="dmonitor"></button><span id="dstatus" role="status">读取快照…</span><details><summary>设置</summary><div><button id="dsound">声音关</button><p>同组同向冷却 10 分钟，仅实时提醒。异动阈值在时间轴调整。</p><p>较昨收＝实时扩散率－上一交易日收盘扩散率，单位为百分点。板块扩散率＝（多＋空转多）÷ 板块总数量。分组变更后重新计算高点，旧快照按总数量判断是否可比。</p>
 <label>短时退潮阈值 <select id="tideLimit">${[5,10,15,20].map(n=>'<option '+(n===tideLimit?'selected':'')+'>'+n+'</option>').join('')}</select> 个百分点</label>
 <p>所选窗口下降达阈值，或日内扩散率曾达 60% 且回落至少 15 个百分点，标记退潮。午休前后不做短时比较。高点仅取已采集的可比快照。</p>市场温度为各组多头占比的等权均值。改善指净转多强度为正。市场广度按有效涨跌幅统计。盘中超过 3 分钟未更新提示延迟。</div></details></div>
 <div class="dbar"><b>盘中雷达</b><select aria-label="选择回放日"></select>
@@ -94,17 +94,27 @@ function diffusionSeries(id,keys,windowMinutes,threshold){
  }
  return result
 }
+let byYesterday=false
+function previousBreadth(group,date){
+ const history=multiTrendData
+ const i=history?.dates?.findLastIndex(d=>d<date)??-1
+ const series=history?.series?.[group.name]
+ if(i<0||!series)return null
+ const n=series.total[i],a=series.bull[i],b=series.turnBull[i]
+ if(!(n>0)||!Number.isInteger(a)||!Number.isInteger(b)||a<0||b<0||a+b>n)return null
+ return {date:history.dates[i],value:100*(a+b)/n,n}
+}
 function tideTable(rows,stamp,focus){
- const ordered=[...rows].sort((a,b)=>Number(!!b.tide?.flag)-Number(!!a.tide?.flag)||
+ const ordered=byYesterday?[...rows].sort((a,b)=>(a.changeYesterday??Infinity)-(b.changeYesterday??Infinity)):[...rows].sort((a,b)=>Number(!!b.tide?.flag)-Number(!!a.tide?.flag)||
  (a.tide?.delta??Infinity)-(b.tide?.delta??Infinity)||(a.tide?.drop??Infinity)-(b.tide?.drop??Infinity)||(a.tide?.value??101)-(b.tide?.value??101))
- return `<div class="dlist"><table><thead><tr><th>分组 · ${ordered.filter(r=>r.tide?.flag).length} 退潮</th><th>多＋空转多 / 总数</th><th>扩散率</th><th>${win}分 Δ</th><th>距高点</th><th>状态</th></tr></thead><tbody>${ordered.map(r=>{
+ return `<div class="dlist"><table><thead><tr><th>分组 · ${ordered.filter(r=>r.tide?.flag).length} 退潮</th><th>多＋空转多 / 总数</th><th>扩散率</th><th><button id="yesterdaySort" aria-pressed="${byYesterday}" title="实时扩散率减上一交易日收盘扩散率，点击按降幅排序">较昨收${byYesterday?' ↑':' ↕'}</button></th><th>${win}分 Δ</th><th>距高点</th><th>状态</th></tr></thead><tbody>${ordered.map(r=>{
  const v=r.tide
  return `<tr data-id="${r.g.id}" class="${focus===r?'dactive':''}"><td><button data-star="${r.g.id}" aria-label="收藏 ${r.g.name}">${stars.has(r.g.id)?'★':'☆'}</button>${r.g.name}</td>
  <td title="成分总数 ${v?.total??'—'}">${v?.reliable?'('+v.bull+'+'+v.candidates+') / '+v.total:'—'}</td>
- <td style="background:linear-gradient(to right,#e3efed ${v?.value||0}%,transparent 0)">${v?.value==null?'—':v.value.toFixed(1)+'%'}</td><td>${metric(v?.delta)}</td>
+ <td style="background:linear-gradient(to right,#e3efed ${v?.value||0}%,transparent 0)">${v?.value==null?'—':v.value.toFixed(1)+'%'}</td><td title="${r.prev?r.prev.date+' 收盘扩散率 '+r.prev.value.toFixed(2)+'% · '+r.prev.n+' 只':'缺上一交易日收盘数据'}">${metric(r.changeYesterday)}</td><td>${metric(v?.delta)}</td>
  <td title="${v?.peak?v.peak.k+' 高点 '+v.peak.value.toFixed(1)+'%':'缺可比快照'}">${metric(v?.drop)}</td>
  <td class="${v?.flag?'tideWarn':''}">${v?.label||'待采集'}</td></tr>`
- }).join('')}</tbody></table>${rows.length?'':'取消「只看自选」后点 ☆ 收藏'}</div><small>${stamp?stamp+' · （多＋空转多）÷ 总数 · 变化单位为百分点':'暂无同期扩散率 · 等待交易时段采样'}</small>`
+ }).join('')}</tbody></table>${rows.length?'':'取消「只看自选」后点 ☆ 收藏'}</div><small>${stamp?stamp+' · 较昨收基准 '+(rows.find(r=>r.prev)?.prev.date||'—')+' · 变化单位为百分点':'暂无同期扩散率 · 等待交易时段采样'}</small>`
 }
 function draw(refresh=false){
  const t=times[index];if(!t)return
@@ -123,7 +133,9 @@ function draw(refresh=false){
  const state=flow==null||diff==null?'—':flow>0?(diff>0?'同步增强':diff<0?'资金回流':'资金先行'):flow<0?(diff<0?'同步减弱':diff>0?'背离':'资金流出'):'资金持平'
  const series=diffusionSeries(g.id,dk,win,tideLimit)
  const tidePoint=stamp&&series.at(-1)?.k===stamp?series.at(-1):null
- return {g,series,tide:tidePoint,pct,n,candidates,score,diff,flow,state,amount:now?.[1]}
+ const prev=previousBreadth(g,day)
+ const changeYesterday=prev&&tidePoint?.reliable?+(tidePoint.value-prev.value).toFixed(2):null
+ return {g,series,prev,changeYesterday,tide:tidePoint,pct,n,candidates,score,diff,flow,state,amount:now?.[1]}
  }).sort((a,b)=>(Math.abs(b.diff||0)-Math.abs(a.diff||0))||b.pct-a.pct)
  const rows=all.filter(r=>!$('#dfav').checked||stars.has(r.g.id))
  $('#dtime').textContent=t
@@ -286,6 +298,7 @@ function migration(g){
 }
 root.onclick=e=>{
  const b=e.target.closest('button')
+ if(b?.id==='yesterdaySort'){byYesterday=!byYesterday;draw();$('.dlist').scrollTop=0;return}
  if(b?.dataset.tab){tide=b.dataset.tab==='tide';draw();$('.dlist').scrollTop=0;return}
  if(b?.dataset.star){const k=b.dataset.star;stars.has(k)?stars.delete(k):stars.add(k);localStorage.setItem('desk-stars',JSON.stringify([...stars]));draw();return}
  if(b?.dataset.win){win=+b.dataset.win;draw();return}
