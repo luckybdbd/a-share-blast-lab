@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:38:39+08:00",
+  "generated_at": "2026-12-18T13:39:39+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-18",
       "theme": "自由贸易港",
       "representative": "自由贸易港",
-      "change_pct": 2.48,
+      "change_pct": 2.43,
       "constituents": 27,
-      "members": "自由贸易港 +2.48%",
+      "members": "自由贸易港 +2.43%",
       "rank": 1
     },
     {
       "date": "2026-12-18",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 2.27,
+      "change_pct": 2.2,
       "constituents": 19,
-      "members": "免税概念 +2.27%",
+      "members": "免税概念 +2.20%",
       "rank": 2
     },
     {
       "date": "2026-12-18",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 1.57,
+      "change_pct": 1.52,
       "constituents": 68,
-      "members": "旅游酒店 +1.57% / 旅游概念 +0.48%",
+      "members": "旅游酒店 +1.52% / 旅游概念 +0.43%",
       "rank": 3
-    },
-    {
-      "date": "2026-12-18",
-      "theme": "国资云概念",
-      "representative": "国资云概念",
-      "change_pct": 0.73,
-      "constituents": 20,
-      "members": "国资云概念 +0.73%",
-      "rank": 4
     },
     {
       "date": "2026-12-18",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 0.7,
+      "change_pct": 0.65,
       "constituents": 21,
-      "members": "毛发医疗 +0.70%",
+      "members": "毛发医疗 +0.65%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "国资云概念",
+      "representative": "国资云概念",
+      "change_pct": 0.65,
+      "constituents": 20,
+      "members": "国资云概念 +0.65%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.48,
+      "avg_change_pct": 2.43,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-18"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.27,
+      "avg_change_pct": 2.2,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-18"
@@ -117,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.57,
+      "avg_change_pct": 1.52,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-18"
-    },
-    {
-      "theme": "国资云概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.73,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-18"
     },
     {
@@ -137,7 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.7,
+      "avg_change_pct": 0.65,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-18"
+    },
+    {
+      "theme": "国资云概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 0.65,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
