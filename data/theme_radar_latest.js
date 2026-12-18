@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:35:21+08:00",
+  "generated_at": "2026-12-18T09:36:00+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-18",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 2.64,
+      "change_pct": 2.58,
       "constituents": 19,
-      "members": "免税概念 +2.64%",
+      "members": "免税概念 +2.58%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-18",
-      "theme": "旅游概念/旅游酒店",
-      "representative": "旅游酒店",
-      "change_pct": 1.99,
-      "constituents": 70,
-      "members": "旅游酒店 +1.99% / 旅游概念 +1.71%",
-      "rank": 2
     },
     {
       "date": "2026-12-18",
       "theme": "UWB概念",
       "representative": "UWB概念",
-      "change_pct": 1.81,
+      "change_pct": 1.9,
       "constituents": 19,
-      "members": "UWB概念 +1.81%",
-      "rank": 3
+      "members": "UWB概念 +1.90%",
+      "rank": 2
     },
     {
       "date": "2026-12-18",
       "theme": "无线耳机/无线充电",
       "representative": "无线耳机",
-      "change_pct": 1.74,
+      "change_pct": 1.73,
       "constituents": 114,
-      "members": "无线耳机 +1.74% / 无线充电 +1.51%",
+      "members": "无线耳机 +1.73% / 无线充电 +1.61%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "旅游概念/旅游酒店",
+      "representative": "旅游酒店",
+      "change_pct": 1.72,
+      "constituents": 70,
+      "members": "旅游酒店 +1.72% / 旅游概念 +1.54%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
       "theme": "AI眼镜",
       "representative": "AI眼镜",
-      "change_pct": 1.69,
+      "change_pct": 1.7,
       "constituents": 148,
-      "members": "AI眼镜 +1.69%",
+      "members": "AI眼镜 +1.70%",
       "rank": 5
     }
   ],
@@ -58,8 +58,8 @@ window.THEME_RADAR_DATA = {
       "max_streak": 1,
       "appearances": 2,
       "avg_change_pct": 1.46,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_rank": 3.5,
+      "latest_rank": 3,
       "dates": "12-18、12-16"
     },
     {
@@ -97,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.64,
+      "avg_change_pct": 2.58,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-18"
-    },
-    {
-      "theme": "旅游概念/旅游酒店",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.99,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
       "dates": "12-18"
     },
     {
@@ -117,9 +107,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.81,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 1.9,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-18"
+    },
+    {
+      "theme": "旅游概念/旅游酒店",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.72,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-18"
     },
     {
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.69,
+      "avg_change_pct": 1.7,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
