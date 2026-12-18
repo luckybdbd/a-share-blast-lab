@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T14:10:10+08:00",
+  "generated_at": "2026-12-18T14:11:58+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-18",
       "theme": "自由贸易港",
       "representative": "自由贸易港",
-      "change_pct": 2.52,
+      "change_pct": 2.51,
       "constituents": 27,
-      "members": "自由贸易港 +2.52%",
+      "members": "自由贸易港 +2.51%",
       "rank": 1
     },
     {
       "date": "2026-12-18",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 2.36,
+      "change_pct": 2.34,
       "constituents": 19,
-      "members": "免税概念 +2.36%",
+      "members": "免税概念 +2.34%",
       "rank": 2
     },
     {
@@ -29,25 +29,25 @@ window.THEME_RADAR_DATA = {
       "representative": "旅游酒店",
       "change_pct": 1.5,
       "constituents": 68,
-      "members": "旅游酒店 +1.50% / 旅游概念 +0.43%",
+      "members": "旅游酒店 +1.50% / 旅游概念 +0.46%",
       "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 0.8,
+      "change_pct": 0.83,
       "constituents": 21,
-      "members": "毛发医疗 +0.80%",
+      "members": "毛发医疗 +0.83%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
-      "theme": "国资云概念",
-      "representative": "国资云概念",
-      "change_pct": 0.68,
-      "constituents": 20,
-      "members": "国资云概念 +0.68%",
+      "theme": "地摊经济",
+      "representative": "地摊经济",
+      "change_pct": 0.67,
+      "constituents": 29,
+      "members": "地摊经济 +0.67%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.52,
+      "avg_change_pct": 2.51,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-18"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.36,
+      "avg_change_pct": 2.34,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-18"
@@ -127,17 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.8,
+      "avg_change_pct": 0.83,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-18"
     },
     {
-      "theme": "国资云概念",
+      "theme": "地摊经济",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.68,
+      "avg_change_pct": 0.67,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
