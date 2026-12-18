@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:31:51+08:00",
+  "generated_at": "2026-12-18T09:33:07+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
   "daily_top": [
     {
       "date": "2026-12-18",
-      "theme": "无线耳机/无线充电",
-      "representative": "无线耳机",
-      "change_pct": 1.85,
-      "constituents": 114,
-      "members": "无线耳机 +1.85% / 无线充电 +1.57%",
+      "theme": "免税概念",
+      "representative": "免税概念",
+      "change_pct": 2.23,
+      "constituents": 19,
+      "members": "免税概念 +2.23%",
       "rank": 1
     },
     {
       "date": "2026-12-18",
-      "theme": "免税概念",
-      "representative": "免税概念",
-      "change_pct": 1.85,
-      "constituents": 19,
-      "members": "免税概念 +1.85%",
+      "theme": "无线耳机/无线充电",
+      "representative": "无线耳机",
+      "change_pct": 2.0,
+      "constituents": 114,
+      "members": "无线耳机 +2.00% / 无线充电 +1.69%",
       "rank": 2
     },
     {
       "date": "2026-12-18",
-      "theme": "大基金持股",
-      "representative": "大基金持股",
-      "change_pct": 1.77,
-      "constituents": 30,
-      "members": "大基金持股 +1.77%",
+      "theme": "AI眼镜",
+      "representative": "AI眼镜",
+      "change_pct": 1.9,
+      "constituents": 148,
+      "members": "AI眼镜 +1.90%",
       "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "UWB概念",
       "representative": "UWB概念",
-      "change_pct": 1.77,
+      "change_pct": 1.78,
       "constituents": 19,
-      "members": "UWB概念 +1.77%",
+      "members": "UWB概念 +1.78%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
-      "theme": "AI眼镜",
-      "representative": "AI眼镜",
-      "change_pct": 1.72,
-      "constituents": 148,
-      "members": "AI眼镜 +1.72%",
+      "theme": "氮化镓",
+      "representative": "氮化镓",
+      "change_pct": 1.76,
+      "constituents": 48,
+      "members": "氮化镓 +1.76%",
       "rank": 5
     }
   ],
@@ -57,20 +57,10 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.52,
-      "avg_rank": 2.5,
-      "latest_rank": 1,
+      "avg_change_pct": 1.59,
+      "avg_rank": 3.0,
+      "latest_rank": 2,
       "dates": "12-18、12-16"
-    },
-    {
-      "theme": "大基金持股",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 1.54,
-      "avg_rank": 4.0,
-      "latest_rank": 3,
-      "dates": "12-18、12-15"
     },
     {
       "theme": "机器人",
@@ -107,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.85,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-18"
-    },
-    {
-      "theme": "UWB概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.77,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 2.23,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-18"
     },
     {
@@ -127,7 +107,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.72,
+      "avg_change_pct": 1.9,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-18"
+    },
+    {
+      "theme": "UWB概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.78,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-18"
+    },
+    {
+      "theme": "氮化镓",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.76,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
@@ -241,6 +241,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
+    },
+    {
+      "theme": "大基金持股",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.3,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-15"
     },
     {
       "theme": "MLOps概念",
