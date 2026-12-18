@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:41:38+08:00",
+  "generated_at": "2026-12-18T13:42:40+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -9,9 +9,9 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-18",
       "theme": "自由贸易港",
       "representative": "自由贸易港",
-      "change_pct": 2.45,
+      "change_pct": 2.47,
       "constituents": 27,
-      "members": "自由贸易港 +2.45%",
+      "members": "自由贸易港 +2.47%",
       "rank": 1
     },
     {
@@ -29,25 +29,25 @@ window.THEME_RADAR_DATA = {
       "representative": "旅游酒店",
       "change_pct": 1.48,
       "constituents": 68,
-      "members": "旅游酒店 +1.48% / 旅游概念 +0.39%",
+      "members": "旅游酒店 +1.48% / 旅游概念 +0.37%",
       "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 0.63,
+      "change_pct": 0.67,
       "constituents": 21,
-      "members": "毛发医疗 +0.63%",
+      "members": "毛发医疗 +0.67%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
       "theme": "地摊经济",
       "representative": "地摊经济",
-      "change_pct": 0.6,
+      "change_pct": 0.61,
       "constituents": 29,
-      "members": "地摊经济 +0.60%",
+      "members": "地摊经济 +0.61%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.45,
+      "avg_change_pct": 2.47,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-18"
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.63,
+      "avg_change_pct": 0.67,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-18"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.6,
+      "avg_change_pct": 0.61,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
