@@ -1,76 +1,76 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T15:12:14+08:00",
-  "source": "归档 / 当日题材强度",
-  "source_kind": "archive",
-  "period_label": "12-17收盘",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:25:34+08:00",
+  "source": "今日盘中 / 当日题材强度",
+  "source_kind": "intraday",
+  "period_label": "12-18午盘",
   "daily_top": [
     {
-      "date": "2026-12-17",
-      "theme": "IPv6",
-      "representative": "IPv6",
-      "change_pct": 3.86,
-      "constituents": 18,
-      "members": "IPv6 +3.86%",
+      "date": "2026-12-18",
+      "theme": "存储芯片",
+      "representative": "存储芯片",
+      "change_pct": 1.61,
+      "constituents": 146,
+      "members": "存储芯片 +1.61%",
       "rank": 1
     },
     {
-      "date": "2026-12-17",
-      "theme": "VPN",
-      "representative": "VPN",
-      "change_pct": 2.74,
-      "constituents": 19,
-      "members": "VPN +2.74%",
+      "date": "2026-12-18",
+      "theme": "CRO",
+      "representative": "CRO",
+      "change_pct": 1.57,
+      "constituents": 53,
+      "members": "CRO +1.57%",
       "rank": 2
     },
     {
-      "date": "2026-12-17",
-      "theme": "数据要素/安全",
-      "representative": "数据安全",
-      "change_pct": 2.71,
-      "constituents": 225,
-      "members": "数据安全 +2.71% / 数字水印 +2.14% / 网络安全 +1.97% / 数据确权 +1.49% / 时空大数据 +0.63%",
+      "date": "2026-12-18",
+      "theme": "华为海思",
+      "representative": "华为海思",
+      "change_pct": 1.53,
+      "constituents": 46,
+      "members": "华为海思 +1.53%",
       "rank": 3
     },
     {
-      "date": "2026-12-17",
-      "theme": "量子科技",
-      "representative": "量子科技",
-      "change_pct": 2.27,
-      "constituents": 93,
-      "members": "量子科技 +2.27%",
+      "date": "2026-12-18",
+      "theme": "大基金持股",
+      "representative": "大基金持股",
+      "change_pct": 1.48,
+      "constituents": 30,
+      "members": "大基金持股 +1.48%",
       "rank": 4
     },
     {
-      "date": "2026-12-17",
-      "theme": "数字货币",
-      "representative": "数字货币",
-      "change_pct": 1.9,
-      "constituents": 83,
-      "members": "数字货币 +1.90%",
+      "date": "2026-12-18",
+      "theme": "UWB概念",
+      "representative": "UWB概念",
+      "change_pct": 1.47,
+      "constituents": 19,
+      "members": "UWB概念 +1.47%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "IPv6",
-      "current_streak": 2,
-      "max_streak": 2,
+      "theme": "存储芯片",
+      "current_streak": 1,
+      "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.81,
-      "avg_rank": 1.5,
+      "avg_change_pct": 1.52,
+      "avg_rank": 2.0,
       "latest_rank": 1,
-      "dates": "12-17、12-16"
+      "dates": "12-18、12-15"
     },
     {
-      "theme": "VPN",
-      "current_streak": 2,
-      "max_streak": 2,
+      "theme": "大基金持股",
+      "current_streak": 1,
+      "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.15,
-      "avg_rank": 2.5,
-      "latest_rank": 2,
-      "dates": "12-17、12-16"
+      "avg_change_pct": 1.39,
+      "avg_rank": 4.5,
+      "latest_rank": 4,
+      "dates": "12-18、12-15"
     },
     {
       "theme": "机器人",
@@ -83,34 +83,54 @@
       "dates": "12-16、12-15"
     },
     {
-      "theme": "数据要素/安全",
+      "theme": "IPv6",
+      "current_streak": 0,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 2.81,
+      "avg_rank": 1.5,
+      "latest_rank": 1,
+      "dates": "12-17、12-16"
+    },
+    {
+      "theme": "VPN",
+      "current_streak": 0,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 2.15,
+      "avg_rank": 2.5,
+      "latest_rank": 2,
+      "dates": "12-17、12-16"
+    },
+    {
+      "theme": "CRO",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.71,
+      "avg_change_pct": 1.57,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-18"
+    },
+    {
+      "theme": "华为海思",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.53,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-17"
+      "dates": "12-18"
     },
     {
-      "theme": "量子科技",
+      "theme": "UWB概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.27,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-17"
-    },
-    {
-      "theme": "数字货币",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.9,
+      "avg_change_pct": 1.47,
       "avg_rank": 5.0,
       "latest_rank": 5,
-      "dates": "12-17"
+      "dates": "12-18"
     },
     {
       "theme": "地热能",
@@ -123,16 +143,6 @@
       "dates": "12-14"
     },
     {
-      "theme": "户外露营",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.74,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-11"
-    },
-    {
       "theme": "汽车整车",
       "current_streak": 0,
       "max_streak": 1,
@@ -141,16 +151,6 @@
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
-    },
-    {
-      "theme": "社区团购",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.66,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-11"
     },
     {
       "theme": "同步磁阻电机",
@@ -163,14 +163,14 @@
       "dates": "12-15"
     },
     {
-      "theme": "旅游概念/旅游酒店",
+      "theme": "数据要素/安全",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.58,
+      "avg_change_pct": 2.71,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-11"
+      "dates": "12-17"
     },
     {
       "theme": "共享经济",
@@ -183,24 +183,14 @@
       "dates": "12-14"
     },
     {
-      "theme": "存储芯片",
+      "theme": "量子科技",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.42,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-15"
-    },
-    {
-      "theme": "净水概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.45,
+      "avg_change_pct": 2.27,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-11"
+      "dates": "12-17"
     },
     {
       "theme": "电网概念/特高压",
@@ -233,14 +223,14 @@
       "dates": "12-16"
     },
     {
-      "theme": "冰雪经济",
+      "theme": "数字货币",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.4,
+      "avg_change_pct": 1.9,
       "avg_rank": 5.0,
       "latest_rank": 5,
-      "dates": "12-11"
+      "dates": "12-17"
     },
     {
       "theme": "独家药品/特色药",
@@ -251,16 +241,6 @@
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
-    },
-    {
-      "theme": "大基金持股",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.3,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-15"
     },
     {
       "theme": "MLOps概念",
