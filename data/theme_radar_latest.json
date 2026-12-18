@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:59:11+08:00",
+  "generated_at": "2026-12-18T14:01:01+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-18",
       "theme": "自由贸易港",
       "representative": "自由贸易港",
-      "change_pct": 2.48,
+      "change_pct": 2.46,
       "constituents": 27,
-      "members": "自由贸易港 +2.48%",
+      "members": "自由贸易港 +2.46%",
       "rank": 1
     },
     {
       "date": "2026-12-18",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 2.22,
+      "change_pct": 2.2,
       "constituents": 19,
-      "members": "免税概念 +2.22%",
+      "members": "免税概念 +2.20%",
       "rank": 2
     },
     {
       "date": "2026-12-18",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 1.51,
+      "change_pct": 1.46,
       "constituents": 68,
-      "members": "旅游酒店 +1.51% / 旅游概念 +0.42%",
+      "members": "旅游酒店 +1.46% / 旅游概念 +0.37%",
       "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "毛发医疗",
       "representative": "毛发医疗",
-      "change_pct": 0.78,
+      "change_pct": 0.73,
       "constituents": 21,
-      "members": "毛发医疗 +0.78%",
+      "members": "毛发医疗 +0.73%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
       "theme": "国资云概念",
       "representative": "国资云概念",
-      "change_pct": 0.72,
+      "change_pct": 0.64,
       "constituents": 20,
-      "members": "国资云概念 +0.72%",
+      "members": "国资云概念 +0.64%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.48,
+      "avg_change_pct": 2.46,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-18"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.22,
+      "avg_change_pct": 2.2,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-18"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.51,
+      "avg_change_pct": 1.46,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-18"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.78,
+      "avg_change_pct": 0.73,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-18"
@@ -137,7 +137,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.72,
+      "avg_change_pct": 0.64,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
