@@ -1,53 +1,53 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:30:07+08:00",
+  "generated_at": "2026-12-18T09:31:14+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
   "daily_top": [
     {
       "date": "2026-12-18",
-      "theme": "存储芯片",
-      "representative": "存储芯片",
-      "change_pct": 1.61,
-      "constituents": 146,
-      "members": "存储芯片 +1.61%",
+      "theme": "UWB概念",
+      "representative": "UWB概念",
+      "change_pct": 1.77,
+      "constituents": 19,
+      "members": "UWB概念 +1.77%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-18",
-      "theme": "CRO",
-      "representative": "CRO",
-      "change_pct": 1.57,
-      "constituents": 53,
-      "members": "CRO +1.57%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-18",
-      "theme": "华为海思",
-      "representative": "华为海思",
-      "change_pct": 1.53,
-      "constituents": 46,
-      "members": "华为海思 +1.53%",
-      "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "大基金持股",
       "representative": "大基金持股",
-      "change_pct": 1.48,
+      "change_pct": 1.36,
       "constituents": 30,
-      "members": "大基金持股 +1.48%",
+      "members": "大基金持股 +1.36%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "屏下摄像",
+      "representative": "屏下摄像",
+      "change_pct": 1.35,
+      "constituents": 9,
+      "members": "屏下摄像 +1.35%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "存储芯片",
+      "representative": "存储芯片",
+      "change_pct": 1.28,
+      "constituents": 146,
+      "members": "存储芯片 +1.28%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
-      "theme": "UWB概念",
-      "representative": "UWB概念",
-      "change_pct": 1.47,
-      "constituents": 19,
-      "members": "UWB概念 +1.47%",
+      "theme": "氮化镓",
+      "representative": "氮化镓",
+      "change_pct": 1.27,
+      "constituents": 48,
+      "members": "氮化镓 +1.27%",
       "rank": 5
     }
   ],
@@ -57,9 +57,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.52,
-      "avg_rank": 2.0,
-      "latest_rank": 1,
+      "avg_change_pct": 1.35,
+      "avg_rank": 3.5,
+      "latest_rank": 4,
       "dates": "12-18、12-15"
     },
     {
@@ -67,9 +67,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.39,
-      "avg_rank": 4.5,
-      "latest_rank": 4,
+      "avg_change_pct": 1.33,
+      "avg_rank": 3.5,
+      "latest_rank": 2,
       "dates": "12-18、12-15"
     },
     {
@@ -103,31 +103,31 @@
       "dates": "12-17、12-16"
     },
     {
-      "theme": "CRO",
+      "theme": "UWB概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.57,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
+      "avg_change_pct": 1.77,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
       "dates": "12-18"
     },
     {
-      "theme": "华为海思",
+      "theme": "屏下摄像",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.53,
+      "avg_change_pct": 1.35,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-18"
     },
     {
-      "theme": "UWB概念",
+      "theme": "氮化镓",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.47,
+      "avg_change_pct": 1.27,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
