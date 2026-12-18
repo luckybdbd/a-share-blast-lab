@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:24:30+08:00",
+  "generated_at": "2026-12-18T13:25:47+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -27,27 +27,27 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-18",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 1.73,
+      "change_pct": 1.64,
       "constituents": 68,
-      "members": "旅游酒店 +1.73% / 旅游概念 +0.69%",
+      "members": "旅游酒店 +1.64% / 旅游概念 +0.60%",
       "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "地摊经济",
       "representative": "地摊经济",
-      "change_pct": 0.9,
+      "change_pct": 0.8,
       "constituents": 29,
-      "members": "地摊经济 +0.90%",
+      "members": "地摊经济 +0.80%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
-      "theme": "国资云概念",
-      "representative": "国资云概念",
-      "change_pct": 0.76,
-      "constituents": 20,
-      "members": "国资云概念 +0.76%",
+      "theme": "毛发医疗",
+      "representative": "毛发医疗",
+      "change_pct": 0.67,
+      "constituents": 21,
+      "members": "毛发医疗 +0.67%",
       "rank": 5
     }
   ],
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.73,
+      "avg_change_pct": 1.64,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-18"
@@ -127,17 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.9,
+      "avg_change_pct": 0.8,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-18"
     },
     {
-      "theme": "国资云概念",
+      "theme": "毛发医疗",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.76,
+      "avg_change_pct": 0.67,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
