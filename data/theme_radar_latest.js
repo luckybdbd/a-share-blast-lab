@@ -1,10 +1,37 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:31:14+08:00",
+  "generated_at": "2026-12-18T09:31:51+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
   "daily_top": [
+    {
+      "date": "2026-12-18",
+      "theme": "无线耳机/无线充电",
+      "representative": "无线耳机",
+      "change_pct": 1.85,
+      "constituents": 114,
+      "members": "无线耳机 +1.85% / 无线充电 +1.57%",
+      "rank": 1
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "免税概念",
+      "representative": "免税概念",
+      "change_pct": 1.85,
+      "constituents": 19,
+      "members": "免税概念 +1.85%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "大基金持股",
+      "representative": "大基金持股",
+      "change_pct": 1.77,
+      "constituents": 30,
+      "members": "大基金持股 +1.77%",
+      "rank": 3
+    },
     {
       "date": "2026-12-18",
       "theme": "UWB概念",
@@ -12,64 +39,37 @@ window.THEME_RADAR_DATA = {
       "change_pct": 1.77,
       "constituents": 19,
       "members": "UWB概念 +1.77%",
-      "rank": 1
-    },
-    {
-      "date": "2026-12-18",
-      "theme": "大基金持股",
-      "representative": "大基金持股",
-      "change_pct": 1.36,
-      "constituents": 30,
-      "members": "大基金持股 +1.36%",
-      "rank": 2
-    },
-    {
-      "date": "2026-12-18",
-      "theme": "屏下摄像",
-      "representative": "屏下摄像",
-      "change_pct": 1.35,
-      "constituents": 9,
-      "members": "屏下摄像 +1.35%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-18",
-      "theme": "存储芯片",
-      "representative": "存储芯片",
-      "change_pct": 1.28,
-      "constituents": 146,
-      "members": "存储芯片 +1.28%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
-      "theme": "氮化镓",
-      "representative": "氮化镓",
-      "change_pct": 1.27,
-      "constituents": 48,
-      "members": "氮化镓 +1.27%",
+      "theme": "AI眼镜",
+      "representative": "AI眼镜",
+      "change_pct": 1.72,
+      "constituents": 148,
+      "members": "AI眼镜 +1.72%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "存储芯片",
+      "theme": "无线耳机/无线充电",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.35,
-      "avg_rank": 3.5,
-      "latest_rank": 4,
-      "dates": "12-18、12-15"
+      "avg_change_pct": 1.52,
+      "avg_rank": 2.5,
+      "latest_rank": 1,
+      "dates": "12-18、12-16"
     },
     {
       "theme": "大基金持股",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 1.33,
-      "avg_rank": 3.5,
-      "latest_rank": 2,
+      "avg_change_pct": 1.54,
+      "avg_rank": 4.0,
+      "latest_rank": 3,
       "dates": "12-18、12-15"
     },
     {
@@ -103,31 +103,31 @@ window.THEME_RADAR_DATA = {
       "dates": "12-17、12-16"
     },
     {
+      "theme": "免税概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.85,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-18"
+    },
+    {
       "theme": "UWB概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 1.77,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-18"
     },
     {
-      "theme": "屏下摄像",
+      "theme": "AI眼镜",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.35,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-18"
-    },
-    {
-      "theme": "氮化镓",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.27,
+      "avg_change_pct": 1.72,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
@@ -183,6 +183,16 @@ window.THEME_RADAR_DATA = {
       "dates": "12-14"
     },
     {
+      "theme": "存储芯片",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.42,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-15"
+    },
+    {
       "theme": "量子科技",
       "current_streak": 0,
       "max_streak": 1,
@@ -211,16 +221,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-15"
-    },
-    {
-      "theme": "无线耳机/无线充电",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.18,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-16"
     },
     {
       "theme": "数字货币",
