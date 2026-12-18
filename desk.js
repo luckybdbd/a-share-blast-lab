@@ -94,7 +94,23 @@ function diffusionSeries(id,keys,windowMinutes,threshold){
  }
  return result
 }
-let byYesterday=false
+let tideSort='default',tideDirection=1
+function sortHeader(key,label){
+ const active=tideSort===key
+ const arrow=active?(tideDirection===1?'↑':'↓'):'↕'
+ const order=active?(tideDirection===1?'ascending':'descending'):'none'
+ return `<th aria-sort="${order}"><button data-tide-sort="${key}" aria-pressed="${active}" title="点击切换升序和降序">${label} ${arrow}</button></th>`
+}
+function sortedTides(rows){
+ if(tideSort==='default')return [...rows].sort((a,b)=>Number(!!b.tide?.flag)-Number(!!a.tide?.flag)||
+ (a.tide?.delta??Infinity)-(b.tide?.delta??Infinity)||(a.tide?.drop??Infinity)-(b.tide?.drop??Infinity)||(a.tide?.value??101)-(b.tide?.value??101))
+ const value=r=>tideSort==='yesterday'?r.changeYesterday:r.tide?.[tideSort]
+ return [...rows].sort((a,b)=>{
+  const x=value(a),y=value(b)
+  if(!Number.isFinite(x)||!Number.isFinite(y))return Number.isFinite(y)-Number.isFinite(x)
+  return tideDirection*(x-y||a.g.id.localeCompare(b.g.id))
+ })
+}
 function previousBreadth(group,date){
  const history=multiTrendData
  const i=history?.dates?.findLastIndex(d=>d<date)??-1
@@ -105,9 +121,8 @@ function previousBreadth(group,date){
  return {date:history.dates[i],value:100*(a+b)/n,n}
 }
 function tideTable(rows,stamp,focus){
- const ordered=byYesterday?[...rows].sort((a,b)=>(a.changeYesterday??Infinity)-(b.changeYesterday??Infinity)):[...rows].sort((a,b)=>Number(!!b.tide?.flag)-Number(!!a.tide?.flag)||
- (a.tide?.delta??Infinity)-(b.tide?.delta??Infinity)||(a.tide?.drop??Infinity)-(b.tide?.drop??Infinity)||(a.tide?.value??101)-(b.tide?.value??101))
- return `<div class="dlist"><table><thead><tr><th>分组 · ${ordered.filter(r=>r.tide?.flag).length} 退潮</th><th>多＋空转多 / 总数</th><th>扩散率</th><th><button id="yesterdaySort" aria-pressed="${byYesterday}" title="实时扩散率减上一交易日收盘扩散率，点击按降幅排序">较昨收${byYesterday?' ↑':' ↕'}</button></th><th>${win}分 Δ</th><th>距高点</th><th>状态</th></tr></thead><tbody>${ordered.map(r=>{
+ const ordered=sortedTides(rows)
+ return `<div class="dlist"><table><thead><tr><th><button data-tide-sort="default" title="恢复退潮优先">分组 · ${ordered.filter(r=>r.tide?.flag).length} 退潮</button></th><th>多＋空转多 / 总数</th>${sortHeader('value','扩散率')}${sortHeader('yesterday','较昨收')}${sortHeader('delta',win+'分 Δ')}<th>距高点</th><th>状态</th></tr></thead><tbody>${ordered.map(r=>{
  const v=r.tide
  return `<tr data-id="${r.g.id}" class="${focus===r?'dactive':''}"><td><button data-star="${r.g.id}" aria-label="收藏 ${r.g.name}">${stars.has(r.g.id)?'★':'☆'}</button>${r.g.name}</td>
  <td title="成分总数 ${v?.total??'—'}">${v?.reliable?'('+v.bull+'+'+v.candidates+') / '+v.total:'—'}</td>
@@ -298,10 +313,15 @@ function migration(g){
 }
 root.onclick=e=>{
  const b=e.target.closest('button')
- if(b?.id==='yesterdaySort'){byYesterday=!byYesterday;draw();$('.dlist').scrollTop=0;return}
+ if(b?.dataset.tideSort){
+  const key=b.dataset.tideSort
+  tideDirection=key===tideSort?-tideDirection:1
+  tideSort=key
+  draw();$('.dlist').scrollTop=0;return
+ }
  if(b?.dataset.tab){tide=b.dataset.tab==='tide';draw();$('.dlist').scrollTop=0;return}
  if(b?.dataset.star){const k=b.dataset.star;stars.has(k)?stars.delete(k):stars.add(k);localStorage.setItem('desk-stars',JSON.stringify([...stars]));draw();return}
- if(b?.dataset.win){win=+b.dataset.win;draw();return}
+ if(b?.dataset.win){win=+b.dataset.win;draw();$('.dlist').scrollTop=0;return}
  if(b?.id==='dtrend')return openGroupTrend(marketData.groups.find(g=>g.id===b.dataset.group))
  if(b?.id==='dsound'){ctx??=new AudioContext();ctx.resume();sound=!sound;b.textContent=sound?'声音开':'声音关';return}
  if(b?.id==='dplay'){

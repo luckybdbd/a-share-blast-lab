@@ -91,3 +91,6 @@ body.watching{padding:0!important;background:#f0f3f4}
 #desk .ranks td button{padding:0 4px}
 #desk .dhead details div{max-height:80vh;overflow:auto;width:min(360px,92vw)}
 #desk .dhead details p{margin:9px 0}
+
+#desk .ranks th button[data-tide-sort]{background:transparent;border:0;color:inherit;font:inherit;white-space:nowrap;padding:3px 2px;width:100%;text-align:inherit}
+#desk .ranks th button[data-tide-sort]:hover,#desk .ranks th button[data-tide-sort][aria-pressed=true]{color:#005f56;background:#d3eae6;border-radius:4px}
