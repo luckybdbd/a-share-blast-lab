@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:54:01+08:00",
+  "generated_at": "2026-12-18T09:55:00+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -9,58 +9,58 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-18",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 2.94,
+      "change_pct": 3.16,
       "constituents": 19,
-      "members": "免税概念 +2.94%",
+      "members": "免税概念 +3.16%",
       "rank": 1
-    },
-    {
-      "date": "2026-12-18",
-      "theme": "蓝宝石",
-      "representative": "蓝宝石",
-      "change_pct": 2.71,
-      "constituents": 18,
-      "members": "蓝宝石 +2.71%",
-      "rank": 2
     },
     {
       "date": "2026-12-18",
       "theme": "自由贸易港",
       "representative": "自由贸易港",
-      "change_pct": 2.71,
+      "change_pct": 2.94,
       "constituents": 27,
-      "members": "自由贸易港 +2.71%",
+      "members": "自由贸易港 +2.94%",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "蓝宝石",
+      "representative": "蓝宝石",
+      "change_pct": 2.76,
+      "constituents": 18,
+      "members": "蓝宝石 +2.76%",
       "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 2.46,
+      "change_pct": 2.68,
       "constituents": 68,
-      "members": "旅游酒店 +2.46% / 旅游概念 +1.88%",
+      "members": "旅游酒店 +2.68% / 旅游概念 +2.04%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
-      "theme": "智能音箱",
-      "representative": "智能音箱",
-      "change_pct": 2.16,
-      "constituents": 19,
-      "members": "智能音箱 +2.16%",
+      "theme": "地摊经济",
+      "representative": "地摊经济",
+      "change_pct": 2.15,
+      "constituents": 29,
+      "members": "地摊经济 +2.15%",
       "rank": 5
     }
   ],
   "five_day": [
     {
       "theme": "智能音箱",
-      "current_streak": 4,
-      "max_streak": 4,
-      "appearances": 4,
-      "avg_change_pct": 2.54,
-      "avg_rank": 3.0,
-      "latest_rank": 5,
-      "dates": "12-18、12-17、12-16、12-15"
+      "current_streak": 0,
+      "max_streak": 3,
+      "appearances": 3,
+      "avg_change_pct": 2.67,
+      "avg_rank": 2.3,
+      "latest_rank": 1,
+      "dates": "12-17、12-16、12-15"
     },
     {
       "theme": "机器人",
@@ -97,19 +97,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.94,
+      "avg_change_pct": 3.16,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-18"
-    },
-    {
-      "theme": "蓝宝石",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.71,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
       "dates": "12-18"
     },
     {
@@ -117,7 +107,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.71,
+      "avg_change_pct": 2.94,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-18"
+    },
+    {
+      "theme": "蓝宝石",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.76,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-18"
@@ -127,9 +127,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.46,
+      "avg_change_pct": 2.68,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-18"
+    },
+    {
+      "theme": "地摊经济",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.15,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-18"
     },
     {
