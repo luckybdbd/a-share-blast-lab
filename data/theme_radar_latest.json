@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T10:28:36+08:00",
+  "generated_at": "2026-12-18T10:30:35+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-18",
       "theme": "自由贸易港",
       "representative": "自由贸易港",
-      "change_pct": 2.96,
+      "change_pct": 2.97,
       "constituents": 27,
-      "members": "自由贸易港 +2.96%",
+      "members": "自由贸易港 +2.97%",
       "rank": 1
     },
     {
       "date": "2026-12-18",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 2.78,
+      "change_pct": 2.72,
       "constituents": 19,
-      "members": "免税概念 +2.78%",
+      "members": "免税概念 +2.72%",
       "rank": 2
     },
     {
       "date": "2026-12-18",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 2.36,
+      "change_pct": 2.46,
       "constituents": 19,
-      "members": "智能音箱 +2.36%",
+      "members": "智能音箱 +2.46%",
       "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 2.11,
+      "change_pct": 2.13,
       "constituents": 68,
-      "members": "旅游酒店 +2.11% / 旅游概念 +1.26%",
+      "members": "旅游酒店 +2.13% / 旅游概念 +1.28%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
       "theme": "蓝宝石",
       "representative": "蓝宝石",
-      "change_pct": 1.84,
+      "change_pct": 1.82,
       "constituents": 18,
-      "members": "蓝宝石 +1.84%",
+      "members": "蓝宝石 +1.82%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@
       "current_streak": 4,
       "max_streak": 4,
       "appearances": 4,
-      "avg_change_pct": 2.59,
+      "avg_change_pct": 2.62,
       "avg_rank": 2.5,
       "latest_rank": 3,
       "dates": "12-18、12-17、12-16、12-15"
@@ -97,7 +97,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.96,
+      "avg_change_pct": 2.97,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-18"
@@ -107,7 +107,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.78,
+      "avg_change_pct": 2.72,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-18"
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.11,
+      "avg_change_pct": 2.13,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-18"
@@ -127,7 +127,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.84,
+      "avg_change_pct": 1.82,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
