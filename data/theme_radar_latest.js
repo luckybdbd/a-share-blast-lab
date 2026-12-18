@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:06:45+08:00",
+  "generated_at": "2026-12-18T13:08:27+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-18",
       "theme": "自由贸易港",
       "representative": "自由贸易港",
-      "change_pct": 2.8,
+      "change_pct": 2.73,
       "constituents": 27,
-      "members": "自由贸易港 +2.80%",
+      "members": "自由贸易港 +2.73%",
       "rank": 1
     },
     {
       "date": "2026-12-18",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 2.51,
+      "change_pct": 2.47,
       "constituents": 19,
-      "members": "免税概念 +2.51%",
+      "members": "免税概念 +2.47%",
       "rank": 2
     },
     {
       "date": "2026-12-18",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 1.74,
+      "change_pct": 1.7,
       "constituents": 68,
-      "members": "旅游酒店 +1.74% / 旅游概念 +0.79%",
+      "members": "旅游酒店 +1.70% / 旅游概念 +0.74%",
       "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "地摊经济",
       "representative": "地摊经济",
-      "change_pct": 1.05,
+      "change_pct": 0.93,
       "constituents": 29,
-      "members": "地摊经济 +1.05%",
+      "members": "地摊经济 +0.93%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
-      "theme": "毛发医疗",
-      "representative": "毛发医疗",
-      "change_pct": 0.84,
-      "constituents": 21,
-      "members": "毛发医疗 +0.84%",
+      "theme": "国资云概念",
+      "representative": "国资云概念",
+      "change_pct": 0.74,
+      "constituents": 20,
+      "members": "国资云概念 +0.74%",
       "rank": 5
     }
   ],
@@ -97,7 +97,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.8,
+      "avg_change_pct": 2.73,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-18"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.51,
+      "avg_change_pct": 2.47,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-18"
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.74,
+      "avg_change_pct": 1.7,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-18"
@@ -127,17 +127,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.05,
+      "avg_change_pct": 0.93,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-18"
     },
     {
-      "theme": "毛发医疗",
+      "theme": "国资云概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 0.84,
+      "avg_change_pct": 0.74,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
