@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T10:02:58+08:00",
+  "generated_at": "2026-12-18T10:03:50+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
   "daily_top": [
     {
       "date": "2026-12-18",
-      "theme": "免税概念",
-      "representative": "免税概念",
-      "change_pct": 3.27,
-      "constituents": 19,
-      "members": "免税概念 +3.27%",
+      "theme": "自由贸易港",
+      "representative": "自由贸易港",
+      "change_pct": 3.17,
+      "constituents": 27,
+      "members": "自由贸易港 +3.17%",
       "rank": 1
     },
     {
       "date": "2026-12-18",
-      "theme": "自由贸易港",
-      "representative": "自由贸易港",
-      "change_pct": 3.22,
-      "constituents": 27,
-      "members": "自由贸易港 +3.22%",
+      "theme": "免税概念",
+      "representative": "免税概念",
+      "change_pct": 3.12,
+      "constituents": 19,
+      "members": "免税概念 +3.12%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-18",
-      "theme": "旅游概念/旅游酒店",
-      "representative": "旅游酒店",
-      "change_pct": 2.7,
-      "constituents": 68,
-      "members": "旅游酒店 +2.70% / 旅游概念 +2.07%",
-      "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "蓝宝石",
       "representative": "蓝宝石",
-      "change_pct": 2.58,
+      "change_pct": 2.77,
       "constituents": 18,
-      "members": "蓝宝石 +2.58%",
+      "members": "蓝宝石 +2.77%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "旅游概念/旅游酒店",
+      "representative": "旅游酒店",
+      "change_pct": 2.6,
+      "constituents": 68,
+      "members": "旅游酒店 +2.60% / 旅游概念 +1.99%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
       "theme": "地摊经济",
       "representative": "地摊经济",
-      "change_pct": 2.08,
+      "change_pct": 2.05,
       "constituents": 29,
-      "members": "地摊经济 +2.08%",
+      "members": "地摊经济 +2.05%",
       "rank": 5
     }
   ],
@@ -93,33 +93,23 @@ window.THEME_RADAR_DATA = {
       "dates": "12-16、12-15"
     },
     {
-      "theme": "免税概念",
+      "theme": "自由贸易港",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.27,
+      "avg_change_pct": 3.17,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-18"
     },
     {
-      "theme": "自由贸易港",
+      "theme": "免税概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.22,
+      "avg_change_pct": 3.12,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-18"
-    },
-    {
-      "theme": "旅游概念/旅游酒店",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.7,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
       "dates": "12-18"
     },
     {
@@ -127,7 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.58,
+      "avg_change_pct": 2.77,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-18"
+    },
+    {
+      "theme": "旅游概念/旅游酒店",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.6,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-18"
@@ -137,7 +137,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.08,
+      "avg_change_pct": 2.05,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
