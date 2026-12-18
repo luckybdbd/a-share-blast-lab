@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:36:00+08:00",
+  "generated_at": "2026-12-18T09:39:10+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -9,58 +9,58 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-18",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 2.58,
+      "change_pct": 2.71,
       "constituents": 19,
-      "members": "免税概念 +2.58%",
+      "members": "免税概念 +2.71%",
       "rank": 1
     },
     {
       "date": "2026-12-18",
-      "theme": "UWB概念",
-      "representative": "UWB概念",
-      "change_pct": 1.9,
-      "constituents": 19,
-      "members": "UWB概念 +1.90%",
+      "theme": "蓝宝石",
+      "representative": "蓝宝石",
+      "change_pct": 2.65,
+      "constituents": 18,
+      "members": "蓝宝石 +2.65%",
       "rank": 2
     },
     {
       "date": "2026-12-18",
-      "theme": "无线耳机/无线充电",
-      "representative": "无线耳机",
-      "change_pct": 1.73,
-      "constituents": 114,
-      "members": "无线耳机 +1.73% / 无线充电 +1.61%",
+      "theme": "智能音箱",
+      "representative": "智能音箱",
+      "change_pct": 2.55,
+      "constituents": 19,
+      "members": "智能音箱 +2.55%",
       "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 1.72,
-      "constituents": 70,
-      "members": "旅游酒店 +1.72% / 旅游概念 +1.54%",
+      "change_pct": 2.22,
+      "constituents": 68,
+      "members": "旅游酒店 +2.22% / 旅游概念 +1.70%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
-      "theme": "AI眼镜",
-      "representative": "AI眼镜",
-      "change_pct": 1.7,
-      "constituents": 148,
-      "members": "AI眼镜 +1.70%",
+      "theme": "自由贸易港",
+      "representative": "自由贸易港",
+      "change_pct": 2.22,
+      "constituents": 27,
+      "members": "自由贸易港 +2.22%",
       "rank": 5
     }
   ],
   "five_day": [
     {
-      "theme": "无线耳机/无线充电",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 1.46,
-      "avg_rank": 3.5,
+      "theme": "智能音箱",
+      "current_streak": 4,
+      "max_streak": 4,
+      "appearances": 4,
+      "avg_change_pct": 2.64,
+      "avg_rank": 2.5,
       "latest_rank": 3,
-      "dates": "12-18、12-16"
+      "dates": "12-18、12-17、12-16、12-15"
     },
     {
       "theme": "机器人",
@@ -68,7 +68,7 @@ window.THEME_RADAR_DATA = {
       "max_streak": 2,
       "appearances": 2,
       "avg_change_pct": 2.44,
-      "avg_rank": 1.0,
+      "avg_rank": 1.5,
       "latest_rank": 1,
       "dates": "12-16、12-15"
     },
@@ -78,36 +78,36 @@ window.THEME_RADAR_DATA = {
       "max_streak": 2,
       "appearances": 2,
       "avg_change_pct": 2.81,
-      "avg_rank": 1.5,
-      "latest_rank": 1,
+      "avg_rank": 3.5,
+      "latest_rank": 2,
       "dates": "12-17、12-16"
     },
     {
-      "theme": "VPN",
+      "theme": "PLC概念",
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.15,
-      "avg_rank": 2.5,
+      "avg_change_pct": 2.01,
+      "avg_rank": 3.5,
       "latest_rank": 2,
-      "dates": "12-17、12-16"
+      "dates": "12-16、12-15"
     },
     {
       "theme": "免税概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.58,
+      "avg_change_pct": 2.71,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-18"
     },
     {
-      "theme": "UWB概念",
+      "theme": "蓝宝石",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.9,
+      "avg_change_pct": 2.65,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-18"
@@ -117,17 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.72,
+      "avg_change_pct": 2.22,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-18"
     },
     {
-      "theme": "AI眼镜",
+      "theme": "自由贸易港",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.7,
+      "avg_change_pct": 2.22,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
@@ -143,6 +143,16 @@ window.THEME_RADAR_DATA = {
       "dates": "12-14"
     },
     {
+      "theme": "高带宽内存",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.61,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-15"
+    },
+    {
       "theme": "汽车整车",
       "current_streak": 0,
       "max_streak": 1,
@@ -153,114 +163,84 @@ window.THEME_RADAR_DATA = {
       "dates": "12-14"
     },
     {
-      "theme": "同步磁阻电机",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.52,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-15"
-    },
-    {
       "theme": "数据要素/安全",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.71,
+      "avg_change_pct": 3.01,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-17"
     },
     {
-      "theme": "共享经济",
+      "theme": "虚拟电厂",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.06,
+      "avg_change_pct": 2.19,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14"
     },
     {
-      "theme": "存储芯片",
+      "theme": "VPN",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.42,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-15"
-    },
-    {
-      "theme": "量子科技",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.27,
+      "avg_change_pct": 2.74,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-17"
     },
     {
-      "theme": "电网概念/特高压",
+      "theme": "抽水蓄能",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.04,
+      "avg_change_pct": 2.09,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
     },
     {
-      "theme": "PVDF概念",
+      "theme": "屏下摄像/3D摄像头",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.31,
+      "avg_change_pct": 2.02,
       "avg_rank": 4.0,
       "latest_rank": 4,
-      "dates": "12-15"
-    },
-    {
-      "theme": "数字货币",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.9,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-17"
-    },
-    {
-      "theme": "独家药品/特色药",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.89,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-14"
-    },
-    {
-      "theme": "大基金持股",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.3,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-15"
-    },
-    {
-      "theme": "MLOps概念",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.94,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
       "dates": "12-16"
+    },
+    {
+      "theme": "第四代半导体",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.4,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-15"
+    },
+    {
+      "theme": "电子身份证",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.46,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-17"
+    },
+    {
+      "theme": "禽流感",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.05,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
+      "dates": "12-14"
     }
   ]
 };
