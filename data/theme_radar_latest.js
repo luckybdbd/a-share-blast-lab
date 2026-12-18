@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T10:26:03+08:00",
+  "generated_at": "2026-12-18T10:27:46+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-18午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-18",
       "theme": "自由贸易港",
       "representative": "自由贸易港",
-      "change_pct": 3.35,
+      "change_pct": 3.02,
       "constituents": 27,
-      "members": "自由贸易港 +3.35%",
+      "members": "自由贸易港 +3.02%",
       "rank": 1
     },
     {
       "date": "2026-12-18",
       "theme": "免税概念",
       "representative": "免税概念",
-      "change_pct": 2.8,
+      "change_pct": 2.83,
       "constituents": 19,
-      "members": "免税概念 +2.80%",
+      "members": "免税概念 +2.83%",
       "rank": 2
     },
     {
       "date": "2026-12-18",
       "theme": "旅游概念/旅游酒店",
       "representative": "旅游酒店",
-      "change_pct": 2.09,
+      "change_pct": 2.2,
       "constituents": 68,
-      "members": "旅游酒店 +2.09% / 旅游概念 +1.32%",
+      "members": "旅游酒店 +2.20% / 旅游概念 +1.33%",
       "rank": 3
     },
     {
       "date": "2026-12-18",
       "theme": "智能音箱",
       "representative": "智能音箱",
-      "change_pct": 1.79,
+      "change_pct": 1.94,
       "constituents": 19,
-      "members": "智能音箱 +1.79%",
+      "members": "智能音箱 +1.94%",
       "rank": 4
     },
     {
       "date": "2026-12-18",
-      "theme": "地摊经济",
-      "representative": "地摊经济",
-      "change_pct": 1.68,
-      "constituents": 29,
-      "members": "地摊经济 +1.68%",
+      "theme": "蓝宝石",
+      "representative": "蓝宝石",
+      "change_pct": 1.77,
+      "constituents": 18,
+      "members": "蓝宝石 +1.77%",
       "rank": 5
     }
   ],
@@ -57,7 +57,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 4,
       "max_streak": 4,
       "appearances": 4,
-      "avg_change_pct": 2.45,
+      "avg_change_pct": 2.48,
       "avg_rank": 2.8,
       "latest_rank": 4,
       "dates": "12-18、12-17、12-16、12-15"
@@ -67,19 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 2,
       "appearances": 2,
-      "avg_change_pct": 2.58,
+      "avg_change_pct": 2.44,
       "avg_rank": 1.5,
       "latest_rank": 1,
-      "dates": "12-16、12-15"
-    },
-    {
-      "theme": "PLC概念",
-      "current_streak": 0,
-      "max_streak": 2,
-      "appearances": 2,
-      "avg_change_pct": 1.91,
-      "avg_rank": 3.0,
-      "latest_rank": 2,
       "dates": "12-16、12-15"
     },
     {
@@ -93,11 +83,21 @@ window.THEME_RADAR_DATA = {
       "dates": "12-17、12-16"
     },
     {
+      "theme": "PLC概念",
+      "current_streak": 0,
+      "max_streak": 2,
+      "appearances": 2,
+      "avg_change_pct": 2.01,
+      "avg_rank": 3.5,
+      "latest_rank": 2,
+      "dates": "12-16、12-15"
+    },
+    {
       "theme": "自由贸易港",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.35,
+      "avg_change_pct": 3.02,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-18"
@@ -107,7 +107,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.8,
+      "avg_change_pct": 2.83,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-18"
@@ -117,17 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.09,
+      "avg_change_pct": 2.2,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-18"
     },
     {
-      "theme": "地摊经济",
+      "theme": "蓝宝石",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.68,
+      "avg_change_pct": 1.77,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-18"
@@ -147,7 +147,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.49,
+      "avg_change_pct": 2.61,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-15"
@@ -157,17 +157,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.69,
+      "avg_change_pct": 2.84,
       "avg_rank": 2.0,
       "latest_rank": 2,
       "dates": "12-14"
     },
     {
-      "theme": "VPN",
+      "theme": "数据要素/安全",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.74,
+      "avg_change_pct": 3.01,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-17"
@@ -177,27 +177,27 @@ window.THEME_RADAR_DATA = {
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.18,
+      "avg_change_pct": 2.19,
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-14"
     },
     {
-      "theme": "数据要素/安全",
+      "theme": "VPN",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.69,
+      "avg_change_pct": 2.74,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-17"
     },
     {
-      "theme": "电网概念/智能电网/特高压",
+      "theme": "抽水蓄能",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.15,
+      "avg_change_pct": 2.09,
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-14"
@@ -213,6 +213,16 @@ window.THEME_RADAR_DATA = {
       "dates": "12-16"
     },
     {
+      "theme": "第四代半导体",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.4,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-15"
+    },
+    {
       "theme": "电子身份证",
       "current_streak": 0,
       "max_streak": 1,
@@ -223,24 +233,14 @@ window.THEME_RADAR_DATA = {
       "dates": "12-17"
     },
     {
-      "theme": "抽水蓄能",
+      "theme": "禽流感",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.07,
+      "avg_change_pct": 2.05,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-14"
-    },
-    {
-      "theme": "第四代半导体",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.4,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-15"
     }
   ]
 };
