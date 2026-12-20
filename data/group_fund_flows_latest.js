@@ -1,7 +1,7 @@
 window.GROUP_FUND_DATA = {
   "source": "新浪财经 MoneyFlow.ssl_qsfx_zjlrqs；当日缺失时用东方财富 f62 补齐",
   "definition": "主力净流入；历史 r0_net，当日 f62",
-  "retrieved_at": "2026-12-20T10:50:51+08:00",
+  "retrieved_at": "2026-12-20T15:05:32+08:00",
   "date": "2026-12-18",
   "dates": [
     "2026-12-11",
