@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T10:06:46+08:00",
+  "generated_at": "2026-12-21T10:07:48+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-21午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-21",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 7.17,
+      "change_pct": 7.05,
       "constituents": 10,
-      "members": "MLOps概念 +7.17%",
+      "members": "MLOps概念 +7.05%",
       "rank": 1
     },
     {
       "date": "2026-12-21",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 6.78,
+      "change_pct": 6.59,
       "constituents": 334,
-      "members": "数据安全 +6.78% / 数字水印 +5.80% / 网络安全 +5.36% / 数据确权 +4.64% / 数据要素 +3.95% / 时空大数据 +2.95%",
+      "members": "数据安全 +6.59% / 数字水印 +5.67% / 网络安全 +5.23% / 数据确权 +4.55% / 数据要素 +3.87% / 时空大数据 +2.85%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-21",
-      "theme": "电子身份证",
-      "representative": "电子身份证",
-      "change_pct": 6.29,
-      "constituents": 38,
-      "members": "电子身份证 +6.29%",
-      "rank": 3
     },
     {
       "date": "2026-12-21",
       "theme": "华为鲲鹏/华为昇腾/华为欧拉",
       "representative": "华为欧拉",
-      "change_pct": 6.19,
+      "change_pct": 6.15,
       "constituents": 190,
-      "members": "华为欧拉 +6.19% / 华为鲲鹏 +5.17% / 华为昇腾 +4.12%",
+      "members": "华为欧拉 +6.15% / 华为鲲鹏 +5.04% / 华为昇腾 +4.03%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-21",
+      "theme": "电子身份证",
+      "representative": "电子身份证",
+      "change_pct": 6.1,
+      "constituents": 38,
+      "members": "电子身份证 +6.10%",
       "rank": 4
     },
     {
       "date": "2026-12-21",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 6.15,
+      "change_pct": 6.02,
       "constituents": 19,
-      "members": "VPN +6.15%",
+      "members": "VPN +6.02%",
       "rank": 5
     }
   ],
@@ -67,19 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.89,
+      "avg_change_pct": 4.8,
       "avg_rank": 2.5,
       "latest_rank": 2,
-      "dates": "12-21、12-17"
-    },
-    {
-      "theme": "电子身份证",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 4.38,
-      "avg_rank": 4.0,
-      "latest_rank": 3,
       "dates": "12-21、12-17"
     },
     {
@@ -87,9 +77,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.45,
+      "avg_change_pct": 4.38,
       "avg_rank": 4.5,
       "latest_rank": 5,
+      "dates": "12-21、12-17"
+    },
+    {
+      "theme": "电子身份证",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 4.28,
+      "avg_rank": 4.5,
+      "latest_rank": 4,
       "dates": "12-21、12-17"
     },
     {
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 7.17,
+      "avg_change_pct": 7.05,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-21"
@@ -127,9 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.19,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 6.15,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-21"
     },
     {
