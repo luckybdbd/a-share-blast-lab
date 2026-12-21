@@ -27,6 +27,7 @@ USER_AGENT = "Codex-Blast-Lab-Deploy"
 EXCLUDED_PARTS = {".git", "__pycache__", ".pytest_cache"}
 EXCLUDED_NAMES = {
     ".collector.pid",
+    "review_members.json",
     ".live_intraday_pipeline.pid",
     "collector.log",
     "live_intraday_pipeline.log",
@@ -76,9 +77,7 @@ def git_credential() -> str:
     raise RuntimeError("GitHub credential not found")
 
 
-TOKEN = git_credential()
 HEADERS = {
-    "Authorization": f"Bearer {TOKEN}",
     "Accept": "application/vnd.github+json",
     "X-GitHub-Api-Version": "2022-11-28",
     "User-Agent": USER_AGENT,
@@ -173,8 +172,8 @@ def write_runtime_status() -> dict[str, Any]:
         "market_waiting_for_today": (
             in_market_window and capture_date != now.date().isoformat()
         ),
-        "publish_interval_seconds": 60,
-        "schedule": "盘中每60秒",
+        "publish_interval_seconds": None,
+        "schedule": "盘后更新",
     }
     RUNTIME_STATUS.write_text(
         "window.SITE_RUNTIME_STATUS = "
@@ -208,9 +207,14 @@ def main() -> None:
     parser.add_argument(
         "--slot",
         default="manual",
-        help="Scheduled slot key, for example 2026-10-26 09:30",
+        help="Postmarket slot key, for example 2026-10-26 daily-15:05",
     )
     args = parser.parse_args()
+    # Running servers from before the split can still submit minute slots.
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}", args.slot):
+        print("[SKIP] Intraday publishing retired")
+        return
+    HEADERS["Authorization"] = "Bearer " + git_credential()
     asset_version = stamp_asset_urls()
     runtime_status = write_runtime_status()
     print(f"[VERSION] asset_version={asset_version}", flush=True)

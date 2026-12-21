@@ -584,15 +584,6 @@ def main() -> None:
         encoding="utf-8",
     )
 
-    try:
-        from desk_data import archive
-        book = openpyxl.load_workbook(cycle_path, read_only=True, data_only=True)
-        try:
-            archive(output_dir, payload, read_detail_groups(book))
-        finally:
-            book.close()
-    except Exception as exc:
-        print("[desk] archive failed", exc)
     assets_dir = output_dir.parent / "assets"
     assets_dir.mkdir(parents=True, exist_ok=True)
     if brief_path is not None:

@@ -8,3 +8,4 @@ data/theme_radar_status.json
 data/.theme_refresh.pid
 data/theme_refresh.log
 data/.eastmoney_backoff_until
+data/review_members.json

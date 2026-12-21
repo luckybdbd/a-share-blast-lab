@@ -8,20 +8,19 @@
   <title>大A爆破实验室 · A-Share Blast Lab</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffffff'/%3E%3Cpath d='M11 34h11l5-15 9 29 6-18 4 8h8' fill='none' stroke='%23b42335' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css?v=20261221113439">
-  <script src="data/group_fund_flows_latest.js?v=20261221113439"></script>
-  <script src="data/board_daily_fund_flows_latest.js?v=20261221113439"></script>
-  <script src="data/full_market_daily_latest.js?v=20261221113439"></script>
-  <script src="data/full_market_intraday_latest.js?v=20261221113439"></script>
-  <script src="data/theme_radar_latest.js?v=20261221113439"></script>
-  <script src="data/group_intraday_trends_latest.js?v=20261221113439"></script>
-  <script src="data/runtime_status.js?v=20261221113439"></script>
-  <script src="data/market_trend_latest.js?v=20261221113439"></script>
-  <script src="data/multitrend_history_latest.js?v=20261221113439"></script>
-  <script src="app.js?v=20261221113439" defer></script>
-  <link rel="stylesheet" href="desk.css?v=20261218121332">
+  <script src="data/group_fund_flows_latest.js?v=202612211235"></script>
+  <script src="data/board_daily_fund_flows_latest.js?v=202612211235"></script>
+  <script src="data/full_market_daily_latest.js?v=202612211235"></script>
+  <script src="data/full_market_intraday_latest.js?v=202612211235"></script>
+  <script src="data/board_breadth_latest.js?v=202612211235"></script>
+  <script src="data/theme_radar_latest.js?v=202612211235"></script>
+  <script src="data/group_intraday_trends_latest.js?v=202612211235"></script>
+  <script src="data/runtime_status.js?v=202612211235"></script>
+  <script src="data/market_trend_latest.js?v=202612211235"></script>
+  <script src="data/multitrend_history_latest.js?v=202612211235"></script>
+  <script src="app.js?v=202612211235" defer></script>
 </head>
 <body>
-  <script>if(!location.hash || location.hash==="#desk") document.body.classList.add("watching")</script>
   <div class="page-glow" aria-hidden="true"></div>
   <div class="page-grid" aria-hidden="true"></div>
 
@@ -37,7 +36,7 @@
       </span>
     </a>
 
-    <nav class="main-nav" id="mainNav" aria-label="主导航"><a href="#desk">盯盘</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
       <a class="active" href="#overview">态势</a>
       <a href="#radar">阶段雷达</a>
       <a href="#multitrend">多空趋势</a>
@@ -63,7 +62,6 @@
   </header>
 
   <main>
-    <div id="desk"></div>
     <section class="hero shell" id="overview">
       <div class="hero-copy reveal">
         <div class="eyebrow">
@@ -400,7 +398,7 @@
       <div class="theme-data-meta reveal">
         <span>数据日期 <b id="themeRadarDate">—</b></span>
         <span>数据更新 <b id="themeRadarUpdated">—</b></span>
-        <span class="theme-auto-state"><i></i>每 60 秒刷新最新结果</span>
+        <span class="theme-auto-state"><i></i>题材复盘</span>
         <a href="data/full_market/theme_strength_daily_top.csv" download>前五 CSV ↓</a>
         <a href="data/full_market/theme_strength_daily_detail.csv" download>个股明细 CSV ↓</a>
         <a href="data/theme_strength_latest.xlsx" download>完整 Excel ↓</a>
@@ -446,7 +444,7 @@
 
       <div class="fund-source-note reveal">
         <span>来源 / 题材强度</span>
-        <p>数据来自“当日题材强度”工作流。页面每 60 秒读取最新生成结果；完整全市场重算仍由原工作流执行，不在浏览器内重复计算。</p>
+        <p>数据来自“当日题材强度”工作流。全市场重算由原工作流执行，网页展示最近一次生成的结果。</p>
         <div class="fund-source-links">
           <a href="data/theme_radar_latest.json" target="_blank">原始 JSON ↗</a>
           <a href="data/build_theme_radar_web.py" target="_blank">导出脚本 ↗</a>
@@ -458,13 +456,13 @@
 
     <section class="closing shell reveal">
       <div>
-        <span class="closing-kicker">实验室正在运行</span>
+        <span class="closing-kicker">盘后复盘</span>
         <h2>不预测市场，<br>只追踪它改变主意的瞬间。</h2>
       </div>
       <div class="closing-copy">
         <p>
           现已接入多空阶段、全市场资金和题材强度。
-          网页每 60 秒同步最新盘面数据，把静态复盘继续推进为持续运行的市场雷达。
+          网页版在收盘后更新，各项数据的时间以对应板块的标注为准。
         </p>
         <button class="primary-cta" id="copyBriefBottom" type="button">
           <span>复制今日简报</span>
@@ -552,6 +550,5 @@
       </div>
     </div>
   </dialog>
-<script defer src="desk.js?v=20261221113439"></script>
 </body>
 </html>

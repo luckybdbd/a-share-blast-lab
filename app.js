@@ -1472,7 +1472,6 @@ function updateRuntimeDisplay(serverStatus = null) {
       fullMarketIntraday?.last_capture_at ||
       serverStatus.server_time;
     const publishTime = serverStatus.publish?.last_publish_at;
-    const nextPublish = serverStatus.next_publish_at;
     const marketDisplay = serverStatus.market_waiting_for_today
       ? "等待 09:30 行情"
       : shortDateTime(dataTime);
@@ -1480,7 +1479,7 @@ function updateRuntimeDisplay(serverStatus = null) {
     element.title = [
       `行情时间：${String(dataTime || "—").replace("T", " ").slice(0, 19)}`,
       `GitHub 最近同步：${publishTime ? String(publishTime).replace("T", " ").slice(0, 19) : "尚未同步"}`,
-      `下次自动同步：${nextPublish ? String(nextPublish).replace("T", " ").slice(0, 19) : "非交易日"}`,
+      "收盘后自动发布复盘数据",
     ].join("\n");
     if (mobileLabel) {
       mobileLabel.textContent = "行情时间";
@@ -1724,6 +1723,7 @@ async function refreshDynamicSections() {
     fullMarketData = window.FULL_MARKET_DATA || fullMarketData;
     await loadFreshScript("data/full_market_intraday_latest.js");
     fullMarketIntraday = window.FULL_MARKET_INTRADAY || fullMarketIntraday;
+    await loadFreshScript("data/board_breadth_latest.js");
     await loadFreshScript("data/multitrend_history_latest.js");
     multiTrendData = window.MULTITREND_DATA || multiTrendData;
     await loadFreshScript("data/theme_radar_latest.js");
@@ -1731,11 +1731,6 @@ async function refreshDynamicSections() {
     await loadFreshScript("data/group_intraday_trends_latest.js");
     groupIntradayTrends =
       window.GROUP_INTRADAY_TRENDS || groupIntradayTrends;
-    if (!["127.0.0.1", "localhost", "::1"].includes(location.hostname)) {
-      await loadFreshScript("data/runtime_status.js");
-      siteRuntimeStatus = window.SITE_RUNTIME_STATUS || siteRuntimeStatus;
-      updateRuntimeDisplay();
-    }
     if (!marketData.groups.some((group) => group.id === activeGroupId)) {
       activeGroupId = marketData.groups[0]?.id || activeGroupId;
     }
@@ -1758,7 +1753,6 @@ async function refreshDynamicSections() {
     console.warn("60-second refresh failed", error);
   } finally {
     dynamicRefreshRunning = false;
-    window.dispatchEvent(new Event("desk-refresh"));
   }
 }
 
@@ -3073,12 +3067,18 @@ renderFundTable();
 renderBoardComparison();
 updateMarketPanel();
 renderThemeRadarSections();
-initCollectorControl();
-initMasterMonitorControl();
-initAutoRefresh();
+if (["127.0.0.1", "localhost", "::1", "[::1]"].includes(location.hostname)) {
+  initCollectorControl();
+  initMasterMonitorControl();
+  initAutoRefresh();
+} else {
+  document.getElementById("collectorButton")?.remove();
+  document.getElementById("masterMonitorButton")?.remove();
+  updateRuntimeDisplay();
+}
 
 function boardBreadth(row){
-  const q=window.deskQuote, b=q?.boards?.[row.code];
+  const q=window.REVIEW_BREADTH, b=q?.boards?.[row.code];
   if(row.up_count||row.down_count||row.flat_count)return row.up_count+' / '+row.down_count;
   if(!b||!b[2]||q.stamp.slice(0,10)!==(fullMarketIntraday?.available?fullMarketIntraday.date:fullMarketData.date))return '无有效行情';
   return b[0]+' / '+b[1]+'<small title="新浪成分 '+b[4]+' · 行情 '+q.stamp+'">覆盖 '+b[2]+'/'+b[3]+' · '+q.stamp.slice(11)+'</small>';

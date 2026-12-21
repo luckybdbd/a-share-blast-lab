@@ -463,6 +463,14 @@ def enrich_top_stock_quotes(stocks: list[dict[str, Any]]) -> None:
             row["main_ratio"] = round(float(flow) / float(amount) * 100, 2)
 
 
+def write_board_breadth(stamp: datetime, stocks: list[dict[str, Any]]) -> None:
+    try:
+        from review_breadth import write_summary
+        write_summary(stamp, stocks)
+    except Exception as exc:
+        print("[review] board breadth unavailable", exc, flush=True)
+
+
 def snapshot_once(target_date: str | None = None) -> dict[str, Any]:
     captured_at = now_cn()
     date = target_date or captured_at.date().isoformat()
@@ -472,7 +480,6 @@ def snapshot_once(target_date: str | None = None) -> dict[str, Any]:
     for scope in SCOPES:
         rows, host, total = fetch_scope(scope)
         rows = filter_scope_rows(scope, rows)
-        if scope == "stock": stock_host = host
         raw[scope] = rows
         totals[scope] = len(rows)
         hosts.add(host)
@@ -484,11 +491,7 @@ def snapshot_once(target_date: str | None = None) -> dict[str, Any]:
     stocks = raw["stock"]
     enrich_top_stock_quotes(stocks)
     if date == captured_at.date().isoformat() and captured_at.hour >= 15:
-        try:
-            from desk_data import quotes
-            quotes(DATA_DIR,captured_at.replace(hour=15,minute=0),stocks,stock_host)
-        except Exception as exc:
-            print("[desk] close quotes",exc)
+        write_board_breadth(captured_at.replace(hour=15,minute=0), stocks)
     market = summarize_stocks(stocks)
     payload = {
         "date": date,
@@ -798,11 +801,7 @@ def append_live_market(state: dict[str, Any], captured_at: datetime) -> None:
     stocks, host, _ = fetch_scope("stock")
     enrich_top_stock_quotes(stocks)
     market = summarize_stocks(stocks)
-    try:
-        from desk_data import record_flow
-        record_flow(DATA_DIR, captured_at, stocks, host)
-    except Exception as exc:
-        print("[desk] flow failed", exc)
+    write_board_breadth(captured_at, stocks)
     latest = {
         "time": captured_at.strftime("%H:%M:%S"),
         "count": market["count"],
@@ -959,10 +958,10 @@ def watch(
     state = load_live_state(date)
     try:
         import subprocess, sys
-        subprocess.Popen([sys.executable, str(DATA_DIR/'desk_members.py')],
+        subprocess.Popen([sys.executable, str(DATA_DIR/'review_breadth.py')],
                          creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
     except Exception as exc:
-        print("[desk] membership refresh",exc)
+        print("[review] membership refresh",exc)
     last_stock_at = (
         datetime.fromisoformat(state["latest_stock_snapshot"]["captured_at"])
         if (state.get("latest_stock_snapshot") or {}).get("captured_at")
