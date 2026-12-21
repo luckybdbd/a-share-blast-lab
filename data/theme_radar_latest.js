@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T09:29:55+08:00",
+  "generated_at": "2026-12-21T09:30:54+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-21午盘",
   "daily_top": [
     {
       "date": "2026-12-21",
+      "theme": "MLOps概念",
+      "representative": "MLOps概念",
+      "change_pct": 1.98,
+      "constituents": 10,
+      "members": "MLOps概念 +1.98%",
+      "rank": 1
+    },
+    {
+      "date": "2026-12-21",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 2.05,
+      "change_pct": 1.86,
       "constituents": 38,
-      "members": "电子身份证 +2.05%",
-      "rank": 1
+      "members": "电子身份证 +1.86%",
+      "rank": 2
     },
     {
       "date": "2026-12-21",
       "theme": "网约车",
       "representative": "网约车",
-      "change_pct": 1.64,
+      "change_pct": 1.75,
       "constituents": 17,
-      "members": "网约车 +1.64%",
-      "rank": 2
+      "members": "网约车 +1.75%",
+      "rank": 3
     },
     {
       "date": "2026-12-21",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 1.61,
-      "constituents": 321,
-      "members": "数据安全 +1.61% / 数字水印 +1.32% / 网络安全 +1.28% / 数据确权 +1.01% / 数据要素 +0.53%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-21",
-      "theme": "MLOps概念",
-      "representative": "MLOps概念",
       "change_pct": 1.58,
-      "constituents": 10,
-      "members": "MLOps概念 +1.58%",
+      "constituents": 321,
+      "members": "数据安全 +1.58% / 网络安全 +1.44% / 数字水印 +1.27% / 数据确权 +0.99% / 数据要素 +0.61%",
       "rank": 4
     },
     {
       "date": "2026-12-21",
-      "theme": "VPN",
-      "representative": "VPN",
+      "theme": "移动支付/跨境支付",
+      "representative": "跨境支付",
       "change_pct": 1.34,
-      "constituents": 19,
-      "members": "VPN +1.34%",
+      "constituents": 120,
+      "members": "跨境支付 +1.34% / 移动支付 +1.14%",
       "rank": 5
     }
   ],
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.31,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 2.29,
+      "avg_rank": 3.5,
+      "latest_rank": 4,
       "dates": "12-21、12-17"
     },
     {
@@ -77,19 +77,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 2.25,
-      "avg_rank": 3.0,
-      "latest_rank": 1,
-      "dates": "12-21、12-17"
-    },
-    {
-      "theme": "VPN",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 2.04,
-      "avg_rank": 4.5,
-      "latest_rank": 5,
+      "avg_change_pct": 2.16,
+      "avg_rank": 3.5,
+      "latest_rank": 2,
       "dates": "12-21、12-17"
     },
     {
@@ -123,23 +113,33 @@ window.THEME_RADAR_DATA = {
       "dates": "12-16、12-15"
     },
     {
-      "theme": "网约车",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.64,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-21"
-    },
-    {
       "theme": "MLOps概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 1.58,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 1.98,
+      "avg_rank": 1.0,
+      "latest_rank": 1,
+      "dates": "12-21"
+    },
+    {
+      "theme": "网约车",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.75,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-21"
+    },
+    {
+      "theme": "移动支付/跨境支付",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.34,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-21"
     },
     {
@@ -181,6 +181,16 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 3.0,
       "latest_rank": 3,
       "dates": "12-18"
+    },
+    {
+      "theme": "VPN",
+      "current_streak": 0,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 2.74,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-17"
     },
     {
       "theme": "屏下摄像/3D摄像头",
