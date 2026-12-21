@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T11:26:38+08:00",
+  "generated_at": "2026-12-21T11:27:42+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-21午盘",
@@ -9,18 +9,18 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-21",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 9.35,
+      "change_pct": 9.29,
       "constituents": 10,
-      "members": "MLOps概念 +9.35%",
+      "members": "MLOps概念 +9.29%",
       "rank": 1
     },
     {
       "date": "2026-12-21",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 8.88,
+      "change_pct": 8.84,
       "constituents": 334,
-      "members": "数据安全 +8.88% / 数字水印 +7.53% / 网络安全 +7.12% / 数据确权 +6.51% / 数据要素 +5.58% / 时空大数据 +4.31%",
+      "members": "数据安全 +8.84% / 数字水印 +7.48% / 网络安全 +7.10% / 数据确权 +6.47% / 数据要素 +5.54% / 时空大数据 +4.30%",
       "rank": 2
     },
     {
@@ -34,20 +34,20 @@ window.THEME_RADAR_DATA = {
     },
     {
       "date": "2026-12-21",
-      "theme": "Kimi概念",
-      "representative": "Kimi概念",
-      "change_pct": 8.62,
-      "constituents": 17,
-      "members": "Kimi概念 +8.62%",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为欧拉",
+      "change_pct": 8.63,
+      "constituents": 190,
+      "members": "华为欧拉 +8.63% / 华为鲲鹏 +7.12% / 华为昇腾 +6.27%",
       "rank": 4
     },
     {
       "date": "2026-12-21",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为欧拉",
-      "change_pct": 8.59,
-      "constituents": 190,
-      "members": "华为欧拉 +8.59% / 华为鲲鹏 +7.14% / 华为昇腾 +6.29%",
+      "theme": "Kimi概念",
+      "representative": "Kimi概念",
+      "change_pct": 8.5,
+      "constituents": 17,
+      "members": "Kimi概念 +8.50%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 5.95,
+      "avg_change_pct": 5.92,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "12-21、12-17"
@@ -107,19 +107,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 9.35,
+      "avg_change_pct": 9.29,
       "avg_rank": 1.0,
       "latest_rank": 1,
-      "dates": "12-21"
-    },
-    {
-      "theme": "Kimi概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 8.62,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
       "dates": "12-21"
     },
     {
@@ -127,7 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 8.59,
+      "avg_change_pct": 8.63,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-21"
+    },
+    {
+      "theme": "Kimi概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 8.5,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-21"
