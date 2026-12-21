@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T10:07:48+08:00",
+  "generated_at": "2026-12-21T11:03:55+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-21午盘",
@@ -9,45 +9,45 @@
       "date": "2026-12-21",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 7.05,
+      "change_pct": 8.22,
       "constituents": 10,
-      "members": "MLOps概念 +7.05%",
+      "members": "MLOps概念 +8.22%",
       "rank": 1
     },
     {
       "date": "2026-12-21",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 6.59,
+      "change_pct": 7.95,
       "constituents": 334,
-      "members": "数据安全 +6.59% / 数字水印 +5.67% / 网络安全 +5.23% / 数据确权 +4.55% / 数据要素 +3.87% / 时空大数据 +2.85%",
+      "members": "数据安全 +7.95% / 数字水印 +6.74% / 网络安全 +6.34% / 数据确权 +5.65% / 数据要素 +4.75% / 时空大数据 +3.69%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-21",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为欧拉",
-      "change_pct": 6.15,
-      "constituents": 190,
-      "members": "华为欧拉 +6.15% / 华为鲲鹏 +5.04% / 华为昇腾 +4.03%",
-      "rank": 3
-    },
-    {
-      "date": "2026-12-21",
-      "theme": "电子身份证",
-      "representative": "电子身份证",
-      "change_pct": 6.1,
-      "constituents": 38,
-      "members": "电子身份证 +6.10%",
-      "rank": 4
     },
     {
       "date": "2026-12-21",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 6.02,
+      "change_pct": 7.73,
       "constituents": 19,
-      "members": "VPN +6.02%",
+      "members": "VPN +7.73%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-21",
+      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "representative": "华为欧拉",
+      "change_pct": 7.64,
+      "constituents": 190,
+      "members": "华为欧拉 +7.64% / 华为鲲鹏 +6.28% / 华为昇腾 +5.52%",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-21",
+      "theme": "电子身份证",
+      "representative": "电子身份证",
+      "change_pct": 7.48,
+      "constituents": 38,
+      "members": "电子身份证 +7.48%",
       "rank": 5
     }
   ],
@@ -67,7 +67,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.8,
+      "avg_change_pct": 5.48,
       "avg_rank": 2.5,
       "latest_rank": 2,
       "dates": "12-21、12-17"
@@ -77,9 +77,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.38,
-      "avg_rank": 4.5,
-      "latest_rank": 5,
+      "avg_change_pct": 5.24,
+      "avg_rank": 3.5,
+      "latest_rank": 3,
       "dates": "12-21、12-17"
     },
     {
@@ -87,9 +87,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.28,
-      "avg_rank": 4.5,
-      "latest_rank": 4,
+      "avg_change_pct": 4.97,
+      "avg_rank": 5.0,
+      "latest_rank": 5,
       "dates": "12-21、12-17"
     },
     {
@@ -117,7 +117,7 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 7.05,
+      "avg_change_pct": 8.22,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-21"
@@ -127,9 +127,9 @@
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 6.15,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
+      "avg_change_pct": 7.64,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
       "dates": "12-21"
     },
     {
