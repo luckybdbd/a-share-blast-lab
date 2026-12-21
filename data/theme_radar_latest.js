@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T09:41:16+08:00",
+  "generated_at": "2026-12-21T09:43:16+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-21午盘",
   "daily_top": [
     {
       "date": "2026-12-21",
-      "theme": "MLOps概念",
-      "representative": "MLOps概念",
-      "change_pct": 5.05,
-      "constituents": 10,
-      "members": "MLOps概念 +5.05%",
+      "theme": "数据要素/安全",
+      "representative": "数据安全",
+      "change_pct": 5.24,
+      "constituents": 334,
+      "members": "数据安全 +5.24% / 数字水印 +4.30% / 网络安全 +4.13% / 数据确权 +3.26% / 数据要素 +2.55% / 时空大数据 +1.37%",
       "rank": 1
     },
     {
       "date": "2026-12-21",
-      "theme": "数据要素/安全",
-      "representative": "数据安全",
-      "change_pct": 5.05,
-      "constituents": 334,
-      "members": "数据安全 +5.05% / 数字水印 +4.12% / 网络安全 +3.94% / 数据确权 +3.15% / 数据要素 +2.47% / 时空大数据 +1.36%",
+      "theme": "MLOps概念",
+      "representative": "MLOps概念",
+      "change_pct": 5.21,
+      "constituents": 10,
+      "members": "MLOps概念 +5.21%",
       "rank": 2
     },
     {
       "date": "2026-12-21",
       "theme": "电子身份证",
       "representative": "电子身份证",
-      "change_pct": 4.88,
+      "change_pct": 4.95,
       "constituents": 38,
-      "members": "电子身份证 +4.88%",
+      "members": "电子身份证 +4.95%",
       "rank": 3
     },
     {
       "date": "2026-12-21",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 4.45,
+      "change_pct": 4.71,
       "constituents": 19,
-      "members": "VPN +4.45%",
+      "members": "VPN +4.71%",
       "rank": 4
     },
     {
       "date": "2026-12-21",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为欧拉",
-      "change_pct": 4.15,
-      "constituents": 190,
-      "members": "华为欧拉 +4.15% / 华为鲲鹏 +3.56% / 华为昇腾 +2.69%",
+      "theme": "Kimi概念",
+      "representative": "Kimi概念",
+      "change_pct": 4.47,
+      "constituents": 17,
+      "members": "Kimi概念 +4.47%",
       "rank": 5
     }
   ],
@@ -67,19 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.03,
-      "avg_rank": 2.5,
-      "latest_rank": 2,
-      "dates": "12-21、12-17"
-    },
-    {
-      "theme": "电子身份证",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 3.67,
-      "avg_rank": 4.0,
-      "latest_rank": 3,
+      "avg_change_pct": 4.12,
+      "avg_rank": 2.0,
+      "latest_rank": 1,
       "dates": "12-21、12-17"
     },
     {
@@ -87,9 +77,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.6,
+      "avg_change_pct": 3.73,
       "avg_rank": 4.0,
       "latest_rank": 4,
+      "dates": "12-21、12-17"
+    },
+    {
+      "theme": "电子身份证",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 3.71,
+      "avg_rank": 4.0,
+      "latest_rank": 3,
       "dates": "12-21、12-17"
     },
     {
@@ -117,17 +117,17 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.05,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
+      "avg_change_pct": 5.21,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-21"
     },
     {
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
+      "theme": "Kimi概念",
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 4.15,
+      "avg_change_pct": 4.47,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-21"
