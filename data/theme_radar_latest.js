@@ -1,6 +1,6 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T09:45:17+08:00",
+  "generated_at": "2026-12-21T09:46:15+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-21午盘",
@@ -9,45 +9,45 @@ window.THEME_RADAR_DATA = {
       "date": "2026-12-21",
       "theme": "MLOps概念",
       "representative": "MLOps概念",
-      "change_pct": 5.72,
+      "change_pct": 6.13,
       "constituents": 10,
-      "members": "MLOps概念 +5.72%",
+      "members": "MLOps概念 +6.13%",
       "rank": 1
     },
     {
       "date": "2026-12-21",
       "theme": "数据要素/安全",
       "representative": "数据安全",
-      "change_pct": 5.58,
+      "change_pct": 5.88,
       "constituents": 334,
-      "members": "数据安全 +5.58% / 数字水印 +4.57% / 网络安全 +4.44% / 数据确权 +3.47% / 数据要素 +2.78% / 时空大数据 +1.63%",
+      "members": "数据安全 +5.88% / 数字水印 +4.94% / 网络安全 +4.76% / 数据确权 +3.81% / 数据要素 +3.14% / 时空大数据 +2.03%",
       "rank": 2
-    },
-    {
-      "date": "2026-12-21",
-      "theme": "电子身份证",
-      "representative": "电子身份证",
-      "change_pct": 5.24,
-      "constituents": 38,
-      "members": "电子身份证 +5.24%",
-      "rank": 3
     },
     {
       "date": "2026-12-21",
       "theme": "Kimi概念",
       "representative": "Kimi概念",
-      "change_pct": 5.17,
+      "change_pct": 5.7,
       "constituents": 17,
-      "members": "Kimi概念 +5.17%",
+      "members": "Kimi概念 +5.70%",
+      "rank": 3
+    },
+    {
+      "date": "2026-12-21",
+      "theme": "电子身份证",
+      "representative": "电子身份证",
+      "change_pct": 5.57,
+      "constituents": 38,
+      "members": "电子身份证 +5.57%",
       "rank": 4
     },
     {
       "date": "2026-12-21",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 5.12,
+      "change_pct": 5.32,
       "constituents": 19,
-      "members": "VPN +5.12%",
+      "members": "VPN +5.32%",
       "rank": 5
     }
   ],
@@ -67,19 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 4.29,
+      "avg_change_pct": 4.45,
       "avg_rank": 2.5,
       "latest_rank": 2,
-      "dates": "12-21、12-17"
-    },
-    {
-      "theme": "电子身份证",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 2,
-      "avg_change_pct": 3.85,
-      "avg_rank": 4.0,
-      "latest_rank": 3,
       "dates": "12-21、12-17"
     },
     {
@@ -87,9 +77,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 3.93,
+      "avg_change_pct": 4.03,
       "avg_rank": 4.5,
       "latest_rank": 5,
+      "dates": "12-21、12-17"
+    },
+    {
+      "theme": "电子身份证",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 4.02,
+      "avg_rank": 4.5,
+      "latest_rank": 4,
       "dates": "12-21、12-17"
     },
     {
@@ -117,7 +117,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.72,
+      "avg_change_pct": 6.13,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-21"
@@ -127,9 +127,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 5.17,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 5.7,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
       "dates": "12-21"
     },
     {
