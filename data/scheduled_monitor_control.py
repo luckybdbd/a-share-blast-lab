@@ -55,8 +55,8 @@ def request_url_json(
 
 def server_is_ready() -> bool:
     try:
-        request_api("/api/monitors/status", timeout=2)
-        return True
+        health = request_api("/api/health", timeout=2)
+        return health.get("service") == "blast-lab" and health.get("ready") is True
     except Exception:  # noqa: BLE001
         return False
 

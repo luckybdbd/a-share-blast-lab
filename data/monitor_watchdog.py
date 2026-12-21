@@ -63,8 +63,8 @@ def request_json(path: str, method: str = "GET", timeout: int = 15) -> dict[str,
 
 def server_ready() -> bool:
     try:
-        request_json("/api/monitors/status", timeout=3)
-        return True
+        health = request_json("/api/health", timeout=3)
+        return health.get("service") == "blast-lab" and health.get("ready") is True
     except (OSError, ValueError, urllib.error.URLError, RuntimeError):
         return False
 

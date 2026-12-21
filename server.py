@@ -5,6 +5,7 @@ import ctypes
 import json
 import os
 import subprocess
+import socket
 import sys
 import threading
 import time
@@ -737,6 +738,9 @@ class DashboardHandler(SimpleHTTPRequestHandler):
 
     def do_GET(self) -> None:
         path = urlparse(self.path).path
+        if path == "/api/health":
+            self.send_json({"service":"blast-lab","ready":True,"pid":os.getpid()})
+            return
         if path == "/api/collector/status":
             self.send_json(collector_state())
             return
@@ -774,6 +778,22 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         print(f"[WEB] {self.address_string()} {fmt % args}", flush=True)
 
 
+class DashboardServer(ThreadingHTTPServer):
+    request_queue_size = 128
+    allow_reuse_address = os.name != "nt"
+    allow_reuse_port = False
+
+    def server_bind(self):
+        if os.name == "nt":
+            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        super().server_bind()
+
+    def get_request(self):
+        conn, addr = super().get_request()
+        conn.settimeout(30)
+        return conn, addr
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="大A爆破实验室本地服务")
     parser.add_argument("--port", type=int, default=8771)
@@ -781,11 +801,18 @@ def main() -> None:
     args = parser.parse_args()
 
     url = f"http://127.0.0.1:{args.port}/"
+    # Bind before spawning any scheduler, including when watchdogs race.
+    try:
+        server = DashboardServer(("127.0.0.1", args.port), DashboardHandler)
+    except OSError as exc:
+        if getattr(exc, "winerror", None) in (10013, 10048):
+            print(f"[BIND] {url} unavailable: {exc}", flush=True)
+            raise SystemExit(1)
+        raise
     if not args.no_browser:
         threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     threading.Thread(target=publish_scheduler_loop, daemon=True).start()
     threading.Thread(target=monitor_schedule_loop, daemon=True).start()
-    server = ThreadingHTTPServer(("127.0.0.1", args.port), DashboardHandler)
     print(f"[READY] {url}", flush=True)
     print("[INFO] 关闭此窗口将停止网页服务；采集器可单独停止。", flush=True)
     try:
