@@ -66,6 +66,7 @@ def git_credential() -> str:
         capture_output=True,
         encoding="utf-8",
         errors="replace",
+        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
     )
     if result.returncode != 0:
         raise RuntimeError(result.stderr or "git credential fill failed")

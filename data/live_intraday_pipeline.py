@@ -63,6 +63,7 @@ def run_command(name: str, command: list[str], timeout: int) -> bool:
             encoding="utf-8",
             errors="replace",
             timeout=timeout,
+            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         )
     except Exception as exc:  # noqa: BLE001
         log(f"[FAIL] {name}: {type(exc).__name__}: {exc}")
