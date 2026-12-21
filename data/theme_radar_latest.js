@@ -1,53 +1,53 @@
 window.THEME_RADAR_DATA = {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T11:34:43+08:00",
+  "generated_at": "2026-12-21T14:59:12+08:00",
   "source": "今日盘中 / 当日题材强度",
   "source_kind": "intraday",
   "period_label": "12-21午盘",
   "daily_top": [
     {
       "date": "2026-12-21",
-      "theme": "MLOps概念",
-      "representative": "MLOps概念",
-      "change_pct": 8.91,
-      "constituents": 10,
-      "members": "MLOps概念 +8.91%",
+      "theme": "数据要素/安全",
+      "representative": "数据安全",
+      "change_pct": 8.18,
+      "constituents": 334,
+      "members": "数据安全 +8.18% / 数字水印 +6.66% / 网络安全 +6.52% / 数据确权 +6.01% / 数据要素 +5.08% / 时空大数据 +3.78%",
       "rank": 1
     },
     {
       "date": "2026-12-21",
-      "theme": "数据要素/安全",
-      "representative": "数据安全",
-      "change_pct": 8.55,
-      "constituents": 334,
-      "members": "数据安全 +8.55% / 数字水印 +7.23% / 网络安全 +6.85% / 数据确权 +6.22% / 数据要素 +5.30% / 时空大数据 +4.09%",
+      "theme": "MLOps概念",
+      "representative": "MLOps概念",
+      "change_pct": 8.04,
+      "constituents": 10,
+      "members": "MLOps概念 +8.04%",
       "rank": 2
     },
     {
       "date": "2026-12-21",
       "theme": "VPN",
       "representative": "VPN",
-      "change_pct": 8.46,
+      "change_pct": 7.92,
       "constituents": 19,
-      "members": "VPN +8.46%",
+      "members": "VPN +7.92%",
       "rank": 3
     },
     {
       "date": "2026-12-21",
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "representative": "华为欧拉",
-      "change_pct": 8.27,
-      "constituents": 190,
-      "members": "华为欧拉 +8.27% / 华为鲲鹏 +6.83% / 华为昇腾 +5.98%",
+      "theme": "电子身份证",
+      "representative": "电子身份证",
+      "change_pct": 7.59,
+      "constituents": 38,
+      "members": "电子身份证 +7.59%",
       "rank": 4
     },
     {
       "date": "2026-12-21",
       "theme": "Kimi概念",
       "representative": "Kimi概念",
-      "change_pct": 8.02,
+      "change_pct": 7.54,
       "constituents": 17,
-      "members": "Kimi概念 +8.02%",
+      "members": "Kimi概念 +7.54%",
       "rank": 5
     }
   ],
@@ -67,9 +67,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 5.78,
-      "avg_rank": 2.5,
-      "latest_rank": 2,
+      "avg_change_pct": 5.59,
+      "avg_rank": 2.0,
+      "latest_rank": 1,
       "dates": "12-21、12-17"
     },
     {
@@ -77,9 +77,19 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 2,
-      "avg_change_pct": 5.6,
+      "avg_change_pct": 5.33,
       "avg_rank": 3.5,
       "latest_rank": 3,
+      "dates": "12-21、12-17"
+    },
+    {
+      "theme": "电子身份证",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 5.03,
+      "avg_rank": 4.5,
+      "latest_rank": 4,
       "dates": "12-21、12-17"
     },
     {
@@ -107,19 +117,9 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 8.91,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-21"
-    },
-    {
-      "theme": "华为鲲鹏/华为昇腾/华为欧拉",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 8.27,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
+      "avg_change_pct": 8.04,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
       "dates": "12-21"
     },
     {
@@ -127,7 +127,7 @@ window.THEME_RADAR_DATA = {
       "current_streak": 1,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 8.02,
+      "avg_change_pct": 7.54,
       "avg_rank": 5.0,
       "latest_rank": 5,
       "dates": "12-21"
@@ -211,16 +211,6 @@ window.THEME_RADAR_DATA = {
       "avg_rank": 4.0,
       "latest_rank": 4,
       "dates": "12-18"
-    },
-    {
-      "theme": "电子身份证",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.46,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-17"
     },
     {
       "theme": "光刻机",
