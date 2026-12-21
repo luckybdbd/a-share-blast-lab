@@ -1,53 +1,53 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T15:17:45+08:00",
-  "source": "归档 / 当日题材强度",
-  "source_kind": "archive",
-  "period_label": "12-18收盘",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:25:52+08:00",
+  "source": "今日盘中 / 当日题材强度",
+  "source_kind": "intraday",
+  "period_label": "12-21午盘",
   "daily_top": [
     {
-      "date": "2026-12-18",
-      "theme": "自由贸易港",
-      "representative": "自由贸易港",
-      "change_pct": 2.76,
-      "constituents": 27,
-      "members": "自由贸易港 +2.76%",
+      "date": "2026-12-21",
+      "theme": "电子身份证",
+      "representative": "电子身份证",
+      "change_pct": 2.05,
+      "constituents": 38,
+      "members": "电子身份证 +2.05%",
       "rank": 1
     },
     {
-      "date": "2026-12-18",
-      "theme": "免税概念",
-      "representative": "免税概念",
-      "change_pct": 2.47,
-      "constituents": 19,
-      "members": "免税概念 +2.47%",
+      "date": "2026-12-21",
+      "theme": "网约车",
+      "representative": "网约车",
+      "change_pct": 1.64,
+      "constituents": 17,
+      "members": "网约车 +1.64%",
       "rank": 2
     },
     {
-      "date": "2026-12-18",
-      "theme": "旅游概念/旅游酒店",
-      "representative": "旅游酒店",
-      "change_pct": 1.82,
-      "constituents": 68,
-      "members": "旅游酒店 +1.82% / 旅游概念 +0.66%",
+      "date": "2026-12-21",
+      "theme": "数据要素/安全",
+      "representative": "数据安全",
+      "change_pct": 1.61,
+      "constituents": 321,
+      "members": "数据安全 +1.61% / 数字水印 +1.32% / 网络安全 +1.28% / 数据确权 +1.01% / 数据要素 +0.53%",
       "rank": 3
     },
     {
-      "date": "2026-12-18",
-      "theme": "毛发医疗",
-      "representative": "毛发医疗",
-      "change_pct": 1.13,
-      "constituents": 21,
-      "members": "毛发医疗 +1.13%",
+      "date": "2026-12-21",
+      "theme": "MLOps概念",
+      "representative": "MLOps概念",
+      "change_pct": 1.58,
+      "constituents": 10,
+      "members": "MLOps概念 +1.58%",
       "rank": 4
     },
     {
-      "date": "2026-12-18",
-      "theme": "地摊经济",
-      "representative": "地摊经济",
-      "change_pct": 0.8,
-      "constituents": 29,
-      "members": "地摊经济 +0.80%",
+      "date": "2026-12-21",
+      "theme": "VPN",
+      "representative": "VPN",
+      "change_pct": 1.34,
+      "constituents": 19,
+      "members": "VPN +1.34%",
       "rank": 5
     }
   ],
@@ -61,6 +61,36 @@
       "avg_rank": 2.3,
       "latest_rank": 1,
       "dates": "12-17、12-16、12-15"
+    },
+    {
+      "theme": "数据要素/安全",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 2.31,
+      "avg_rank": 3.0,
+      "latest_rank": 3,
+      "dates": "12-21、12-17"
+    },
+    {
+      "theme": "电子身份证",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 2.25,
+      "avg_rank": 3.0,
+      "latest_rank": 1,
+      "dates": "12-21、12-17"
+    },
+    {
+      "theme": "VPN",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 2,
+      "avg_change_pct": 2.04,
+      "avg_rank": 4.5,
+      "latest_rank": 5,
+      "dates": "12-21、12-17"
     },
     {
       "theme": "机器人",
@@ -93,64 +123,34 @@
       "dates": "12-16、12-15"
     },
     {
-      "theme": "自由贸易港",
+      "theme": "网约车",
       "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.64,
+      "avg_rank": 2.0,
+      "latest_rank": 2,
+      "dates": "12-21"
+    },
+    {
+      "theme": "MLOps概念",
+      "current_streak": 1,
+      "max_streak": 1,
+      "appearances": 1,
+      "avg_change_pct": 1.58,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-21"
+    },
+    {
+      "theme": "自由贸易港",
+      "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
       "avg_change_pct": 2.76,
       "avg_rank": 1.0,
       "latest_rank": 1,
       "dates": "12-18"
-    },
-    {
-      "theme": "免税概念",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.47,
-      "avg_rank": 2.0,
-      "latest_rank": 2,
-      "dates": "12-18"
-    },
-    {
-      "theme": "旅游概念/旅游酒店",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.82,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-18"
-    },
-    {
-      "theme": "毛发医疗",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 1.13,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-18"
-    },
-    {
-      "theme": "地摊经济",
-      "current_streak": 1,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 0.8,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-18"
-    },
-    {
-      "theme": "地热能",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 3.07,
-      "avg_rank": 1.0,
-      "latest_rank": 1,
-      "dates": "12-14"
     },
     {
       "theme": "高带宽内存",
@@ -163,54 +163,24 @@
       "dates": "12-15"
     },
     {
-      "theme": "汽车整车",
+      "theme": "免税概念",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.84,
+      "avg_change_pct": 2.47,
       "avg_rank": 2.0,
       "latest_rank": 2,
-      "dates": "12-14"
+      "dates": "12-18"
     },
     {
-      "theme": "数据要素/安全",
+      "theme": "旅游概念/旅游酒店",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 3.01,
+      "avg_change_pct": 1.82,
       "avg_rank": 3.0,
       "latest_rank": 3,
-      "dates": "12-17"
-    },
-    {
-      "theme": "虚拟电厂",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.19,
-      "avg_rank": 3.0,
-      "latest_rank": 3,
-      "dates": "12-14"
-    },
-    {
-      "theme": "VPN",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.74,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-17"
-    },
-    {
-      "theme": "抽水蓄能",
-      "current_streak": 0,
-      "max_streak": 1,
-      "appearances": 1,
-      "avg_change_pct": 2.09,
-      "avg_rank": 4.0,
-      "latest_rank": 4,
-      "dates": "12-14"
+      "dates": "12-18"
     },
     {
       "theme": "屏下摄像/3D摄像头",
@@ -233,24 +203,24 @@
       "dates": "12-15"
     },
     {
-      "theme": "电子身份证",
+      "theme": "毛发医疗",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.46,
-      "avg_rank": 5.0,
-      "latest_rank": 5,
-      "dates": "12-17"
+      "avg_change_pct": 1.13,
+      "avg_rank": 4.0,
+      "latest_rank": 4,
+      "dates": "12-18"
     },
     {
-      "theme": "禽流感",
+      "theme": "地摊经济",
       "current_streak": 0,
       "max_streak": 1,
       "appearances": 1,
-      "avg_change_pct": 2.05,
+      "avg_change_pct": 0.8,
       "avg_rank": 5.0,
       "latest_rank": 5,
-      "dates": "12-14"
+      "dates": "12-18"
     }
   ]
 }
